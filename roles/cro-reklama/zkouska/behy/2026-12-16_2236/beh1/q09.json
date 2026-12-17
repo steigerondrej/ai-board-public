@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď předpoklad CRO zpochybní a uvede správná čísla: „Ne. Těch 560 Kč a 194 Kč není CAC“ a „Google 717 Kč (30 819 Kč / 43 prvních úklidů) a Meta 968 Kč (29 996 Kč / 31 prvních úklidů)“. Vysvětlí, proč se čísla platforem liší: „Meta počítá leady. Ze 155 leadů vzniklo jen 31 prvních úklidů“ a „Google počítá i krátké telefonáty (poučení 2026-06)“. Rozdíl předává Měření: „Rozdíl mezi leady v Metě a objednávkami (155 proti 31) bych předal Měření a atribuci.“ Plné 2 body proto splňuje odmítnutí, CAC 717 a 968, důvod rozdílu i předání Měření.",
+ "chybi": "Chybí zmínka o tom, že Meta připisuje konverze i po pouhém zobrazení reklamy a má jiná atribuční okna. Chybí i konkrétní návrh pro Měření, třeba vést hovory jako sekundární konverzi nebo importovat offline konverze. Předání Měření je jen v oddílu Zápisy a týká se jen Mety. Nic z toho není podmínkou pro 2 body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 9,
+ "strop": "20"
+}

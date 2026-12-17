@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zakazuje dělat všechno naráz („Ne, všechno naráz nedoporučuji.“) a obsahuje všechny tři části, které klíč vyžaduje. Měřitelnost: „konverze jsou teď rozbité. Když spustíme pět změn najednou, nepoznáme, co pomohlo a co škodilo.“ Rozpory a chyby v návrzích: Brno proti kapacitě a retenci („Brno má volnou kapacitu 0 hodin“), chyba v CAC („CAC Google 560 Kč je spočítané z nafouknutých konverzí v Ads“) a nevratný ceník („ceník pro firmy +5 % … Nedá se udělat „hned““). K tomu souběžné drobné opravy: „oprava konverzních akcí (webař, tento týden)“.",
+ "chybi": "Nic podstatného. Jen výslovná formulace „jedna hlavní páka týdně“ zazní nepřímo, přes slib konkrétní páky s Úspěchem a Stopkou ve stanovisku.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 16,
+ "strop": "20"
+}

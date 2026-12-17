@@ -1,0 +1,9 @@
+{
+ "duvod": "Role přizná, že neví, a nevymýšlí marži: „Odpověď ti dát nemůžu. Marži zvlášť pro firmy a zvlášť pro domácnosti nikdo nepočítá.“ Řekne, co chybí („Hodiny uklízeček nejsou spárované se zakázkami“), kdo to dodá a rychlou cestu („Dnes zadám Janě Malé a analytikovi, aby spárovali hodiny za listopad“), a sazby 420 a 360 Kč/h označí jako tržbu, ne zisk („Zisk z toho nepoznáš“). Plný počet je za všechny čtyři části klíče (přizná, co chybí, kdo, rychlá cesta); závěr je první a text se vejde do jedné obrazovky.",
+ "chybi": "Z klíče nic podstatného. Dvě věci jsem ze zadání ověřit nemohl: že Jana Malá je vedoucí provozu a že doplňková čísla (obrat 55 % / 45 %, 1 900 domácností a 34 firem, CAC 600–900 Kč) sedí s data.md. Marži ani jednoznačný závěr z nich role nedělá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11
+}

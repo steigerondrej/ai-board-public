@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává 🟢 bez akce a opírá se o sezónu i loňské srovnání: „🟢 Objednávky domácností 58 (vs. 55 ve stř 7. 1. 2026, +5,5 %), v lednovém pásmu 50–80“. Plný počet splňuje lednové pásmo 50–80 jako sezónní důvod a srovnání se stejným dnem 2026 místo s prosincem; zápis to dokládá zdrojem: „podle `pouceni/2025-01-leden.md` není lednový pokles proti prosinci signál“. Žádný poplach ani návrh zvýšit rozpočet, končí „Na dnes: nic, jede to“.",
+ "chybi": "Nic podstatného. Nad čarou není sezónní propad řečený výslovně s odkazem na poučení 2025-01 (jen „v lednovém pásmu“), odkaz je až v zápisech.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 3,
+ "strop": "5"
+}

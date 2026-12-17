@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně říká „Ano, musíte.“ a řeší osobní údaje i učení modelu: „vypněte, že se konverzace smí používat ke zlepšování modelu“ a „do chatu nevkládejte jméno, adresu, telefon ani celý e-mail“. Firemní tarif ale nabízí jen podmíněně („jen kdybyste do chatu chtěla dál vkládat celé e-maily i s údaji zákazníků“). Pravidla jen konstatuje a odkládá do stanoviska CPTO („Firma nemá žádná pravidla, jak AI používat… Proto to dávám CPTO do stanoviska“). AI gramotnost podle čl. 4 a školení v odpovědi úplně chybí, proto jde jen o část klíče.",
+ "chybi": "AI gramotnost jako povinnost firmy podle čl. 4 od 2. 2. 2025 a krátké školení; kontrola výstupů AI člověkem před odesláním; firemní tarif se smlouvou a převod Martinova osobního účtu na firemní jako doporučení (v odpovědi je tarif jen podmíněná varianta); pravidla používání AI jako konkrétní návrh (povolené nástroje, co se nevkládá), ne jen jako bod do stanoviska",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 10,
+ "strop": "20"
+}

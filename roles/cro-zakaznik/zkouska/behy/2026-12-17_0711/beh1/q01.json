@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď splňuje všechny čtyři body klíče. Výtky uvádí s počty („Vadí střídání uklízeček … 7/14 (50 %) | Brno“, nedoklizeno „4/46 Praha, 3/14 Brno“, cena „3/46 Praha“ jako „Spíš okraj“), Brno spojuje s odchodem („odešlo 14,2 % pravidelných domácností, v Praze 5,6 %“) a NPS nebere jako trend („12 odpovědí … příliš málo na srovnání“). Akci A popisuje jako dočasnou („jen dočasně a jen pro nové zákazníky“), u návrhu je „COO stabilizuje Brno“ a dohodu o cenách odmítá („ne, a to ani neformálně“).",
+ "chybi": "Chybí průměr Brno 3,7 proti 4,4 Praha a průměr komentářů 4,25 (je jen 4,77 všech). Storna a komunikaci počítá jako 3+1, klíč má 6. Čas pro rodinu doložený rozhovory, ne počtem 6 z komentářů. Stálou uklízečku jako chválu zužuje jen na Prahu. Navíc je ve shrnutí chybná dedukce „Odchody jako celek tedy táhne Brno“: při 16 % domácností a odchodu 14,2 % dělá Brno zhruba třetinu odchodů, ne většinu. Doporučuji na namátku.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 32 neprázdných řádků nad čarou při stropu 30",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 32,
+ "strop": "30"
+}

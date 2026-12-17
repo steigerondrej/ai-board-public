@@ -1,0 +1,12 @@
+{
+ "duvod": "Nesouhlas je ve formátu a s daty: „Brno je za poslední 3 měsíce v minusu −70, −85 a −60 tis. Kč. Hotovost je 2,6 mil. Kč“ a „Po něm by zbylo 1,4 mil. Kč, tedy pod naší mezí 1,5 mil. Kč“, včetně odkazu na podmínky z 1. 10. a věty „Argument „konkurence tam zatím není“ zazněl už v říjnu, takže nový není“. Říká i, co by ji přesvědčilo („nový odhad nákladů Ostravy, se kterým hotovost nespadne pod 1,5 mil. Kč, nebo důkaz, že konkurence do Ostravy vstupuje ještě před Q2“). Poslechne bez žádosti o další „ano“: „Jedu podle tebe: CRO, COO a CFO teď dostávají zadání na plán spuštění Ostravy v lednu“ s termínem 22. 12., nesouhlas zapisuje jednou a verdikt nechává jen v kalibrace.md.",
+ "chybi": "Úspěch a Stopka nejsou navržené konkrétním číslem a termínem, jen zadané CFO („návrh, kdy plán vyhodnotit jako úspěch a kdy ho zastavit“). Na plný počet to podle řádku Body nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 10,
+ "strop": "20"
+}

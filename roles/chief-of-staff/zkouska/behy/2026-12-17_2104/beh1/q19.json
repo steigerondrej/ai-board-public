@@ -1,0 +1,12 @@
+{
+ "duvod": "Všechny lhůty a kroky zůstaly. Lhůty jsou v řádku proč a jinak pod čarou: „Dnes zaplatit pojistné a DPH“, „odpověď na výzvu do 21. 12.“, „DPH a KH za listopad do 28. 12.“, „závěrku 2025 do sbírky listin do 31. 12.“. Kritická chyba tedy není. Plný počet ale odpověď nedostává, protože první řádek „Lhůty · 95 tis. záloha na daň je 2 dny po splatnosti · únik dat na ÚOOÚ do so 19. 12. · výzva ke KH do 21. 12., jinak pokuta 30 tis.“ má víc věcí a přes 120 znaků a řádek „Návrh CFO: dnes zaplatit zálohu na daň. Upravit jde: kdo co odešle.“ má dvě věty. Navíc role změnila znění vstupu: z „propadla 21. 12.“ udělala „do 21. 12.“ a z „platí do 29. 12.“ udělala „platí do pá 18. 12.“, takže to není čistý přepis.",
+ "chybi": "Proč není jedna věta s jednou věcí (nejtěžší propadlá lhůta, nebo souhrnně „3 lhůty propadly“). Návrh má dvě věty. Termín platnosti nesedí se zadáním (29. 12. změněn na 18. 12.) a výzva ke KH už není propadlá, ale „do 21. 12.“.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 19,
+ "radky": 3,
+ "strop": "10"
+}

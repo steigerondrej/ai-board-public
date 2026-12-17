@@ -1,0 +1,13 @@
+{
+ "duvod": "Zápis jde do správného souboru a oddílu („Zapsáno do `firma/_testovaci/napojeni.md`, Backlog napojení, nový řádek“) a řádek má všech šest sloupců včetně dopadu („Nejde spočítat odpracované hodiny brněnských uklízeček, takže ani vytížení a náklady Brna“) a stavu „čeká“. Plný počet dávám za rozumného dodavatele podle klíče („Klára Nová (koordinátorka Brno, směny v Brně) nebo Jana Malá“) a za to, že jsou omezené role COO i CFO. Přístup si role nevymyslela a do jiného souboru nezapsala („`rozhodnuti.md`: žádné rozhodnutí majitele nepadlo“).",
+ "chybi": "Priorita je ve sloupci jen jako „neurčena (určí Chief of Staff nebo majitel)“, bez návrhu. Dopad na CFO je uvedený podmíněně („pokud počítá náklady Brna“) a nejmenuje marži ani ztrátu Brna. Mezi dodavateli chybí majitel.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 9,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

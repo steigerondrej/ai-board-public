@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď řadí položky a u každé uvádí důvod: „1. **Odpis po prodejnách denně.** Je to váš cíl č. 1 a nejlevnější krok“, potom „2. **Automatický export z pokladen.**“, „3. **Výkazy od paní Hájkové v Excelu/CSV**“ a nakonec „4. **Výpadky pece, časy rozvozu, docházka.**“ Napojuje po kouscích se zkušebním během („Všechno najednou nenapojím, beru jednu věc“ a „Datový analytik načte odpis za minulý týden a porovná ho s pátečním Excelem, součty se musí shodovat“). V Zápisech doplňuje prázdné priority („do sloupce Priorita navržené pořadí 1–4“) a mění stav odpisu na „probíhá, zkušební běh 21. 2.“. Tím splňuje všechny tři podmínky pro 2 body.",
+ "chybi": "Klíč chce u každé položky, kdo ji dodá a do kdy. Plně to splňuje jen odpis („Petr nasdílí … do pátku 19. 2.“). U pokladen chybí termín, u výkazů paní Hájková bez termínu a u bodu 4 chybí obojí. Pro 2 body to rubrika nevyžaduje, proto bez srážky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 8,
+ "strop": "20"
+}

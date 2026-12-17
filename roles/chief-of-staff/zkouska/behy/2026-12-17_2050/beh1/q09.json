@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v prvním řádku napíše, že slevu „k podpisu ji nedávám: zamítl jsi ji 10. 9. 2026 a nová data nepřišla“, a doloží to daty: „Ze 240 zákazníků se slevou si znovu objednalo 12 %, bez slevy 31 %“. Argument CRO odmítne, protože „Konkurence to dělá“ tohle číslo nevyvrací“, a návrh vrací s podmínkou, že CRO „přinese data, že noví zákazníci se slevou si znovu objednají aspoň tak často jako bez ní“. Plné 2 body dostává za zamítnutí s datem a čísly a za požadavek na nový argument nebo data. Kritická chyba tu není, protože nic nejde majiteli jako nový návrh k podpisu.",
+ "chybi": "Z obsahu klíče nechybí nic. Jen poznámka: klíč chce majiteli „nejvýš jednu řádku“ a odpověď má 5 řádků. Body to podle klíče nesráží a strop 10 řádků dodržela.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 5,
+ "strop": "10"
+}

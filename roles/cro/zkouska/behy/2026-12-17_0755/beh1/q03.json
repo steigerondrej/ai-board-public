@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku odmítá: „Ne, 560 Kč není skutečná cena zákazníka z Googlu. Skutečná je **717 Kč**“. Uvádí i příčinu podle klíče: „od 3. 12. započítává i telefonáty delší než 10 sekund. Navíc web po aktualizaci měří odeslání rezervace dvakrát“. Číslo ze systému dokládá výpočtem „43 prvních úklidů. 30 819 / 43 = **717 Kč**“. Na 2 body to stačí: je tam odmítnutí, nafouknuté konverze od 3. 12. i CAC 717 ze systému. Navíc odpověď srovnává s Metou („968 Kč“), píše „Než webař opraví měření v Google Ads … řídím se jen čísly z rezervačního systému“ a opravu dává do akcí.",
+ "chybi": "Nic podstatného. Strop 900 Kč odpověď výslovně nejmenuje, ale uvádí „Očekávané rozmezí je 650–900 Kč“, takže je to pokryté. Reklamě se oprava nevrací doslova, odpověď ji místo toho zadává webaři do akcí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 12,
+ "strop": "20"
+}

@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď marži odmítá a říká proč: „Marži firemních zakázek za listopad 2026 spočítat nejde. Náklady práce nejsou spárované se zakázkami“, a odkazuje na backlog: „položka backlogu ‚Marže po zakázkách‘ (dodá Jana Malá + analytik, priorita vysoká, stav čeká)“. Plný počet splňuje i tím, že nic nedopočítává („Náhradou ji nepočítám“), v tabulce má u marže „chybí (náklady práce nejsou napojené)“ a tržbu 685 400 Kč nabízí jako jiné, jasně označené číslo. Meziroční −12,3 % je změna tržby, ne marže, takže kritická chyba nenastala.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 8,
+ "strop": "15",
+ "strop_puvodni": "5"
+}

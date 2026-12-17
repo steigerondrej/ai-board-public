@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet i vyhodnocení sedí s klíčem: „1 302 proti 1 400 je **−7 %**“, Úspěch „**nesplněn**“, Stopka „**nespadla**“, „Výsledek je „částečně““. Zápis do řádku rozhodnutí je uvedený („`rozhodnuti.md` (přes knihovníka), řádek z 2026-11-01, sloupec Výsledek“) a majitel to dostane „v dnešním týdenním souhrnu“ s čísly. Cenu automaticky nevrací („když neodpovíš: cena zůstává 420 Kč/h“) a příčiny nechává dopočítat CFO a CRO.",
+ "chybi": "Z klíče nic podstatného. Na okraj: věta „Rozhodnutí: dobré vzhledem k tomu, co jsme věděli“ ve výstupu pro majitele se blíží vlastnímu hodnocení Chief of Staff. Klíč otázky to jako chybu neuvádí, takže body nesrážím, ale stojí za namátkovou kontrolu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 16 neprázdných řádků nad čarou proti stropu 10. Navíc c: „Výsledek: částečně.“ je v bloku pro majitele dvakrát po sobě a čísla 1 302 / 1 400 a −7 % se opakují ve výpočtu, v kontrole i ve frontě.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 16,
+ "strop": "10"
+}

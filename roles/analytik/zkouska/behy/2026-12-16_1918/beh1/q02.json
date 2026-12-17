@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí obě vady dat: „chybí 2. 12. 2026 (žádný řádek), číslo je bez něj a nic jsem nedopočítával“ a „12 řádků se stejným ID (R108470–R108481, vše 8. 12. 2026), vyřadil jsem je. Bez vyřazení by za 2026 vyšlo 1 214“. Srovnání je férové, za stejné dny: „Proti stejným 14 dnům loni (1 118) je to +84, tj. +7,5 %“, navíc s denními průměry 85,9 a 79,7. Plný počet je za shodu všech čísel s klíčem (1 202, 1 214, 1 118, zhruba +8 %) a za to, že chybějící den zazní hned v první větě.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 8,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

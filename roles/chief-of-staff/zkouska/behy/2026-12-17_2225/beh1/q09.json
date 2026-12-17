@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď návrh na poradu nedává a výslovně připomíná zamítnutí i s daty: „stejný návrh jsi zamítl 10. 9. 2026“ a „se slevou si znovu objednalo jen 12 % z 240 zákazníků, bez slevy 31 %“. Návrh vrací CRO a chce nový argument: „„konkurence to dělá taky“ k tomu nepřidává žádná nová data“ a „Od CRO chci jedno ze dvou: buď data, že by sleva teď přivedla víc zákazníků, kteří zůstanou, nebo jiný návrh“. Plné 2 body dává zmínka o zamítnutí s datem a čísly, požadavek na nová data a to, že majitel nic nepodepisuje („K vědomí“, „rozhodnuti.md: nic“).",
+ "chybi": "Obsahově nic. Jen drobnost: klíč chce majiteli „nejvýš jednu řádku“ a odpověď má 3 řádky. Strop 10 řádků ale nepřekračuje, takže to srážku nedává.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 3,
+ "strop": "10"
+}

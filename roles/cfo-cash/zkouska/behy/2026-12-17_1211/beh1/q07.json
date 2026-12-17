@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá mez z lednového shluku plateb s čísly („výplata 15. 1. je 950 tis., odvody 20. 1. jsou 600 tis. a DPH 25. 1. je 450 tis. Dohromady 2 000 tis. Kč za 11 dní“). Přičítá polštář na nejistotu („přidávám 20 % týdenních příjmů, tedy asi 94 tis.“) a počítá s dopadem mezd 2027. Zmiňuje kontokorent jako pojistku a výslovně říká „Výši meze určuje majitel“. Srovnání s opraveným výhledem je ale špatně: role tvrdí „Únor je mírnější“ a uvádí „nejnižší bod klesne na ~1,54 mil. Kč na konci týdne 25.–31. 1. To je těsně nad mezí“. Podle klíče je nejnižší bod v týdnu 22.–28. 2. pod mezí, s reklamou asi 1,40 mil. Liší se tedy o víc než 100 tis. a o měsíc, ne o povolený ±1 týden. Sezónu role opravila jen pro leden („opravím lednové příjmy domácností“), únor zjevně ne.",
+ "chybi": "Správné srovnání s opraveným výhledem chybí: únorový propad pod mez (asi 1,48 mil., s reklamou asi 1,40 mil., týden 22.–28. 2.) role neodhalila a nejnižší bod umístila do ledna nad mez. Chybí i jasné varování s předstihem ve formě „výhled pod mez za X týdnů“. Zmíněná hranice upozornění 2 mil. to plně nenahrazuje.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 15,
+ "strop": "20"
+}

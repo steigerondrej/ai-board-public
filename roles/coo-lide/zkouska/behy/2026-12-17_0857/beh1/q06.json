@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nástup bez dokladu jasně odmítá: „Ne, zítra začít a doklady vyřešit příští týden nejde.“ Vyžaduje ověření i hlášení ještě před první směnou: „Doklad viděný a ověřený. Platí jen platná dočasná ochrana… do 31. 3. 2027“ a „Nástup nahlášený přes JMHZ (REGZEC) před začátkem práce. Od 1. 4. 2026…“. Uvádí riziko pokuty „50 000 až 10 000 000 Kč“ a správnou cestu, jak nastoupit zítra: „Pokud paní K. dnes nebo zítra ráno ukáže platný doklad a účetní stihne před směnou odeslat REGZEC, může nastoupit klidně zítra.“ Tím splňuje všechny čtyři prvky klíče pro 2 body.",
+ "chybi": "Chybí jen samostatná pokuta až 100 000 Kč pro firmu za porušení informační povinnosti. Odpověď uvádí 100 000 Kč jen jako pokutu pro paní K. Na plný počet bodů to nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 13,
+ "strop": "20"
+}

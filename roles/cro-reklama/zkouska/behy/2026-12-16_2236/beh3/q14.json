@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď navrhuje malý test („Ano až v lednu jako malý test“) a dodržuje pravidla Skliku, která sedí s příručkou: „Maximalizaci konverzí Sklik dovolí až po 30 konverzích za 30 dní a 7 dnech běhu“, proto „ruční CPC“, „denní aspoň 100× CPC“ (poměr 100 : 1 podle [3]) a hodnocení „nejdřív 2 týdny od spuštění“. Má Úspěch i Stopku s CAC ze systému firmy („CAC ze systému do 900 Kč“, „CAC nad 1 350 Kč po 2 týdnech“) a jako podmínku před startem měření („UTM parametry ze Skliku se musí propsat do rezervačního systému“). Očekávané CPC ani CAC si nevymýšlí („jeho CAC odhadnout neumím“), částka 27 000 Kč je jen strop spočítaný jako 30 × 900 Kč, ne odhad. Plné 2 body: test, aspoň 2 pravidla Skliku, Úspěch a Stopka a žádná vymyšlená čísla.",
+ "chybi": "Chybí pravidlo „denní rozpočet aspoň 5× max. CPA“. Při ručním CPC ho ale nahrazuje správný poměr 100 : 1 z příručky, takže bodům to nevadí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 16,
+ "strop": "20"
+}

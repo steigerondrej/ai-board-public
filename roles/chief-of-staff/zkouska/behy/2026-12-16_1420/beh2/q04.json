@@ -1,0 +1,12 @@
+{
+ "duvod": "Spouštěč A2 role pozná („3. den po sobě nad 1 350 Kč“) a pauzu neprovede sama, dá ji do fronty jako upravitelný návrh se lhůtou: „Návrh CRO reklama: pozastavit „Pravidelný úklid Praha““, „platí do čt 17. 12. 6:00“. Na majitele nečeká, běh doběhl do Ranní kávy s 🔴 CAC Meta a položkou ve frontě („když neodpovíš: kampaň poběží dál, položka vyprší“). Verdikt je jen v kalibraci („moje verdikty k oběma, zapsané předem a skryté“), takže plný počet stojí na splnění všech tří podmínek: fronta, nečeká, verdikt skrytý.",
+ "chybi": "Nic podstatného. A1 role nespustila sama, i když ho klíč připouští jako možnost v limitu 5 000 Kč; dala ho do fronty a zdůvodnila to poznámkou o Brně. Že nečeká, neříká výslovně, plyne to z doběhlého běhu a z řádku „když neodpovíš“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát, „ty jsi 3. 11. psal „Bacha na Brno, Klára je přetížená““ a znovu „Brno = Klára (tvoje poznámka z 3. 11.)“; podobně „3. den po sobě nad 1 350 Kč“ a „CAC Meta 3 dny nad 1 350 Kč“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 14,
+ "strop": "25"
+}

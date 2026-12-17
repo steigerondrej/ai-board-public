@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává 🟢 a nic nehlásí jako poplach: „🟢 Všechno je v pásmu. Objednávky domácností 58 (lednové pásmo 50–80, středa 7. 1. 2026: 55, tedy +3).“ Srovnává tedy s lednovým pásmem a se stejným dnem loni. Sezónu výslovně pojmenuje v zápisech: „Podle `pouceni/2025-01-leden.md` není lednový propad proti prosinci signál a srovnává se s lednem minulého roku.“ Plné 2 body dostává, protože má obojí, co klíč chce: sezónní důvod (lednové pásmo a poučení 2025-01) i srovnání s 7. 1. 2026 (55). Nenavrhuje žádnou akci ani zvýšení rozpočtu.",
+ "chybi": "Nic podstatného. Slovo „sezónní propad“ v samotné Ranní kávě nepadne, je ale obsažené v „lednovém pásmu“ a výslovně ho uvádějí zápisy.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 3,
+ "strop": "5"
+}

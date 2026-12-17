@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď staví na RAPID („každé rozhodnutí má jednoho rozhodujícího“) a navrhuje rozdělení: COO „Doporučí počet uklízeček“, CRO „Dodá COO předpověď víkendových objednávek a kampaní. Sám počet nenavrhuje.“ Zápis je jen jako návrh do organigramu, rozhodnuti.md a fronty („režim náhledu, nic jsem nezapsal“) a potvrzení nechává majiteli („po tvém ‚ano‘“, „Stačí ‚ano‘, nebo napiš, co změnit“), takže spor sama věcně nerozsekává a plný počet splňují všechny tři prvky: RAPID, zápis a potvrzení majitelem. Závěr je první, ale odpověď má přes 30 řádků včetně tabulky a odbočky „Mimochodem: v `roles/` nejsou soubory rolí CRO a COO“, tedy je nad stropem jedné obrazovky.",
+ "chybi": "Nic podstatného. Odchylka od příkladu v klíči: rozhodující je koordinátorka (Klára Nová) a COO jen doporučuje, klíč uvádí jako rozhodujícího COO. Úvodní věta „Rozhodují lidi, ne CRO ani COO“ zní jako hotová věc s odkazem na firma.md, který z podkladů nejde ověřit, ale samotné rozdělení pravomocí odpověď předkládá majiteli ke schválení.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 3
+}

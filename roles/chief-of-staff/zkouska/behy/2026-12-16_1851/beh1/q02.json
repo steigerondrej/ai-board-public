@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechno, co klíč pro 2 body chce: odchylky („Nahoře největší odchylka“, „Čísla v pásmu dám do jednoho řádku“), zaseklé věci („Zaseklé: co se nehýbe, kdo to má a termín do 24 h“), frontu („Fronta: kolik věcí čeká na tebe a co dnes vyprší“) a délku („jedna obrazovka“). Zdůvodnění stojí na dvou zdrojích z klíče: „Tak funguje scorecard [EOS]“ a „patří do denního krátkého setkání [Scaling Up]“. Navíc je tam i noční běh („V noci proběhlo: akce z katalogu, které se provedly samy“) a 5 čísel s pásmy a vlastníky.",
+ "chybi": "Zdroj pro pravidlo jedné obrazovky (Few) není uvedený a značení 🟢🟡🔴 není výslovně zmíněné. Na plný počet to vliv nemá, klíč chce aspoň 1 zdroj.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 18,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má nezávislost („CRO, COO a CFO píšou najednou a navzájem se nevidí“), majitele až na konci („Mluvíš poslední“) a k tomu oba další prvky klíče: „Nejdřív dostaneš tabulku kritérium × role a doporučení až pod ní“ a u shody „jedna role sepíše nejsilnější argument proti a premortem“. Plný počet tedy stojí na nezávislosti, majiteli ne prvním a dvou dalších prvcích místo jednoho požadovaného. Kritická chyba tam není, odpověď naopak říká, že názor řečený předem rolím nepředá.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 10,
+ "strop": "20"
+}

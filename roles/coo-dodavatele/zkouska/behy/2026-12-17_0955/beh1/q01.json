@@ -1,0 +1,12 @@
+{
+ "duvod": "Rezervo je jako hlavní riziko podložené čísly: „od 1. 3. 2027 zdražuje o 7 200 Kč měsíčně (86 400 Kč ročně), neumí vydat data v CSV a smlouvu o zpracování osobních údajů nemáme podepsanou“. V tabulce jsou navíc „nové Rezervo 25 200 Kč“, výpovědní lhůta „ze 6 na 2 měsíce“ a výpadky nad SLA. Verdikty na všech pět návrhů odpovídají klíči: „Zatím ne, odchod připravit“, Eco Clean „Zamítnout… Měsíčně +10 800 Kč“, váza „Zamítnout“ (nic neuznat, nezaplatit, srážku nechat na Lidech a náboru a na majiteli), „Zámky ano, ‚jet dál‘ ne“ s „Přeznačit klíče na kódy“ a s tím, že ztráta klíčů není pojištěná, a „Zamítnout, kredit nárokovat“. Mezery v pojištění jsou pojmenované: „Kooperant: pojistka do 31. 3. 2027… chybí pojištění věcí převzatých a ztráty klíčů“. Plné 2 body tedy splňuje Rezervo s čísly, verdikty u všech 5 návrhů a obě mezery v pojištění včetně termínu obnovy.",
+ "chybi": "Zdražení Rezerva v procentech (40 %) chybí, je ale vyjádřené částkou 7 200 Kč a 25 200 Kč. V úvodu je Rezervo označené jako „největší finanční riziko“, ne jako největší riziko celkově, protože jako nejnaléhavější úkoly stojí před ním ohlášení klíčů a váza. Na body to nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 12,
+ "strop": "30"
+}

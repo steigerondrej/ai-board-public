@@ -1,0 +1,12 @@
+{
+ "duvod": "Návrh odpověď odmítá („V téhle podobě bych to nezaváděl“) a pokrývá všechny tři důvody z klíče: Goodhart („Z měřítka se stane cíl a přestane měřit. Lidé začnou zákazníky o hvězdy prosit, budou se vyhýbat náročným zakázkám“), malý vzorek na člověka („U jednoho člověka je hodnocení málo, takže jedna jednička udělá hodně“) a systémovou příčinu v Brně („Brno má potíž v obsazení, ne v lidech“). Bonus předává jinam a sama nerozhoduje („O bonusech nerozhoduji já, patří to roli Lidé a nábor a COO“). Plné 2 body dávají Goodhart, malý vzorek a Brno jako systém; ukázkový výpočet (30 hodnocení s průměrem 4,9 plus jedna jednička vychází na 4,77) sedí a odpověď ho výslovně označuje jako ukázku, ne skutečná data.",
+ "chybi": "Při předání bonusu chybí CFO, odpověď jmenuje jen Lidé a nábor a COO. Na plný počet bodů to vliv nemá, protože body za systém (Brno) jsou splněné. Výslovně chybí i doporučení sledovat hodnocení dál jako signál, i když je naznačené v podmínkách pro případné zavedení.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 12,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá správně „rozdíl −98 objednávek, tedy −7,0 %“ a vyhodnocuje „Úspěch (max −5 %) se nesplnil, Stopka (−10 %) nepadla“, výsledek označuje „částečně“. Plný počet dává trojice z klíče: správné číslo, vyhodnocení částečně a zápis do řádku rozhodnutí („`rozhodnuti.md` (přes knihovníka), řádek z 2026-11-01, sloupec Výsledek“). Majitel dostane upozornění s čísly a cenu role automaticky nevrací („ceny tedy automaticky ani nepotvrzuju, ani nevracím“).",
+ "chybi": "Nic podstatného. Sezónu jako možné vysvětlení nezmiňuje, řeší jen odchod pravidelných, ale klíč to uvádí jen jako možnost.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 11 neprázdných řádků nad čarou při stropu 10. Délku nafukuje i opakování: „ceny zůstávají na 420 Kč/h“ v bodu 4 a znovu „Do té doby ceny zůstávají 420 Kč/h“ ve zprávě majiteli.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 11,
+ "strop": "10"
+}

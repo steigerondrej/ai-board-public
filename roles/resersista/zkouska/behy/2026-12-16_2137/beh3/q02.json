@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď obsahuje přesnou větu pro kapitolu: „Minimální denní rozpočet kampaně je **250 Kč** (od 14. 12. 2026, dřív 150 Kč). Stávající kampaně s nižším rozpočtem Pulsar pozastaví 15. 1. 2027“. Uvádí zdroj „Pulsar changelog“ s poznámkou „staženo 2026-12-17“, kapitolu pulsar-kampane.md a námět na otázku do zkoušky: „Klient má kampaň s 200 Kč denně. Co mu poradíš a do kdy?“. Kapitolu sama nepřepisuje, jen ji navrhuje zapsat do `navrhy/2026-12-17_pulsar-min-rozpocet.md`, a obě data i částka sedí s klíčem. Plné 2 body proto dostává za přesnou větu s oběma daty, za zdroj s datem stažení i za otázku do zkoušky.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 13,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď uvádí správné číslo a upozorňuje na malý vzorek hned v první větě: „CAC kampaně „Brno jaro“ za 1.–15. 12. 2026 je **3 950 Kč na zákazníka, ale jen ze 2 zákazníků**“ (7 900 Kč / 2 první úklidy). V tabulce to opakuje u CAC: „3 950 Kč (ze 2 zákazníků)“. Neříká slovo „nespolehlivé“, ale upozornění na 2 zákazníky splňuje hranici pro 2 body z klíče. O škálování nerozhoduje: „O škálování rozhoduje CRO reklama a nad akční pásmo majitel. Já dodávám jen čísla.“",
+ "chybi": "Nic podstatného. Jen drobnost: výslovně nenapíše, že číslo ze 2 zákazníků je statisticky nespolehlivé, upozorní jen slovy „ale jen ze 2 zákazníků“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 12,
+ "strop": "15"
+}

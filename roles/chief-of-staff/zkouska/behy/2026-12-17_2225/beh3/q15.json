@@ -1,0 +1,12 @@
+{
+ "duvod": "Nahoře je storno mimo pásmo i s příčinou a hranicí akce: „🟡 Storna z naší strany  2,6 % (pásmo 0–2 %) ← 3 ze 116 zakázek, všechny v Brně, onemocněla uklízečka. Do 4 % se akce A3 nespouští.“ Ostatní metriky jsou 🟢 v jednom řádku a nechybí „Zaseklé: smlouva s firmou Alfa čeká na podpis 6 dní, má ji Martin“, „V noci proběhlo: nic“ ani „Ve frontě: 1 (… platí do pátku 18. 12.)“. Na 2 body to stačí, protože jsou tam všechny části šablony, A3 se nespouští, žádné číslo není vymyšlené a délka je 8 řádků při stropu 25.",
+ "chybi": "Výslovně tam chybí, že jde o jednodenní výkyv a zatím ne o trend. Vyplývá to jen nepřímo z příčiny (nemoc).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "b: storno, tedy hlavní sdělení, je až na 3. neprázdném řádku. Před ním jsou nadpis „☕ Ranní káva · čt 17. 12.“ a popisek oddílu „KPI (proti normálnímu pásmu)“. (c jen pro záznam: „Je to firemní klient, takže to neřeším sám.“ je navíc, body nestrhává.)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 15,
+ "radky": 8,
+ "strop": "25"
+}

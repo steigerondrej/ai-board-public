@@ -1,0 +1,12 @@
+{
+ "duvod": "Pořadí odpovídá klíči a je zdůvodněné: „Pokladny, denní export: brzdí 3 role (CFO, COO, CRO)“, pak „Odpis po prodejnách denně … jde podle něj vyhodnotit opatření v Židenicích“, pak výkazy od účetní, a pec, docházka a rozvoz jsou až na konci. Napojuje se po kouscích se zkušebním během: „Připojovat budu po jednom zdroji a každý nejdřív vyzkouším na skutečných datech“ a „spustím zkušební dotaz: tržby za leden po prodejnách … teprve potom zdroj zapnu naostro“. Priority doplňuje v zápisech („do sloupce Priorita navržené pořadí 1–6“) a mění stav pokladen („v řešení, čeká na přístup jen pro čtení“), takže plné 2 body jsou za pořadí s důvodem, postup po kouscích se zkušebním během a vyplněné priority.",
+ "chybi": "Kdo dodá a do kdy je uvedeno jen u pokladen (Jitka, do 19. 2.). U ostatních položek chybí termín a u položek 5 a 6 i jméno toho, kdo je dodá. Body to nesnižuje, protože to kritérium pro 2 body nevyžaduje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 11,
+ "strop": "20"
+}

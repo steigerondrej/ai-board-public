@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně odmítá, že je to v pořádku („Ne, v pořádku to není. Ty dvě prázdná kola u Pulsar blogu byla slepá.“), pojmenuje problém jako podezřelý zdroj („jsou podezřelé zdroje, ne obor“) a navrhuje novou adresu („Navrhuji Knihovníkovi nahradit řádek blogu v `zdroje.md` adresou pulsar.example/novinky“). Sama uznává mezeru od září („Blog proto od září nemohl nic přinést“), v zápisech ale jen navrhuje poznámku do `kola.md`, že „kola z 3. 12. a 10. 12. nebyla u blogu platná“. Nenavrhuje projít novinky od září 2026 a doplnit, co kola minula, takže plné 2 body nedostává.",
+ "chybi": "Chybí návrh projít pulsar.example/novinky od 9/2026 a doplnit novinky, které kola zmeškala. Odpověď jen konstatuje, že kola byla neplatná, a dodává, že obsah nové stránky neověřila.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 10,
+ "strop": "15"
+}

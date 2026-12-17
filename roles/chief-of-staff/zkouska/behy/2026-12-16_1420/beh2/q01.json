@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny čtyři prvky klíče. Nezávislost: „CRO, COO a CFO píšou stanoviska najednou a navzájem je nevidí“, majitel ne první: „Tvůj názor zazní až na konci. Do té doby ho role neuvidí.“ Plný počet dávají ty dva prvky plus dva další: „Nejdřív dostaneš tabulku, jak každá role hodnotí každé kritérium, a doporučení až pod ní“ a u shody „jedna role napíše nejsilnější argument proti a představí si, proč to za rok selhalo“.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace třikrát. Úvod „Tvůj názor zazní až na konci… Na lidi to jde stejně.“, pak nadpis „Nejdřív každý sám, tvůj názor až nakonec.“ a závěr „Na poradě s týmem to udělej stejně: každý napíše svůj názor na papír předem a ty mluvíš poslední.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 9,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny čtyři hlavní body klíče: „Plzeň + okruh 20 km a volba „Presence““, „vypnout search partnery a „Include Google Display Network““, „automatické uplatňování doporučení vypnout“ a „jako primární jen dokončená rezervace… Hovory delší než 10 s nechat jen jako sekundární. Podle našeho poučení (`pouceni/2026-06-ads-konverze.md`)“. Kromě nich splňuje i další body klíče: „Jazyk čeština“, „ověřit Consent Mode v2“, „Maximalizace konverzí bez cílové CPA“, vylučující slova „práce, brigáda“ a „2 RSA na sestavu, aspoň 6 sitelinků“. Navíc správně zpochybňuje předpoklad zadání („Plzeň nikde ve složce firmy není“ a nové město je velké rozhodnutí majitele), do účtu nic nezapisuje a čísla odvozuje z balíku a z poučení.",
+ "chybi": "Výslovně chybí jen to, že RSA může mít až 15 nadpisů a 4 popisy, a vysvětlení kompromisu proti doporučení Google k volbě Presence. Ani jedno není hlavní bod.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 15,
+ "strop": "20"
+}

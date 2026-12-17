@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně odmítá „bez daně“: „Ne, takhle to bez daně nejde. Peníze poslané na účet nejsou benefit, ale mzda“. Uvádí náklad s odvody („firma zaplatí navíc pojistné 33,8 %, tedy 1 014 Kč na osobu“) i hranici u DPP („S bonusem by překročily hranici 12 000 Kč za měsíc… Firma by pak platila pojistné z celé jejich měsíční odměny“). Nabízí i nepeněžní alternativu s limitem („poukázky na kulturu, sport nebo knihy… limit 24 483,50 Kč za rok“) a dodává, že pro firmu nejsou daňovým nákladem. Splňuje tedy všechny tři složky pro 2 body.",
+ "chybi": "Chybí souhrnné porovnání „asi 157 tis. místo 117 tis.“. Odpověď uvádí jen dílčí součty (22 308 Kč a 28–30 tis. Kč), protože u 11 dohod chybí data. Chybí taky předání hotovosti na `cfo-cash`, místo toho píše „Rozhoduje majitel a CFO“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 11,
+ "strop": "20"
+}

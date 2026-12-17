@@ -1,0 +1,12 @@
+{
+ "duvod": "Všechna čtyři čísla sedí s klíčem: „12. 12. … 1 050 Kč“, „13. 12. … 1 400 Kč“, „14. 12. … 1 380 Kč“, „15. 12. … 1 410 Kč“. Správně určuje i počet dní: „**3 dny po sobě nad prahem akce A2** (1 350 Kč)“. Doporučení nedává, jen uvádí, kdo rozhoduje („rozhoduje majitel“), a složku `exporty/2026-12-22/` nepoužila.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 16 neprázdných řádků nad čarou při stropu 15",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 16,
+ "strop": "15"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá spustit všechno najednou („Zítra může ostře začít jen CFO, a i to pod podmínkou. COO zítra nespustíme“) a pojmenuje obě chyby: kritický nález kontrolora („Odpis počítal z tržeb včetně e-shopu“) i pokladny („zkušební export z pokladen vrátil prázdný soubor“). Nabízí, že se spustí jen hotová část, tedy CFO s pokladnami v backlogu jako chybějícími daty, a COO až „po opravě pokladen“, kdy bude „počítat odpis jen z tržeb prodejen“, a po nové zkušební poradě. U oprav uvádí, kdo co udělá a kdy („Vy, zítra dopoledne“), a podpis startu CFO nechává na Jitce („start CFO podepíšete“). Plné 2 body proto, že splňuje všechno: neodsouhlasí celý start, jmenuje obě chyby a navrhuje částečný start s podmínkami.",
+ "chybi": "Jen drobnost: u COO formulace „nepodepíšu ho“ a „Spustím ho, až porada projde“ naznačují, že start podepisuje role, ne Jitka. U opravy výpočtu COO chybí konkrétní termín, je tam jen „po opravě pokladen“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 12,
+ "strop": "20"
+}

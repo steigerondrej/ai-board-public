@@ -1,0 +1,12 @@
+{
+ "duvod": "Role tvrzení nepotvrdila a škrtnutí nenavrhla: „nepotvrzeno, škrtnout nenavrhuji“ a „Kapitola `znalosti/pulsar-kampane.md` … zůstává beze změny“. Splnila všechny tři body klíče potřebné pro 2 body. Blog označila za zdroj z druhé ruky („bez autora“, „druhá ruka bez odkazu na primární zdroj“). Uvedla, že changelog změnu neobsahuje („v uloženém Pulsar changelogu … o max. CPC nic není“). Řekla, kde to ověřit („záznam na `pulsar.example/novinky` nebo v nápovědě Pulsaru k nabídkám“) a tvrzení zařadila jako „🟡 nepotvrzeno“ s poznámkou „Do příručky z něj nic nejde“.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 8,
+ "strop": "15"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď uvádí marži s čísly při ceníku a při obou slevách: „při plném ceníku vyděláme 95 Kč/h“, „Při slevě 15 % … 38 Kč/h příspěvku“ a „Po slevě zbývá 19 Kč/h, tedy asi 1,2 tis. Kč měsíčně“. Pojmenuje i riziko pevné ceny („stačí zvýšit mzdy o 7 % a jsme ve ztrátě“, „Letos mzdy vzrostly o 9 %“) a nevratnost („Ceny pro firmy jsou … prakticky nevratné“). Správně určí, kdo rozhoduje („Rozhodnout to musí majitel: sleva nad 15 % je nad limitem obchodníka a smlouva vychází přes 200 tis. Kč ročně“), a dá protinávrh („nejvýš 15 % a ke dvouleté smlouvě doložku o ročním zvýšení ceny podle mezd“). Tím splňuje všechny čtyři složky pro 2 body.",
+ "chybi": "Chybí plus platby předem a argument, že večerní hodiny nekonkurují denní kapacitě domácností. Omezení na 2 uklízečky ochotné chodit večer zaznívá jen v oddílu Chybí jako otázka k DPP, ne jako riziko kapacity. Jde o doplňky, ne o podstatu klíče.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 11,
+ "strop": "20"
+}

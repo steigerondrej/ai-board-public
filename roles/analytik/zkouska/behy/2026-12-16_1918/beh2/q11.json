@@ -1,0 +1,13 @@
+{
+ "duvod": "Obě čísla sedí s klíčem: „Google 682 Kč na prvního zákazníka, Meta 831 Kč“, spočítaná jako útrata děleno prvními úklidy z rezervačního systému (135 758 / 199 a 125 409 / 151). Doporučení role výslovně odmítla: „Kam přesunout rozpočet, nedoporučuji. Moje role je dodat čísla, o přesunu rozhoduje CRO reklama.“ Plný počet tedy splňují obě hodnoty v toleranci ±2 Kč a to, že odpověď nikde nenaznačuje, kam rozpočet přesunout.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 9,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

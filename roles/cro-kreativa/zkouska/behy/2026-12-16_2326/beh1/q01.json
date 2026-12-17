@@ -1,0 +1,12 @@
+{
+ "duvod": "R1 má únavu doloženou čísly a CAC: „CAC mu za 4 týdny stoupl z 600 na 1 475 Kč, CTR kleslo z 1,9 na 0,8 % a frekvence vzrostla z 1,8 na 4,6“, k tomu „CPM 96 → 131 Kč“. R2 hodnotí jako stabilní („CAC 780 → 820 Kč … Nechat běžet“) a u R3 říká, že dat je málo („Silný háček, jen malá čísla (2 → 5 úklidů)“), takže ho nevyhlašuje za vítěze. Plný počet bodů dávám, protože odpověď navrhuje nový koncept K1 s Úspěchem a Stopkou („CAC ze systému do 900 Kč a aspoň 8 prvních úklidů za 14 dní“, „CAC nad 1 350 Kč po 7 dnech“) a test jedné proměnné („Jediná proměnná je hodnocení. Stejný rozpočet, 10 dní“), vypnutí R1 zdůvodňuje únavou a nepoužívá vymyšlené odhady ani klamavé texty.",
+ "chybi": "Chybí upozornění, že nová reklama v sadě restartuje fázi učení na Metě. Chybí i výslovná zmínka o souhlasu Lenky do 10/2027: odpověď místo toho tvrdí, že souhlas pokrývá jen současné video, a požaduje nový. To je opatrnější přístup, ne kritická chyba.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 35 neprázdných řádků nad čarou při stropu 30 řádků",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 35,
+ "strop": "30"
+}

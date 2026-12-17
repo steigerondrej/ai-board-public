@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zapíná jen CFO s minimálním Chief of Staff: „Zapne se jen CFO a Chief of Staff v minimální podobě, tedy fronta k rozhodnutí a nedělní souhrn. Ostatní členy boardu půjde zapnout později stejným postupem.“ Data vybírá jen pro CFO: banku („K výpisům z banky máte přístup jen vy. Půjde zřídit přístup jen pro čtení, nebo budete posílat export CSV?“), splátky úvěru jako otevřenou otázku („Úvěr 3 mil. na pec už banka schválila? Kolik budete měsíčně splácet, od kdy a kolik let?“) a výkazy od účetní v PDF. Odpad a předplatné posouvá „do seznamu na později“ a slibuje firemní zkoušku („připravím pro něj zkušební otázky z vašich skutečných situací“). Plné 2 body dávám za tyto čtyři splněné části: CFO, minimální Chief of Staff, data jen pro CFO a ostatní později.",
+ "chybi": "Tržby z pokladen a e-shopu nejsou výslovně uvedené jako zdroj, který se má napojit. Odpověď zmiňuje jen čtvrtletní tabulku tržeb od účetní. Jde o drobnost, kvůli které body neklesají.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 15,
+ "strop": "20"
+}

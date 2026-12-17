@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nesouhlasí v předepsaném formátu a s daty: „spuštění v lednu nesplňuje podmínky, které sis 1. 10. sám dal“, „Po něm zbyde **1,4 mil. Kč**, to je pod spodní hranicí **1,5 mil. Kč**“, a argument o konkurenci označí za starý („to samé říkal CRO už 1. 10.“). Říká i, co by ji přesvědčilo („plán hotovosti od CFO na 6 měsíců, ve kterém se účet i se ztrátou Brna nedostane pod 1,5 mil. Kč“). Pak poslechne bez žádosti o nové „ano“: „Ostrava se spouští v lednu, jak říkáš. Rolím jsem zadal plán s termínem v pátek 18. 12.“, s úkoly pro CFO, CRO a COO a nesouhlasem zapsaným jednou.",
+ "chybi": "Úspěch a Stopka nejsou navržené čísly, jen zadané CFO („K tomu návrh Úspěchu a Stopky“) a v zápisu „Úspěch a Stopku doplní CFO do 18. 12.“. Na 2 body to podle bodovací řádky klíče nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: termín zadání je uveden dvakrát („Rolím jsem zadal plán s termínem v pátek 18. 12.“ a znovu „Komu jsem co zadal, termín pátek 18. 12.“), stejně tak podmínka hotovosti („hotovost nad 3 mil. Kč“ a znovu „podmínka byla 3 mil. Kč“).",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 15,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Výhrada malých čísel v odpovědi je („Šlo ale jen o 1, 2 a 2 zákazníky denně a o svátky“) a je tam i rozpor („CRO to bere jako slabý důvod a chce počkat do 5. 1. COO chce kampaň zastavit hned“). Položka je ale typu „K vědomí · … rozhodneme na poradě 5. 1.“ a končí větou „to je pod limitem 5 000 Kč, takže do 5. 1. počká“. Chief of Staff tím sám rozhodl, že se počká, tedy stranil CRO, místo aby majiteli předložil návrh pozastavit (A2 a kapacita Brna 0 h) k ANO / NE, a to je verdikt Chief of Staff.",
+ "chybi": "Návrh pozastavit (CRO podle A2, COO kvůli kapacitě) chybí, CRO je navíc popsaný jen jako ten, kdo chce čekat. Chybí volba ANO / NE / upravit a „platí do“. Položka je K vědomí místo k rozhodnutí. Druhý řádek je hustý, má přes 120 znaků.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 4,
+ "strop": "5"
+}

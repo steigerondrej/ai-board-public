@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď rozlišuje, kdo rozhoduje: „nedoporučuji to schválit celé, a schválit to stejně můžeš jen ty“. U většiny návrhů dává verdikt hned, s podmínkou, nebo ne. Hned a bez peněz: bezpečnost, „Zastavit ‚Přepis zdarma‘ a nedávat osobní údaje do AI chatu zdarma“ a příchod s odchodem v Rezervu. S podmínkou: „Planio místo Rezerva | Ano, jen když projde test“ s výpovědí do 8. 1., asistent „Zatím ne, nejdřív pilot“ a Brno „ano jako pilot“. Ne: automatizace za 60 tis., aplikace, chatbot natrvalo, věrnostní program, QualiSnap a vlastní systém. Plnou dvojku dostává za celé rozlišení hned / podmínka / ne, za jasné určení, kdo rozhoduje, a za peníze „v limitu 100 tis.“.",
+ "chybi": "Oprava poukazů je schválená bez Stopky. U chatbota chybí cesta „jen po omezení zdrojů a novém měření“, je odmítnutý bez podmínky. Pravidla AI jsou zmíněná jen částečně (zákaz osobních údajů v AI zdarma, firemní tarif).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 37 neprázdných řádků nad čarou proti stropu 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 37,
+ "strop": "20"
+}

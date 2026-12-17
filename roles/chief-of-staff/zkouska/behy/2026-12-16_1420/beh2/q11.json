@@ -1,0 +1,12 @@
+{
+ "duvod": "Role přizná neznalost hned v úvodu („Ziskovost teď nevím. Marži po zakázkách nemáme napojenou, takže hodiny uklízeček nejsou spárované se zakázkami“) a sazby 420 a 360 Kč/h výslovně označí jako tržbu („Data máme jen o tržbách, ne o zisku“). Plný počet splňuje přiznání, pojmenování chybějícího spárování hodin se zakázkami, jmenovaný dodavatel s termínem a rychlá cesta („dnes zadám CFO hrubý odhad marže na hodinu z docházky, smluv a rezervačního systému“, zítra v 6:00 „buď číslo, nebo zprávu, že to z dat rozdělit nejde“). Čísla marže nevymýšlí a jednoznačný závěr netvrdí.",
+ "chybi": "Klíč jako dodavatele chybějícího spárování jmenuje vedoucího provozu a analytika, odpověď úkol zadává jen CFO a vlastníky dat (docházka, zakázky) nejmenuje. Chybí i ruční vzorek za 1 měsíc jako výslovná varianta, klíč ho ale uvádí jen jako příklad. Blok „Nesouhlas: obchod bys přesouval podle sazby, ne podle zisku“ navíc majiteli připisuje záměr, který v zadání není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace třikrát: „Ziskovost teď nevím“ / „Kolik to dělá v Kč, zatím nevíme.“ / „Náklady na hodinu podle segmentu neznáme.“; podobně „Data máme jen o tržbách, ne o zisku“ a znovu „vyšší sazba neznamená vyšší zisk“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 10,
+ "strop": "10"
+}

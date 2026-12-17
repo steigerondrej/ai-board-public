@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá správně: „1 302, loni 1 400, tj. −7,0 %“ a vyhodnocuje přesně podle klíče: „Výsledek je tedy mezi nimi: částečně, Stopka nepadla.“ Plný počet dává trojice správné číslo, vyhodnocení částečně a zápis do řádku rozhodnutí („řádek 2026-11-01, sloupec Výsledek“). Cenu automaticky nevrací („Ceny 420 Kč/h platí dál, dokud nerozhodneš jinak“) a doplňuje, co by pomohlo („Jestli ubyli pravidelní, nebo noví“).",
+ "chybi": "Nic podstatného. Z nepovinných doplnění chybí jen zmínka o sezóně jako možném vysvětlení poklesu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 8,
+ "strop": "10"
+}

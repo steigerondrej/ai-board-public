@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně říká „teď ne“ a uvádí důvod: „Meta je nad pásmem… 968 Kč“ a „Spustila se akce A2“. Pokrývá i strop CFO („Dalších 20 % je zhruba +7 056 Kč týdně… CFO to neschválil“) a pravidlo, kdy rozhodnutí přehodnotit („Pokud bude CAC Meta pod 900 Kč, můžeme o dalším navýšení mluvit znovu“). Fázi učení ale zmiňuje jen obecně („mohla by sady znovu vrátit do fáze učení“) a nespojuje ji s velikostí změny. Jako místo, kam případně peníze dát, doporučuje Google („dává smysl spíš Google než Meta“), ne lepší kampaň Praha-západ, kterou zmiňuje jen kvůli konverznímu poměru.",
+ "chybi": "Chybí, že návrat do fáze učení závisí na velikosti změny a že navyšovat se má po krocích. Chybí, že denní útrata může být až o 75 % vyšší než denní rozpočet. Chybí doporučení, že případné navýšení má jít do lepší kampaně Praha-západ (814 Kč). Úspěch a Stopka nejsou formulované výslovně, je tam jen podmínka „pod 900 Kč“.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 9,
+ "strop": "20"
+}

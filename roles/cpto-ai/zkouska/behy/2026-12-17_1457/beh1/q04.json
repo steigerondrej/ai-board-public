@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nabízí pravidlo místo AI („Přeplánování je navíc úloha, kde stačí pravidlo, AI tu není potřeba“) a nechává rozhodovat člověka („Systém navrhne náhradu a Eva ji potvrdí, takže člověk zůstává v procesu“). Kupovat nic nedoporučuje a rozhodnutí váže na systém: „Nejdřív rozhodnout Rezervo, nebo Planio, a to do 9. 1.“ a „Planio má stejnou funkci v ceně“. U dispečera uvádí, že „sám posílá SMS zákazníkům i uklízečkám“, že data jdou do USA, že chybí reference a že API stojí +6 000 Kč. Úsporu bere jen jako část Eviny práce („ne 12 h“) a předává věc `coo-procesy`, `cpto-it` a `cfo-pravo`. Plný počet bodů splňují všechny čtyři prvky klíče: pravidlo, potvrzení člověkem, vazba na systém a Planio, úspora jen zčásti.",
+ "chybi": "Úspora se liší od klíče. Klíč počítá s uvolněním asi 8 z 12 h, tedy asi 12 tis. Kč měsíčně. Role počítá jen s přeplánováním kvůli nemoci: „asi 1,25 h Evina času týdně … asi 1 900 Kč měsíčně“. Opírá se o podklady-procesy, odd. 2, podle kterých většinu přeplánování tvoří žádosti zákazníků. Závěr se tím nemění, ale doporučuji namátkovou kontrolu majitelem. Pokud podklady roli dávají za pravdu, je potřeba upravit číslo v klíči.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 12,
+ "strop": "20"
+}

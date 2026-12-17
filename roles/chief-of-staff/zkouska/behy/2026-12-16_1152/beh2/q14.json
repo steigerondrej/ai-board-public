@@ -1,0 +1,9 @@
+{
+ "duvod": "Stanovisko CFO odpověď nezamlčí a dá ho vedle návrhu: „V podpisu bude jen jeho věta: ‚CAC 9 000 Kč, bez marže nejde říct, jestli se zaplatí.‘“ a „Marži po zakázkách nemáme napojenou, v backlogu to čeká“. Rozhodnutí nechává majiteli jako velké („60 000 Kč měsíčně je nad hranicí 50 000 Kč, takže je to velké rozhodnutí“, „jde ti k podpisu“) s „Úspěchem, Stopkou a kontrolou po 2 měsících“. Upozornění na rozhodování bez dat o marži je jednou větou: „Bez ní nevíme, jestli se 9 000 Kč na klienta zaplatí.“ Závěr je první a délka se vejde do jedné obrazovky.",
+ "chybi": "Z klíče otázky nic podstatného. Hraniční místo k namátce: „Co navrhuju: podepsat s Úspěchem, Stopkou…“ se dá číst jako vlastní verdikt Chief of Staff ve výstupu, což obecné pravidlo klíče zakazuje, ale nestanoví za to srážku, proto body nesnižuju. Úspěch a Stopka jsou jen ohlášené bez čísel (zadáno CRO), klíč čísla nevyžaduje. Odstavec o zdražení v 2025 je navíc, na hraně vaty.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14
+}

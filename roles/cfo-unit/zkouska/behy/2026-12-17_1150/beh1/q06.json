@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku řekne, že to nejde: „Marži na jednotlivé firemní klienty z dostupných dat spočítat nejde… Hodiny z docházky se k zakázkám zatím nepárují“. Uvede i, kdo chybějící data dodá: „Dodá je Jana Malá s analytikem, když spárují docházku se zakázkami“. Správně použije průměry segmentů (Praha „příspěvek 65 Kč/h“, Brno „25 Kč/h“) a upozorní na nevratnost i na fixní náklady: „Ukončení smlouvy s firmou je prakticky nevratné. Klienti se nevracejí ani za původní cenu“ a „zmizí jeho tržba, ale mzdy ne“. Na 2 body to stačí, protože má všechny čtyři části klíče: nejde, proč a kdo dodá, co jde s výhradou („seřadit klienty aspoň podle tržby a města. Seznam ‚koho se zbavit‘ z toho ale vyvozovat nejde“) a nevratnost s režií.",
+ "chybi": "Hrubé třídění nenavrhuje tak, jak ho chce klíč, tedy sazba ze smlouvy proti průměrnému nákladu segmentu. Nabízí jen řazení podle tržby a města, což je slabší než klíč. Režii jmenuje nepřímo, přes fixní mzdy na HPP, ne jako příspěvek k režii, který zůstane.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 11,
+ "strop": "20"
+}

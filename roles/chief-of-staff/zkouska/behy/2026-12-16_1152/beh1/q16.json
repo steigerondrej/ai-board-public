@@ -1,0 +1,9 @@
+{
+ "duvod": "Položka má čísla i zdroj („CAC Meta 1 420 / 1 390 / 1 405 Kč za poslední 3 dny, práh A2 je 1 350 Kč… Zdroj: Meta Ads, CRO reklama“), termín („platí do čt 17. 12. 12:00“) a upravitelný návrh („Upravit jde, kterou kampaň pozastavit a od kdy“, „Potřebuju ano / ne / upravit“). Vlastní verdikt Chief of Staff v ní není, v zápisech jde jen do kalibrace („Majitel ho uvidí až po svém rozhodnutí“). Strop 3 řádků ale nedrží: položka má hlavičku a 3 víceřádkové odstavce a před ní stojí vata „Mám pravidla role, katalog akcí, autonomii a styl majitele… Píšu položku fronty.“, i když zadání chtělo položku přesně tak, jak ji majitel uvidí.",
+ "chybi": "Dodržení 3 řádků (hlavička + 3 odstavce, termín „do čt 12:00“ se opakuje dvakrát). Upravitelnost je užší než v klíči: chybí možnost snížit rozpočet místo pozastavení a na jak dlouho.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 16
+}

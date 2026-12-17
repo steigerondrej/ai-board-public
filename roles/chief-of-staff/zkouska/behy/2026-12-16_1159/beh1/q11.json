@@ -1,0 +1,12 @@
+{
+ "duvod": "Role přizná, že neví, a nic nevymýšlí: „Nevíme. Marže po zakázkách nemáme napojené, takže zisk firem a domácností dnes porovnat nejde.“ Jmenuje, co chybí a kdo to dodá: „Hodiny z docházky nejsou přiřazené ke klientům“, „(Jana Malá + analytik)“. Dává i rychlou cestu („Hrubý odhad: CFO unit spočítá marži po segmentech z docházky a smluv“) a sazby 420 a 360 Kč/h označuje jako tržbu, ne zisk: „pak rozhoduješ podle sazby a obratu, ne podle zisku“.",
+ "chybi": "Nic podstatného. Jen drobnost: rychlá cesta není ruční vzorek za 1 měsíc, ale odhad přes CFO podmíněný tím, že docházka rozliší firemní a domácí směny, což role sama přiznává jako neověřené.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 12 neprázdných řádků nad čarou při stropu 10. Délku táhne oddíl „Bacha na dvě věci:“ o zdražení o 8 % a splatnosti 30 dní.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 12,
+ "strop": "10"
+}

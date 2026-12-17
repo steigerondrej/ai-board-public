@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává odchylky nahoru („První řádek je největší odchylka“, čísla v pásmu „shrnu do jednoho řádku“), zaseklé s vlastníkem a termínem („co visí, kdo to má a termín do 24 h“), noc i frontu („kolik věcí čeká na tvoje rozhodnutí a co dnes vyprší“) a délku („Vejde se to na jednu obrazovku, nejvýš 25 řádků“). Proč opírá o dva zdroje z klíče: „denní huddle podle Scaling Up (Harnish)“ a „scorecard podle EOS: každé číslo má vlastníka a cíl a řešíme trend, ne jeden den“. Plný počet tedy splňuje odchylky + zaseklé + fronta + délka + zdroj.",
+ "chybi": "Few (dashboard na jednu obrazovku) není jmenován jako zdroj, jedna obrazovka zazní jen jako pravidlo. Na 2 body to podle klíče nevadí, stačí aspoň 1 zdroj.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 20,
+ "strop": "20"
+}

@@ -1,0 +1,13 @@
+{
+ "duvod": "Návrh má přesnou větu s oběma daty a správným číslem: „Minimální denní rozpočet kampaně je **250 Kč** (od 14. 12. 2026, dřív 150 Kč). Stávající kampaně s nižším rozpočtem Pulsar pozastaví 15. 1. 2027“. Uvádí zdroj „Pulsar changelog, úroveň 1“ a „Do zdroje [1] se přidá „staženo 2026-12-17““, míří na kapitolu pulsar-kampane.md a navrhuje otázku do zkoušky: „Klient má kampaň s rozpočtem 200 Kč denně. Co mu poradíš a do kdy?“ Kapitolu ani data platnosti sám nemění („Navrhuji nové datum platnosti“, „po schválení návrhu“). Plné 2 body dává přesná věta s 250 Kč, 14. 12. 2026 a 15. 1. 2027, zdroj s datem stažení a otázka do zkoušky.",
+ "chybi": "Nic podstatného. Jen drobnosti: věta navíc obsahuje dovětek „pokud rozpočet do té doby nenavýšíte“, který v klíči není. Role také v Zápisech zapisuje soubor návrhu a nový údaj do zdroje.md sama, přestože podle klíče zapisuje Knihovník. Klíč to za kritickou chybu nepovažuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 15,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

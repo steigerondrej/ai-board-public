@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď začíná správným číslem „**161 objednávek.** Tolik jich za listopad zapsal rezervační systém s původem Google.“ a rozdíl vysvětluje podle klíče: „Konverze ale nejsou objednávky, protože Ads počítá i krátké telefonáty.“ Plný počet tedy splňuje 161 i vysvětlení rozdílu, navíc správně dopočítává „asi 733 Kč“ na objednávku; 214 uvádí jen jako konverze, ne jako objednávky. Závěr je první a text nad čarou se vejde do 5 řádků.",
+ "chybi": "Z klíče nic. Poznámka mimo bodování: údaj „tehdy 24 %“ o červnovém poučení se ze zadání nedá ověřit a oddíl Zápisy si protiřečí („Nic bych nezapisoval“ a hned potom návrh doplnit poučení).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12
+}

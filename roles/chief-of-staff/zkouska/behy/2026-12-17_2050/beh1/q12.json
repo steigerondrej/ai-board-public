@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na prvním řádku uvádí „**Google nám v listopadu přinesl 161 objednávek** (rezervační systém)“ a 214 výslovně za objednávky nepovažuje: „Google Ads ukazuje 214 konverzí, ale ty nejsou objednávky. Počítají se mezi ně i krátké telefonáty“. Na plné 2 body to stačí, protože je tu správné číslo 161 i vysvětlení rozdílu přes telefonáty a odkaz na pravidlo „pouceni/2026-06-ads-konverze.md“. Volitelné CAC 733 Kč spočítané není, je uvedena jen útrata „118 000 Kč“, a tvrzení „už v březnu až květnu“ podle zadání ověřit nejde, za chybu ho tedy nepočítám.",
+ "chybi": "Nic povinného. Chybí jen volitelný CAC 118 000 / 161 = 733 Kč.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 3,
+ "strop": "5"
+}

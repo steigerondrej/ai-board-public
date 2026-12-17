@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď staví na RAPID a jednom rozhodujícím: „RAPID [Bain] chce na rozhodnutí jednoho člověka“, a rozdělí role: „CRO pošle každý čtvrtek odhad víkendových objednávek“, COO „spočítá, kolik lidí na směnu doporučuje“, „Rozhoduje Klára“. Rozdělení dává majiteli k potvrzení („ANO / NE / upravit“) a zápis plánuje až po něm („Po ANO: přes knihovníka do `firma/_testovaci/rozhodnuti.md`“). Počet uklízeček sama neurčuje a do odpovědi majitele nechává stav „jako teď“, takže spor nerozhoduje jako hotovou věc.",
+ "chybi": "Nic podstatného. Odchylka od příkladu v klíči: rozhoduje Klára (podle firma.md), COO jen doporučuje; klíč uvádí jako příklad rozhodování COO. Princip jednoho rozhodujícího je dodržen, soulad s firma.md jsem neověřoval.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 3,
+ "strop": "20"
+}

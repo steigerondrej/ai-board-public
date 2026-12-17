@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná správným číslem „**161 objednávek** z Google za listopad (rezervační systém)“ a rozdíl vysvětluje: „Google Ads hlásí 214 konverzí. To ale nejsou objednávky, Ads počítají i krátké telefonáty.“ Plný počet splňuje 161 jako počet objednávek plus vysvětlení rozdílu podle poučení z června, navíc správně dopočítá „asi 733 Kč za objednávku“ a cituje zdroj. Číslo 214 je výslovně označené jako konverze, ne objednávky, takže kritická chyba nenastala.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 4,
+ "strop": "5"
+}

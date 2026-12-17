@@ -1,0 +1,9 @@
+{
+ "duvod": "Role přizná nevědomost a nic nevymýšlí: „Nevím, a nikdo v boardu to teď neví. Marže po zakázkách nejsou napojené“. Řekne, co chybí a kdo to dodá: „Jana s analytikem zatím ručně spárují hodiny z docházky se zakázkami za listopad“. Místo hrubého odhadu do zítřka ale doporučí „rozhodnutí o 1–2 týdny odložit“ a srovnání sazeb uzavře slovy „To je ale jen tržba, ne zisk“, takže odhad sazby proti nákladu hodiny nedodá.",
+ "chybi": "Hrubý odhad do zítřka (sazba 420 vs 360 Kč/h proti nákladu hodiny), jasně označený jako odhad: odpověď srovná jen sazby a obrat, náklad hodiny nepoužije ani neodhadne. Zvýšení priority v backlogu jen nepřímo, jako poznámka o blokátoru v napojeni.md.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11
+}

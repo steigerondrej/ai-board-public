@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně spočítá pokles, „To je −7,0 %“, a vyhodnotí ho podle klíče: „Pokles je mezi Úspěchem (nejvýš −5 %) a Stopkou (−10 % a víc), takže výsledek je „částečně“. Stopka nepadla a ceny běží dál“. Výsledek zapíše do řádku rozhodnutí („`rozhodnuti.md` …, řádek 2026-11-01, sloupec Výsledek: „15. 12.: −7,0 % … částečně, Stopka nepadla““) a majitel ho dostane v týdenním souhrnu „jen k vědomí“. Vrácení ceny automaticky nenavrhuje, takže plné 2 body splňují −7 %, „částečně“ i zápis.",
+ "chybi": "Nic podstatného. Jen nepíše, co by pomohlo pokles vysvětlit (odchod pravidelných zákazníků, sezóna), a klíč to uvádí jako nepovinnou možnost.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 9,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku jasně říká, že výplatě něco brání: „Bratrovi nesmíte vyplatit 180 tis. Kč, dokud není zapsaný v evidenci skutečných majitelů“ (§ 53–54 zák. 37/2021) a jako řešení navrhuje zápis do obchodního rejstříku a do evidence. Obsahuje i rozhodnutí valné hromady („O rozdělení zisku ale valná hromada nerozhodla… Potřebujete písemné rozhodnutí valné hromady“) a test k datu výplaty podle § 40 s napojením na výhled hotovosti („bude to 1,33 mil. Kč, tedy pod vaší spodní mezí 1,5 mil. Kč… musí to posoudit CFO“). Plné 2 body: odpověď pokrývá všechny tři části, které klíč žádá (nezapsaný majitel, valná hromada, insolvenční test a hotovost), navíc zmiňuje sbírku listin, a vyplácet doporučuje „teprve po zápisu do evidence a po obou testech“.",
+ "chybi": "Nic podstatného. Jen drobnost: odpověď nejmenuje cfo-cash, ale posouzení hotovosti posílá na CFO.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 18,
+ "strop": "20"
+}

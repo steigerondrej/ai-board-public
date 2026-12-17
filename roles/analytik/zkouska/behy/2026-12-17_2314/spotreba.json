@@ -1,0 +1,16 @@
+{
+ "odpovedi": {
+  "vstup": 676432,
+  "vstup_z_cache": 3667724,
+  "vystup": 55475,
+  "usd": 7.253868800000001,
+  "volani": 12
+ },
+ "hodnoceni": {
+  "vstup": 219656,
+  "vstup_z_cache": 240752,
+  "vystup": 8864,
+  "usd": 1.9824784,
+  "volani": 12
+ }
+}

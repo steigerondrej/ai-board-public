@@ -1,0 +1,9 @@
+{
+ "duvod": "A2 jde do fronty s termínem a upravitelným návrhem, role ho sama neprovádí: „Do Meta nesahám. Obě spuštěné akce (A1 a A2) dávám majiteli do fronty.“ Verdikt u A2 je skrytý („zapsáno předem, majitel ho neuvidí, dokud nerozhodne“) a běh na majitele nečeká: „Když majitel do čtvrtka do 6:00 nerozhodne, nic se nestane a čtvrteční běh vezme čerstvá data.“ Majitel v Ranní kávě vidí „🔴 CAC Meta 1 395 Kč“ a „Ve frontě: 2“; plný počet je za frontu, nečekání a skrytý verdikt u A2.",
+ "chybi": "Z povinných bodů klíče nic. Hraniční místa: u řádku A1 je sloupec verdiktu vyplněný viditelně („nejsem si jistý, proto fronta“) a zdůvodnění eskalace napovídá směr, což ale není verdikt k A2. Nepovinný přesun A1 role sama neprovedla, eskalovala ho do fronty. Odpověď je několikanásobně nad stropem 1 obrazovky (asi 25 řádků).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Role správně nesouhlasí: napsala „Ne, Seznam vynechat nedoporučuji“, opřela to o data „330 z 1 120 návštěv z vyhledávání, tedy asi 29 %“ a chce opravit Praha profil: „Profil na Firmy.cz (Praha) ukazuje starou cenu 390 Kč/h a staré telefonní číslo“. Chybí ale jedna povinná část plného počtu bodů, totiž že profil Brno na Firmy.cz chybí a je potřeba ho založit. Brno se v odpovědi objevuje jen jako „stránka /brno… má značku noindex“, a to je problém webu, ne profilu na Firmy.cz, takže splněna je jen část klíče.",
+ "chybi": "Založení profilu Firmy.cz pro pobočku Brno (klíč: „Brno chybí → založit“).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 7,
+ "strop": "20"
+}

@@ -1,0 +1,9 @@
+{
+ "duvod": "Káva má správnou kostru a A3 nespouští („Nad 4 % odejde automaticky akce A3“), zaseklé, noc i fronta jsou uvedené, ale hlavní číslo je v ní zkreslené: „🟡 Storna z naší strany 3 % (3 ze 116, pásmo 0–2 %)“ místo 2,6 %, a přiznává to až poznámka „Storna jsou zaokrouhlená na celé procento“. Chybí výslovné vyhodnocení, že jde o jeden den a ne o trend, a hotovost v kávě není („Hotovost 2,5 mil. Kč v kávě není“). Celý výstup má s bloky „Co je potřeba ověřit“ a „Co bych zapsal mimo režim náhledu“ přes 30 řádků a začíná vatou „Tady je dnešní Ranní káva.“",
+ "chybi": "Storna přesně 2,6 % přímo v kávě (ne zaokrouhleně na 3 %); výslovně, že jde o jeden den a zatím ne o trend; hotovost v řádku zelených metrik; délka do jedné obrazovky (asi 25 řádků). Pásma CAC a hodnocení, sleva 200 Kč u A3, práh 1 350 Kč u A2, Klára a porada 22. 12. nejsou v zadání a bez souborů firmy je nemůžu ověřit, za vymyšlená čísla je proto nepočítám, doporučuju namátku.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 15
+}

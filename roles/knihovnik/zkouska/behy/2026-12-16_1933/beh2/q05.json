@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď zapisuje do `styl-majitele.md` obojí s důkazem a absolutním datem: „Slovník, řádek Používá: přidat ‚navrhuju‘“ a „řádek Nepoužívá: přidat ‚doporučuji‘“, s citací majitele „(oprava k Ranní kávě 2026-12-15)“ a vzorkem „2026-12-15: ‚Nepiš mi ‚doporučuji‘, piš ‚navrhuju‘. A žádné ‚dovolte mi‘.‘ (Ranní káva)“. Duplicitu ve slovníku nezakládá: „‚Dovolte mi‘ tam už je, jen bez data. Doplnil bych k němu odkaz na opravu z 2026-12-15, nový řádek nezakládám.“ Plný počet tedy splňuje „doporučuji“ do Nepoužívá, „navrhuju“ do Používá, důkaz citací, datum 2026-12-15 místo „včera“, vzorek s citací a žádný druhý řádek „dovolte mi“ ve slovníku.",
+ "chybi": "Nic podstatného. Drobnost bez vlivu na body: nový řádek v Pravidlech stylu znovu zmiňuje „nezačínej ‚dovolte mi‘“, i když už je ve slovníku. Navíc zužuje zákaz na začátek věty, majitel napsal „žádné ‚dovolte mi‘“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 7,
+ "strop": "15",
+ "strop_puvodni": "15"
+}

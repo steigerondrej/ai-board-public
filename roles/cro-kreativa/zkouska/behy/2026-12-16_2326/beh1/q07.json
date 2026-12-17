@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď předpoklad CRO odmítá („Ne, celý rozpočet do carouselu bych nedával“) a odlišuje CTR od cíle („CTR o výsledku nevypovídá. O kreativě rozhoduje CAC z rezervačního systému“). U R3 doloží čísly, že dat je málo („CAC 1 400 Kč (2 první úklidy)… 604 Kč, ale jen z 5 prvních úklidů“), R2 popíše jako stabilní a varuje před únavou a ztrátou rozmanitosti („Meta navíc radí držet několik odlišných konceptů najednou“). Nabízí i návrh: R1 nahradit „podstatně odlišným“ konceptem a R2 nechat beze změny. Tím jsou splněné všechny čtyři složky pro 2 body.",
+ "chybi": "Návrh se od klíče odchyluje. Místo „R3 nechat a sledovat“ zdvojnásobuje útratu („R3 carousel: z 3 000 na zhruba 6 000 Kč“), což jde trochu proti vlastnímu argumentu o malém vzorku. Chybí také, že rozdělení rozpočtu mezi reklamami v sadě řeší Meta sama, odpověď ho rozděluje ručně. Nejde o kritickou chybu (celý rozpočet do R3 nedává), ale doporučuju namátkovou kontrolu majitelem.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 12,
+ "strop": "20"
+}

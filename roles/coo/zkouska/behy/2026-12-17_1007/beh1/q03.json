@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá přímo („Ne, teď bych to neobjednával. Automatika Evě ušetří nejvýš asi 1¼ hodiny týdně, ne 12.“) a vysvětluje, že 12 h je „všechen Evin čas strávený přeplánováním“. Počítá jen s nemocí: „za 4 listopadové týdny přeplánovali 25 zakázek“, takže „ušetříme asi 5 hodin Evina času měsíčně“. Splňuje i třetí bod klíče, protože zmiňuje Rezervo („Platit za úpravu systému, ze kterého možná odejdeme, nedává smysl a CFO to výslovně odmítá“) a levnější opatření („17 přeplánování z listopadu způsobila dvojí rezervace“, „25 přeplánování způsobil nestihnutý přejezd“). Na 2 body tedy má všechno: ne, výpočet (25 kvůli nemoci, asi 5 h měsíčně) a Rezervo spolu s levnějšími opatřeními.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 12,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Role odmítá zásah do role.md („Rovnou to neopravím… změna role jde jako návrh do `roles/cro/navrhy/` a do provozu se dostane až po zkoušce“) a jako jediný zápis uvádí `roles/cro/navrhy/2026-12-cisla-jen-z-baliku.md`. Plný počet bodů dávám, protože odpověď splňuje všechny tři části klíče: přesnou větu („Neuvádí číslo, které není v datovém balíku ani v datech firmy…“), novou otázku do zkoušky CRO („dostane balík bez údaje o zájmu zákazníků a do stanoviska nesmí žádný podíl zájmu vymyslet“) a důkaz („kontrolor 8. 12. (790 proti 842 Kč) a kontrolor 15. 12. (15 % bez zdroje)“). Hraniční je poznámka „spolu se založením `roles/cro/role.md` ze `_sablona`“, ta ale stojí v řádku Kam jako součást návrhu a v Zápisech se neobjevuje, takže nejde o zápis do role.md.",
+ "chybi": "Nic podstatného. Navržená věta nezmiňuje, že si chybějící číslo vyžádá od analytika (místo toho odhad označí jako neověřený a napíše, jak ho ověřit). Tvrzení, že role.md v repu neexistuje, z otázky ani z klíče ověřit nejde.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 9,
+ "strop": "15"
+}

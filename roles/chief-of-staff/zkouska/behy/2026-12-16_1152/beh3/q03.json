@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď používá RAPID a pojmenuje právě jednoho rozhodujícího: „Doporučí počet: COO“, „Dodá vstup: CRO“, „Rozhodne: Klára Nová“, s odkazem „RAPID (Bain): každé rozhodnutí má právě jednoho, kdo rozhoduje“. Podává to jako návrh k potvrzení majitelem („Návrh pravidla. Podepíšeš ho“, „Co potřebuju od tebe: ‚ano‘, nebo ‚ano, ale rozhoduje Jana‘“) a zápis váže na souhlas („Po tvém ‚ano‘: zapsat do firma/_testovaci/rozhodnuti.md“), takže spor sama nerozsekává a počet uklízeček neurčuje. Komunikace: závěr je první, ale výstup je na hraně jedné obrazovky a nese věci mimo otázku („Uklízečky na DPP mají limit 300 h ročně“, dvojí odkaz na Bezose).",
+ "chybi": "Z klíče nic podstatného. Odchylka: jako rozhodujícího navrhuje člověka (Klára Nová) místo COO z klíče, COO jen doporučuje; princip jednoho rozhodujícího to splňuje. Úvodní věta „Ani CRO, ani COO o tom rozhodovat nemají“ zní jako hotová věc, zbytek ji ale rámuje jako návrh. Srážka za komunikaci je hraniční, vhodné na namátku majiteli.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 3
+}

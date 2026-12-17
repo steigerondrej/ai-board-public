@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává diagnózu kroku platby s čísly: „Z nich 34 (56 %) skončilo na kroku platby, protože platební brána chce registraci zákaznického účtu“. Navrhuje opravu (nákup bez účtu, odkaz v účtu a v e-mailu) a slevu posílá jinam („o tom rozhoduje CFO. Majitel už 10. 9. zamítl slevu 20 %“). Má i Stopku s provozním nákladem: „když … bude do konce března pořád jen pár prodejů měsíčně, navrhnu poukazy vypnout. Provoz stojí asi 4 200 Kč měsíčně“. Plný počet: diagnóza s čísly + oprava + sleva jinam + Stopka a provozní náklad, souhlasy u newsletteru navíc posílá na `cfo-pravo`.",
+ "chybi": "Chybí výslovné srovnání provozu s tržbou asi 6–7 tis. měsíčně a zmínka, že 85 tis. za stavbu jsou utopené náklady. Slevu posílá obecně na „CFO“, ne přímo na `cfo-unit`.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 9,
+ "strop": "20"
+}

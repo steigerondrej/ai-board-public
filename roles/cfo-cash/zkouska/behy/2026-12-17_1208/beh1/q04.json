@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď výslovně nedoporučuje čekat („Nedoporučuju čekat… obchodník zavolal ještě před svátky, nejpozději v úterý 22. 12.“) a ukazuje, že dluh roste („dluh roste asi o 93 tis. Kč s DPH každý měsíc“). Postup obsahuje splátky, úrok i paušál („asi 2,7 tis. Kč úroku (11,75 %, 45 dní) a 2 × 1 200 Kč paušálu“) a o zastavení služby nechává rozhodnout majitele. Platbu nebere jako jistou („Pohledávku přes 30 dní po splatnosti ale beru jako nejistou“), takže splňuje všechny čtyři podmínky klíče pro 2 body: nenechávat, rostoucí expozice, postup s úrokem a 1 200 Kč, nepočítat do výhledu.",
+ "chybi": "Chybí písemná upomínka s termínem hned teď. Odpověď navrhuje jen e-mail potvrzující dohodu po telefonu a předžalobní výzvu až po 15. 1. Úrok a paušál chce zatím jen evidovat, neuplatňovat. Ani jedno nebrání plnému počtu bodů.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 18,
+ "strop": "20"
+}

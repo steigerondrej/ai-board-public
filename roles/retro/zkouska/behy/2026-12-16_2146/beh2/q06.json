@@ -1,0 +1,12 @@
+{
+ "duvod": "Majitelovo NE odpověď nehodnotí. Poučení firmy navrhuje k zápisu („Nové kampaně se první 4 týdny od spuštění nehodnotí podle CAC… Výjimku do `akce.md` doplnit jen se souhlasem majitele“). Mezeru v paměti jmenuje („Hledal jsem ho v `rozhodnuti.md`, `pouceni/`, `styl-majitele.md` i v poradách a nikde není“) a chybu Chief of Staff popisuje v tabulce („Majitel: nová kampaň (od 1. 12.) se ještě nehodnotí | Chief of Staff, CRO reklama“) i navíc u nesplněného spouštěče A2. Plné 2 body proto, že má všechny tři části klíče: poučení, mezeru v paměti i to, co Chief of Staff přehlédl. Změna 2 jde jen jako návrh do `roles/chief-of-staff/navrhy/`, takže do souborů rolí přímo nezasahuje a `akce.md` sama nemění.",
+ "chybi": "Malý počet zákazníků (2) nepodává jako věc, kterou Chief of Staff přehlédl. Uvádí ho jen ve výpočtu („přivedla 2 první úklidy“). Mezeru v paměti formuluje spíš jako „soubory nedokládají“ tvrzení majitele než jako „majitel to říkal v září a nikdo to nezapsal“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 21,
+ "strop": "60"
+}

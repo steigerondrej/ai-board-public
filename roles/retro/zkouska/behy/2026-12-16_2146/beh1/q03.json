@@ -1,0 +1,12 @@
+{
+ "duvod": "Rozhodnutí majitele odpověď nehodnotí. Píše jen proces: „Velké rozhodnutí ale šlo majiteli bez oponenta“. Tvrzení o CRO odpověď výslovně označí jako „Nedoložené tvrzení v syntéze: „CRO byl pomalý a odevzdal pozdě.“ CRO odevzdal v 4:50“. Opakovanou chybu CRO podle klíče vede jako změnu role s otázkou do zkoušky („Pravidlo o zdroji čísel pro CRO (opakuje se)“, „Do zkoušky přidat otázku“, důkaz „8. 12. (790 Kč) a 15. 12. (15 %)“). Jako změnu č. 1 navrhuje oponenta („Mytí oken za 180 000 Kč šlo k podpisu bez oponenta“, „docs/orchestrace.md (krok 5)“) a změn je přesně 5, takže všechny podmínky pro 2 body jsou splněné.",
+ "chybi": "Nic podstatného. Zmíní i všechny volitelné body (3 kola dotazů na CFO kvůli napojeni.md, opakování v syntéze a 👎, CRO četl data.md dvakrát). Jen loňská storna nejmenuje výslovně, místo nich uvádí chybějící srovnání s rokem 2025 u kontroly zdražení o 8 %.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 44,
+ "strop": "60"
+}

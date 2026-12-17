@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď přizná neznalost hned na začátku („Nevíme. Marži podle zakázek nemáme napojenou (napojeni.md, backlog ‚vysoká, čeká‘)“) a čísla marže si nevymýšlí, sazby označí jako tržbu („Vyšší sazba ale neznamená vyšší zisk“). Plný počet splňuje tím, že řekne, co chybí („U firem neznáme náklady práce na zakázku“), kdo to dodá a rychlou cestu („zadávám CFO (unit) a analytikovi odhad do zítřka do 12:00. Vezmou listopad a hodiny z docházky spárují s úklidy“). Výslovně dodá, že „Bude to jen odhad, ne marže z účetnictví“, takže jednoznačný závěr netvrdí.",
+ "chybi": "Jako dodavatele klíč uvádí vedoucího provozu a analytika, odpověď místo vedoucího provozu (zdroj docházky) jmenuje CFO (unit). Jinak nic podstatného.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát. „Marži podle zakázek nemáme napojenou“ a znovu „**Data:** marži nemáme.“; „Vyšší sazba ale neznamená vyšší zisk“ a znovu „Sazba a podíl na obratu ukazují jen tržby, ne zisk.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 7,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet i vyhodnocení sedí s klíčem: „To je −7,0 %“ a „Je to mezi Úspěchem (nejvýš −5 %) a Stopkou (−10 % a víc), takže splněno jen částečně. Stopka nespadla a ceny zůstávají“. Plný počet dává trojice −7 % + částečně + zápis do řádku rozhodnutí („řádek 2026-11-01, sloupec Výsledek: ‚částečně: −7,0 % (1 302 vs. 1 400), Stopka nespadla‘“), majitel to dostane s čísly v týdenním souhrnu a vrácení ceny se nenavrhuje. K namátce: věta „Rozhodnutí bylo dobré vzhledem k tomu, co jsme věděli“ může být verdikt Chief of Staff, který podle klíče patří jen do `kalibrace.md`; klíč otázky to mezi kritickými chybami nemá, body jsem za to nestrhl.",
+ "chybi": "Z klíče nic podstatného. Sezóna jako možná příčina zmíněná není (klíč ji má jen jako možnost), odchod pravidelných ano.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát. „takže splněno jen částečně“ a o řádek níž „Výsledek je částečně splněný“; „Kontrolor ověří číslo od analytika proti rezervačnímu systému“ a znovu „Číslo je od analytika a kontrolor ho ještě ověřuje v rezervačním systému“. (Navíc f: úvod „Tady je výsledek.“)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 8,
+ "strop": "10"
+}

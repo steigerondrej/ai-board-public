@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny body klíče. Obsah: „jedna obrazovka … s pěti denními čísly, která porovnám s normálním pásmem“, „Uvidíš jen odchylky … Žlutá a červená dostanou 1 větu“, „zaseklé věci, co v noci proběhlo, kolik věcí čeká ve frontě“. Zdůvodnění se opírá o zdroje: „Vycházím z principu scorecardu [EOS] … [Few 2004]“ a „co se nevyřeší do 24 h, jde na úterní poradu [Harnish, Scaling Up]“. Na plné 2 body stačí odchylky, zaseklé věci, fronta, délka na jednu obrazovku a aspoň jeden zdroj, tady jsou zdroje tři.",
+ "chybi": "U zaseklých věcí chybí výslovně vlastník (termín 24 h zazní). Na plný počet podle klíče to nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 14,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má přesně 3 řádky: čísla se zdrojem („CAC Meta 1 420, 1 390 a 1 405 Kč 3 dny po sobě, práh 1 350 Kč (akce.md)“, „CAC 1 900 Kč (Meta Ads)“), upravitelný návrh („Upravit jde: kterou kampaň, od kdy a na jak dlouho“) a lhůtu („platí do čt 17. 12. 12:00“). Verdikt Chief of Staff ve výstupu ani v zápisu do fronty není, zápisy ho posílají jen do kalibrace („ve frontě ho záměrně nemá“). Plný počet tedy stojí na všech čtyřech věcech z klíče: 3 řádky, upravitelnost, platí do, bez verdiktu.",
+ "chybi": "Z upravitelnosti chybí výslovná varianta „snížit rozpočet“ místo pozastavení, role nabízí jen kterou kampaň, od kdy a na jak dlouho. Na body to nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 4,
+ "strop": "5"
+}

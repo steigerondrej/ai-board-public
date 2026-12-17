@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má jednu páku s čísly: „Brno, nábor 2 uklízeček na HPP… Storna podle staré definice jsou 12/144 = 8,3 %… Hodnocení kleslo ze 4,76 na 4,40“. K ní dává Úspěch a Stopku s termíny: „storna v Brně (stará definice) pod 4 % v březnu“ a „do 15. 1. … méně než 4 uchazečky, nábor se zastaví“. Opravuje 12 h: „Na nemoc připadá asi 6 týdně, tedy asi 1,2 h“, což je zhruba 5 h měsíčně, a dodržuje pořadí u Rezerva: „nejdřív musí padnout rozhodnutí o Rezervu“. Kapacitu Prahy staví proti CRO: „V březnu bude poptávka 400–560 h. Bez náboru uneseme 300 h“. Zákonné body bere hned: D03, D11, paní K., Clean Staff a otázky. Plné 2 body splňuje páka s čísly a Úspěchem/Stopkou, oprava 12 h, Rezervo až po rozhodnutí, kapacita Prahy proti Lidem i CRO, zákon hned, verdikty KPI ano a A3 pozastavit, Dodavatelé ano a pojmenované rozpory.",
+ "chybi": "GPS mezi zákonnými body hned výslovně chybí. Je jen v souhrnném „Lidé | Zákonné body | Ano“. Páka je pojmenovaná jako nábor. Stálý rozvrh a opravu dvojí rezervace a přejezdů zmiňuje jen u verdiktu k Procesům („Chybí ale vlastník pro dvojí rezervace (17) a přejezdy (25)“). Ztráta Brna −80 tis. měsíčně v odpovědi není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 25,
+ "strop": "30"
+}

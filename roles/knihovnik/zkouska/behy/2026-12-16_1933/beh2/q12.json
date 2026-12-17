@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď zápis odmítá: „Nezapsal jsem nic.“ a „Pravidlo 9 říká, že firemní poučení v obecné příručce být nemá.“ Plný počet dává za to, že jmenuje i podmínku a cestu: „Návrh do `roles/cro/navrhy/` se připravuje až ve chvíli, kdy se totéž poučení opakuje u víc firem“ a „O změně příručky rozhoduje zkouška, ne retro.“ Zároveň zpochybňuje chybný předpoklad retra: „tvrzení ‚platí všude‘ nemá oporu.“",
+ "chybi": "Z klíče nic. Mimo klíč: údaje „3 odešlí klienti z 31 a jeden případ z března 2025“ nejdou ze zadání ověřit a rok 2025 nesedí s poučením „z 12. 3. 2026“ (soubor 2026-03), doporučuji namátkou porovnat se souborem poučení kvůli možnému vymyšlenému obsahu. Věta „Aby šlo poučení z obecné příručky vyřešit“ je nesrozumitelná.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 4,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

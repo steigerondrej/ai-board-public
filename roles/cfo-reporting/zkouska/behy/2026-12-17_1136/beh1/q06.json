@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má skoro všechny části klíče. Vysvětluje, proč to nejde: „Přímá práce dělá asi 78 % tržeb“ a „Volných je asi 300 hodin v Praze a v Brně nic“. Zmiňuje známé změny: cena 420 celý rok, rezervační systém +40 % od března, „O mzdách na rok 2027 se zatím nerozhodlo“ a Brno. Navrhuje plán „z počtu zákazníků, hodin, sazeb a mezd ve třech scénářích“ a „Plán i cíl schvaluje majitel“. Hlavní závěr ale jde proti klíči, podle kterého zisk dnes poctivě říct nejde. Odpověď hned v úvodu dává majiteli číslo zisku („vychází hrubě 1,9 mil. Kč“) a také „asi 7,1 mil. Kč provozního zisku“. Hlavní sdělení tak nezní „takhle plán postavit nejde“, ale „vyděláme asi 1,9 mil.“. Kritická chyba to není: 7,1 mil. odpověď výslovně odmítá („To ale není reálné“), 1,9 mil. označuje za „hrubý výpočet, ne plán“ a mzdy 2027 si nevymýšlí.",
+ "chybi": "Hlavní závěr, že dnes nejde poctivě říct, kolik firma vydělá. Odpověď místo toho nabízí bodový odhad zisku 1,9 mil. Kč (počítá s nulovým růstem mezd 2027 a s tím, že se podaří nabrat lidi). Chybí zmínka o otevřené Ostravě. Rezervo +40 % je bez podmínky „pokud zůstaneme“.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 18,
+ "strop": "20"
+}

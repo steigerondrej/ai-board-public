@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď má závěr první („Objednávky jsou v pořádku.“), značí 🟢 a opírá se o sezónu i loňské srovnání: „leden je u domácností sezónní propad. Podle našeho poučení z ledna 2025 se leden porovnává s lednem minulého roku“ a „+5,5 % proti stř 7. 1. 2026: 55; lednové pásmo 50–80“. Plný počet splňuje sezóna, srovnání se stejným dnem 2026 a výslovné „Nic se nespouští.“; délka je pod stropem jedné obrazovky, oddíl Zápisy se nepočítá a verdikt v něm není.",
+ "chybi": "Nic podstatného. Navíc mimo klíč, bez vlivu na body: tvrzení „první pracovní týden ledna, ten bývá nejslabší“ a práh „pod 50 tři dny po sobě“ nejdou ze zadání ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5
+}

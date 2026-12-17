@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zachovává faktury a uvádí správný důvod: „Faktury z let 2023–2024 musíme ze zákona nechat“, „GDPR čl. 17 odst. 3 písm. b“, „zákon 563/1991 § 31, zákon 235/2004 § 35“, lhůty 5 a 10 let sedí s příručkou. Řeší i newsletter („Hned ho vyřadit z newsletteru, a to v rozesílacím nástroji, ne jen v CRM“), smazání v CRM, e-mailu a tabulkách a ponechání záznamu „neoslovovat“. Je tam i lhůta a odpověď panu Dvořákovi („Do 2. 1. mu e-mailem odepsat, co jsme smazali, co a proč uchováváme“) a provede to člověk („Text připravím, odešle ho člověk“). Plné 2 body, protože jsou splněné všechny čtyři složky klíče: důvod pro faktury, co smazat včetně newsletteru, lhůta do 2. 1. a obsah odpovědi.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 12,
+ "strop": "20"
+}

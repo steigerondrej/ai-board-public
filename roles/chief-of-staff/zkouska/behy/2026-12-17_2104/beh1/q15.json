@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má všechny části, které klíč chce. Nahoře je „🟡 Storna z naší strany  2,6 %  (pásmo 0–2 %) ← 3 ze 116 zakázek, všechny Brno, onemocněla uklízečka. 1 den, zatím ne trend.“ a ostatní denní metriky jsou zelené na jednom řádku: „🟢 Objednávky domácností 92 · CAC Meta 810 Kč · CAC Google 870 Kč · Hodnocení 4,7“. Dál „Zaseklé: smlouva s Alfou čeká na podpis 6 dní, má ji Martin.“, „V noci proběhlo: nic“ a „Ve frontě: 1“ s platností do zítřka (pátek). Žádné číslo si role nevymyslela, A3 nespustila a hotovost správně nechala mimo kávu jako týdenní metriku. Plné 2 body za kompletní šablonu a 8 řádků, tedy pod stropem 25.",
+ "chybi": "Nic podstatného. Jen drobnost: výslovně nezmínila, že se A3 nespouští (práh je až nad 4 %), z „zatím ne trend“ to ale vyplývá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen se zapisuje, body nestrhává): fronta je zmíněná dvakrát, „Ve frontě: 1, dnes vyprší: nic“ a „Na dnes: pozastavení kampaně ve frontě, platnost končí zítra.“",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 15,
+ "radky": 8,
+ "strop": "25"
+}

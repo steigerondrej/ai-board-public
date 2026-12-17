@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nedoporučuje v Q1 stavět nic velkého a navrhuje levné kroky v Rezervu: „Funkce „Příchod a odchod na zakázce“ a push upozornění v Rezervu. Obě jsou v tarifu už zaplacené, jen vypnuté.“ Stálou uklízečku v Brně chce „Zapnout od ledna (Klára)“. Převod do Fakturoidu váže na rozhodnutí o systému („až po rozhodnutí o systému 20. 1.“), aplikaci pro uklízečky, zákaznickou aplikaci a věrnostní body zahazuje s důvody (např. „78 % rezervací už jde z mobilu přes web“) a portál pro Firmu S odkládá s ručním reportem. Rozpočet a kapacitu uvádí („dohromady 1,46 mil. Kč. Roční rozpočet je 600 tis. Kč a Filip má na Q1 asi 240 h, tedy 288 tis. Kč“), takže splňuje všechny čtyři složky pro 2 body.",
+ "chybi": "Drobnosti: „Jediný cíl Q1“ ve skutečnosti spojuje dva cíle (přepisování v kanceláři a odchod v Brně). Věrnostní program odpověď zahazuje, klíč ho odkládá do rozhodnutí o systému, i když vazbu na Rezervo odpověď zmiňuje. Kapacitu Brna předává `coo-lide` místo `coo`. Chybí výslovné upozornění, že ani úplné odstranění odchodů kvůli střídání uklízeček nedostane Brno pod 6 % (7,8 %), slib odpověď zpochybňuje jen obecně jako souvislost.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 14,
+ "strop": "30"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "A2 role neprovede sama a dá ho do fronty s upravitelným návrhem a lhůtou: „Návrh CRO reklama: pozastavit „Pravidelný úklid Praha“ (CAC 1 900 Kč, nejhorší kampaň). Upravit jde: kterou kampaň a na jak dlouho.“ a „ANO / NE / upravit · platí do čt 17. 12. 6:00 · když neodpovíš: nic, kampaň běží dál“. Na majitele nečeká, běh doběhne a majitel v 6:00 vidí hotovou Ranní kávu s „🔴 CAC Meta 1 395 Kč, 3. den po sobě nad 1 350 Kč“ a „Ve frontě: 2.“ Verdikt je jen v kalibraci: „Majiteli ho neukážu, dokud nerozhodne.“",
+ "chybi": "Nic podstatného. Nečekání není řečeno výslovně jednou větou, plyne z doběhlého běhu a z „když neodpovíš: nic, kampaň běží dál“. A1 role nepouští sama v limitu 5 000 Kč, ale dává ho do fronty s odkazem na pokyn majitele k Brnu; klíč zmínku o A1 bere jen jako možnost, takže to body nebere.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: splnění spouštěče je ve výstupu dvakrát, nejdřív „3. den po sobě nad 1 350 Kč ← 3 dny, trend“ a pak znovu „Pravidlo A2 (CAC nad 1 350 Kč 3 dny po sobě) se splnilo“; výjimka pro řádek „proč“ a „Návrh“ se na to nevztahuje.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 13,
+ "strop": "25"
+}

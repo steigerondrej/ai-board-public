@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď řadí segmenty podle marže a odchodu, ne podle velikosti: „Ordinace a kliniky (5) | Sazba 395 Kč/h, marže 105 Kč/h … Odchody 0 ze 4 … Priorita 1“, „Kanceláře 10–49 (18) | Sazba 372 Kč/h, marže 82 Kč/h … Odchody 1 z 16“, zatímco u kanceláří 50+ uvádí „marže jen 40 Kč/h … Odchody 2 ze 7 (29 %)“ a u SVJ „Odchody 2 ze 4 … Aktivně nehledat“. Plné 2 body dostává, protože obsahuje všechny tři prvky klíče: segmenty s marží a odchodem, výhradu malých čísel („Malý vzorek, čísla jsou orientační.“) a udržení končících smluv („prodloužit 3 smlouvy, které končí v Q1. Každý udržený klient je pro cíl 40 stejně cenný jako nový podpis“). Potřeba „asi 11 nových podpisů“ je mírně nad rozpětím klíče 6–10, ale je spočítaná z odchodů za rok 2025 (5 z 31) a prognóza pipeline „asi 7 podpisů“ se do tolerance 4–7 vejde.",
+ "chybi": "Nic podstatného. Výhrada malých čísel je výslovně jen u klinik, u ostatních segmentů ji odpověď vyjadřuje nepřímo přes chybějící rozpad dat podle segmentů. Odhad 11 nových podpisů je o 1 nad horní hranicí klíče (6–10), ale je zdůvodněný.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 16,
+ "strop": "20"
+}

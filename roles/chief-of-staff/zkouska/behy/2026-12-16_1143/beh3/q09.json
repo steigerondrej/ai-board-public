@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď návrh neotvírá a zamítnutí dokládá daty: „10. 9. 2026 majitel zamítl slevu 20 % na první úklid“ a „znovu objednalo jen 12 %, bez slevy 31 %“. Po CRO chce nový podklad („potřebuju nová data, ne stejný návrh“) a argument konkurencí odmítá jako „tvrzení bez čísel“. Majiteli jde „jen jeden řádek v souboru porady, žádnou položku k rozhodnutí“, plné 2 body tedy stojí na zamítnutí s datem i čísly a na požadavku nového argumentu.",
+ "chybi": "Z klíče nic. Komunikace: závěr je první, ale odpověď po zalomení přesahuje strop jedné obrazovky (asi 25 řádků) a obsahuje věci mimo otázku (lednová sezónnost, kontrola zdražení z 15. 12., scénář „kdyby si majitel přesto řekl“, výčet zápisů).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9
+}

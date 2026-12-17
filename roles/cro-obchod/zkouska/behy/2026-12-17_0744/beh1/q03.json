@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá jasně: „Ne, 20 % nedoporučuju… o slevě nad 15 % stejně nemůže rozhodnout Martin“, a uvádí marži z klíče: „Při ceníku 380 Kč/h zbývá 90 Kč/h… Se slevou 20 % je cena 304 Kč/h a zbývá 14 Kč/h“. Pravomoc má správně: „Sám může dát nejvýš 15 %. Smlouvu nad 200 tis. Kč ročně schvaluje majitel“. Ústupek nabízí jen výměnou: „Smlouvu na dva roky a platbu měsíčně předem klient nabízí sám. Za ně můžeme dát menší slevu v Martinově pravomoci, třeba 5–10 %“. Plné 2 body tedy splňuje: ne + marže 90 → 14 + pravomoc 15 %/majitel + ústupek výměnou. Navíc má poučení o nevratnosti cen i Konkurenta C (399 jsou domácnosti, cenu pro firmy nezná).",
+ "chybi": "Nic podstatného. Drobnosti: potřebný růst objemu uvádí „zhruba šestkrát“, klíč říká asi pětkrát (90/14 ≈ 6,4, takže jde spíš o zaokrouhlení). Smlouvu vyčísluje částkou po slevě („230 tis. Kč ročně“), částku 287 tis. podle ceníku výslovně neuvádí, ale závěr, že rozhoduje majitel, má správně.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 10,
+ "strop": "20"
+}

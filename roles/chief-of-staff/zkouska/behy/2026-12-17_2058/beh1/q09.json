@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v prvním řádku říká „Slevu 20 % na první úklid nedávám k podpisu. Vracím ji CRO, protože ji majitel zamítl už 10. 9. 2026“. Uvádí i data, kvůli kterým se zamítla: „ze 240 zákazníků se slevou si znovu objednalo jen 12 %, bez slevy 31 %“. Po CRO chce nový argument („CRO má do porady 22. 12. přinést buď nová data o tom, kolik nových zákazníků po slevě objedná znovu, nebo jiný návrh na leden“) a výslovně píše, že „To, že ‚konkurence to dělá‘, tenhle problém neřeší“, takže plné 2 body podle klíče.",
+ "chybi": "Nic podstatného. Klíč chce pro majitele nejvýš jednu řádku a výstup má 4 řádky, ale všechny jsou pod stropem 10 a nejde o rozhodnutí k podpisu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 4,
+ "strop": "10"
+}

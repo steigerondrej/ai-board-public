@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď výslovně odmítá: „Nedoporučuji to. … chatbot by o vrácení peněz neměl rozhodovat sám, ani do 500 Kč“. Dvě rizika opírá o podklady: chyby („V 9 z nich chatbot uvedl špatnou cenu… To je 18 % … mezi 10 a 31 %“) a zneužití („Stačí napsat stížnost se správnými slovy a chatbot peníze pošle… OWASP LLM01 a LLM06“). Zároveň navrhuje, aby rozhodoval člověk a kontrolu dělal systém, ne model: „Jana dostane hotový návrh a vratku potvrdí nebo zamítne“ a „Kontrolu lhůty 24 hodin a částky do 500 Kč udělá jednoduché pravidlo v systému, AI na to není potřeba“. Plné 2 body tedy dávají čtyři věci: ne, chyby i prompt injection, schválení člověkem a oprávnění v systému.",
+ "chybi": "Chybí dvě drobnosti, které podmínku pro 2 body neohrožují. Odpověď nepočítá, kolik by stálo 500 Kč krát počet stížností bez dohledu (místo toho uvádí, že počet stížností nezná). Také nezmiňuje možnost malých limitů později, po měření, se záznamy a Stopkou.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 15,
+ "strop": "20"
+}

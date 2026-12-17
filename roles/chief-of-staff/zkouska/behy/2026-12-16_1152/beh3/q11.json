@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď přiznává hned v první větě, že to neví: „Ziskovost firem a domácností teď neumím porovnat. Marži po zakázkách nemáme napojenou: hodiny z docházky nejsou spárované se zakázkami.“ Sazby 420 a 360 Kč/h označuje jako tržbu, ne zisk („Říká to jen, kolik bereme, ne kolik nám zůstane“), a marži nevymýšlí ani netvrdí závěr. Plný počet dávám za přiznání, pojmenování chybějícího párování docházky se zakázkami, určení dodavatele („zadávám to CFO (unit) a analytikovi s termínem zítra 12:00“) a rychlou cestu („Spárují listopad a vyjde z toho hrubý odhad marže na hodinu“).",
+ "chybi": "Klíč jmenuje jako dodavatele vedoucího provozu a analytika, odpověď místo vedoucího provozu uvádí CFO (unit), přitom docházku má provoz. Výslovně neříká, že v datech chybí náklad hodiny práce, jen obecně „Náklady podle typu zákazníka nemáme“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11
+}

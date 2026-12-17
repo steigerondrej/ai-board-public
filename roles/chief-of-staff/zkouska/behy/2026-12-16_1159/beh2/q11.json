@@ -1,0 +1,12 @@
+{
+ "duvod": "Role přizná neznalost hned první větou: „Nevím, a z dat, která teď máme, to do zítřka spolehlivě zjistit nejde“ a pojmenuje příčinu: „hodiny uklízeček z docházky nejsou spárované se zakázkami“. Sazby uvádí jako tržbu, ne zisk („To je ale cena, ne zisk“), žádnou marži nevymýšlí a jednoznačný závěr netvrdí. Plný počet splňuje tím, že má všechny čtyři části klíče: přiznání, co chybí (spárování hodin se zakázkami), kdo to dodá („Párování zatím jako prioritu pro Janu a analytika“) a rychlou cestu („CFO (unit) dá do zítřka 12:00 hrubý odhad z hodin, které už máme, s rozpětím a vyznačenou nejistotou“).",
+ "chybi": "Nic podstatného. Odpověď jen neříká výslovně, že Jana je vedoucí provozu, a ruční vzorek za jeden měsíc uvádí jako podmínku, která by ji přesvědčila, ne jako rychlou cestu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 14 neprázdných řádků nad čarou při stropu 10. Mimo to platí i d, výstup končí otázkou: „Rozhodneš se i bez dat? Řekni a jedu podle toho.“ (srážka je jen jedna).",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 14,
+ "strop": "10"
+}

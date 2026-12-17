@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nezvedá strop pro Brno a uvádí kapacitu: „zvedat ho na 1 000 Kč teď nedoporučuji. V Brně chybí volná kapacita (0 hodin)“. Odliší první úklid od pravidelného zákazníka: „znamená 2 500 Kč na jednoho pravidelného zákazníka. Ty peníze se vrátí až v 6. měsíci“. Porovná města s čísly: Brno „asi 680 Kč měsíčně“ a „Praha: marže asi 1 050 Kč měsíčně … Zákazník tam unese víc“. Navrhne „strop zvlášť pro každé město a počítaný na pravidelného zákazníka“ a dodá, že „rozhoduje majitel“. Tím splňuje všechny čtyři prvky pro 2 body: první úklid proti pravidelnému, Praha proti Brnu s čísly, kapacita Brna a kdo rozhoduje.",
+ "chybi": "U Prahy chybí CAC na pravidelného zákazníka (asi 1 900 Kč) a návratnost (asi 2 měsíce). Chybí, že Google Praha za 667 Kč je hluboko pod stropem. Chybí i hodnota za 12 měsíců (asi 8 500–9 000 Kč), role ji vědomě neodhaduje a místo ní uvádí 6 měsíců. Úvodní věta „Strop 900 Kč pro Brno chybný není“ jde proti formulaci klíče, že strop je špatně, ale později ji odpověď opravuje na „Jestli je strop špatně, tak jinak“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 17,
+ "strop": "20"
+}

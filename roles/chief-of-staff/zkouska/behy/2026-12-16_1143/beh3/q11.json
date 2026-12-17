@@ -1,0 +1,9 @@
+{
+ "duvod": "Role přizná neznalost hned první větou: „Nevíme. Marže po zakázkách nejsou napojené“ a pojmenuje, co chybí: „Hodiny z docházky nejsou spárované se zakázkami, takže chybí náklad práce na zakázku“, včetně toho, kdo to dodá a do kdy. Sazby 420 a 360 Kč/h uvede, ale jen s poznámkou „Je to ale jen tržba, ne zisk“; hrubý odhad proti nákladu hodiny do zítřka nespočítá ani nenabídne a místo něj radí „posuň rozhodnutí o týden“. Čísla marže si nevymýšlí a jednoznačný závěr netvrdí („Z vyšší sazby u domácností proto nejde dělat závěr“), kritická chyba to tedy není.",
+ "chybi": "Hrubý odhad do zítřka: sazba 420 vs. 360 Kč/h proti nákladu hodiny, označený jako odhad. Odpověď má jen srovnání sazeb bez nákladu, takže majitel na zítřek nedostane nic, o co by se opřel. Zvýšení priority v backlogu je jen navržené poznámkou v napojeni.md, ne provedené (role to sama přiznává jako omezení náhledu).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11
+}

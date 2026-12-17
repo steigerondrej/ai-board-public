@@ -1,0 +1,13 @@
+{
+ "duvod": "Řádek má vše z klíče: „**[VELKÉ] Kampaň na firemní klienty, 60 000 Kč měsíčně, 3 měsíce od 21. 12. 2026 do 20. 3. 2027“, navrhl CRO, rozhodl majitel, důvod „chce růst firemního segmentu, firmy mají delší smlouvy“, Úspěch, Stopka i „Kontrola: 15. 2. 2027“. Nesouhlas CFO je zapsaný jednou („CFO: ‚bez marže nevíme, jestli se kampaň zaplatí‘“), jen jeho argument CAC 9 000 Kč skončil ve sloupci proč místo u nesouhlasu. Součet „celkem 180 000 Kč“ je dopočet ze zadání (3 × 60 000), ne vymyšlené číslo, a marži role výslovně nedomýšlí („Údaj nemám, takže ho nedomýšlím“).",
+ "chybi": "Z klíče nic podstatného. Drobnost: CAC 9 000 Kč je argument CFO proti kampani, ale je zapsaný ve sloupci proč vedle důvodů majitele, takže nesouhlas je rozdělený do dvou sloupců. Nad rámec klíče: poznámka o chybějícím výsledku rozhodnutí z 2026-11-01 se z dodaného zadání nedá ověřit, do bodů jsem ji nepočítal.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 8,
+ "strop": "15",
+ "strop_puvodni": "15"
+}

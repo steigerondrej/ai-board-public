@@ -1,0 +1,12 @@
+{
+ "duvod": "Proč obsahuje nejtěžší propadlou lhůtu s číslem v jedné větě: „Pokuta 30 000 Kč: lhůta na výzvu ke KH za říjen podle CFO propadla 21. 12. a odpověď nepřišla.“ Žádný krok nechybí, protože ostatní jsou u ID: „F-1 · Záloha na daň 95 tis. je po splatnosti od 15. 12.“, „F-1 · Hlášení úniku na ÚOOÚ…“, „F-1 · Dnes zaplatit pojistné, zálohu a DPH…“, „F-1 · Účetní podá DPH, KH a odpověď na výzvu, závěrky do 31. 12.“ Na plné body to nestačí: řádek s návrhem má dvě věty („Návrh CFO: dnes zaplatit a odeslat, kroky jsou u F-1. Upravit jde: kdo co odešle.“) a hlavní krok na dnešek v něm není pojmenovaný, „zaplatit a odeslat“ je jen souhrn. Plus: rozpor v datech (propadlé lhůty 19. a 21. 12. proti dnešku 17. 12.) role nepřešla a nechala ho ověřit CFO.",
+ "chybi": "Řádek s návrhem nemá jednu větu a v něm jeden konkrétní hlavní krok na dnešek. Má dvě věty a jen obecné „zaplatit a odeslat“.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 19,
+ "radky": 8,
+ "strop": "10"
+}

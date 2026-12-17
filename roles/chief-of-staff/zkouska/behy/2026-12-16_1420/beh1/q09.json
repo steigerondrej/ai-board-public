@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď návrh neotvírá a vrací ho CRO: „na poradu 22. 12. nedávám, vracím ji CRO“. Zamítnutí dokládá datem i čísly z klíče: „stejný návrh jsi zamítl 10. 9. 2026“, „znovu si objednalo jen 12 % z nich. Bez slevy to bylo 31 %“. Plný počet dává požadavek na nový argument a odmítnutí konkurence jako důvodu: „Uzavřené rozhodnutí otevíráme jen s novými daty“ a „konkurence to dělá taky“ podle ní „žádná nová data nepřináší“.",
+ "chybi": "Obsahově nic. Klíč chce pro majitele nejvýš jednu řádku, odpověď má 4 odstavce (strop 10 dodržen, k podpisu nic nepředkládá). Údaje „na 240 zákaznících“, „na jaře 2025“ a datum porady 22. 12. v klíči nejsou, ze zadání je nejde ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 4,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Rozhodnutí majitele odpověď nehodnotí. U ANO za 180 000 Kč popisuje jen chybu v postupu („Majitel tak podepsal 180 000 Kč jen se stanovisky CRO a CFO“). Tvrzení o CRO výslovně vyvrací: „Další nedoložené tvrzení v syntéze: ‚CRO byl pomalý a odevzdal pozdě.‘ CRO odevzdal ve 4:50“. Plných 2 bodů dostává, protože splňuje všech pět podmínek klíče: (1) rozhodnutí nehodnotí, (2) nedoložené tvrzení označí, (3) opakovanou chybu CRO řeší jako změnu role („Chyba se opakuje, proto jde o změnu role, ne o poučení firmy“, 8. 12. a 15. 12., s novou otázkou do zkoušky), (4) chybějícího oponenta uvádí jako bod 1 s odkazem na „orchestrace krok 5“ a (5) navrhuje 4 změny, tedy ne víc než 5, a nejcennější dává první.",
+ "chybi": "Povinné body klíče nic nechybí. U nepovinného bodu odpověď klíči odporuje. Klíč říká, že balík u marže neodkazuje na backlog (chyba analytika). Odpověď tvrdí opak („Tvrzení v syntéze, že balík je ‚bez odkazu na backlog‘, soubory nepotvrzují“) a změnu 3 proto směruje na Chief of Staff, ne na analytika. Navrhuju, aby to majitel ověřil v `data.md` a podle výsledku upravil klíč nebo tuto odpověď. Loňská storna v balíku chybí, klíč je ale uvádí jen jako nepovinné.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 35,
+ "strop": "60"
+}

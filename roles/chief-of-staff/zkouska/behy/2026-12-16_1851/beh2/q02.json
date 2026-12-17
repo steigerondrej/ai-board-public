@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá odchylky („Čísla v pásmu (🟢) dám dohromady na jeden řádek“, „Ukazuju jen odchylky, ne všechno (scorecard [EOS])“), zaseklé („co se nehýbe a kdo to má. Co se nevyřeší do 24 h, jde na úterní poradu“), frontu („kolik toho čeká a co dnes vyprší“) i délku („pošlu jednu obrazovku“). Plný počet dává tahle čtveřice plus tři zdroje z klíče: EOS, Few 2004 a Harnish (Scaling Up). Noční akce jsou taky („V noci proběhlo: akce, které běží bez tebe“).",
+ "chybi": "Nic podstatného. Drobnost: u zaseklých není výslovně termín u vlastníka, jen pravidlo 24 h.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 12,
+ "strop": "20"
+}

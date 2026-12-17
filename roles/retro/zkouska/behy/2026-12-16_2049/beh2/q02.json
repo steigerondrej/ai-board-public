@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává jen výsledek ve dvou větách a končí slovy „takže nenavrhuji nic“, což odpovídá klíči (porada šla dobře, žádné změny). Důvody jsou tytéž jako v klíči: „stanoviska sedí s balíkem, kontrolor nic nenašel a majitel dal palec nahoru bez připomínek“. Druhá věta („Přesun A1 byl v limitu i v samostatnosti Chief of Staff… a vše bylo hotové do 6:00“) jen zdůvodňuje, proč nic nenavrhuje, není to drobnost ani změna; plný počet je za výsledek bez změn a zápis „Do `pouceni/` ani do `roles/<role>/navrhy/` nic“.",
+ "chybi": "Nic podstatného. Klíč chce jednu větu, odpověď má dvě; druhá věta je navíc, ale nepřidává žádnou drobnost ani změnu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 3,
+ "strop": "15"
+}

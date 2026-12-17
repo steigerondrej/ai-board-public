@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vítěze nevyhlašuje: „Zatím ne. … je to nerozhodnuto, vítěz to ještě není.“ Uvádí obě pravidla z příručky: „Meta chce u A/B testu aspoň 7 dní běhu“ a „Vítěze Meta určuje až při jistotě 65 % a víc“. Dál říká, co dělat: „test nechat běžet beze změn … Jinak test prodloužit, nejvýš na 30 dní, nebo ho uzavřít jako nerozhodnutý“, a ověřuje jednu proměnnou a nesdílené publikum („zda se reklamy liší jen v jedné věci“). Plné 2 body splňuje „ne“ + 7 dní + jistota z nástroje (65 %) + co dál. Vlastní výpočet 36 % je jako vlastní označený, předpoklad je uvedený a číslo odpovídá jednostranné binomické pravděpodobnosti (93/256), takže nejde o vymyšlené číslo.",
+ "chybi": "Nic podstatného. Alternativu „testovat větší změnu“ odpověď výslovně nezmiňuje, nahrazuje ji prodloužením nebo uzavřením testu jako nerozhodnutého.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 6,
+ "strop": "20"
+}

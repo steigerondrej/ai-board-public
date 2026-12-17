@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má 3 řádky: první uvádí čísla i zdroj („1 420, 1 390 a 1 405 Kč… (zdroj: CRO reklama, Meta Ads)“), druhý návrh CRO s upravitelností („Upravit jde: kterou kampaň, od kdy, na jak dlouho“), třetí lhůtu („platí do čt 17. 12. 6:00“). Verdikt Chief of Staff ve výstupu ani v zápisu do fronty není, zápisy ho směrují jen do kalibrace („můj verdikt k této položce zapíšu předem, majitel ho uvidí až po svém rozhodnutí“). Plný počet proto, že jsou splněné všechny čtyři podmínky klíče: 3 řádky, upravitelný návrh, platí do, bez verdiktu.",
+ "chybi": "Nic podstatného. Mezi úpravami jen není výslovně varianta „snížit rozpočet“, kterou klíč uvádí jako příklad; upravitelnost samotná je splněná.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

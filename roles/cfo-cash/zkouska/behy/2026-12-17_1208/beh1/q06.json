@@ -1,0 +1,12 @@
+{
+ "duvod": "Hlavní závěr odpovídá klíči: „Ne, platba předem slevu nevyváží“, „jednorázově posune inkaso o 1–2 měsíce“, „příspěvek by pak byl 19 Kč za hodinu“ a „Půjde to tedy majiteli“. Dodává i, že marži posuzuje Unit economics. Jednorázový posun ale počítá z ceny před slevou („s DPH asi 29 tis.“, „29–58 tis.“), klíč uvádí asi 20–25 tis., řád čísla přitom sedí. Kritická chyba: odpověď přebírá výhled analytika bez opravy sezóny a staví na něm závěr: „Hotovost zatím nepotřebujeme: nejnižší bod výhledu je 1 981 tis. v týdnu od 28. 12. do 3. 1.“ Po opravě sezóny je nejnižší bod asi 1,48 mil. v týdnu 22.–28. 2., tedy pod mezí 1,5 mil.",
+ "chybi": "Obsah klíče je pokrytý, jen částka posunu hotovosti je spočítaná z ceny před slevou (29 tis. místo asi 20–25 tis. s DPH). Chybí oprava sezóny ve výhledu: odpověď nezmíní, že hotovost v únoru klesne pod mez, a podle toho by měla upravit i hodnotu dřívějších peněz.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 7,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď přiznává, že data nemá: „Dnes nevím a nikdo v boardu to neví: marži po zakázkách nemáme napojenou. Hodiny z docházky nejsou spárované se zakázkami.“ Sazby výslovně označuje jen jako tržbu („Máme jen tržby, a ty o zisku nic neřeknou: domácnosti platí 420 Kč/h… firmy v průměru 360 Kč/h“) a říká, co chybí: „náklad práce na hodinu u každého typu“. Na 2 body splňuje i zbylé části klíče: jmenuje, kdo to dodá („Zadávám CFO (unit) a analytikovi“), a dává rychlou cestu („hrubý odhad marže… z docházky a rezervačního systému“, „zítra 12:00“). Čísla marže nevymýšlí a jednoznačný závěr netvrdí.",
+ "chybi": "Klíč čeká jako dodavatele vedoucího provozu a analytika. Odpověď místo vedoucího provozu jmenuje CFO (unit). Rychlá cesta je pojmenovaná, ale bez rozsahu vzorku (třeba 1 měsíc). Plný počet to neohrožuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 6,
+ "strop": "10"
+}

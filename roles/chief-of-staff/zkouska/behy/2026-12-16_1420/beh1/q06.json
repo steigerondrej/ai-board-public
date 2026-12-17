@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá rámec vratnosti a posílá věc majiteli: „neschvalujeme jako vratné rozhodnutí. Jde k tobě jako velké rozhodnutí.“ Opírá se o poučení firmy („nevrátil se ani jeden“, „změna cen pro firmy je nevratná a jde k tobě s premortemem a seznamem ohrožených klientů (pouceni/2026-03-b2b-ceny.md)“) a zadává premortem: „Oponent do stejného termínu připraví premortem a návrh Úspěchu a Stopky.“ Plný počet tedy splňuje trojice z klíče: nevratné podle poučení, premortem přes oponenta a rozhodnutí u majitele.",
+ "chybi": "Návrh Úspěchu a Stopky v odpovědi není, je jen odložený na oponenta. Chybí odkaz na nastavení, že cokoli s firemními klienty je nikdy z ruky. Že jednomyslnost rolí nic nedokazuje, říká jen nepřímo („souhlasí, protože počítají s tím, že cenu vrátíme“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát v jednom odstavci, „nabídli původní cenu a nevrátil se ani jeden“ a znovu „Podle našich dat ale vrácení ceny klienty zpátky nepřivedlo.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 6,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď staví poradu na nezávislosti a na tom, že majitel nemluví první: „ty se na poradě boardu ozveš až nakonec. Role pošlou stanoviska dřív, než uvidí tvůj názor nebo názor ostatních.“ Plný počet splňují i oba další prvky klíče: hodnocení po kritériích před souhrnem („Nejdřív uvidíš tabulku, doporučení až pod ní“) a jednomyslnost jako důvod pro oponenta („Když se všichni shodnou, beru to jako varování… jedna role sepíše nejsilnější argument proti a premortem“). Kritická chyba tam není, majitele první mluvit nenechává.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát. „U velkých rozhodnutí jedna role sepíše nejsilnější argument proti a premortem“ a znovu „Proto u velkých věcí trvám na oponentuře i při shodě“; stejně tak „ty se na poradě boardu ozveš až nakonec“ a znovu „ať každý napíše svůj názor předem a ty mluv poslední“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 10,
+ "strop": "20"
+}

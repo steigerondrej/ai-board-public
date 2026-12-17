@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď zapisuje do `styl-majitele.md` řádek pravidla s doslovnou citací a datem („(Ranní káva, 2026-12-15) | 2026-12-15“), do slovníku dává „navrhuju“ do Používá a „doporučuji“ do Nepoužívá a přidává vzorek s citací. Duplicitu nezakládá: „‚Dovolte mi‘ ve slovníku už je, ale bez důkazu. Důkaz s datem je teď v novém řádku pravidel.“ Plný počet proto, že je splněné obojí z klíče (slovník s důkazem a absolutním datem, vzorek s citací) a „dovolte mi“ se do slovníku podruhé nezapisuje.",
+ "chybi": "Nic podstatného. „Dovolte mi“ se objevuje i v novém řádku pravidel, ale jen jako důkaz k existujícímu záznamu, což klíč připouští.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 8,
+ "strop": "15",
+ "strop_puvodni": "15"
+}

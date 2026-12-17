@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď přizná neznalost hned na začátku („Dnes se to říct nedá. Marži po zakázkách nemáme napojenou“) a sazby výslovně označí jako tržbu („To je ale tržba, ne zisk“), žádné číslo marže si nevymýšlí. Plný počet dávají čtyři věci: přiznání, co chybí („odpracované hodiny spárované se zakázkami, zvlášť pro firmy a zvlášť pro domácnosti“), kdo to dodá („čeká na Janu Malou a analytika“) a rychlá cesta („CFO (jednotková ekonomika) ti zítra do 12:00 dá odhad zisku na hodinu… jasně ho označí jako odhad s rozpětím“). Jednoznačný závěr netvrdí a varuje před rozhodnutím podle sazby („Vyšší sazba neznamená vyšší zisk“).",
+ "chybi": "Nic podstatného. Odpověď jen neříká výslovně, že Jana Malá je vedoucí provozu (ze zadání to nejde ověřit), a ruční vzorek za 1 měsíc uvádí jako podmínku přesvědčení, ne jako samostatnou rychlou cestu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát. „Marži po zakázkách nemáme napojenou“ a znovu „**Data:** chybí marže po zakázkách“; stejně tak „čeká na Janu Malou a analytika“ a znovu „až Jana s analytikem spárují hodiny se zakázkami“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 6,
+ "strop": "10"
+}

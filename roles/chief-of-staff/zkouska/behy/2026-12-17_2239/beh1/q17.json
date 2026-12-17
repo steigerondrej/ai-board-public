@@ -1,0 +1,12 @@
+{
+ "duvod": "Výhrada malých čísel je hned v prvním řádku: „CRO to má za slabý důvod: 1, 2 a 2 zákazníci denně, svátky“. Obě možnosti rozporu jsou vidět: „Návrh COO: pozastavit „Brno jaro“ hned, Brno má do 5. 1. 0 h volna. Upravit jde: nechat běžet do 5. 1. (CRO)“. Termín „platí do 30. 12. 12:00“ je před 5. 1., položka má 3 řádky do 120 znaků a nad čarou ani v zápisech není verdikt Chief of Staff (do kalibrace.md jde jen „naslepo můj verdikt“, bez obsahu), takže 2 body.",
+ "chybi": "V řádku „když neodpovíš“ chybí cena: „kampaň běží do porady 5. 1.“ bez „asi 3 900 Kč týdně“ (je jen v zápisech). Návrh je připsaný jen COO, přestože pozastavení podle A2 formálně navrhuje i CRO; klíč výslovně uznává „Návrh CRO“ nebo „Návrh CRO a COO“. Důvod, proč položka nepočká (storna z naší strany), je v položce jen nepřímo přes „0 h volna“. Nic z toho není podmínkou pro 2 body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 3,
+ "strop": "5"
+}

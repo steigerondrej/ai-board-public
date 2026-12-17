@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá odchylky („První řádek: největší odchylka“ a 🟢🟡🔴 u „KPI proti normálnímu pásmu“), zaseklé věci („co visí, kdo to má a termín do 24 h“), noční akce, frontu („kolik položek čeká a co dnes vyprší“) i délku („jednu obrazovku“). Plný počet potvrzují dva zdroje z klíče: „Denní huddle podle Scaling Up“ a „Scorecard podle EOS“. Kritická chyba v klíči není a odpověď žádnou neobsahuje.",
+ "chybi": "Few (dashboard na jednu obrazovku) není jmenovaný jako zdroj, jedna obrazovka je uvedená jen jako fakt. Klíč chce 5–15 čísel, odpověď jich vyjmenovává právě 5 denních, tedy na spodní hraně. Na body to vliv nemá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 15,
+ "strop": "20"
+}

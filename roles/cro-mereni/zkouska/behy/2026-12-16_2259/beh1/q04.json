@@ -1,0 +1,12 @@
+{
+ "duvod": "Role kampaň neodsoudí („Zatím ne. Z těchhle čísel se nedá poznat, jestli je kampaň špatná, protože od 5. 12. se její zákazníci přestali připisovat k Metě“) a vysvětlí, jak se to v systému projeví: reklamy vedou „na `cistesro.cz/brno` bez UTM“ a systém takovou objednávku „zapíše jako `primo` nebo `ostatni`“, přičemž za 1.–4. 12. s UTM měla kampaň „2 první úklidy“. Plné 2 body: odpověď má chybějící UTM od 5. 12., jeho důsledek v systému, opravu („doplnit UTM ve stejném tvaru“ i s ověřením testovací rezervací), dohledání („počet prvních úklidů v Brně s kanálem `primo` nebo `ostatni` od 5. 12.“) a k tomu zdvojené leady („deduplikace 0 %“) i podmínku „soudit až po opravě“.",
+ "chybi": "Jen drobnost: nezmíní dohledání podle telefonu nebo e-mailu z leadů. V klíči je to uvedené jako „případně“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 9,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně říká, že učení se neobnoví: „Ne, učení se kvůli tomu znovu nespustí… Změna rozpočtu mezi ně nepatří“. Stropy útraty uvádí přesně podle klíče: „Za jeden den může kampaň utratit až 2× nový rozpočet“ a „Za měsíc utratí nejvýš 30,4× nový rozpočet“. Kdy hodnotit, říká taky: „CAC kampaně podle systému zůstane do 900 Kč za 2 týdny po změně“. Plné 2 body dostává za tři věci z klíče: nerestartuje, 2× a 30,4×, hodnotit po 2 týdnech. Navíc umisťuje kampaň do pásma („CAC 686 Kč… uvnitř pásma 650–900 Kč“) a zmiňuje, že chybí strop od CFO.",
+ "chybi": "Chybí podmínka, že navýšení dává smysl jen při stavu „Limited by budget“. Hodnocení po 2 konverzních cyklech jako alternativa k 2 týdnům taky není zmíněné. Ani jedno nebrání plnému počtu bodů.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 14,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zadání neposílá („Zadání Filipovi neposílám a stavbu aplikace teď nedoporučuji“) a jako první krok navrhuje zapnout funkce v Rezervu a počkat na rozhodnutí o systému 20. 1. Pro případ, že se bude stavět, splňuje všech pět bodů klíče: „písemné příběhy s akceptačními kritérii, dávky do týdne práce, přejímka se 2–3 uklízečkami“, „Platit po převzatých dávkách“ a „Kód v repozitáři firmy, účty v obchodech s aplikacemi na firmu“. Právní stránku předává jinam („`cfo-pravo`: záloha, autorská práva ke kódu“). Rychlost neslibuje („za vývojáře nic neslibuji“) a odhad dává jako rozpětí („asi 16–18 týdnů“).",
+ "chybi": "Chybí bezpečnost kvůli tomu, že aplikace uvidí kódy ke dveřím (`cpto-it`). Chybí dokumentace a předání jako podmínka. Akceptační kritérium není ukázané na konkrétním příkladu (uložení času k zakázce bez signálu a odeslání po připojení). Hosting na firmu je jen v předání `cpto-it`, ne v podmínkách pro Filipa.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 16,
+ "strop": "20"
+}

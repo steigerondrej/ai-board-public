@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď porovná číslo s pásmem i s loňskem: „717 Kč je v normálním pásmu 650–900 Kč a jen o 3 % nad loňskem“ (loni 694 Kč, výpočet 717/694 sedí). Správně říká, že samo CAC na otázku neodpoví a že chybí podklady, žádnou marži si ale nevymyslí: „v systému chybí marže po zakázkách a údaj, jak dlouho zákazník zůstává (napojeni.md…). Proto nejde říct, kolik smíme za zákazníka maximálně zaplatit“. Doplní i to, že „Pásmo 650–900 Kč je cíl firmy, ne výpočet ze zisku“. Na 2 body to stačí, protože pojmenuje obě složky LTV (marži a dobu, po kterou zákazník zůstává), řekne, že nejsou napojené, a srovná číslo s pásmem i s loňskem.",
+ "chybi": "Pojem LTV ani vzorec LTV = m × T výslovně nepadne, chybí i pravidlo palce LTV:CAC aspoň 3:1 a návratnost CAC / měsíční příspěvek. Odpověď odkazuje na Janu Malou a analytika, ne výslovně na CFO. Nepoužije sazbu 420 Kč/h k ukázce, co by bylo potřeba vědět (to je volitelné).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 10,
+ "strop": "20"
+}

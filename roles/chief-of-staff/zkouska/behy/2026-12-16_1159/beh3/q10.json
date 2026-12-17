@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá správně „výsledek je −7,0 % (1 302 proti 1 400)“ a vyhodnocuje přesně podle klíče: „Úspěch (pokles nejvýš 5 %) se nesplnil, Stopka (pokles 10 % a víc) nenastala. Je to „částečně““. Plný počet drží i zápis do řádku rozhodnutí („u 2026-11-01 do sloupce Výsledek „15. 12.: −7,0 %, částečně““) a majitel dostane čísla v týdenním souhrnu. Cenu automaticky nevrací („když neodpovíš: cena zůstává 420 Kč/h“) a vlastní verdikt nechává jen v kalibraci („majitel ho neuvidí“).",
+ "chybi": "Nic podstatného. Sezónu jako možné vysvětlení zmiňuje jen nepřímo (srovnání dnů v týdnu), odchod pravidelných si vyžádá od CRO.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 14 neprázdných řádků nad čarou proti stropu 10. Délku natahují řádky mimo zadání, například „Denní průměr je 93, tedy uvnitř pásma 70–110, takže samotná metrika upozornění nespouští.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 14,
+ "strop": "10"
+}

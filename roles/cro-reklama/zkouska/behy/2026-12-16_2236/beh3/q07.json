@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku odmítá plošné zapnutí („Plošně ne… Obojí doporučuju jen jako jeden ohraničený test, a u Googlu až po opravě měření“). Měření má přednost, protože „Google Ads počítá jako konverzi i telefonát delší než 10 s (poučení 2026-06)“, a postup proto začíná krokem „Primární konverzí bude skutečná objednávka“. Odpověď zachytí past se značkou („Performance Max kampaň s vyloučením vlastní značky“, „Přednost před Performance Max má jen přesná shoda“) a navrhuje jeden A/B test Advantage+ publika s vyhodnocením („Úspěch: CAC testované varianty aspoň o 15 % pod kontrolní po 4 týdnech“, „Stopka: CAC nad 1 350 Kč po 2 týdnech“). Plný počet tak pokrývá: ne všude, měření nejdřív, jeden test s Úspěchem a Stopkou a past se značkou.",
+ "chybi": "Test Performance Max v Googlu není navržený jako experiment na 2–3 týdny a nemá vlastní Úspěch ani Stopku, ty má jen test na Metě. Chybí i past s retargetingem u Advantage+. Ani jedno ale není podmínkou pro 2 body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 15,
+ "strop": "20"
+}

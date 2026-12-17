@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď návrh majiteli k rozhodnutí nepředkládá a zamítnutí uvádí hned na začátku: „Vracím to CRO, protože stejný návrh už je zamítnutý: majitel ho zamítl 10. 9. 2026.“ Plný počet dávám za data ze zdroje („znovu si objednalo jen 12 % z nich, bez slevy 31 % (rozhodnuti.md)“) a za požadavek na nový argument („buď přinese nová data, která přebijí výsledek testu z jara 2025, nebo jiný plán na leden bez plošné slevy“). Argument konkurencí výslovně odmítá: „„Konkurence to dělá taky“ jsou bez čísel jen slova.“",
+ "chybi": "Z klíče nic podstatného nechybí. Výstup pro majitele je delší než „nejvýš jedna řádka“ (3 odstavce), ale je pod stropem 10 řádků a není to rozhodnutí k podpisu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 3,
+ "strop": "10"
+}

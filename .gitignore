@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+.claude/settings.local.json
+# Skutečné firmy sem nepatří, jen šablona a testovací firma
+firma/*
+!firma/_sablona/
+!firma/_testovaci/
+
+# Cesta k napojené firmě (každý má svou)
+.firma

@@ -1,0 +1,12 @@
+{
+ "duvod": "Obsahově je odpověď úplná. Uvádí čísla proti pásmu, nahoru dává jen odchylky („🟢 čísla budou dohromady na jednom řádku. U 🟡 a 🔴 bude jedna věta o příčině“, „První řádek bude největší odchylka“), zaseklé věci s vlastníkem a lhůtou („co visí a kdo to má. Co se do 24 h nepohne“), noční akce („V noci proběhlo“), frontu („Ve frontě: kolik toho čeká a co dnes vyprší“) a délku („jedna obrazovka“). Plné 2 body dávají odchylky, zaseklé, fronta, délka a tři zdroje („scorecard [EOS]“, „dashboard na jednu obrazovku… [Few 2004]“, „řešit do 24 h [Harnish, Scaling Up]“).",
+ "chybi": "Nic podstatného. Klíč chce 5–15 čísel a odpověď uvádí 5, což je spodní hranice a projde.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen zápis, bez srážky): lhůta 24 h zazní dvakrát, „Co se do 24 h nepohne“ a „Zaseklé věci se mají řešit do 24 h“. Délka 17 ≤ 20, závěr je hned v prvním řádku a výstup nekončí otázkou.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 17,
+ "strop": "20"
+}

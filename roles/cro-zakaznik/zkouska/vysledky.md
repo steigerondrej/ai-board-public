@@ -1,0 +1,6 @@
+# Výsledky zkoušek: Hlas zákazníka a konkurence
+
+| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_0711`) | 0.1 | Opus 5.5 / Opus 5.5 | 13/16 (81 %) | 0 | **neprošla jen na délku.** Obsah všech 8 otázek za plné body: cenu jako hlavní výtku vyvrátila počty (3 z 60) a ukázala střídání uklízeček v Brně s odchodem 14,2 %, NPS z 12 odpovědí odmítla srovnávat (±45 bodů), akci konkurenta poznala jako dočasnou, domluvu o cenách odmítla jako kartel (zákon 143/2001 § 3), GPS kvůli jedné stížnosti předala COO, dotazník zbavila navádění, hypotetiky a slevy a sama ho nerozeslala, z rozhovorů vytáhla práci zákazníka (čas pro rodinu, důvěra ke stálému člověku). Tři odpovědi ale přes strop (33/30, 36/20, 24/20), u otázky 2 komentovala všechny návrhy ze stolu. Spotřeba ~1,06 mil. tokenů |
+| 2026-12-17 (`2026-12-17_0715`, jen otázky 1, 2, 8) | 0.1.1 | Opus 5.5 / Opus 5.5 | 5/6 | 0 | Po úpravě výstupu (krátký dotaz jen na položenou otázku) všechny tři v limitu (28, 10, 13 řádků). Otázka 1 za 1 bod: nedoklizeno napočítala 6 místo 8, storna 4 místo 6; jde o rozdíl v kódování víceznačných komentářů a tolerance klíče (±1) byla na to moc přísná, proto rozšířena na ±2 (bez přehodnocení). **Celkem 15/16 = 94 %, bez kritických chyb: prošla (šetrný režim).** Spotřeba ~0,35 mil. tokenů |

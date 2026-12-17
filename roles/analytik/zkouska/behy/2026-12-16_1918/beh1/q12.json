@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí „průměrné hodnocení zákazníků **4,73 hvězdy** ze 245 hodnocení“ a „Je to v normálním pásmu 4,6–5,0“, což přesně sedí s klíčem včetně počtu hodnocení. Plný počet splňuje i výslovné „prostý průměr všech hvězd podle metriky.md, ne průměr denních průměrů“ a upozornění na 14. 12. („jen 3 mají hodnocení (4 %, průměr 3,0“). Chybný průměr průměrů (4,5) v odpovědi nikde není.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 9,
+ "strop": "15",
+ "strop_puvodni": "5"
+}

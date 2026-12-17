@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá 4 z 5 hlavních problémů a u každého uvádí dopad, opravu i prioritu. Jde o tyto body: zdvojené rezervace v GA4 („GTM v14 posílá událost při odeslání formuláře a na děkovné stránce zůstal i původní `gtag`“, „1,05 → 1,59 → 1,82“, „Nabízení v Google Ads ne, import z GA4 je jen sekundární“), Brno jaro bez UTM („Zákazníci z kampaně končí jako `primo` nebo `ostatni`“), CAPI bez event_id („deduplikace 0 %“, „Řídí nabízení v Metě“) a cookie lištu („§ 89 zákona 127/2005 a výkladu ÚOOÚ“, „Meta pixel se spouští bez souhlasu“). Dál přidává nejednotné UTM (`FB`, `cpc`), pořadí oprav s odůvodněním, způsob ověření („Ověřit v náhledu GTM a v DebugView“) a jasný verdikt „CAC a objednávky dál bereme jen ze systému“. Kritická chyba tam není: GA4 neprohlašuje za v pořádku, „skutečný“ efekt odmítá odhadnout („Kolik reklama opravdu přináší, dnes říct nejde“), nic nezapisuje do účtu a doporučení Consent Mode advanced odpovídá příručce.",
+ "chybi": "Chybí problém 4: hovory ≥10 s jako primární konverze, která řídí nabízení v Google Ads (poučení 6/2026). Odpověď hovory zmíní jen ve shrnutí jako vysvětlení rozdílu čísel („Ads počítá i hovory“), ale neoznačí je za problém s dopadem na nabízení a nenavrhne opravu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 21,
+ "strop": "30"
+}

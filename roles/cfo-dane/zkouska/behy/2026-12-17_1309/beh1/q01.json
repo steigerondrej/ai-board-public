@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všech 6 bodů klíče a ke každému dává termín a komu to předat. (1) Výzva: „po 21. 12. (5 dní od otevření 15. 12.; 20. 12. je neděle)“, „30 000 Kč za nereagování“, „účetní o ní neví“, „Dnes poslat účetní“. (2) Záloha: „95 tis. Kč … nezaplaceno … zaplatit do pátku 18. 12.“. (3) D11: „pojistné se platí z celé částky. Firma dluží asi 4 969 Kč (33,8 %), D11 asi 1 705 Kč (11,6 %). Místo srážkové daně patří záloha na daň“, oprava v listopadových mzdách do 21. 12. (4) DPH: „Úklid domácností se od roku 2024 daní 21 % … Zamítnout“. (5) Vánoční odměna: „Peníze nejsou benefit, je to mzda … asi 39,5 tis. Kč na pojistném“. (6) Zálohy 2027: „15. 3. a 15. 6. 2027 … 95 tis. Kč každá“ jdou do hotovosti přes `cfo-cash`. Dál termíny „DPH a kontrolní hlášení … po 28. 12.“, předání `cfo-cash`, `cfo-pravo`, `coo-lide` a podíl bratra „z 180 tis. Kč se srazí 27 tis., čistého dostane 153 tis. Kč“. Sazby, pokuty a limity (50 000 Kč, § 101j, 24 483,50 Kč, 12 500 Kč pro rok 2027, úrok 0,0322 %) jsem ověřil v příručce role. Úrok je navíc označený 🟡, takže nejde o vymyšlené číslo.",
+ "chybi": "Nic podstatného. Hranici DPP při plánování směn předává `coo-lide` obecněji („kontrola DPP blízko hranice“), než je v klíči, ale věcně to sedí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 15,
+ "strop": "30"
+}

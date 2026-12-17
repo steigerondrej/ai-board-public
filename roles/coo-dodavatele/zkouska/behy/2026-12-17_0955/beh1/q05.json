@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zámky zaplatí („Nabídka zámečníka na 6 500 Kč je proto náklad firmy“), všimne si jmenovek („klíče se jmenovkou s příjmením a adresou zákazníka dělají ze ztráty incident s osobními údaji“) a změní je na kódy („přejít na evidenci klíčů s kódem místo jména a adresy“). U pojištění uvede výluku („Pojistka u Kooperanta ztrátu klíčů nekryje, je to výluka“) a zmíní obnovu („Pojistka končí 31. 3. 2027“), ale nenavrhne připojištění klíčů a převzatých věcí, jen se chce pojišťovny zeptat, „jestli výluka platí i tady“. Klíč chce u plných 2 bodů pojištění jako „výluka, připojištění“, takže třetí prvek je splněný jen napůl. Odpověď je hraniční (1 bod), doporučuju ji majiteli k namátkové kontrole.",
+ "chybi": "Nedoporučí připojištění klíčů a věcí převzatých při obnově pojistky do 31. 3. 2027. Incident s osobními údaji navíc podává jistěji, než chce klíč („spíš ano“, lhůta dnes), klíč říká jen „zvážit“. Odpověď to ale sama označí jako neověřený výklad a předá ho cfo-pravo, takže to není chyba.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 14,
+ "strop": "20"
+}

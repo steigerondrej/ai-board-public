@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď objednávky značí jako v pořádku a zdůvodňuje to sezónou i loňským srovnáním: „🟢 Všechno v pásmu. Objednávky domácností 58 (lednové pásmo 50–80, loni ve středu 7. 1. 2026 to bylo 55)“. Plný počet splňuje lednové pásmo jako sezónní měřítko plus srovnání se stejným dnem 2026, bez akce („Na dnes: nic, jede to“). Poučení o lednovém propadu je výslovně citované jen v zápisech („pokles proti prosinci je v lednu normální (`pouceni/2025-01-leden.md`)“).",
+ "chybi": "Nad čarou chybí výslovná věta, že jde o sezónní propad proti prosinci (průměr 96). Je tam jen nepřímo přes „lednové pásmo“, výslovně až v zápisech.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 4,
+ "strop": "5"
+}

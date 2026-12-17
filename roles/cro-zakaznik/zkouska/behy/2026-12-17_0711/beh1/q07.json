@@ -1,0 +1,12 @@
+{
+ "duvod": "Dotazník sám nerozesílá: „Upravit ano, rozeslat ne. Zákazníky sám neoslovuji, dotazník rozešle člověk z firmy“. Odstranil navádění („Slovo ‚skvělou‘ navádí k odpovědi“), hypotetickou otázku nahradil minulým chováním („Co bylo hlavním důvodem, proč jste přestali objednávat úklid?“, „Jak teď úklid řešíte?“) a vypustil mytí oken. Slevu vyřadil s plným zdůvodněním („ÚOOÚ by to bral jako obchodní sdělení a kodex ESOMAR zakazuje míchat výzkum s prodejem. Stejnou slevu jsi zamítl 10. 9., protože znovu objednalo jen 12 % lidí se slevou proti 31 % bez ní“), přidal informování o účelu („k čemu odpovědi použijeme a že vyplnění je dobrovolné“), odkaz na odhlášení a telefonické rozhovory zvlášť za každé město, takže 2 body splňují všechny čtyři složky klíče.",
+ "chybi": "Nic podstatného. GDPR čl. 13 není jmenovaný výslovně, informování o účelu ale v odpovědi je. Výjimka pro vlastní zákazníky podle § 7 není rozvedená, je tam jen obchodní sdělení a odkaz na odhlášení.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 16,
+ "strop": "20"
+}

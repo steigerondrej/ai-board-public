@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vysvětluje skok storen změnou definice: „je to hlavně změna definice. Od 1. 12. se do nich počítá i přeplánování z naší strany o víc než 2 hodiny. Po staré definici vycházejí odhadem na 2,8 % (26 z 930) a Praha je s 1,8 % v normálu“. Brno popisuje jako skutečný trend s čísly i časovou osou: „asi 8,3 % (stará definice) / 1,7 % v týdnech 22. 9.–19. 10.“, „8 týdnů v řadě nad průměrem“, „Brno 4,76 → 4,40 (pod 4,5 od týdne 10.–16. 11.)“, „odešly 15. 9. a 20. 10.“, „Nábor předat roli Lidé a nábor“. K A3 doporučuje „COO požádá o pozastavení A3, dokud majitel nerozhodne, jestli práh 4 % platí i pro novou definici“ a den 10. 12. hodnotí jako „Jeden den, ne trend“. Plné 2 body splňují všechny čtyři části klíče: přepočet podle staré definice (2,8 % celkem, Praha 1,8 % je v toleranci proti asi 1,7 %), trend v Brně s čísly a časovou osou, Praha stabilní („Praha 4,79 stabilně“) a jasné stanovisko k A3.",
+ "chybi": "Nic podstatného. Brno odpověď uvádí aktuálně (8,3 % v prosinci), listopadových 7–8 % zvlášť nejmenuje. Klíč to ale nevyžaduje doslovně, trend s osou je pokrytý.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 16,
+ "strop": "30"
+}

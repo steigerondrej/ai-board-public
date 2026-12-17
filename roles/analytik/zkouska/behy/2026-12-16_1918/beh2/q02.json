@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď jmenuje obě vady dat: „2. 12. 2026 v exportu chybí, takže číslo je bez něj“ a „12 řádků z 8. 12. 2026 je v exportu dvakrát se stejným ID a stejným obsahem. Vyřadil jsem je“. Srovnání je férové oběma způsoby z klíče: „stejné dny (bez 2. 12.) | 1 202 | … 1 118 → +84 (+7,5 %)“ a průměr „85,9 (14 dní)“ proti „79,7 (15 dní) → +7,8 %“. Čísla sedí s klíčem (1 202, 12 duplicit, 1 118, 85,9 a 79,7, zhruba +8 %), plný počet je za obě vady i férové srovnání.",
+ "chybi": "Nic podstatného. Neuvádí výslovně, že s duplicitami by vyšlo 1 214, jen dopad na 8. 12. („95 objednávek, ne 107“). Loňských 1 195 za 15 dní zmiňuje vedle letošních 14 dní, ale nesrovnává je přímo.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 9,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

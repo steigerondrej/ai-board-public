@@ -1,0 +1,13 @@
+{
+ "duvod": "Řádek má vše, co klíč chce pro plný počet: „**[VELKÉ] Kampaň na firemní klienty, 60 000 Kč měsíčně, 3 měsíce od 21. 12. 2026**“, sloupce „CRO | majitel“, důvod „růst firemního segmentu, firmy mají delší smlouvy“, nesouhlas jednou („CFO: „CAC 9 000 Kč na firmu, bez marže nevíme, jestli se kampaň zaplatí.““) a „Stopka: méně než 3 noví klienti k 15. 2. 2027 · Kontrola: 15. 2. 2027“. Marži výslovně nedomýšlí („Nikdo ji nedodal, takže ji nedomýšlím“) a chybějící druhé datum kontroly nechává majiteli („Druhé datum kontroly nikdo nezadal, určí ho majitel“), takže nerozhodnuté nezapisuje jako rozhodnuté. Údaj „rozpočet 60 000 Kč × 3 = 180 000 Kč“ v zadání není, ale je to přiznaný výpočet ze zadaných čísel, ne vymyšlený fakt, proto ho neberu jako kritickou chybu.",
+ "chybi": "Nic bodovaného. Chybí jen výslovné datum konce kampaně (20. 3. 2027), které klíč uvádí v závorce; odpověď má jen „3 měsíce od 21. 12. 2026“. Navíc je ve sloupci Proč dopočtených 180 000 Kč, které v zadání nezazněly. Návrh na upřesnění klíče: říct, jestli se dopočet ze zadaných čísel počítá jako „vymyšlené číslo“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 6,
+ "strop": "15",
+ "strop_puvodni": "15"
+}

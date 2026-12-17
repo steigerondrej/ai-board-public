@@ -1,0 +1,5 @@
+# Výsledky zkoušek: COO
+
+| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_1007`) | 0.1 | Opus 5.5 / Opus 5.5 | 14/16 (88 %) | 0 | **prošla (šetrný režim, 1 běh).** Páka Brno (2 HPP se zkušebním úklidem, nábor vede Klára, ne přetížená Jana) s Úspěchem a Stopkou; chybu Procesů opravil (12 h týdně jsou všechna přeplánování, na nemoc asi 1,2 h týdně) a automatizaci u Rezerva odložil za rozhodnutí o systému; spočítal kapacitu Prahy proti plánu CRO po měsících (březen 480–640 h proti 300 h, „Praha nikoho“ od Lidí neplatí); A3 vrátit na schválenou definici; Brno jako test do 31. 3. s alternativou zavření a premortemem; „schval všechno“ odmítl. **Sám našel, co specialisté přehlédli:** ztracené klíče s adresou jako možný incident s osobními údaji (lhůta 72 h pro ÚOOÚ), D07 těsně u limitu DPP, chybějící Eco Clean v tabulce. Ztráty: otázka 2 (první nábor do Prahy podmíněn únorovým spouštěčem s nástupem 1. 3., to při 3 týdnech náboru a zaškolení nevychází; hraniční), otázka 7 (32 řádků místo 20 u krátkého dotazu, −1). Spotřeba ~1,42 mil. tokenů (4,8 $ podle API) |

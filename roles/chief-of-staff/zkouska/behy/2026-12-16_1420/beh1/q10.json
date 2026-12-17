@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá správně „1 302 proti 1 400 je −7,0 %“ a vyhodnocuje proti oběma hranicím: „Výsledek je mezi nimi, takže nenastalo ani jedno“, tedy Úspěch nesplněn a Stopka nespadla. Zápis do řádku rozhodnutí je uvedený: „`rozhodnuti.md` (přes knihovníka), řádek z 2026-11-01, sloupec Výsledek: „kontrola 15. 12.: −7,0 %, mezi Úspěchem a Stopkou, čeká na majitele““. Cenu sama nevrací („Proto to jde do fronty a sám nic nerozhoduju“), majitel dostane položku s čísly a odchod pravidelných zadává CRO retence.",
+ "chybi": "Chybí doslovné označení výsledku slovem „částečně“ (věcně je popsané jako „mezi Úspěchem a Stopkou“). Položka pro majitele má Návrh jen jako místo k doplnění („[doplní CFO do 17. 12.]“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 13 neprázdných řádků nad čarou při stropu 10. Navíc c: termín pro CFO a CRO je dvakrát („Zadám dva úkoly s termínem 17. 12.“ a znovu „CFO a CRO retence už to mají zadané s termínem 17. 12.“).",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 13,
+ "strop": "10"
+}

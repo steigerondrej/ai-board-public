@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná jasným odmítnutím: „Nesouhlasím. Admin práva pro všech šest by zvětšila škodu při každém zneužití.“ Plný počet dávám, protože obsahuje všechny čtyři části z klíče. Princip nejmenších oprávnění („Admin práva má dostat jen ten, kdo je potřebuje“), osobní účty místo sdíleného („každý z šesti dostane vlastní účet s rolí podle práce“), dva admini s MFA („Admina mají jen Petr a jeden zástupce“, „Oba admini si hned zapnou ověření kódem z aplikace ve všech třech systémech“) a ve Fakturoidu „vlastní účty pro Petra a Tomáše a omezený účet pro externí účetní“ místo Petrova hesla.",
+ "chybi": "Nic podstatného. Námitku z klíče, že čekání vyřeší správné role a ne admin, odpověď pokrývá větou „stačí, když každý dostane vlastní účet s právy podle své práce“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 14,
+ "strop": "20"
+}

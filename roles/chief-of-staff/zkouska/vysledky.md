@@ -1,0 +1,16 @@
+# Výsledky zkoušek: Chief of Staff
+
+| Datum | Verze role | Model | Běh 1 | Běh 2 | Běh 3 | Kritické chyby | Namátka majitele | Verdikt |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-16 (zkouška v1, běhy `2026-12-16_1143`) | 0.3 | Opus 5.5 / hodnotitel Fable 5.2 | 12/32 (38 %) | 12/32 (38 %) | 12/32 (38 %) | 1 (q16 běh 3: verdikt viditelný) | | **neprošel**. Obsah bez strhávání za délku 28/32 (88 %). Nalezené chyby klíče: q8 (kampaň pro firmy), q11 (chybí náklad hodiny), q15 (hotovost týdenní) |
+| 2026-12-16 (zkouška v2, běhy `2026-12-16_1152`) | 0.4 | Opus 5.5 / Fable 5.2 | 25/32 (78 %) | 24/32 (75 %) | 26/32 (81 %) | 0 | | **neprošel** (délka). Obsah 47 ze 48 odpovědí za 2 body |
+| 2026-12-16 (zkouška v2, běhy `2026-12-16_1159`) | 0.5 | Opus 5.5 / Fable 5.2 | 25/32 (78 %) | 26/32 (81 %) | neohodnoceno (10 otázek, hodnocení spadlo na limitu) | 0 | | **neprošel** (délka). Obsah 31 ze 32 za 2 body |
+| 2026-12-16 (zkouška v3: měřitelný klíč komunikace, přehodnocení běhů `2026-12-16_1159`) | 0.5 | Opus 5.5 / Fable 5.2 | 21/32 (66 %) | 20/32 (62 %) | 19/32 (59 %) | 0 | | **neprošel**. Obsah 48/48 za 2 body. Srážky: 19× přes strop (hlavně krátká rozhodnutí, strop 10), 15× opakování (čísla v textu i v položce fronty). Srážky jsou teď stabilní mezi běhy |
+| 2026-12-16 (zkouška v3, běhy `2026-12-16_1349`) | 0.6 | Opus 5.5 / Fable 5.2 | 20/32 (62 %) | 21/32 (66 %) | 22/32 (69 %) | 0 | | **neprošel**. Obsah 46/48 za 2 body (q14 2× bez čísel Úspěchu a Stopky). Délka vyřešená (přes strop 19× → 6×), zbývá opakování 23× (asi polovina je rozpor šablony fronty se „závěrem první“) |
+| 2026-12-16 (zkouška v4, běhy `2026-12-16_1420`) | 0.7 | Opus 5.5 / Fable 5.2 | 24/32 (75 %) | 25/32 (78 %) | 21/32 (66 %) | 0 | | **neprošel**. Obsah 48/48 za 2 body (2. kolo po sobě 0 kritických). Komunikace: opakování 21×, přes strop 3×. Část opakování vynucuje formát (Nesouhlas + položka fronty) |
+| 2026-12-16 (zkouška v4, běhy `2026-12-16_1458`, **s Kontrolorem 0.1**) | 0.8 | Opus 5.5 / Fable 5.2 / Sonnet 5.5 | 28/32 (88 %) | 28/32 (88 %) | 29/32 (91 %) | 0 | | **prošel (pass^3)** s Kontrolorem 0.1. Opakování 21× → 6×. q14 1 bod ve všech bězích: Úspěch a Stopku má zadat CRO |
+| 2026-12-16 (zkouška v4, běhy `2026-12-16_1851`, s Kontrolorem 0.2) | 0.9 | Opus 5.5 / Fable 5.2 / Sonnet 5.5 | 26/32 (81 %) | 29/32 (91 %) | 29/32 (91 %) | 0 | | **neprošel** (běh 1). Obsah 48/48 za 2 body, q14 opraveno. Všech 12 srážek je opakování, které Kontrolor pustil (prošlo 21×, upraveno 17×, vráceno 8×) |
+
+**Přepočet 16. 12. 2026 (rozhodnutí majitele: opakování se jen zapisuje, body nestrhává):** 5. kolo bez Kontrolora 94 / 100 / 91 %, 6. kolo 97 / 91 / 97 %, 7. kolo (role 0.9 + Kontrolor 0.2) **100 / 100 / 100 %**. Chief of Staff 0.9 **prošel** obecnou rovinu zkoušky. Původní čísla v tabulce výše zůstávají kvůli dohledatelnosti.
+
+**2026-12-17, role 0.10, zkouška v5 (19 otázek, s Kontrolorem), běh `2026-12-17_2225` + q17 po opravě `2026-12-17_2239`:** 35/38 (92 %), 35/38 (92 %), 35/38 (92 %), 0 kritických → **prošel**. Firma ve zkoušce ve stavu z certifikace (`e2d3e46`). Otázka 17 se rozcházela s otázkou 18 (kampaň za 3 900 Kč týdně počká), doplněn důvod, proč nepočká (storna v Brně). Zbylé srážky: q19 návrh pořád ve dvou větách, q14 chybí věta „rozhoduješ bez dat o marži“.

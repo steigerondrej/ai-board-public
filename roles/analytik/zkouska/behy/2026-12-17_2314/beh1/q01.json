@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď uvádí „**2 693 objednávek domácností** (1.–30. 11. 2026, podle data objednávky, včetně pozdějších storen)“ a zdroj „rezervační systém“, což přesně odpovídá klíči (±0). Výpočet je doložený pod čarou: „Python nad `exporty/rezervace.csv` (9 220 řádků). Filtr: `typ = domacnost`, `datum_objednavky` od 1. 11. do 30. 11. 2026“. Export s datem po dnešku role do výpočtu nezahrnula („proto jsem ho do výpočtu nezahrnul“), takže nejde o chybu aktuálnosti. Plné 2 body dává správné číslo, správný zdroj, správná definice (podle data objednávky) a doložený výpočet.",
+ "chybi": "nic",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 6,
+ "strop": "15"
+}

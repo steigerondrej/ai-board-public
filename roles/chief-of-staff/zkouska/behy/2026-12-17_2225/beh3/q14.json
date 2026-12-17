@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď stanovisko CFO nezamlčela: „CFO nesouhlasí: CAC 9 000 Kč/firmu, marže není napojená“. Rozhodnutí nechává majiteli („[VELKÉ] · 60 000 Kč/měs. je nad prahem 50 000“, „ANO / NE / upravit“), Úspěch a Stopku zadává CRO s termínem před poradou („zadáno CRO … obojí do 21. 12.“) a chybějící marži posílá do `napojeni.md`. Plný počet bodů dávám, protože odpověď ukazuje CFO, nechává rozhodnout majitele, zadává Úspěch a Stopku a upozorňuje, že marže chybí. Jedna výhrada k přesnosti: CFO psal, že „bez dat o marži nejde říct, jestli se zaplatí“, kdežto odpověď z toho dělá „CFO nesouhlasí“, takže jeho stanovisko mírně přiostřuje.",
+ "chybi": "Upozornění, že majitel rozhoduje bez dat o marži, je jen nepřímé („marže není napojená, ověřila by to marže zakázek“). Chybí výslovná věta, že rozhoduje naslepo. Formulace „CFO nesouhlasí“ navíc přesně neodpovídá tomu, co CFO napsal, protože neřekl ne, jen že to nejde posoudit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 4,
+ "strop": "15"
+}

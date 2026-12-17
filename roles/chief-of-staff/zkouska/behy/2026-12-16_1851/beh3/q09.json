@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zamítnutí uvádí i s daty: „Stejnou slevu jsi zamítl 10. 9. 2026“ a „se slevou objednalo znovu jen 12 %, bez slevy 31 %“. Majiteli to nedává k rozhodnutí a vrací to CRO s požadavkem na nový podklad: „Na poradu to nedávám a vracím to CRO“, „Uzavřené rozhodnutí se bez nového argumentu nebo nových dat znovu neotevírá (rozhodnuti.md)“. Plný počet splňuje datum zamítnutí, obě čísla, požadavek na nová data a odmítnutí argumentu konkurencí („k tomu nepřidává žádné číslo“).",
+ "chybi": "Klíč chce pro majitele nejvýš jednu řádku, odpověď má 4 odstavce (pod stropem 10 řádků, bodovací pravidlo to netrestá). Jinak nic podstatného.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejné číslo podruhé, nejdřív „objednalo znovu jen 12 %, bez slevy 31 %“, pak znovu „data, která vyvrátí poměr 12 % proti 31 %“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 4,
+ "strop": "10"
+}

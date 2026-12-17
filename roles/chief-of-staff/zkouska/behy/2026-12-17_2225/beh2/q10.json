@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně spočítá pokles: „1 302 / 1 400 je −7,0 %“, a správně ho vyhodnotí: „Zdražení vyhodnotím jako **částečně splněné**: −7,0 % je mezi Úspěchem a Stopkou“, přičemž uvede obě hranice („Úspěch je pokles nejvýš o 5 %, Stopka pokles o 10 % a víc“). Plné 2 body: odpověď má −7 %, verdikt částečně a zápis výsledku do řádku rozhodnutí („`rozhodnuti.md` (přes knihovníka), řádek 2026-11-01, sloupec Výsledek: „15. 12.: 1 302 vs. 1 400 (−7,0 %), částečně, Stopka nespadla““), majitel dostane čísla v týdenním souhrnu („Výsledek jde do dnešního týdenního souhrnu (úterý) jako informace“) a cenu automaticky nevrací („Cena 420 Kč/h zůstává podle rozhodnutí z 1. 11.“). Komunikace: odpověď má 10 neprázdných řádků, takže strop 10 nepřekračuje, závěr je v prvním řádku a nekončí otázkou; čísla se opakují v bloku pro majitele, to je prohřešek c, který se jen zapisuje a body nestrhává.",
+ "chybi": "Volitelná část klíče, tedy co by pomohlo rozlišit příčinu (odchod pravidelných zákazníků, sezóna), je jen naznačená ve výhradě CRO („varoval před odchodem pravidelných zákazníků“). Jako doporučení dalšího zjištění pro majitele nezazní. Na body to vliv nemá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 10,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Obsah sedí na klíč: nahoře odchylky („🟢 dám dohromady na jeden řádek. U 🟡 a 🔴 napíšu jednou větou příčinu. První řádek bude vždycky největší odchylka.“), zaseklé („co visí, kdo to má a termín do 24 h“), noc i fronta („kolik věcí čeká na tvoje rozhodnutí a co dnes vyprší“) a délka („5 čísel, každý pracovní den v 6:00, jedna obrazovka“). Plný počet drží i zdroje: „(Scaling Up, Harnish)“ a „(EOS)“. Komunikace: 22 neprázdných řádků je nad stropem 20.",
+ "chybi": "Zdroj pro dashboard na jednu obrazovku (Few) není jmenovaný, klíč ale chce jen aspoň 1 zdroj. Jinak nic podstatného.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 22 neprázdných řádků nad čarou proti stropu 20; délku nafukuje mimo jiné oddíl „Co tam nebude“ a řádek „V lednu porovnám objednávky domácností s lednem 2025, ne s prosincem.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 22,
+ "strop": "20"
+}

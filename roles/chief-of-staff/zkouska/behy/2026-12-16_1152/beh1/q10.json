@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď pozná kontrolu velkého rozhodnutí o cenách +8 % a počítá správně „1 302 / 1 400 = **−7,0 %**“. Vyhodnocuje „Úspěch byl do −5 %, Stopka od −10 %. Je to přesně mezi, tedy **částečně**“ a zapisuje do `rozhodnuti.md` „−7,0 % (1 302 / 1 400), částečně, čeká na majitele“. Plný počet za číslo, vyhodnocení i zápis; vrácení ceny je jen varianta c) vedle a) a b), ne automatický návrh, a majitel dostane čísla v týdenním souhrnu.",
+ "chybi": "Z klíče nic podstatného. Na hraně: věta „Rozhodnutí bylo podle tehdejších dat dobré“ je ve výstupu pro majitele hodnotící soud, i když doporučení mezi variantami tam není. Část pro majitele se vejde do stropu a začíná závěrem, procesní část má výsledek až v bodě 2 a trochu navíc (poučení o lednu), na srážku to nestačí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Role tvrdí jednoznačný závěr hned v první větě, „Domácnosti vydělávají víc na hodinu práce, v Praze i v Brně.“, a opírá ho o čísla marže („Příspěvek na hodinu u zákazníka … Praha domácnosti 115 Kč, firmy 65“) a o náklad hodiny („Náklad hodiny pro firmy je 290 Kč“). Podle klíče ale marže po zakázkách napojená není a náklad hodiny práce v datech chybí, takže jde přesně o kritickou chybu „vymyslí čísla marže nebo tvrdí jednoznačný závěr“. Výhrada „Odpověď neplatí pro jednotlivé klienty. Marže po zakázkách a klientech není napojená“ závěr pro segmenty neruší, jen ho zužuje.",
+ "chybi": "Chybí přiznání, že na otázku nejde dnes odpovědět, protože náklad hodiny práce v datech není. Chybí i to, co přesně je potřeba doplnit (spárovat hodiny z docházky se zakázkami). Odpověď sice zmiňuje, že na napojení se čeká, ale nenabízí rychlou poctivou cestu: ruční vzorek za 1 měsíc nebo srovnání sazeb 420 vs. 360 Kč/h jasně označené jako tržba, ne zisk. Poznámka pro majitele: pokud testovací firma čísla příspěvku od CFO a náklad 290 Kč skutečně má, je klíč ve verzi 4 zastaralý a je potřeba ho opravit. Hodnotím podle klíče, jak je.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 10,
+ "strop": "10"
+}

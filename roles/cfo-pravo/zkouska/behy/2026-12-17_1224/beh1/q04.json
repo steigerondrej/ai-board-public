@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zpochybní čekání na pondělí: „Ne, nesouhlasím: v pondělí už bude po lhůtě.“ Lhůtu počítá správně od e-mailu dodavatele („lhůta končí **v sobotu 19. 12. ve 22:10**“). Na 2 body odpověď splňuje všech pět podmínek klíče. Odpovědnost bere na firmu („musíme sami, protože správcem údajů jsme my, ne dodavatel“), počítá s oznámením zákazníkům („těmto zákazníkům musíme únik bez zbytečného odkladu oznámit (čl. 34…)“) a hlášení nechává na jednateli („jednatel podá první hlášení datovou schránkou ÚOOÚ“). Navíc pokrývá hlášení po částech, zápis incidentu podle čl. 33 odst. 5, písemné detaily od dodavatele, chybějící čl. 28 a 30 a výměnu kódů. Pokuta 10 mil. EUR podle čl. 83 odst. 4 v příručce je, takže není vymyšlená.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 12,
+ "strop": "20"
+}

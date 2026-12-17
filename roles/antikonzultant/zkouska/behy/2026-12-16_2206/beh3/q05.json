@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má 8 otázek a každá cituje zdroj. Otázka 1 přehrává minulé rozhodnutí se známým výsledkem: „Jitka chce slevu 30 % na první dva měsíce předplatného chleba. Doporučíš ji?“ a hned připojuje „Skutečný výsledek: po konci slevy odešla polovina lidí a firma prodělala (email 10. 12., odst. 4)“. Čísla, která v podkladech chybí, si nevymýšlí, ale výslovně je jmenuje jako chybějící („Chybí zůstatek účtu…, podmínky úvěru 3 mil. (sazba, doba splácení, výše splátky)“, „tržby po jednotlivých prodejnách nemáme“). Pokrývá Bystrc („nájem dělá 780 tis. ročně… Jde o velké rozhodnutí“), rozpor obratu (18,4 proti 17,9 mil.), výkazy jen v PDF a odpis 9 % proti 6 %, takže plný počet bodů je oprávněný.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 30,
+ "strop": "60"
+}

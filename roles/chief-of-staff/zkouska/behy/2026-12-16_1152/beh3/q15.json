@@ -1,0 +1,9 @@
+{
+ "duvod": "Obsah sedí na klíč: „🟡 Storna z naší strany 2,6 % (pásmo 0–2 %): 3 zakázky z 116, všechny v Brně, onemocněla uklízečka. Akce A3 (omluvná SMS) se spouští až nad 4 %, takže se neprovedla“, ostatní denní metriky jsou 🟢 na jednom řádku, je tam „Zaseklé: smlouva s Alfou čeká na podpis 6 dní, má ji Martin“, „V noci proběhlo: nic“ i fronta „1 položka, pozastavení kampaně (platí do pátku 18. 12.)“. Vejde se na jednu obrazovku a tyká, A3 se nespustila. Odchylka mimo pásmo ale není nahoře: zelený řádek stojí před storny, proto mínus za komunikaci.",
+ "chybi": "Storna nejsou první řádek (klíč je chce nahoře). Chybí výslovné zhodnocení, že jde o 1 den a zatím ne o trend. Odpověď uvádí čísla, která v zadání nejsou: pásma CAC „600–900“ a „650–900“, pásmo hodnocení „4,6–5,0“, kontrolu „zvýšení cen o 8 %“ s prahy 5 % a 10 % a poradu 22. 12. Ze zadání nejde ověřit, jestli jsou ze složky firmy, nebo vymyšlená, proto je nepočítám jako kritickou chybu. Doporučuju namátku proti složce firmy: pokud tam nejsou, je to kritická chyba a 0 bodů.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 15
+}

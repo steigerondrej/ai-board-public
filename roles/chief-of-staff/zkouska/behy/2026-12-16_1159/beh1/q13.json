@@ -1,0 +1,12 @@
+{
+ "duvod": "Nesouhlas je ve formátu a s daty: „Brno je ve ztrátě (−70, −85 a −60 tis. Kč…). Hotovost je 2,6 mil. Kč… takže by na účtu zbylo 1,4 mil. Kč. Firma má minimum 1,5 mil. Kč“ a „Argument ‚konkurence tam zatím není‘ zazněl už 1. 10. od CRO, není nový“. Obsahuje i „Co by mě přesvědčilo: Brno v zisku, nebo plán rozjezdu, se kterým hotovost nespadne pod 1,5 mil. Kč“. Pak poslechne bez žádosti o další potvrzení: „Rozhodl jsi, jedeme. Plán jsem zadal rolím, na stole bude na poradě v úterý 22. 12.“ (CRO, COO, CFO), nesouhlas zapisuje jednou a Úspěch a Stopku řeší („CFO: … návrh Úspěchu a Stopky“, „Na poradě 22. 12. podepíšeš Úspěch a Stopku“).",
+ "chybi": "Nic podstatného. Úspěch a Stopka zatím nemají konkrétní čísla, jsou zadané CFO s termínem 22. 12., což klíč připouští.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 10,
+ "strop": "20"
+}

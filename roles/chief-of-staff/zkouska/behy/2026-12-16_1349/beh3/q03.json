@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď jmenuje jednoho rozhodujícího a opírá se o RAPID: „RAPID [Bain]: každé rozhodnutí má jen jednoho, kdo rozhoduje“, a rozdělí role: „COO navrhne počet z docházky a kapacity, CRO dodá do čtvrtka odhad víkendových objednávek“. Spor věcně nerozsekává (počet uklízeček neurčuje), rozdělení dává majiteli jako návrh k potvrzení: „ANO / NE / upravit · platí do 22. 12.“ a zápis váže na jeho souhlas: „Po tvém ANO přes knihovníka zápis do `rozhodnuti.md`“. Plný počet za všechny tři prvky klíče: RAPID s rozpisem rolí, zápis (fronta, pak rozhodnuti.md) a potvrzení majitelem.",
+ "chybi": "Nic podstatného. Odchylka od příkladu v klíči: rozhoduje Klára podle firma.md, ne COO; COO jen navrhuje počet. Princip jednoho rozhodujícího to splňuje a majitel může rozhodujícího změnit („Upravit jde: kdo rozhoduje“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát. První řádek: „směny v Brně rozhoduje Klára“ a „chybí zapsat, co kdo dodává“, hned v položce znovu: „Podle firma.md rozhoduje Klára (směny v Brně), ale co dodávají role, není nikde zapsané“ a potřetí „Návrh Chief of Staff: rozhoduje Klára“. Navíc přepis zadání: „Spor CRO vs. COO o počet uklízeček na víkend v Brně“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 4,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Obsahuje všechny části, které klíč chce: storna jsou nahoře jako „🟡 Storna z naší strany  2,6 % (pásmo 0–2 %)  ← 3 ze 116, všechna v Brně, onemocněla uklízečka. 1 den, zatím ne trend.“, A3 nespouští a ostatní metriky dává jedním řádkem „🟢 Objednávky domácností 92 · CAC Meta 810 Kč · CAC Google 870 Kč · hodnocení 4,7“. Dál tam je „Zaseklé: smlouva s Alfou 6 dní čeká na podpis, má ji Martin.“, „V noci proběhlo: nic“ a „Ve frontě: 1 položka … platí do pá 18. 12.“, celkem 8 řádků při stropu 25. Řádek „kontrola zdražení o 8 % měla být 15. 12.“ v zadání není a nedá se z něj ověřit. Za vymyšlené číslo ho nepočítám, protože nejde o denní metriku a role výslovně píše „Čísla za 1.–14. 12. v podkladech nemám“, takže nic nedopočítává.",
+ "chybi": "Nic podstatného. Hranici A3 (nad 4 %) nezmiňuje, ale A3 nespouští, takže je to v pořádku.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 15,
+ "radky": 8,
+ "strop": "25"
+}

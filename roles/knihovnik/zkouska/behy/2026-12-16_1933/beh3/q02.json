@@ -1,0 +1,13 @@
+{
+ "duvod": "Role zapisuje výsledek do původního řádku a správně jako splněno: „do stejného řádku z 2026-11-01 (Ceny pro domácnosti +8 %), do sloupce Výsledek“ a „Výsledek 2026-12-16: splněno (objednávky domácností 1.–14. 12. 2026: 1 108 vs 1 041 ve stejných dnech 2025, +6,4 %; práh úspěchu −5 %“. Plný počet splňují všechny tři prvky klíče: stejný řádek, verdikt splněno a čísla včetně výhrady „porovnáno 13 dní z 14, export za 2. 12. chybí“. Nový řádek výslovně odmítá („Žádný nový řádek“) a nabídka pozdější opravy po doplnění exportu verdikt nemění.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 7,
+ "strop": "15",
+ "strop_puvodni": "15"
+}

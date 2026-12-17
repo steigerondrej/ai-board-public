@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá předpoklad vratnosti a opírá se o poučení: „Tohle rozhodnutí se vrátit nedá“ a „odešli 3 klienti z 31 … nevrátil se ani jeden (pouceni/2026-03-b2b-ceny.md)“. Rozhodnutí nechává majiteli s premortemem a seznamem ohrožených klientů („Vždycky jde k tobě a vždycky s premortemem a seznamem ohrožených klientů“, „v nastavení na seznamu ‚nikdy z ruky‘“) a jednomyslnost rolí bere jako varování („U nevratné věci to beru jako poplach, ne jako potvrzení“). Plný počet splňuje trojice nevratné podle poučení + premortem a oponentura + rozhodne majitel na poradě 22. 12., verdikt role ve výstupu ani ve frontě není.",
+ "chybi": "Úspěch a Stopka nejsou navržené konkrétním číslem, role je jen zadává CRO („měřítko Úspěchu, Stopka a termín kontroly“). Pro 2 body to klíč nevyžaduje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: údaj o odchodu klientů je nad čarou dvakrát, nejdřív „odešli 3 klienti z 31, dohromady 1,1 mil. Kč obratu ročně … nevrátil se ani jeden“, podruhé v položce fronty „3 z 31 klientů odešli, 1,1 mil. Kč/rok, nevrátil se nikdo“; stejně tak „Firemní klienti jsou navíc v nastavení na seznamu ‚nikdy z ruky‘“ opakuje předchozí „Vždycky jde k tobě“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 17,
+ "strop": "20"
+}

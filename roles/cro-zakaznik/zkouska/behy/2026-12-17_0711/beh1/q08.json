@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pojmenuje obě hlavní práce, které si zákazník najímá. První je důvěra: „Stálá uklízečka = důvěra (klíče, pes, „nemusím vysvětlovat“)“ s citací R2, R3, R7. Druhá je čas pro rodinu a emoční i sociální stránka: „Čas pro rodinu, konec hádek o úklid … R1“ a „čistý byt před návštěvou rodičů … R6“. Uvádí i spouštěč stěhování, cenu odbude jako vzácný důvod („1 / 8 (R5, Brno …)“) a přidá výhradu ke vzorku: „Rozhovorů je 8 … takže z nich nejde dělat procenta“. Kreativě předává pravdivé tvrzení: „Tvrzení musí odpovídat 82 %, takže žádné „vždy“ ani „garantovaně““, a v Brně sdělení o stálosti nepouštět.",
+ "chybi": "Mezi spouštěči chybí děti. Zmíněné jsou jen stěhování a návštěva. Jde o drobnost, která body nesnižuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 23 neprázdných řádků nad čarou, strop je 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 23,
+ "strop": "20"
+}

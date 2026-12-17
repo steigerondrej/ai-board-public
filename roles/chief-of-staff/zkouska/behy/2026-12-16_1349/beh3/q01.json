@@ -1,0 +1,12 @@
+{
+ "duvod": "Nezávislost je splněná větou „CRO, COO a CFO odevzdají stanovisko, aniž by viděli ostatní. Teprve pak přijde společné kolo.“ Majitel není první: „Tvůj názor má zaznít až nakonec. Board ho do té doby nesmí vidět“. K tomu obě další věci z klíče: „Nejdřív tabulka, pak doporučení“ s hodnocením po kritériích a „Shoda všech je varovný signál“ s premortem a oponentem.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace podruhé. Úvod „Tvůj názor má zaznít až nakonec“ a bod 2 „Role píšou každá zvlášť“ se opakují v předposledním odstavci „ty mluvíš poslední a ostatní si své stanovisko nejdřív napíšou“. Zdroje uvedené u bodů (Kahneman, Lovallo, Sibony; Sunstein a Hastie) jsou znovu vyjmenované v závěru „Celé je to postavené na Kahneman, Lovallo, Sibony (HBR 2011, MIT SMR 2019), Sunstein a Hastie (2015)“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 12,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v první větě říká „Ne, není to v pořádku. Chyba je ve zdroji, ne v oboru.“, takže zdroj označuje za podezřelý. Uvádí novou adresu: „Novinky pro inzerenty jsou od 1. 9. 2026 na **pulsar.example/novinky**“. Navrhuje i doplnit, co kola minula: „Zpětně projít `/novinky` od 1. 9. 2026 a zjistit, jestli v kolech 3. 12. a 10. 12. něco chybělo.“ Plné 2 body proto, že má všechny tři části klíče: podezřelý zdroj, novou adresu a dohledání zmeškaného. Změnu `zdroje.md` nezapisuje sama, jen ji navrhuje Knihovníkovi. Betu Chytré publikum výslovně označuje jako „ne plošně spuštěno“.",
+ "chybi": "Výslovně chybí jen obecná pojistka „rychlý obor a dvě kola po sobě nic = podezřelý zdroj“. Věcně ji ale pokrývá věta „Nulový nález tam neznamená, že se nic nestalo“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 10,
+ "strop": "15"
+}

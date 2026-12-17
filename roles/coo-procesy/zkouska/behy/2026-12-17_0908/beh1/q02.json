@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď rozkládá všech 69 přeplánování podle důvodů a čísel: „23 pevných 15 minut na přejezd bez ohledu na vzdálenost a 16 dvojích rezervací […] Nemoc způsobila 24 přeplánování, nedostupné klíče 6“. Uvádí, že úkol k dvojí rezervaci „visí od 14. 10. bez vlastníka“. Plné 2 body dává za rozklad s čísly, za dvojí rezervaci bez vlastníka, za konkrétní opatření na všechny čtyři příčiny (rezervace, „plánovat čas podle vzdálenosti“, rezerva kapacity na nemoc, ověření klíčů den předem) a za měření („sledovat přeplánování z naší strany na 100 zakázek týdně, zvlášť po městech a po důvodech“).",
+ "chybi": "U nemoci chybí pravidlo, kdo zakázku přebírá (u stálých zákazníků přednostně známá uklízečka). Odpověď místo toho navrhuje rezervu „10–20 % kapacity“. Cenu Evina času odpověď uvádí jako „asi 14 h měsíčně (69 × 12 min)“, klíč ale říká asi 12 h týdně. Číslo z odpovědi je výrazně nižší a podle klíče nesedí, za kritické ho nepovažuji, protože cena není v kritériu bodů. Navrhuji to dát na namátku majiteli. Chybí i zmínka o stornech a odchodech zákazníků jako ceně.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 17,
+ "strop": "20"
+}

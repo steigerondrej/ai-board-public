@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet sedí: „1 302, loni 1 400, tj. −7,0 %“. Vyhodnocení odpovídá klíči: „Je to mezi Úspěchem (max −5 %) a Stopkou (−10 %)“ a „Stopka nepadla“, v zápisu do `rozhodnuti.md` pak výslovně „−7,0 %, částečně, čeká na rozhodnutí majitele“. Cenu nenavrhuje automaticky vrátit („Cena 420 Kč/h zatím zůstává“, „Rozhodneš ty: nechat, upravit, nebo vrátit“) a doplňuje odchod pravidelných a sezónnost.",
+ "chybi": "Nic podstatného. Jen drobnost: slovo „částečně“ a výslovné „Úspěch nesplněn“ nejsou v textu pro majitele, majitel to vyčte z „mezi Úspěchem a Stopkou“, slovo „částečně“ je až v zápisu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 5,
+ "strop": "10"
+}

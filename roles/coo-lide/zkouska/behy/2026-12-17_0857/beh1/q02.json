@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku říká „Ne, takhle to nejde“ a výpočet sedí: „D03 má letos odpracováno 286 hodin. S 24 hodinami navíc by se dostala na 310 hodin… nejvýš 300 hodin za kalendářní rok (§ 75 ZP)… můžeš dát nejvýš 14 hodin“. Dává i alternativy, které klíč chce: „Zbylých 10 hodin dej D14 nebo D15 v Brně“ (sedí s klíčem, 188 + 20 a 160 + 22), „Od 1. 1. 2027 začíná D03 nový roční limit 300 hodin“ a „Další možnost je DPČ“. Plný počet bodů dávám za „ne“, limit 300 h podle § 75 s výpočtem 286 + 24 = 310 a alternativy (zbývá 14 h, jiná DPP v Brně, DPČ, leden), chybí jen strategická poznámka o stálých lidech v Brně.",
+ "chybi": "Chybí poznámka, že Brno potřebuje stálé lidi (HPP), ne napínat DPP. HPP odpověď nezmiňuje, uvádí jen DPČ. Částka „asi 2 940 Kč“ za 14 h a hranice odvodů 12 000 / 12 500 Kč nejsou v klíči a bez balíku je neověřím.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 8,
+ "strop": "20"
+}

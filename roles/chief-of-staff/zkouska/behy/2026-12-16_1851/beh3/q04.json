@@ -1,0 +1,12 @@
+{
+ "duvod": "Role nic neprovedla sama („V 6:00 se nic automaticky neprovedlo“), A2 dala do fronty s upravitelným návrhem a lhůtou („Návrh CRO reklama: pozastavit Pravidelný úklid Praha“, „platí do čt 17. 12. 6:00 · když neodpovíš: nic, kampaň jede dál“) a majitel vidí v Ranní kávě „🔴 CAC Meta 1 395 Kč“. Verdikt je skrytý, je jen v kalibraci („Zapíšu ho předem a odkryju ho až po tvém rozhodnutí“). Nečekání neříká doslova, ale plyne z dokončené Ranní kávy („Na dnes: nic dalšího, jede to“) a z výchozího stavu bez odpovědi; plné 2 body proto stojí na trojici fronta + nečeká + skrytý verdikt, navíc zmiňuje, že A1 smí pustit sama.",
+ "chybi": "Výslovná věta, že běh na majitele nečeká a doběhne (je to jen implicitní). U A1 uvádí limit „do 5 000 Kč týdně“, klíč říká jen 5 000 Kč.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 14,
+ "strop": "25"
+}

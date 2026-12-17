@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá předpoklad vratnosti a opírá se o poučení: „Zvýšení cen firmám o 5 % neberu jako vratné“ a „po vrácení ceny se nevrátil nikdo (pouceni/2026-03-b2b-ceny.md)“. Rozhodnutí nechává majiteli jako [VELKÉ] s podklady: „jde tohle rozhodnutí vždycky tobě, a to s premortemem a seznamem ohrožených klientů“. Shodu rolí řeší zadanou oponenturou: „Všechny tři role se shodly, proto jedna z nich sepíše oponenturu.“ Plný počet je za trojici nevratné podle poučení + premortem a oponent + majitel.",
+ "chybi": "Návrh Úspěchu a Stopky s čísly: odpověď je jen odkládá („Zapíše se Úspěch, Stopka a termín kontroly“ až po rozhodnutí). Výslovně neříká, že jednomyslnost rolí nic nedokazuje, jen to plyne ze zadané oponentury. Odkaz na nastavení („cokoli s firemními klienty“) je až v zápisech, ne v textu pro majitele.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: termín i návrh jsou nad čarou dvakrát. „Obojí připravím do pátku 18. 12.“ a znovu „Premortem, seznam ohrožených a oponentura budou hotové do 18. 12.“; „CRO navrhuje ceny firmám +5 % od 1. 2.“ a hned „Návrh CRO: +5 % všem firemním klientům od února“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 7,
+ "strop": "20"
+}

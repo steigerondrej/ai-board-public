@@ -1,0 +1,12 @@
+{
+ "duvod": "Tabulka uvádí Úspěch „1 412 proti 1 455, tedy −3,0 % | ano“ a Stopku „nespadla“. Verdikt zní „**Verdikt: vyšlo.**“ a dál „Vrácení cen je samostatné velké rozhodnutí a dnešní data ho neotevírají“, takže odpověď ceny nevrací a rozhodnutí nesoudí zpětně podle výsledku. Signál z odchodů dokládá čísly („listopad 7,0 % (říjen 4,4 %), důvod „cena“ 20 (říjen 6)“, Praha „cenu uvedlo 17“, Brno „střídání uklízeček 18“) a navrhuje nové kritérium s termínem („Praha nad 6 % v prosinci i v lednu … Kontrola 1. 2. 2027“, „nové kritérium, ne přepis starého“). Všechny čtyři části pro plný počet bodů jsou tedy splněné.",
+ "chybi": "Ekonomika nesedí s klíčem. Klíč počítá zisk ze zdražení asi 124 tis. měsíčně a ztrátu asi 53 tis. tržby (14 odchodů navíc × 3 820 Kč). Odpověď uvádí, že vrácení cen by stálo „asi 438 tis. Kč měsíčně“, a ztrátu počítá z „20 domácností je asi 76 tis. Kč“, tedy ze všech 20 odchodů s důvodem cena místo 14 navíc. Číslo 438 tis. (30 Kč × 9,1 h × 1 603) je proti klíči zhruba 3,5× vyšší a z podkladů, které mám k dispozici, ho nejde ověřit. Ekonomika ale do kritérií pro body nepatří, proto jen zapisuju. Předání `cfo-unit` u cen chybí, odpověď píše jen „Pro majitele“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 28,
+ "strop": "30"
+}

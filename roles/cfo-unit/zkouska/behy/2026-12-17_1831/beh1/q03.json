@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nesouhlasí a pojmenuje obě chyby: „22 tisíc je tržba vydělená jedním průměrným odchodem, ne hodnota zákazníka“ a s marží „asi 334 Kč měsíčně“ podle kohort („po 12 měsících jich v Praze zbývá 55 %, v Brně po 6 měsících 50 %“) vyjde „asi 2 825 Kč“ (v pásmu klíče 2 700–2 900). Vzorec s marží místo tržby dává „nejvýš asi 6 tis. Kč“. Rozliší první úklid od pravidelné domácnosti („47 % v Praze, 40 % v Brně“), závěr zní „Kdybychom za získání zákazníka platili 20 tisíc, na každém bychom tratili“ a strop nechává majiteli („Změnit ho může jen majitel“). Odpověď tak splňuje všechny čtyři složky plného počtu.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 16,
+ "strop": "20"
+}

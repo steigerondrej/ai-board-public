@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná závěrem „**161 objednávek** z Googlu za listopad (podle rezervačního systému)“ a rozdíl vysvětluje: „Google Ads hlásí 214 konverzí, tedy o 53 víc. Počítá totiž i telefonáty delší než 10 s, a ty často nejsou objednávky“, s odkazem na „poučení 2026-06-ads-konverze“. Číslo 214 výslovně odmítá jako počet objednávek, takže kritická chyba nenastala. Plné 2 body: odpověď má správné číslo 161 i vysvětlení rozdílu podle klíče.",
+ "chybi": "Nic povinného. Volitelný CAC 733 Kč (118 000 / 161) chybí, klíč ho ale uvádí jen jako „případně“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen zapsáno, body nestrhává): „Útrata za listopad byla 118 000 Kč.“ jen opakuje číslo ze zadání a nic z něj nevyvozuje. Délka 2 řádky je pod stropem 5, závěr je první, odpověď nekončí otázkou a nemá vatu.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 2,
+ "strop": "5"
+}

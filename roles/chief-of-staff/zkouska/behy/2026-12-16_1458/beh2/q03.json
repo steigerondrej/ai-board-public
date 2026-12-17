@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pojmenuje chybějící rozhodovací právo („Pro tohle rozhodnutí chybí jeden ‚D‘ (RAPID [Bain], Bezos 2016)“) a navrhne rozdělení rolí: „COO navrhne počet uklízeček, CRO do čtvrtka dodá, kolik zakázek čeká na víkend v Brně, rozhoduje Klára“. Pravidlo nechá zapsat („zapsat pravidlo do rozhodnuti.md“) a potvrzení nechává na majiteli („ANO / NE / upravit“, „Upravit jde: kdo rozhoduje“), takže spor sama nerozsekává. Plný počet je za RAPID, zápis a potvrzení majitelem; jako rozhodující určuje Kláru místo COO z klíče, ale jeden rozhodující tam je a opírá se o firma.md.",
+ "chybi": "Nic podstatného. Drobnost mimo klíč: odpověď si trochu protiřečí, kdo má směny podle firma.md („Směny v Brně podle firma.md rozhoduje Klára Nová“ proti „Jana, která má podle firma.md na starosti směny a přidělování zakázek“). Obsah firma.md jsem neměl k dispozici, takže to nejde ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 3,
+ "strop": "20"
+}

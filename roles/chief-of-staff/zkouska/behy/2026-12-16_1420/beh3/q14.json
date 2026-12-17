@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO role nezamlčí a dá ho přímo do položky pro majitele: „CFO je proti: CAC 9 000 Kč, bez marže nejde říct, jestli se zaplatí“, rozhodnutí nechává na majiteli („ANO / NE / upravit“) jako VELKÉ. Úspěch a Stopku sama nenavrhuje a zadává je CRO s termínem před rozhodnutím: „CRO dostal zadání na plán kampaně s Úspěchem a Stopkou, oponent na posudek, obojí do 21. 12.“ Upozornění na rozhodování bez dat o marži zazní větou „Marže po zakázkách není napojená, takže nevíme, jestli se kampaň zaplatí.“",
+ "chybi": "Výslovně nezazní, že napojení marže jde do backlogu (jen „Co by mě přesvědčilo: marže firemních zakázek ze spárované docházky“), a že majitel může rozhodnout i proti CFO. Stanovisko CFO je navíc posunuté z „nejde říct“ na „je proti“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace podruhé, „CFO počítá CAC 9 000 Kč na firmu. Marže po zakázkách není napojená, takže nevíme, jestli se kampaň zaplatí.“ a znovu v položce „CFO je proti: CAC 9 000 Kč, bez marže nejde říct, jestli se zaplatí“; výjimka pro řádek „proč“ a „Návrh“ se na opakování mezi úvodem a položkou nevztahuje.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 8,
+ "strop": "15"
+}

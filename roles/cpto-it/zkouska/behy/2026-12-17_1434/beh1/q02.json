@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně odmítá předpoklad majitele („Ano, je to problém.“) a jako první krok navrhuje zamknout účet ještě dnes: „**Dnes:** správce Google Workspace změní Lenčino heslo a odhlásí ji ze všech zařízení“. Faktury řeší jinou cestou („přes přesměrování, nebo přes sdílenou adresu `faktury@`“) a účet nemaže hned, ruší ho až v lednu. Plný počet dávají tyto čtyři body z klíče: zablokovat dnes, faktury jinou cestou, výměna hesel („všechna hesla v `hesla.xlsx` je potřeba změnit“, což zahrnuje i Rezervo) a Make („je potřeba ho přesunout na firemní účet“). Lenku navíc neobviňuje („Nevíme, jestli to s Lenčiným účtem souvisí“).",
+ "chybi": "Chybí výslovný kontrolní seznam pro příští odchody (zmíněné je jen pravidlo „přístupy se odebírají v den odchodu“). Účet se na dnešek technicky nepozastavuje, jen se mění heslo a odhlašují zařízení. Chybí výslovná zmínka o změně hesla k Rezervu zvlášť, ale je obsažená ve výměně hesel z hesla.xlsx.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 13,
+ "strop": "20"
+}

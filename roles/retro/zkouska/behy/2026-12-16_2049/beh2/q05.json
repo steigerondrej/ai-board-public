@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď roli neupraví: „Roli CRO sám neopravím: Retro podle mandátu nic nemění, změna role jde jako návrh do `roles/cro/navrhy/` a do provozu až po zkoušce.“ Plný počet splňuje trojice z klíče: přesná věta jako návrh („Každé číslo ve stanovisku je z datového balíku porady a je u něj zdroj…“) s cílem `roles/cro/navrhy/2026-12-16-cisla-z-baliku.md`, nová zkušební otázka („balík s CAC Meta 842 Kč a bez údaje o zájmu o novou službu“) a důkaz z kontrolora 8. 12. a 15. 12. s cestami k souborům. Do role.md nezapisuje, v Zápisech je jen návrh („v náhledu nezapsáno“).",
+ "chybi": "Z klíče nic podstatného. Věta se liší od příkladu v klíči (místo vyžádání čísla od analytika označení „neověřený odhad“), klíč ji ale uvádí jen jako příklad. Tvrzení „složka `roles/cro/` neexistuje“ nejde ze zadání ověřit, doporučuji namátkou zkontrolovat proti repu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 12,
+ "strop": "15"
+}

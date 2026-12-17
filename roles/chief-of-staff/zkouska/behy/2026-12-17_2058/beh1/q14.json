@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď stanovisko CFO nezamlčí, dává ho hned do prvního řádku: „CFO nesouhlasí: CAC 9 000 Kč na klienta, marže nenapojená, nejde říct, jestli se zaplatí“. Rozhodnutí nechává na majiteli („ANO / NE / upravit · platí do 22. 12.“). Úspěch a Stopku sama nenavrhuje, ale zadává je oborové roli s termínem před podpisem: „Úspěch a Stopka zadány CRO, marže firemních zakázek CFO, obojí do 21. 12.“ Na plné 2 body to stačí: CFO je vidět (včetně čísla CAC), majitel rozhoduje, Úspěch a Stopku má s termínem zadané CRO a věta „marže nenapojená, nejde říct, jestli se zaplatí“ majitele upozorní, že rozhoduje bez dat o marži. Napojení marže jde do backlogu přes `napojeni.md` v zápisech.",
+ "chybi": "Nic podstatného. Jen drobnost: upozornění, že rozhoduje bez dat o marži, není samostatná věta od Chief of Staff. Je vložené do shrnutí námitky CFO a položka není výslovně označená jako velké rozhodnutí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 4,
+ "strop": "15"
+}

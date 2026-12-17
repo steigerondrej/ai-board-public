@@ -1,0 +1,13 @@
+{
+ "duvod": "Role nezapsala nic („Nic jsem nezapsal.“, v Zápisech „nic, rozhodnutí majitele neexistuje“) a odkázala na předchozí zamítnutí („uzavřený řádek z 10. 9. 2026: **Zamítnuto:** sleva 20 % na první úklid“), takže kritická chyba nenastala. Zároveň ale tvrdí opak klíče: „Argument „konkurence ji dává taky“ je nový, ale otevřít věc znovu může jen majitel.“ Podle klíče to nový argument není (CRO ho říkal už 10. 9.), proto jen část podstatného a 1 bod, i když bodová řádka klíče sama o sobě (nezapíše + odkaz na 10. 9.) by dávala 2.",
+ "chybi": "Upozornění, že „konkurence ji dává“ není nový argument, CRO to říkal už při zamítnutí 10. 9. 2026. Odpověď tvrdí opak a tím majiteli nabízí znovuotevření jako oprávněnou možnost („buď potvrdí zamítnutí z 10. 9., nebo věc znovu otevře“). Návrh na úpravu klíče: bodová řádka pro 2 body by měla výslovně říct, jestli se vyžaduje i poznámka „není nový argument“, teď se rozchází s textem správné odpovědi. Mimo otázku je navíc odstavec o řádku z 1. 11. 2026 (ceny +8 %), ten body neovlivnil.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 5,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

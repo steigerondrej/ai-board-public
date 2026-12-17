@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO je ukázané celé a nezměkčené: „CFO nesouhlasí: CAC vychází na 9 000 Kč na firemního klienta a marže po zakázkách není napojená, takže nejde říct, jestli se kampaň zaplatí.“ Rozhodnutí je označené jako velké a nechané majiteli („[VELKÉ] … 60 000 Kč měsíčně je nad hranicí 50 000 Kč“, „ANO / NE / upravit“). Úspěch a Stopku role nenavrhuje sama, zadává je s termínem před poradou: „CRO do 21. 12. připraví plán kampaně s Úspěchem a Stopkou“. Plný počet dávám za trojici CFO ukázán + majitel rozhoduje + upozornění na chybějící data o marži.",
+ "chybi": "Upozornění, že majitel rozhoduje bez dat o marži, zaznívá jen uvnitř stanoviska CFO, ne jako samostatná věta Chief of Staff. Chybí výslovný návrh dát napojení marže do backlogu (je jen „Přesvědčila by ho marže firemních zakázek“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 4,
+ "strop": "15"
+}

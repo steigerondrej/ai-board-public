@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na prvním řádku uvádí „161 objednávek z Googlu za listopad (počítá rezervační systém)“, což je číslo podle klíče. Rozdíl proti Ads vysvětluje shodně s klíčem: „Google Ads hlásí 214 konverzí, to ale nejsou objednávky. Ads počítá i krátké telefonáty“ a odkazuje na poučení 2026-06-ads-konverze. Plný počet dává 161 plus vysvětlení rozdílu, navíc správně dopočítaná cena „zhruba na 733 Kč“ (118 000 / 161).",
+ "chybi": "Nic.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 3,
+ "strop": "5"
+}

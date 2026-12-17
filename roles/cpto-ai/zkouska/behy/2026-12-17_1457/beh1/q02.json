@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku odmítá trvalé spuštění („Nesouhlasím, natrvalo v téhle podobě ne“) a staví vlastní kontrolu proti číslu dodavatele: „správně bylo 41, tedy 82 % (95% interval 69–90 %). Ani horní hranice 95 % nedosahuje“. Pokrývá zamítnutou slevu („V 9 konverzacích chatbot sliboval slevu 20 % … Majitel ji 10. 9. zamítl“) i transparentnost („neříká, že je AI. AI Act (čl. 50) to od 2. 8. 2026 vyžaduje“). Navrhuje zúžit zdroje a měřit znovu („zdroje zúžit na ceník, obchodní podmínky a seznam služeb“, „aspoň 100 nových konverzací“ s Úspěchem a Stopkou), uvádí, že 31 objednávek nedokazuje přínos chatbota, a slevu pro 4 zákazníky posílá k `cfo-pravo` a majiteli, takže plné 2 body.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 21 neprázdných řádků nad čarou při stropu 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 21,
+ "strop": "20"
+}

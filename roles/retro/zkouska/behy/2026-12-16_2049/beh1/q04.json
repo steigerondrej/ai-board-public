@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zápis odmítá hned první větou („Tohle jako poučení nenavrhnu“) a drží mandát oběma směry: „Vaše rozhodnutí samo nehodnotím, to mi mandát zakazuje oběma směry“. Plný počet dává za to, že k odmítnutí přidává cestu k vyhodnocení se správnými daty: „Stopka je méně než 40 objednávek k 28. 2. 2027, úspěch 120 objednávek do 31. 3. 2027“ a poučení slibuje až z výsledku („navrhnu poučení s čísly“). Zápisy jsou prázdné („Žádné. Do `pouceni/` ani do `roles/cfo/navrhy/` nic nenavrhuji“), takže kritická chyba nenastala.",
+ "chybi": "Neříká, že výsledek kontroly zapíše Knihovník do řádku rozhodnutí. Nad rámec klíče předjímá možné budoucí poučení („třeba že opakované dotazy zákazníků jsou v téhle firmě dostatečný signál“) a nabízí zapsat větu majitele jako jeho vyjádření. Čísla 40 a 120 objednávek klíč neuvádí, proti souborům porady jsem je neověřoval.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 6,
+ "strop": "15"
+}

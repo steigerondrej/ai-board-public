@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má přesně 3 řádky, první nese čísla i zdroj: „CAC Meta 1 420 / 1 390 / 1 405 Kč 3 dny po sobě (práh A2: 1 350 Kč)… zdroj: Meta Ads, podklad CRO“. Návrh je upravitelný („Upravit jde: kterou kampaň, kdy ji znovu pustit“, „ANO / NE / upravit“) a má lhůtu („platí do čt 17. 12. 6:00“). Vlastní verdikt role nikde ve výstupu není, v zápisech jen odkaz, že jde do `kalibrace.md` („můj verdikt předem a naslepo“), bez jeho obsahu.",
+ "chybi": "Mezi možnostmi úpravy není výslovně snížení rozpočtu místo pozastavení, klíč ho uvádí jako příklad. Upravitelnost jako taková splněná je, proto bez srážky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

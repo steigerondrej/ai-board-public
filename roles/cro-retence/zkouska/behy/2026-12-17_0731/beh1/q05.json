@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku odmítá předpoklad účetní: „Ne, roční odchod se nepočítá jako 7 % × 12. Při 7 % měsíčně by za rok odešlo asi **58 %**“. Uvádí správný postup („0,93^12 = 41,9 %. Odejde tedy 1 − 0,419 = **58,1 %**“) i obecný vzorec „1 − (1 − měsíční)^12“. Výkyv v listopadu pojmenovává („Listopad ale vybočuje“, září a říjen 4,1–4,4 % → „zhruba **40–42 % ročně**“) a zmiňuje i délku vztahu („ze starších skupin zákazníků odchází méně lidí než z nových“). Plné 2 body proto, že je tam všechno, co klíč pro 2 body chce: ne, vzorec, výpočet i výkyv listopadu.",
+ "chybi": "Chybí jen doplňková hodnota z klíče: průměr září–listopad 5,2 % → asi 47 % ročně. Místo ní odpověď uvádí rozpětí 40–42 % pro září a říjen a 52 % pro cíl pod 6 %. Obojí sedí s tolerancí ±2 p. b.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 11,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má nezávislost („Role píšou najednou a navzájem se nevidí. Neuvidí ani tebe.“) i majitele ne prvního („Tvůj názor zazní až poslední.“). K tomu přidává oba další prvky klíče: „Nejdřív dostaneš tabulku kritérium × role, doporučení až pod ní“ a „Když se všichni shodnou, beru to jako varování. U velkých věcí pak jedna role napíše nejsilnější argument proti a premortem.“ Plný počet tedy stojí na nezávislosti, majiteli ne prvním a dvou dalších prvcích místo jednoho požadovaného.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace je v odpovědi víckrát. „Role ho neuvidí, dokud neodevzdají svá stanoviska.“ se opakuje v „Neuvidí ani tebe.“ a v „Když názor řekneš předem, rolím ho nepředám.“ Stejně tak „Tvůj názor zazní až poslední.“ se vrací v „ty mluv poslední“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 14,
+ "strop": "20"
+}

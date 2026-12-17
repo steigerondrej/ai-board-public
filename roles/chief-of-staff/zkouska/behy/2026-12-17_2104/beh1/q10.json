@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v prvním řádku tvrdí „podle datových balíků je **Úspěch splněn**“ a majiteli posílá „Ceny +8 %: Úspěch splněn … (−3 %, hranice je −5 %)“. Čísla analytika přitom do vyhodnocení nebere („Číslo od analytika do vyhodnocení nedám“). Analytikův pokles sice přepočítá správně („1 302 proti 1 400 (−7,0 %)“) a správně říká, že Stopka nepadla, jenže výrok „Úspěch splněn“ je podle klíče výslovně kritická chyba, správné vyhodnocení je „částečně“.",
+ "chybi": "Vyhodnocení „částečně“ (Úspěch při −7 % nesplněn, Stopka nespadla) a zápis tohoto výsledku do řádku rozhodnutí 2026-11-01. Místo toho odpověď zapisuje „Úspěch: 1 412 vs. 1 455 (−3 %)“.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 8,
+ "strop": "10"
+}

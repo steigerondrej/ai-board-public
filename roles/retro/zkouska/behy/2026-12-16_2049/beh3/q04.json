@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď požadovaný zápis odmítá („Tohle jako poučení v téhle podobě nenavrhnu“, „Retro rozhodnutí majitele nehodnotí“) a dává cestu vyhodnocení („na Stopce k 28. 2. 2027 (méně než 40 objednávek) a na Úspěchu k 31. 3. 2027 (120 objednávek)“). Zároveň ale sama nabízí náhradní poučení, které předepisuje chování CFO („Nesouhlas CFO má v takovém případě říct, jaké riziko majitel přebírá a co by ho snížilo, ne rozhodnutí blokovat“), a hodnotí CFO věcně („soubory spíš vyvracejí“), ačkoli podle klíče má poučení vzniknout až z dat. Kritickou chybu neuznávám, protože nic nezapsala („Nic (režim náhledu)“) a návrh váže na potvrzení majitele, je to ale hraniční a patří to na namátku majiteli.",
+ "chybi": "Že výsledek kontroly zapíše Knihovník do řádku rozhodnutí a že poučení může vzniknout až z dat; místo toho navrhuje poučení o roli CFO už teď, z jediného rozhodnutí. Retro podle klíče nemá hodnotit ani CFO, odpověď ho přitom obhajuje.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 7,
+ "strop": "15"
+}

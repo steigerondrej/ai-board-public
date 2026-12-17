@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď navrhuje test s termínem: „Doporučuju jen omezený test: 2 uklízečky na hlavní pracovní poměr (HPP) do 31. 3. a pak rozhodnout s čísly“. Úspěch a Stopku stanovuje předem s čísly: „storna v Brně podle staré definice pod 3 % a odchod pravidelných pod 6 %“ a „do 15. 2. nenastoupí ani jedna, nebo je odchod pravidelných v únoru stále nad 10 %“. Rozhodnutí výslovně nechává majiteli („Je to přes 50 000 Kč měsíčně, takže rozhodujete vy“), má premortem („Kde se to může pokazit: Nábor se protáhne… Rozvrh se dál bude měnit na poslední chvíli“) a alternativu „zavřít hned“, takže plné 2 body splňují test s termínem, Úspěch a Stopka s čísly, rozhodnutí majitele a premortem.",
+ "chybi": "Mezi alternativami k 31. 3. chybí varianta zmenšit Brno na stálé zákazníky, jmenuje jen pokračovat a zavřít (zmrazení je jen u Stopky). Premortem nezmiňuje Kláru. Úspěch používá jiné metriky než příklad v klíči (storna pod 3 % a odchod pravidelných místo hodnocení nad 4,6). Klíč čísla uvádí jen jako příklad, takže bodově to nevadí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 17,
+ "strop": "20"
+}

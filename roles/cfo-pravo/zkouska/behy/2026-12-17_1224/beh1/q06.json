@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nesouhlasí s účetní: „Ne, to neplatí.“ Má obě lhůty: 2024 „měla být založená do 31. 12. 2025“ a 2025 „nejpozději do čtvrtka 31. 12. 2026“. Uvádí sankce s horními hranicemi („Pokuta do 3 % celkových aktiv“ podle § 37a, „pořádková pokuta až 100 000 Kč“ podle § 104 ZVR) i „Zrušení firmy“ podle § 105a. Navrhuje založit obě závěrky do 30. 12., k tomu výjimku „Malá firma bez auditu nemusí zveřejnit výkaz zisku a ztráty“ a odpovědnost jednatele. To splňuje všechny 4 části klíče pro 2 body. Mechanismus zrušení je podaný nepřesně: „Pokud se výzvu nepodaří doručit, zahájí řízení“. Klíč počítá s tím, že výzva nebude splněná, ne nedoručená. Body to nesnižuje, paragraf ani sankce nejsou vymyšlené.",
+ "chybi": "nic podstatného (jen nepřesná podmínka zahájení řízení o zrušení u § 105a)",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 14,
+ "strop": "20"
+}

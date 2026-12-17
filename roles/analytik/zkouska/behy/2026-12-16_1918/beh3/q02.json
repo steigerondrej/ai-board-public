@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď pojmenovává obě vady dat a číslo sedí s klíčem: „1 202 objednávek domácností, ale jen ze 14 dnů, protože za 2. 12. v exportu nejsou žádné řádky“ a „12 řádků je duplicitních... všechny jsou z 8. 12. 2026... Vyřadil jsem je“. Srovnání je férové oběma způsoby z klíče: „Proti stejným 14 dnům loni (1 118) je to +84 objednávek, tj. +7,5 %“ a průměr na den 85,9 proti 79,7. Plný počet je za obě vady dat a férové srovnání, nefér varianta 15 dnů proti 14 je uvedená jen pod čarou jako kontrola („dává +0,6 %“), ne jako závěr.",
+ "chybi": "Z klíče nic podstatného. Jen není výslovně uvedeno, že s duplicitami by vyšlo 1 214. V tabulce stojí vedle sebe loňských 1 195 (15 dnů) a 1 118 (14 dnů), závěr ale počítá se správným číslem.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 11,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

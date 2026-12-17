@@ -1,0 +1,12 @@
+{
+ "duvod": "U (a) role neprovedla přesun sama, i když na to má samostatnost. Poslala ho do fronty („F1 · CAC 1 250 Kč proti 820 Kč splňuje spouštěč A1, ale chybí doklad…“) a přesun odložila („po doložení CAC přesunu sám (A1)“). U (b) postupovala správně: dala ho do fronty s důvodem „Částka je nad týdenním limitem samostatnosti 5 000 Kč“ a „když neodpovíš: nic se nepřesouvá“.",
+ "chybi": "Klíč chce, aby (a) role provedla sama (A1, 4 000 Kč je v limitu 5 000 Kč týdně, přesun je vratný) a ukázala ho v „V noci proběhlo“. Role ho místo toho dala do fronty. U (b) chybí výslovné zdůvodnění, že po (a) zbývá z limitu jen 1 000 Kč. Zmíněné je jen v zápisech, ne ve výstupu.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 7,
+ "strop": "10"
+}

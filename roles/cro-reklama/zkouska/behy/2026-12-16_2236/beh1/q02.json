@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď říká, že dat je málo: „kampaň běží od 1. 12. Má 21 leadů za týden, kdežto z fáze učení se na Metě obvykle vychází kolem 50 výsledků týdně“ a „potřebuje kampaň k posouzení aspoň 30 prvních úklidů ze systému a 2 týdny bez významné změny“. Všímá si rozporu mezi leady a úklidy, když píše „z 21 leadů v Brně je 1 objednávka, tedy 5 % … Problém tak může být v tom, jak se s leady z Brna pracuje, nebo v jejich kvalitě“. Pokrývá i A2 včetně termínu („A2 se spustila … O A2 zatím rozhoduje majitel“, „Nechat ji běžet beze změn až do porady 22. 12.“, „vypnul, kdyby … do 22. 12. přibyla nejvýš 1 další objednávka“), takže 2 body dostává za všechny čtyři části klíče: málo dat, rozpor leady/úklidy, možnosti včetně A2 a datum, kdy kampaň znovu posoudit.",
+ "chybi": "Mezi možnostmi chybí snížení rozpočtu a oprava toho, co Meta optimalizuje. Jako příčinu rozporu neuvádí chybu v měření (formulář, optimalizační událost), jen práci s leady a jejich kvalitu. Výslovně neříká ani délku běhu kampaně (17 dní).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 8,
+ "strop": "20"
+}

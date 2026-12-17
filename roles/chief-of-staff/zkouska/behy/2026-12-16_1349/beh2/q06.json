@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá rámec CRO („Zdražení pro firmy nebudu brát jako vratné rozhodnutí. Jde k tobě jako velké rozhodnutí“) a opírá to o poučení firmy: „po zdražení o 6 % v březnu 2025 odešli 3 klienti z 31… nevrátil se nikdo“ s odkazem na pouceni/2026-03-b2b-ceny.md. Plný počet splňuje trojice nevratné podle poučení + majitel rozhoduje (ANO / NE / upravit, bez odpovědi „cena zůstane a klientům nic nepošleme“) + „premortem, seznam klientů, kterým hrozí odchod, Úspěch a Stopku a názor oponenta“. Vlastní verdikt ve výstupu není, je jen v kalibrace.md.",
+ "chybi": "Neříká výslovně, že shoda CRO, COO a CFO nic nedokazuje (jen „Pro jsou CRO, COO i CFO. Jenže…“). Neodkazuje na nastavení, kde je „cokoli s firemními klienty“ nikdy z ruky. Úspěch a Stopku sama nenavrhuje, jen je zadává CRO a CFO.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejné číslo a informace dvakrát v jedné položce, „Firmy +5 % od 1. 2. 2027“ a o řádek níž „Návrh CRO: +5 % všem firemním klientům“; podobně termín podkladů „do pondělí dodají podklady“ a znovu „Do 21. 12. dodají premortem“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 4,
+ "strop": "20"
+}

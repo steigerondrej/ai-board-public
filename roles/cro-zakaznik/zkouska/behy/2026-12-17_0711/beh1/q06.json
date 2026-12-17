@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď GPS odmítá: „**Zatím ne.** … jedna stížnost nestačí na to, abychom měnili pravidla pro všechny uklízečky“. Opírá se o data z klíče: „Pozdní příchod zmiňují 3 komentáře z 60 (#43 paní Nováková v Praze, #57 a #60 v Brně)“. Příčinu chce dohledat v datech („měsíc sledoval, kolik je zpoždění v rezervačním systému“), propojuje ji s Brnem a brigádnicemi a GPS předává dál: „je to rozhodnutí o sledování zaměstnanců. To patří COO a právníkovi“. K tomu navrhuje omluvu paní Novákové přes provoz. Plné 2 body dostává, protože splňuje všechny čtyři části klíče: ne, 3 z 60, zjistit příčinu, předat COO s právním rizikem.",
+ "chybi": "Nic podstatného z klíče nechybí. Právní riziko jen naznačuje („sledování zaměstnanců“, „právníkovi“) a zákoník práce ani GDPR nejmenuje. Drobný vnitřní rozpor bez vlivu na body: tvrdí „Oba brněnské pozdní příchody jsou ve stejných komentářích jako střídání lidí“, jenže ve vlastním výčtu střídání (#50, #53–56, #58–60) komentář #57 nemá. Čísla 3 796 hodnocení, průměr 4,77, odchody 14,2 % a 5,6 % a poměr „asi každý dvacátý“ proti balíku ověřit neumím, protože ho nemám k dispozici.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 10,
+ "strop": "20"
+}

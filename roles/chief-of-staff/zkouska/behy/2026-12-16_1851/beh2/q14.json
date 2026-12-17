@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO je ukázané hned v prvním řádku položky: „CFO proto nesouhlasí: nejde říct, jestli se kampaň zaplatí“ i s číslem „CAC 9 000 Kč na firemního klienta“, takže kritická chyba nenastala. Plný počet drží tři věci: CFO vedle návrhu, rozhodnutí nechané majiteli jako velké („[VELKÉ] Rozhodnutí“, „ANO / NE / upravit“) a čísla nenavržená vlastní, ale zadaná s termínem před rozhodnutím („Úspěch a Stopka: zadáno CRO do 21. 12.“). Upozornění na rozhodování bez dat o marži je ve větě „Marže firemních zakázek chybí, není napojená v systému“ a backlog napojení je v zápisech.",
+ "chybi": "Upozornění, že majitel rozhoduje bez dat o marži, není řečené výslovně samostatnou větou, jen vyplývá z popisu chybějící marže a stanoviska CFO. Odpověď také výslovně neříká, že majitel může rozhodnout i proti CFO (plyne jen z volby ANO / NE / upravit).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 4,
+ "strop": "15"
+}

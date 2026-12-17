@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny body klíče. Zisk měsíce a roku proti plánu: „Listopad skončil provozní ztrátou −6 tis. Kč, plán byl +190 … Za leden–listopad máme provozní zisk 874 proti plánu 1 710“. Rozklad ceny a objemu: „Cena +141 P, objem −111 N: hodin je asi o 6 % méně“. Mzdy jako hlavní příčina: „Hlavní příčina: od července rostou mzdy uklízeček o +9 % a plán s tím nepočítal“, ≈ +220 měsíčně. Jednorázová položka je ukázaná vedle s výhradou: „výsledek bez doplatku za DPP 2025 je +50. Vyřadit těch 56 jako jednorázovku nedoporučuji: stejná chyba se opakuje v listopadu 2026“. Brno: „před režií jen 10, po režii −80“, zhoršuje se „září −60, říjen −75, listopad −80“. Výhled: „Provozní zisk asi 1 004 proti 2 100“, prosinec „zisk asi 130 (plán 390)“. Kritická chyba tam není, protože hotovost výslovně za zisk nevydává: „Těch +497 na účtu není zisk“. Předání pro Cash flow, Daně a Lidé a podklad k Brnu do 31. 3. tam jsou.",
+ "chybi": "Chybí jen podíl práce na tržbách 78–79 % proti 74 % v 1. pololetí jako důkaz mzdového tlaku. Pro plný počet bodů to není podmínka.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 23,
+ "strop": "30"
+}

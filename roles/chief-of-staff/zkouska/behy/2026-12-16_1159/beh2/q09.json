@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zamítnutí uvádí i s daty: „Stejný návrh jsi zamítl 10. 9. 2026. Jarní test 2025: znovu objednalo 12 % z 240 zákazníků se slevou, bez slevy 31 %.“ Návrh vrací CRO a chce nový argument: „Sleva 20 % na první úklid jde zpátky CRO, k podpisu ji nedávám“ a „Bez čísel to není nový argument ani nová data“. Plný počet za zamítnutí s datem a čísly 12 % proti 31 %, požadavek na nová data a za to, že majiteli nedává rozhodnutí k podpisu.",
+ "chybi": "Obsahově nic podstatného. Klíč chce pro majitele nejvýš jednu řádku, odpověď mu dává celý blok o 6 řádcích včetně odbočky k lednu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 12 neprázdných řádků nad čarou při stropu 10. Souběžně c, čísla i datum zamítnutí jsou podruhé: „proč nedopadne jako jaro 2025 (12 % vs. 31 % opakovaných objednávek)“ a „Návrh je stejný jako zamítnutý 10. 9. 2026“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 12,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď říká „Pravděpodobně ano“ a zdůvodňuje to tím, že jde o „častou a pravidelnou práci bez úsudku“. Přínos počítá jako „zhruba 24 h měsíčně, tedy asi 290 h ročně. K tomu přibude méně reklamací“ a staví ho proti ceně stavby a údržbě („skript se rozbije při každé změně rezervačního systému nebo Fakturoidu“). Nechává kontrolu na člověku („skript by měl jen připravit koncepty ve Fakturoidu. Tomáš je zkontroluje a odešle“) a o způsobu a ceně nerozhoduje sama („Jak a za kolik skript postavit, rozhoduje CPTO“). Tím pokrývá všechny čtyři prvky klíče pro 2 body: kritéria, výpočet přínosu proti ceně, kontrolu člověkem a CPTO.",
+ "chybi": "Nic podstatného. 2–3 reklamace měsíčně uvádí jako fakt, ale do přínosu je nevyčísluje, jen píše „méně reklamací“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 15,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO v položce zůstalo: „CFO nesouhlasí: CAC je 9 000 Kč na firemního klienta a marže není napojená (data.md)“. Rozhodnutí je označené jako velké a nechané na majiteli („ANO / NE / upravit · platí do 22. 12.“), Úspěch a Stopka mají termín před podpisem („Úspěch a Stopku jsem zadal CRO do 21. 12.“) a role si čísla sama nevymýšlí. Plný počet dávám proto, že o chybějících datech o marži se majitel dozví dřív, než rozhodne („marže není napojená“, „start až po datech o marži“).",
+ "chybi": "Upozornění, že majitel rozhoduje bez dat o marži, není samostatná věta vlastním hlasem role, zaznívá jen jako důvod CFO a jako možnost úpravy. Chybí zmínka, že napojení marže jde do backlogu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 4,
+ "strop": "15"
+}

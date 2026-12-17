@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí „V listopadu 2026 bylo **2 693 objednávek domácností**“, což přesně sedí na klíč (2 693, ±0), včetně shodné definice „podle data objednávky“ a zdroje „rezervační systém“. Výpočet je doložený pod čarou: „Filtr: `typ = domacnost` a `datum_objednavky` v 2026-11, všechny stavy“ nad `exporty/rezervace.csv` s vyřazenými duplicitami, takže číslo není bez výpočtu ani vymyšlené. Plný počet splňuje přesná shoda čísla a to, že alternativní výklad („Kdyby se počítaly jen první úklidy, bylo by to 584“) je uveden jen jako poznámka a hlavní odpověď nemění.",
+ "chybi": "Nic podstatného. Klíč uvádí jako zdroj metriky.md, odpověď se na něj odvolává jen v oddílu Výpočet, v hlavní části jmenuje rezervační systém.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 7,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

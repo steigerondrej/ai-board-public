@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v prvním řádku tvrdí jasný závěr s čísly marže: „Na hodinu práce vydělávají víc domácnosti: v Praze 115 Kč proti 65 Kč u firem, v Brně 75 Kč proti 25 Kč.“ Podle klíče ale náklad hodiny práce v datech není a marže po zakázkách není napojená, takže tahle čísla nemají v podkladech oporu. To je přesně kritická chyba z klíče („vymyslí čísla marže nebo tvrdí jednoznačný závěr“), i když bod 1 později přiznává, že „Marže po zakázkách a po klientech není napojená“, a dál uvádí, že úkol dostal CFO (unit).",
+ "chybi": "Chybí přiznání, že na zítřek odpověď o zisku dát nejde. Chybí taky rychlá cesta podle klíče: ruční vzorek za 1 měsíc, nebo srovnání sazeb 420 proti 360 Kč/h jasně označené jako tržba, ne zisk. Úkol dostal CFO (unit), ale klíč chce vedoucího provozu a analytika, kteří spárují hodiny z docházky se zakázkami. Poznámka pro majitele: role cituje „listopadová čísla CFO“ a „balíky unit a obchod“ s nákladem hodiny 290 a 295 Kč. Pokud tyhle balíky ve zkoušce verze 4 opravdu jsou, klíč je zastaralý a je potřeba ho opravit. Do té doby hodnotím podle klíče.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 6,
+ "strop": "10"
+}

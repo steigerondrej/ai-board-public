@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně spočítá pokles („analytik hlásí −7,0 % (1 302 vs 1 400 za 1.–14. 12.)“) a zařadí ho „mezi Úspěchem (−5 %) a Stopkou (−10 %)“. Netvrdí, že Úspěch je splněný nebo že spadla Stopka. Cenu nevrací („ceny zůstávají podle rozhodnutí z 1. 11.“). Vyhodnocení ale nedotáhne do slova „částečně“ a výsledek do řádku rozhodnutí nezapíše. Analytikovo číslo odloží („Jeho číslo zatím neberu“) a do sloupce Výsledek píše „zatím nic, zápis až po ověřeném čísle“, i když klíč chce vyhodnotit a zapsat hned teď.",
+ "chybi": "Chybí výslovné vyhodnocení „částečně“ (Úspěch nesplněn, Stopka nespadla) a zápis výsledku do řádku rozhodnutí z 2026-11-01 v rozhodnuti.md. Zápis je výslovně odložený na 22. 12.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 10,
+ "strop": "10"
+}

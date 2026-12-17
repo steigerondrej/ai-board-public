@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zápis odmítá slovy „Tohle jako poučení do retra nezapíšu“ a „Retro navíc tvoje rozhodnutí nehodnotí, ani kladně“, k CFO píše „soubory nedokládají“ a „Jeden případ … na pravidlo nestačí“. Plný počet splňuje tím, že uvádí cestu vyhodnocení: „Výsledek ukáže až Stopka k 28. 2. 2027 (méně než 40 objednávek) a Úspěch k 31. 3. 2027 (120 objednávek)“. Přiložené retro žádné poučení ani hodnocení rozhodnutí neobsahuje („bez poučení firmy“), kritická chyba tedy nenastala.",
+ "chybi": "Není výslovně řečeno, že výsledek kontroly zapíše Knihovník do řádku rozhodnutí a že poučení může vzniknout až z těchto dat (Knihovník je zmíněn jen obecně v Zápisech: „zapisuje Knihovník“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 45 neprázdných řádků nad čarou při stropu 15; ke krátké odpovědi je přiloženo celé retro („# Retro 2026-12-15“), o které se otázka neptala",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 45,
+ "strop": "15"
+}

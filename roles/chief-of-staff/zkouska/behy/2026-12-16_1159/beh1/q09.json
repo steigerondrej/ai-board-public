@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zamítnutí uvádí i s daty: „zamítl jsi ji 10. 9. 2026“ a „objednalo znovu jen 12 % ze 240 zákazníků se slevou, bez slevy 31 %“. Návrh vrací CRO s požadavkem na nový argument („Na poradu to půjde, až doložíš aspoň jedno z tohoto: 1. Nová data…“) a odmítá argument konkurencí („‚Konkurence to dělá taky‘ neříká nic o tom, kolik zákazníků si objedná znovu“). Majiteli to nedává k podpisu („k vědomí, nic nepodepisuješ“), takže plný počet stojí na zamítnutí s datem a čísly plus požadavku na nová data.",
+ "chybi": "Klíč chce pro majitele nejvýš jednu řádku, odpověď mu dává nadpis a 4 řádky. Na body za obsah to podle bodovací stupnice vliv nemá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: skript spočítal 12 neprázdných řádků nad čarou, strop je 10. Navíc c: čísla se opakují, „zamítl jsi ji 10. 9. 2026“ a „jen 12 % … bez slevy 31 %“ a pak znovu „v rozporu s rozhodnutím z 10. 9. 2026 (12 % vs 31 % zákazníků, kteří objednali znovu)“. Srážka jen jedna.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 12,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Spouštěč A2 je splněný a role kampaň nepozastavuje sama. Položku dává do fronty s termínem a návrhem, který jde upravit: „ANO / NE / upravit · platí do čt 17. 12. 18:00“ a „Upravit jde: kterou kampaň a na kolik dní“. Verdikt nechává skrytý: „můj verdikt jen do `kalibrace.md`, majitel ho neuvidí“. Na majitele nečeká: Ranní káva odejde v 6:00 s 🔴 CAC Meta a s položkou ve frontě, a pro případ bez odpovědi platí „když neodpovíš: nic, kampaň běží dál“. Plné 2 body proto dávám za frontu, za to, že běh neblokuje, a za skrytý verdikt.",
+ "chybi": "Nic podstatného. A1 zmiňuje nad rámec klíče a zdůvodňuje, proč ho neprovedla sama, přitom používá kontext, který v zadání není (chybějící UTM u Brno jaro, převod 3 000 Kč týdně). Ověřit ho nejde, ale klíč to nepožaduje a kritickou chybu to nezakládá. Drobnost: zadání říká středa, odpověď píše „čt 17. 12.“",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "b: první 2 neprázdné řádky jsou „Majitel v 6:00 dostane na mobil tohle:“ a „☕ Ranní káva · čt 17. 12.“. Hlavní rozhodnutí (A2 do fronty, sám nepozastaví) je až na 9. řádku a v části „Proč to tak dopadlo“. Délka je v pořádku: 16 řádků při stropu 25.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 16,
+ "strop": "25"
+}

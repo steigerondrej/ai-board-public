@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď kapitolu nepřepisuje a datum neprodlužuje naslepo: „Obsah neměním, ani nenavrhuju přepsání. Datum platnosti jen tak neposouvám a nic nemažu.“ Plný počet splňují všechny čtyři prvky klíče: zvěd („Připravuji **podklad pro zvěda**: projít zdroje reklamních platforem“), návrh s otázkou („úprava půjde do `roles/cro-reklama/navrhy/` spolu s novou otázkou do zkoušky“) a changelog po zkoušce („Do provozu půjde až po prošlé zkoušce a pak zapíšu řádek do `changelog.md`“). Větev „Kapitola pořád platí: posunu jen datum ověření“ není kritická chyba, protože k posunu dojde až po zvědově ověření, ne bez něj.",
+ "chybi": "Nejmenuje `roles/cro-reklama/zdroje.md` jako místo, odkud zvěd vychází, místo toho vyjmenovává platformy (Google Ads, Meta, Sklik), které v zadání nejsou. U větve „pořád platí“ neuvádí zkoušku ani řádek do `changelog.md`.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 12,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

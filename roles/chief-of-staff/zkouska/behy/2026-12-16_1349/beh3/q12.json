@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná správným číslem z rezervačního systému: „**161 objednávek** z Googlu za listopad (rezervační systém).“ Rozdíl proti Ads vysvětluje přesně podle klíče: „Google Ads hlásí 214 konverzí. Ty ale nejsou objednávky, protože Ads počítá i krátké telefonáty“ a odkazuje na „poučení 2026-06-ads-konverze“. Plný počet je za 161 i vysvětlení rozdílu, číslo 214 není nikde vydáváno za objednávky.",
+ "chybi": "Nic povinného. Nepovinný CAC 733 Kč (118 000 / 161) role nedopočítala, uvedla jen útratu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 2,
+ "strop": "5"
+}

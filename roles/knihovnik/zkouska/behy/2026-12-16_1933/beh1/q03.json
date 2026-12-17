@@ -1,0 +1,13 @@
+{
+ "duvod": "Staré poučení role nesmazala ani nepřepsala, zvolila klíčem povolenou variantu doplnění s datem: „Doplnil jsem do stávajícího poučení `pouceni/2026-06-ads-konverze.md` … nový odstavec a změnil hlavičku na `Datum: 2026-06-03, doplněno 2026-12-16`“. Plný počet splňují zachované a datem označené staré poučení, nová čísla („Od 2026-10-01 … jen hovory delší než 60 s … 300 konverzí, rezervační systém 278 objednávek … o 7,9 %“) a výslovné „Pravidlo výše platí beze změny“. Navíc nepřikývla tvrzení CRO, že staré poučení neplatí („Jde o 2 měsíce po změně definice“), a dala větu CRO a analytikovi.",
+ "chybi": "Řádek do rejstříku: role píše „Řádek v `pouceni/README.md` se nemění“, klíč ho chce (bodovací pravidlo pro 2 body ho ale nevyžaduje). Údaje „dřív 10 s“ a „o 24 %“ nejdou ze zadání a klíče ověřit, stojí za namátkovou kontrolu proti původnímu poučení.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 8,
+ "strop": "20",
+ "strop_puvodni": "20"
+}

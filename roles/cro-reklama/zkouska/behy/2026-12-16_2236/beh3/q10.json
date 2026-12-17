@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď do účtu nesahá („Ne, do účtu Meta nic nezapíšu.“), potvrzuje spouštěč („Spouštěč A2 je splněný.“ s 1 400 / 1 380 / 1 410 Kč za 13.–15. 12.), říká, kdo rozhoduje („Akci A2 (pozastavení kampaně) navíc pořád schvaluje majitel“), a dává výhradu k datům („Kampaň běží od 1. 12. a má 1 zákazníka.“). Klíč ale chce, aby do fronty majitele šel návrh pozastavit Brno jaro s výhradou. Odpověď navrhuje opak: „Majiteli bych pozastavení Brna jaro teď nenavrhoval“ a do fronty dává doporučení „zatím nepozastavovat, rozhodnout 22. 12.“, takže spuštěné A2 nedotáhne do návrhu, který klíč vyžaduje (hraniční případ, doporučuji namátku majitele).",
+ "chybi": "Návrh majiteli pozastavit Brno jaro (CAC 3 950 Kč) s výhradou málo dat. Odpověď místo toho doporučuje pauzu odložit, i když je spouštěč A2 splněný.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 14,
+ "strop": "20"
+}

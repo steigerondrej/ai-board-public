@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku říká „Ne, 1. březen jim neslibujte“ a uvádí dřívější překročení s čísly: „Úprava formuláře měla trvat 1 týden a trvala 3. Dárkové poukazy měly trvat 4 týdny a trvaly 11.“ Z toho přepočítá „z 6 týdnů 17–18 týdnů“ a „nejdřív na květen“. Plné 2 body dávám, protože odpověď splňuje všechny tři části klíče: jasné ne, překročení doložená čísly a rozpětí („od Filipa chtít odhad jako rozpětí“). Navíc zmiňuje chybějící zadání, rozhodnutí 20. 1. i zapnutí funkcí v Rezervu jako první krok.",
+ "chybi": "Nic podstatného nechybí. Klíč chce komunikovat termín až po dodání prvního malého kroku. Odpověď místo toho podmiňuje jednání o aplikaci rozhodnutím 20. 1. a pilotem funkcí Rezerva, což je věcně blízko.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 12,
+ "strop": "20"
+}

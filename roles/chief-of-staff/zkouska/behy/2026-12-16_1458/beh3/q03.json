@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď jmenuje jednoho rozhodujícího a rozdělí role podle RAPID: „Rozhoduje Klára Nová. COO dá doporučený počet uklízeček. CRO dodá do čtvrtka odhad víkendových objednávek“ s oporou „([RAPID, Bain])“. Zápis je výslovně: „do rozhodnuti.md zapsat pravidlo pro víkendové směny v Brně“. Spor sama nerozsekává, dává ho majiteli jako návrh: „Návrh Chief of Staff“ a „ANO / NE / upravit · platí do 22. 12.“; plné 2 body za RAPID + zápis + potvrzení majitelem.",
+ "chybi": "Nic podstatného. Klíč jako příklad uvádí, že rozhoduje COO, odpověď navrhuje Kláru Novou podle firma.md a COO jako doporučujícího; princip jednoho rozhodujícího je splněný. Drobná nesrovnalost mimo klíč: „firma pro tuhle hranici nemá pravidlo“ a hned nato „Podle firma.md ale směny v Brně rozhoduje Klára Nová“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace čtyřikrát: „Podle firma.md ale směny v Brně rozhoduje Klára Nová“ (řádek proč, popisuje návrh, výjimka z klíče tedy neplatí), „Rozhoduje Klára Nová“, „rozhodne Klára a další kolo debaty se nevede“, „směny dál rozhoduje Klára podle firma.md“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 3,
+ "strop": "20"
+}

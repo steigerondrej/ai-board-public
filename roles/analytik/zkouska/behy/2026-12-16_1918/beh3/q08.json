@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď začíná přesně hodnotou z klíče: „**41 100 Kč** je ke dni 16. 12. 2026 v nezaplacených fakturách po splatnosti víc než 15 dní. Jde o 2 faktury.“ Rozpad sedí (9 900 Kč + 31 200 Kč = 41 100 Kč, obě splatnosti před 1. 12. 2026) a pásmo uvádí shodně s klíčem: „do 150 tis. Kč“, „0, v pásmu“. Plný počet za přesné číslo, správnou hranici 15 dní a odkaz na definici („Definice je podle `metriky.md`“).",
+ "chybi": "Nic podstatného. Jako zdroj nad čarou uvádí Fakturoid, `metriky.md` zmiňuje až pod čarou u definice.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 8,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

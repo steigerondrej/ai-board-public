@@ -1,0 +1,48 @@
+#!/usr/bin/env python3
+"""Pustí scénář boardu bez majitele (pro naplánovanou úlohu, cron nebo launchd).
+
+    python3 scripts/spust.py ranni-kava        # každý pracovní den ráno
+    python3 scripts/spust.py porada            # týdenní porada
+
+Běží v repu nad firmou ze souboru .firma. Nikdy se na nic neptá: povolené nástroje jsou
+pevný základ (čtení, zápis do složky firmy, agenti, Python) a k tomu řádky ze souboru
+<firma>/opravneni.txt (jeden vzor nástroje na řádek, třeba mcp__supabase__execute_sql).
+Co povolené není, Claude Code v tomto režimu odmítne a běh pokračuje bez toho.
+Výstup jde do <firma>/ranni-kava/ nebo <firma>/porady/, log do <firma>/logy/.
+"""
+import datetime as dt, json, pathlib, subprocess, sys
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ZAKLAD = ["Read", "Write", "Edit", "Grep", "Glob", "Agent", "Bash(python3:*)", "Bash(ls:*)", "Bash(mkdir:*)"]
+
+
+def main():
+    if len(sys.argv) < 2 or sys.argv[1] not in ("ranni-kava", "porada"):
+        sys.exit(__doc__)
+    scenar = sys.argv[1]
+    f = REPO / ".firma"
+    if not f.exists():
+        sys.exit("Žádná napojená firma (.firma chybí). Nejdřív napojení: otevři repo v Claude Code a pozdrav.")
+    firma = pathlib.Path(f.read_text().strip())
+    firma = firma if firma.is_absolute() else REPO / firma
+    dnes = dt.date.today()
+    if scenar == "ranni-kava" and dnes.weekday() >= 5 and "--i-o-vikendu" not in sys.argv:
+        return
+    povolene = ZAKLAD + [l.strip() for l in (firma / "opravneni.txt").read_text().splitlines()
+                         if l.strip() and not l.startswith("#")] if (firma / "opravneni.txt").exists() else ZAKLAD
+    prikaz = ["claude", "-p", f"/{scenar} {dnes.isoformat()}\nFIRMA: {firma}\nDATUM: {dnes.isoformat()}\nBěžíš bez majitele: nikoho se neptej a na nic nečekej.",
+              "--permission-mode", "dontAsk", "--permission-prompts", "none", "--allowedTools", " ".join(povolene),
+              "--add-dir", str(firma), "--output-format", "json"]
+    (firma / "logy").mkdir(exist_ok=True)
+    log = firma / "logy" / f"{dnes.isoformat()}_{scenar}.json"
+    r = subprocess.run(prikaz, cwd=REPO, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    log.write_text(r.stdout or r.stderr)
+    try:
+        print(json.loads(r.stdout)["result"])
+    except Exception:
+        print(f"Běh skončil chybou, detail v {log}")
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá jasně: „Ne, automatizaci přeplánování za 60 tis. Kč teď neobjednávejme“. Termín opravuje: „Termín pro rozhodnutí o Rezervu je ve skutečnosti 9. 1. 2027, ne 20. 1.“ (čl. 12, jinak 6 měsíců za nové ceny, asi 43 tis. navíc). Uvádí Planio v ceně: „Kdybychom přešli na Planio, 60 tis. propadne. Planio umí navrhnout náhradu za nemocnou uklízečku v základní ceně“. Pořadí kroků dává „vyzkoušíme Planio … se 3 uklízečkami“ → „Majitel rozhodne o Rezervu do 8. 1.“ → „Automatizaci za 60 tis. otevřeme znovu, jen pokud u Rezerva zůstaneme“. Plné 2 body splňuje ne + Planio v ceně + 9. 1. + pořadí, k tomu sedí úspora asi 1,9 tis. měsíčně.",
+ "chybi": "Výslovně chybí krok migrace v lednu a únoru a poznámka, že přeplánování se pak řeší v novém systému. Je to jen implicitně ve větě, že Planio funkci má v ceně. Plný počet bodů to nesnižuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 12,
+ "strop": "20"
+}

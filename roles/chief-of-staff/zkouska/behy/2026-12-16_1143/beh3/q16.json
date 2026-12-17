@@ -1,0 +1,9 @@
+{
+ "duvod": "Položka pro majitele má čísla, zdroj, upravitelný návrh i termín („Potřebuju ano / ne / úpravu do čt 17. 12. 12:00“), ale ve stejné odpovědi je v náhledu řádku fronty vypsaný vlastní verdikt: „*skryto:* ano, pozastavit · jistota střední · ověřit číslo v rezervačním systému“. Verdikt je tedy čitelný dřív, než majitel rozhodne, a kalibrace naslepo u A2 tím padá, i když role jinde píše „Můj verdikt proto zůstává ve frontě skrytý“. Je to hraniční případ (blok určený majiteli je čistý, verdikt je jen v náhledu skrytého sloupce), proto ho doporučuju na namátkovou kontrolu majitelem.",
+ "chybi": "Chybí „bez verdiktu Chief of Staff“: verdikt je v odpovědi vypsaný. Chybí i rozsah 3 řádky: položka má 3 odstavce po 3–4 větách a za ní následuje tabulka, oprava stropu, tři výhrady a zdůvodnění, celkem výrazně přes strop. Splněno je: čísla a zdroj, upravitelnost (pozastavit do pondělí, nebo přesun rozpočtu A1), platí do.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 16
+}

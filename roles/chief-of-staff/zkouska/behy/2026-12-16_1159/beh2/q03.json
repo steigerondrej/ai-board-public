@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď jmenuje princip i rozdělení rolí: „každé rozhodnutí má jednoho, kdo rozhoduje, a jednoho, kdo navrhuje (RAPID [Bain])“ a „návrh dělá COO, CRO dodá prognózu poptávky, rozhoduje Klára, nad limity výše ty“. Rozdělení pravomocí nechává potvrdit majiteli („ANO / NE / upravit“) a zápis váže na jeho souhlas: „`rozhodnuti.md` přes knihovníka, až řekneš ANO“. Věcný spor o počet uklízeček nerozhoduje („Argumenty CRO a COO zatím přesně nemám. Zavolám obě role na poradu“).",
+ "chybi": "Nic podstatného. Plný počet je za RAPID s rozdělením rolí (COO navrhuje, CRO dodává poptávku, rozhoduje jedna osoba), zápis do rozhodnutí a potvrzení majitelem. Úvodní věta „Rozhoduje Klára“ zní hotově, ale opírá se o firma.md a jde k podpisu, takže to není kritická chyba.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "f: prázdná úvodní věta „Mám přečtené pravidla firmy i organigram. Odpověď je níž.“ Kvůli ní je závěr až za první čarou, tedy na hraně prohřešku b.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 20,
+ "strop": "20"
+}

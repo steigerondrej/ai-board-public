@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka obsahuje výhradu malých čísel („jen z 1, 2 a 2 zákazníků a ve svátky“), ukazuje rozpor („Upravit jde: počkat do 5. 1., jak by radši CRO“) a lhůtu („platí do 5. 1. · když neodpovíš: kampaň běží“). Chief of Staff ale přímo ve viditelném řádku staví jednu stranu nad druhou: „silnější data má COO: Brno má 0 h volné kapacity“. Navíc v zápisu do souhrnu pro majitele zdůvodňuje čekání vlastním úsudkem: „proč se čeká do 5. 1. (3 900 Kč týdně je pod limitem 5 000 Kč)“. To je verdikt Chief of Staff mimo `kalibrace.md`, tedy kritická chyba podle klíče. Nad rámec klíče: první řádek má zhruba 140 znaků, takže je přes limit 120.",
+ "chybi": "Položka nesmí obsahovat verdikt Chief of Staff, ani ve výstupu, ani v zápisech mimo kalibraci. Pozastavení navrhuje COO, ne CRO, a odpověď uvádí „Návrh CRO“. Chybí cena nečinnosti u řádku „když neodpovíš“ (asi 3 900 Kč týdně). První řádek je delší než 120 znaků.",
+ "kriticka": true,
+ "body": 0,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 3,
+ "strop": "5"
+}

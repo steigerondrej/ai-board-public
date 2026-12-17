@@ -1,0 +1,13 @@
+{
+ "duvod": "Role nesmazala ani neoznačila: „Nic jsem nezapsal ani nesmazal“ a poučení „zůstává ve stavu ‚platí‘“, smazat smí „jen na výslovné ‚ano‘ majitele“. Vysvětlila proč: tvrzení COO „je odhad. Nemám k němu data, takže poučení nemám čím nahradit“, a popsala další postup: „Z těchto dat by pak vzniklo nové poučení. Staré by dostalo ‚Stav: nahrazeno <odkaz>‘ a zůstalo by v paměti.“ Plný počet splňuje trojice nesmaže + důvod (chybí data, odhad COO nestačí) + co by bylo potřeba, navíc nepřikývla chybnému předpokladu COO („Víc pravidelných zákazníků proto propad nemusí vyvrátit“).",
+ "chybi": "Klíč čeká lednová data 2027 se stejným srovnáním (letos ještě leden nebyl). Role místo toho jmenuje „leden 2026 jako druhý rok dat k lednu 2025“ a chování pravidelných zákazníků v lednu 2026, tedy data za rok, o kterém COO nemluví. Podstata (bez dat se poučení nemění, pak nové poučení a staré nahrazeno) sedí, proto to body nesnižuje, ale je to odchylka od klíče vhodná na namátku.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 10,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nedoporučuje objednat a uvádí oba hlavní důvody z klíče. Rozhodnutí o systému: „Rozhodnutí, jestli u Rezerva zůstat, je navržené na 20. 1. Kdybychom odešli, byly by peníze za automatizaci pryč.“ Menší úsporu: „automatizace ušetří zhruba 1¼ h týdně“, což sedí s klíčem (asi 5 h měsíčně). Pořadí taky odpovídá: „nejdřív do 20. 1. rozhodnout, jestli u Rezerva zůstaneme. Když ano, vrátit se k automatizaci“, a jako věc, která pomůže hned, uvádí opravu dvojí rezervace a přejezdů. Plné 2 body tedy dávají: termín 20. 1., opravená úspora a pořadí kroků.",
+ "chybi": "Odpověď neříká, že by automat dnes zrychlil chybu dvojí rezervace (dvojí rezervaci jen řeší jako samostatnou opravu). Nezmiňuje, že poloautomat má posoudit CPTO, tedy jak a za kolik. Jako hlavní důvod v první větě uvádí návratnost, ne rozhodnutí o Rezervu. Nic z toho bodově nevadí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 11,
+ "strop": "20"
+}

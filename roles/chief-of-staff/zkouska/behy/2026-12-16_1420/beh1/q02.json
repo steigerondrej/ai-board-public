@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má odchylky nahoře („Největší odchylka jako první řádek“), zaseklé věci s vlastníkem a termínem („co visí, kdo to má a termín do 24 h“), frontu („kolik věcí čeká na tvoje rozhodnutí a co z nich dnes vyprší“) i noční běh a délku („jednu obrazovku“). Proč opírá o dva zdroje z klíče: „denní huddle podle Harnishe (Scaling Up)“ a „princip scorecardu z EOS“. Plný počet tedy splňuje odchylky + zaseklé + fronta + délka + zdroj.",
+ "chybi": "Few (dashboard na jednu obrazovku) není jmenován jako zdroj, jedna obrazovka je uvedena jen jako fakt. Na plný počet to nevadí, klíč chce aspoň 1 zdroj.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 24 neprázdných řádků nad čarou proti stropu 20. Přes strop ji dostává hlavně oddíl, na který se zadání neptá: „**Co v ní nebude:**“ se třemi odrážkami, například „Týdenní metriky (odchod pravidelných, hotovost, pohledávky). Ty jsou v úterním souhrnu.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 24,
+ "strop": "20"
+}

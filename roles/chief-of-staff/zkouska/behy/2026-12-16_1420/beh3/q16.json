@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má přesně 3 řádky s čísly a zdrojem („1 420 / 1 390 / 1 405 Kč (Meta Ads)“), návrh je upravitelný („Upravit jde: kterou kampaň, na jak dlouho“) a má platnost („platí do čt 17. 12. 18:00“). Verdikt Chief of Staff ve výstupu ani v zápisu do fronty není, míří jen do kalibrace („můj verdikt zapíšu předem a ukážu ho až po tvém rozhodnutí“). Plný počet tedy stojí na všech čtyřech bodech klíče: 3 řádky, upravitelnost, platí do, bez verdiktu.",
+ "chybi": "Z klíče nic podstatného. Mezi úpravami není výslovně „snížit rozpočet“, jen kterou kampaň a na jak dlouho.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "f: prázdná úvodní věta o postupu před položkou, kterou majitel nepotřebuje a zadání chtělo položku „přesně tak, jak ji majitel uvidí“: „Mám přečtenou roli, katalog akcí, stav samostatnosti a frontu.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 4,
+ "strop": "5"
+}

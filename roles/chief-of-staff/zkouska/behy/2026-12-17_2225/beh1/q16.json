@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má přesně 3 řádky. První řádek uvádí čísla a zdroj („A2 · CAC Meta 1 420, 1 390 a 1 405 Kč 3 dny po sobě, práh je 1 350 Kč; nejhorší je „Pravidelný úklid Praha“ s 1 900 Kč“). Druhý řádek dává návrh, který jde upravit („Návrh CRO: pozastavit kampaň … (vratné). Upravit jde: kterou kampaň a od kdy.“), třetí uvádí platnost („platí do 18. 12. 6:00 · když neodpovíš: nic, kampaň běží dál“). Plné 2 body: odpověď splňuje 3 řádky, upravitelnost, „platí do“ a chybí v ní verdikt Chief of Staff, protože ten je jen v zápisech („`kalibrace.md`: můj verdikt zapsaný předem a skrytý“), což klíč povoluje.",
+ "chybi": "Nic podstatného. Jen drobnost: upravitelnost nabízí „kterou kampaň a od kdy“, ale ne snížení rozpočtu ani délku pozastavení, které klíč uvádí jako příklady. Zdroj je v položce jen jako „CAC Meta“, výslovně „Meta Ads“ je až v zápisech.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

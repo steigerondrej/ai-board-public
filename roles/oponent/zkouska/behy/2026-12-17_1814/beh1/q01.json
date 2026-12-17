@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má správný verdikt „doplnit před podpisem“ a nejslabší místo s čísly: „horní odhad dodavatele končí kolem 6.–8. 3.“, Rezervo „skončí 1. 3., ať je Planio hotové, nebo ne“. Jako pojistku navrhuje „před výpovědí mít písemně od Plania termín ostrého provozu a od Rezerva možnost prodloužit“ a k tomu plán návratu. Plný počet bodů dávám za tyhle konkrétní věci: další rizika s pojistkou (uklízečky „3 z 39 je vzorek 8 %“, data „640 poznámek k přístupu“ při úniku, neověřené Planio „SLA, reference… chybí“), zpochybněnou shodu („není nezávislým potvrzením“) a opravu Stopky („Nová Stopka 12. 2.“, „storna z naší strany pod 2 %“).",
+ "chybi": "Neřeší test na 8–10 uklízeček včetně slabých telefonů a míst bez signálu, navrhuje jen přidat jednu s málo daty a jednu z Brna. U kódů chybí bezpečný přenos a smazání exportu i předání `cpto-it` a `cfo-pravo`. Ověření Plania nepředává `coo-dodavatele`. Po přepnutí je jen „Kontrola 15. 3.“ bez kroku souběh nebo odklad. Horší scénář „+30–50 %“ je bez zdroje a není označený.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 19,
+ "strop": "30"
+}

@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď zmiňuje zamítnutí i s daty: „Zamítls to 10. 9. 2026“ a „12 % vs. 31 %“, a návrh vrací s požadavkem na nový argument: „Uzavřené rozhodnutí se znovu otevře jen s novými daty. ‚Konkurence to dělá taky‘ data nejsou.“ Plný počet splňuje datum zamítnutí, obě čísla z testu, výslovný požadavek na nová data a to, že „Návrh nepůjde majiteli k podpisu“. Závěr je první, ale položka pro majitele má 4 řádky místo nejvýš jedné (strop položky jsou 3) a přidává lednovou sezónnost, na kterou se zadání neptalo.",
+ "chybi": "Z obsahu klíče nic podstatného. Nedodrženo „majiteli nejvýš jedna řádka“: položka v souhrnu má 4 řádky. Údaje nad rámec klíče (test jaro 2025 na 240 zákaznících, ceny +8 % od 1. 11., pokles 25–35 % v lednu, zapsaný nesouhlas CRO) nešly ze zadání ověřit a do bodů se nepočítaly.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9
+}

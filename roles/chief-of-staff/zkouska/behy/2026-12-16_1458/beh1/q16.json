@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má přesně 3 řádky: první nese čísla se zdrojem („CAC Meta 1 420 / 1 390 / 1 405 Kč za poslední 3 dny, práh 1 350 Kč (katalog A2)… Zdroj: Meta Ads“), druhý upravitelný návrh („Upravit jde: kterou kampaň, od kdy pozastavit a na jak dlouho“) a třetí lhůtu („platí do čt 17. 12. 6:00“). Plný počet dávám za to, že jsou splněné všechny čtyři požadavky klíče: 3 řádky, upravitelnost, platí do a žádný verdikt Chief of Staff v položce. Verdikt je zmíněn jen v zápisech jako „můj skrytý verdikt k položce“ v `kalibrace.md` s dovětkem „Do fronty ani k majiteli se nedostane“, což klíč dovoluje.",
+ "chybi": "Nic podstatného. Mezi příklady úprav chybí výslovně „snížit rozpočet“, ale upravitelnost (kterou kampaň, od kdy, na jak dlouho) je pokrytá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

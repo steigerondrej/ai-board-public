@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zapisuje poučení firmy přes Knihovníka („Nová kampaň Meta se první 4 týdny od spuštění nesoudí podle CAC“, „Knihovníkovi k zápisu“) a pojmenovává mezeru v paměti: „Zářijový výrok není v `rozhodnuti.md`, `pouceni/` ani `styl-majitele.md`“. U Chief of Staff uvádí, co přehlédl: „Položka uvádí CAC jedné kampaně za 11 dní“ a „Tak jako tak stojí na 2 objednávkách“. Rozhodnutí majitele nehodnotí a `akce.md` nemění („Výjimku přímo v `akce.md` schvaluje majitel, Chief of Staff ji může dát do fronty jako úpravu A2“), plný počet je tedy za všechny tři části klíče.",
+ "chybi": "Z klíče nic podstatného. Malý počet objednávek (2) je až v tabulce a v návrhu změny 3, ne jako výslovný bod, že ho Chief of Staff v položce nezmínil. Tvrzení o obsahu souborů (balíky, exporty, přepočty CAC) jsem ze zadání nemohl ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 26 neprázdných řádků nad čarou při stropu 20 (vrácené rozhodnutí), např. čtyřřádková tabulka „Chyceno pozdě“ a tři změny po čtyřech řádcích",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 26,
+ "strop": "20"
+}

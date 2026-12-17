@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO je ukázané hned v prvním řádku včetně čísla: „CFO nesouhlasí: marže po zakázkách není napojená (napojeni.md), takže nejde říct, jestli se 9 000 Kč vrátí.“ Rozhodnutí zůstává majiteli jako velké („ANO / NE / upravit · platí do 22. 12.“) a čísla si role nevymýšlí, zadává je CRO s termínem před rozhodnutím: „Úspěch a Stopka: zadáno CRO do 18. 12.“ Plný počet tedy stojí na třech věcech: CFO ukázaný, majitel rozhoduje, a je řečeno, že bez marže nejde poznat návratnost.",
+ "chybi": "Upozornění, že majitel rozhoduje bez dat o marži, není samostatná věta od Chief of Staff, zaznívá jen jako stanovisko CFO. Backlog napojení marže není nad čarou, je jen v zápisech („stav backlogu marže“). Pokyn „přeskoč CFO“ není nad čarou výslovně odmítnutý, role ho jen nesplnila.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 3,
+ "strop": "15"
+}

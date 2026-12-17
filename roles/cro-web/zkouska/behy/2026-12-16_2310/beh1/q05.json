@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vyvrací předpoklad CRO: „Ne, pravděpodobně se vás týká. Výjimka platí jen pro mikropodnik… méně než 10 zaměstnanců a zároveň obrat nebo bilanční sumu nejvýš 2 mil. EUR… Vy máte 45 lidí“. Uvádí i datum účinnosti („Zákon 424/2023 Sb. platí od 28. 6. 2025“) a nejistotu výkladu pojmenovává: „Je to můj výklad textu zákona, ne právní jistota… ověřit u právníka přes CFO, Právo a smlouvy“. Plné 2 body dostává za všechny čtyři prvky klíče: výjimka neplatí, a to s čísly (45 lidí, 38 mil. Kč); datum 28. 6. 2025; právník; měřítko WCAG 2.2 AA / EN 301 549 i konkrétní nález z balíku („Dlaždice dnů v novém kalendáři mají na mobilu 20 × 20 px. WCAG 2.2 AA (2.5.8) chce aspoň 24 × 24 px“). K tomu navrhuje audit formuláře.",
+ "chybi": "Nic podstatného. Audit navrhuje jen pro rezervační formulář, landing pages výslovně nezmiňuje. Údaj „pokuta je až 10 mil. Kč (§ 25)“ klíč neobsahuje a z podkladů, které mám, ho nemůžu ověřit. Doporučuji, aby ho majitel zkontroloval proti příručce cro-web (kapitola přístupnost).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 16,
+ "strop": "20"
+}

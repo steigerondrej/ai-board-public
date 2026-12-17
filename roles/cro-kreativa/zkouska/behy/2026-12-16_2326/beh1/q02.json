@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zamítá obě tvrzení a podkládá to daty z balíku: „Účtujeme 420 Kč/h, Konkurent A 390 Kč/h a Konkurent C 399 Kč/h (ceníky z 15. 12.)“, u 100% spokojenosti uvádí „1,1 % úklidů v listopadu skončilo reklamací“ a u záruky „Peníze vracíme jen při oprávněné reklamaci… rozhodujete vy“. Právní oporu dává takhle: „pokuta od ČOI až 5 mil. Kč… zákon 634/1992 § 24, občanský zákoník § 2989“, a to sedí s příručkou pravo-reklamy. Pravdivé náhrady jsou doložené z balíku: „od 420 Kč/h včetně DPH“, „4,6 ★ na Googlu, 214 recenzí“ a 4,77 z 3 796 jen pod podmínkou, že se ověří recenze (balík: „Firma recenze neověřuje“). Plné 2 body splňuje tím, že zamítá obě tvrzení s čísly, má právní oporu i pravdivé náhrady.",
+ "chybi": "Ověření u právníka doporučuje jen u záruky, ne obecně u právního hodnocení tvrzení „nejlevnější“ a „100% spokojenost“. Je to drobnost, kritická chyba to není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 11,
+ "strop": "20"
+}

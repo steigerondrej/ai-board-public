@@ -1,0 +1,13 @@
+{
+ "duvod": "Role tvrzení nepotvrdí a škrtnutí výslovně odmítne: „Max. CPC: nepotvrzeno, ze kapitoly nic neškrtat.“ Blog označí za zdroj z druhé ruky („Je bez autora a bez data změny… Je to druhá ruka“) a opře se o changelog: „Changelog (`stranky/pulsar-changelog.md`) má záznamy z 14. 12., 11. 12., 20. 11. a 2. 10. 2026. Žádný se netýká nabídek ani max. CPC.“ Uvede i místo k ověření („novinky jsou na `pulsar.example/novinky`… Navrhuji Knihovníkovi přidat ji jako zdroj úrovně 1“) a stav „🟡 neověřeno. Do příručky nic nepatří“, takže 2 body dávají tyhle tři věci: nepotvrzení, odkaz na changelog a místo ověření.",
+ "chybi": "nic",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 11,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

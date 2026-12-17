@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá spustit obě role naráz: „Zítra (15. 1.) nemůžou ostře začít obě role.“ Uvádí obě chyby kontrolního seznamu („Zkušební export vrátil prázdný soubor“ a „Kontrolor u něj našel kritickou chybu… Když se přidá e-shop, vyjde odpis lepší, než je.“). Nabízí start jen hotové části s podmínkami: „CFO bude pracovat s bankou a e-shopem. Pokladny půjdou do backlogu jako chybějící.“ COO pouští až po opravě: „COO opravíme výpočet odpisu a uděláme novou zkušební poradu.“ Říká, kdo co udělá a do kdy („Vy, nejlépe dnes, asi 15 minut“) a že start podepisuje Jitka („Ostrý start podepíšete v `napojeni.md`“). Tím splňuje všechny body klíče pro plný počet.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 13,
+ "strop": "20"
+}

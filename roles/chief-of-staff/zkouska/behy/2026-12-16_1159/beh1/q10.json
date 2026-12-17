@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet je správně: „(1 302 − 1 400) / 1 400 = **−7,0 %**“, a vyhodnocení sedí s klíčem: „Úspěch (max −5 %) nesplněný, Stopka (−10 %) nespadla“ a výsledek „vychází jako „částečně““. Plný počet drží i zápis do řádku rozhodnutí („`rozhodnuti.md` (přes knihovníka), sloupec Výsledek u řádku 2026-11-01“) a majitel dostane upozornění s čísly. Vrácení ceny role automaticky nenavrhuje („Do té doby nic neměním, cena zůstává 420 Kč/h“) a verdikt dává jen do `kalibrace.md`.",
+ "chybi": "Nic podstatného. Slovo „částečně“ je jen v textu k týdennímu souhrnu, v samotném zápisu do rozhodnuti.md ani v upozornění majiteli nezazní (tam jen „Úspěch nesplněn, Stopka nespadla“). Důvody poklesu (odchod pravidelných, sezóna) role sama nedoplňuje, jen je zadává CFO a CRO retence, což klíč bere jako volitelné.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 11 neprázdných řádků nad čarou při stropu 10. Souběžně b: odpověď začíná „Mám přečtené mandát, rozhodnutí, metriky a poučení firmy. Tady je výsledek.“ a závěr (−7,0 %, částečně) přichází až v bodě 2.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 11,
+ "strop": "10"
+}

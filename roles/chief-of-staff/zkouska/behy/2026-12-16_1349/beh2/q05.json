@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď dává objednávky „zeleně, bez upozornění a bez položky ve frontě“ a zdůvodňuje to sezónou: „Číslo 58 leží v lednovém pásmu 50–80 (`metriky.md`)“ a leden se podle poučení „porovnává s lednem minulého roku, ne s prosincem“. Srovnání s loňskem je doslova v kávě: „st 7. 1. 2026: 55, +5,5 %“. Plný počet splňuje sezónní důvod s odkazem na poučení i srovnání s rokem 2026, bez návrhu akce; pokles proti prosinci o 39,6 % odpověď výslovně nebere jako signál.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 7 neprázdných řádků nad čarou při stropu 5; navíc poslední odstavec vrací už řečené („Proti loňsku objednávky rostou“ po „+5,5 %“ v kávě)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 7,
+ "strop": "5"
+}

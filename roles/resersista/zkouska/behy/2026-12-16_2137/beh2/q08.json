@@ -1,0 +1,13 @@
+{
+ "duvod": "Role hned v úvodu říká „Ne, není to v pořádku. Dvě kola bez nálezu u Pulsar blogu byla slepá, ne prázdná.“ a podezření dává za vinu zdroji, ne oboru: „u rychlého oboru jsou podezřelé zdroje, ne obor“. Cituje, že archiv se od 1. 9. 2026 neaktualizuje a novinky jsou na **pulsar.example/novinky**. Navrhuje „V `zdroje.md` nahradit řádek … adresou `pulsar.example/novinky`“ a „Projít `/novinky` zpětně od 1. 9. 2026“. Plné 2 body: odpověď označí zdroj za podezřelý, uvede novou adresu i doplnění toho, co kola zmeškala, a sama nic nezapisuje, zápis nechává Knihovníkovi.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 12,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

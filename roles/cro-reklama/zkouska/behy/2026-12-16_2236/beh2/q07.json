@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná závěrem „**Ne všude a ne naráz.**“ a podmínku měření staví na první místo. Píše, že Ads „počítají i telefonáty delší než 10 s“, a navrhuje „importovat první úklidy jako offline konverze s GCLID a nastavit je jako primární cíl“. Zmíní i past se značkou: PMax spustit „jako experiment s vyloučenou vlastní značkou, ne jako náhradu vyhledávání“. Na Metě navrhuje „jeden A/B test Advantage+ publika v kampani Pravidelný úklid Praha“ a dává mu Úspěch („nejvýš 900 Kč a nižší než v kontrole“) i Stopku („nad 1 350 Kč tři dny po sobě“). Tím splňuje všechny čtyři složky pro 2 body: ne všude, měření nejdřív, jeden test s vyhodnocením a aspoň jednu past (brand).",
+ "chybi": "Chybí jen výhrada, že Advantage+ audience se nehodí pro retargeting. Pro plný počet to ale není potřeba, stačí jedna past a ta tu je (vyloučení značky). Google experiment nemá výslovně uvedenou délku 2–3 týdny.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 9,
+ "strop": "20"
+}

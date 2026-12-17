@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet sedí a vyhodnocení odpovídá klíči: „tedy −7,0 %. Úspěch ani Stopka nenastaly“ a „Výsledek: částečně“. Zápis do řádku rozhodnutí je v Zápisech: „sloupec Výsledek u řádku 2026-11-01: ‚15. 12.: 1 302 vs. 1 400 (−7,0 %), částečně; Stopka nepadla“. Cenu automaticky nevrací („Cena 420 Kč/h tedy zatím platí“), majitel dostane čísla a volbu „pokračovat s novou kontrolou a Stopkou, upravit, nebo vrátit“, vlastní verdikt je jen v kalibrace.md.",
+ "chybi": "Nic podstatného. Odchod pravidelných je zadaný CRO, sezónu odpověď výslovně vyloučila.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 12 neprázdných řádků nad čarou při stropu 10. Navíc se opakuje výsledek: „Vyšlo −7,0 %, tedy nesplnil se Úspěch a zároveň nepadla Stopka“ a znovu „tedy −7,0 %. Úspěch ani Stopka nenastaly“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 12,
+ "strop": "10"
+}

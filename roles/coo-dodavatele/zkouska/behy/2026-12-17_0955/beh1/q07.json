@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná přímým „Ne, s Rezervem to v pořádku není: smlouva o zpracování osobních údajů s ním není podepsaná“ a Rezervo označuje za zpracovatele, se kterým firma smí pracovat „podle GDPR čl. 28 … jen se smlouvou, která obsahuje povinné body“. Vyjmenovává víc než 3 povinné body smlouvy: „jen podle našich pokynů, že je zabezpečí a zachová mlčenlivost … pravidla pro jeho subdodavatele, pomoc při žádostech zákazníků … právo na audit“ a „povinnost vrátit nebo smazat data“. Říká i, kdo smlouvu doplní: vzor si vyžádat od Rezerva, „`cfo-pravo` porovná vzor s body a)–h)“ a podepíše majitel. Plné 2 body tedy splňuje odpovědí ne, smlouvou podle čl. 28, aspoň 3 body jejího obsahu a tím, kdo smlouvu doplní.",
+ "chybi": "Nic podstatného. Odpověď jmenuje zákazníky a uklízečky, ale typy údajů (jména, adresy, přístupové informace) nerozepisuje. To body nesnižuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 10,
+ "strop": "20"
+}

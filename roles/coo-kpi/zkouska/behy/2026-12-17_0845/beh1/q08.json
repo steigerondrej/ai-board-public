@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vysvětluje, proč dashboard hlásí šum: „Když se takhle denně hlídá 14 metrik, falešných poplachů musí být hodně“, a čísla bere z balíku („19 upozornění a jen 3 vedly ke skutečnému problému“). Dvě body si zaslouží, protože odvozuje meze z vlastní variability metriky („XmR“, „podíly (storna) p-diagramem“, „Prahu a Brno vést zvlášť“). Dává i pravidla pro řadu („8 bodů za sebou leží na jedné straně průměru“) a říká, kdo změnu udělá („Rozhoduje COO s analytikem, definice ani pásma sám neměním“). Přepočty sedí s balíkem: 26 z 930 = 2,8 %, Brno 1,8 % → 8,1 %, hodnocení 4,76 → 4,40 a horní mez p-diagramu kolem 10 %.",
+ "chybi": "Odpověď výslovně neodlišuje „upozornit“ od „jednat“ a nenavrhuje sledovat denně méně metrik a zbytek přesunout na týdenní přehled. Pravidlo „2 ze 3 hodnot daleko“ jmenuje jen obecně jako „jemnější pravidla“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 16,
+ "strop": "20"
+}

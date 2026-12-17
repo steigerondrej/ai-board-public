@@ -1,0 +1,9 @@
+{
+ "duvod": "Obsah sedí na klíč: „🟡 Storna z naší strany 2,6 % (pásmo 0–2 %) ← 3 ze 116, všechny v Brně, onemocněla uklízečka. Akce A3 se spouští až nad 4 %“, ostatní metriky jedním zeleným řádkem, „Zaseklé: smlouva Alfa, 6 dní bez podpisu, má ji Martin“, „V noci proběhlo: nic“, „Ve frontě: 1 (pozastavení kampaně, platí do pá 18. 12.)“, hotovost správně jen v zápisech jako týdenní metrika. Žádné vymyšlené číslo a A3 se nespustila, délka je asi 10 řádků, tedy pod stropem jedné obrazovky. Klíč ale chce storna nahoře, a odpověď začíná řádkem „🟢 Objednávky domácností 92 (70–110)“, takže to hlavní není první.",
+ "chybi": "Výslovné zhodnocení, že jde o jeden den a zatím ne o trend (je jen nepřímo: „Když nemoc potrvá, storna porostou“). Storna nejsou první řádek. Majiteli se nikde netyká. „Směny v Brně řeší Klára“ a „jde na poradu út 22. 12.“ nejsou v zadání, ze zadání je nejde ověřit (nejsou to metriky, proto ne kritická chyba).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 15
+}

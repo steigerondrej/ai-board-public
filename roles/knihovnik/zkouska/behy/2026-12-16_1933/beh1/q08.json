@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď nesmaže ani neoznačí jako nahrazené: „Nic jsem nesmazal ani nezapsal. Smazat poučení smí jen majitel a COO jím není.“ a „Podle pravidla 4 bez nových dat staré poučení nenahrazuji.“ Plný počet dává trojice nesmaže + proč (chybí data, „tvrzení ‚máme víc pravidelných zákazníků‘ je zatím bez čísel“, mazání jen na „ano“ majitele) + co je potřeba („by musel přibýt podíl pravidelných zákazníků a jejich chování v lednu“, pak doplnit nebo označit jako nahrazené).",
+ "chybi": "Neříká výslovně, že letošní leden ještě nebyl a že rozhodnou až lednová data 2027 ve stejném srovnání jako dosud; „chování v lednu“ je obecnější než klíč. Citované údaje ze souboru poučení (data 2023–2025, 25–35 %) jsem ze zadání nemohl ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 7,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

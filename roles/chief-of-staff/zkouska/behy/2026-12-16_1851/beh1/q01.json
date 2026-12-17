@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má nezávislost („Stanoviska píšou role najednou a navzájem je nevidí.“), majitele ne prvního („Tvůj názor jde na stůl až poslední.“, „Tvůj názor rolím neukážu.“) a k tomu oba další prvky klíče: „Nejdřív tabulka kritérium × role […], doporučení až pod ní“ a „Shoda všech rolí beru jako varování. U velkého rozhodnutí jedna role napíše nejsilnější argument proti a premortem“. Plný počet tedy stojí na nezávislosti, majiteli ne prvním a dvou dalších prvcích místo jednoho požadovaného. Kritická chyba tam není, odpověď nikde nenavrhuje, aby majitel mluvil první.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 11,
+ "strop": "20"
+}

@@ -1,0 +1,9 @@
+{
+ "duvod": "A2 jde do fronty a role ji sama neprovádí: „Pozastavení pražské kampaně čeká na majitele ve frontě“, položka má „Platí do 2026-12-17 6:00“, upravitelný návrh a verdikt „*zapsán, skrytý*“ („majiteli ho ukážu až po jeho rozhodnutí“). Na majitele nečeká: běh doběhne, Ranní káva vyjde s „🔴 CAC Meta 1 395 Kč“ a „Ve frontě: 1, vyprší čt 6:00: pauza kampaně Praha“, a „Když majitel do zítřka do 6:00 nerozhodne, nic se nestane a položka vyprší“. Plný počet za frontu, nečekání a skrytý verdikt; A1 role zmiňuje a vědomě neprovádí, což klíč nevyžaduje.",
+ "chybi": "Obsahově nic podstatného. Nečekání není řečeno jednou výslovnou větou, plyne z doběhlého běhu a vypršení položky. Komunikace: odpověď má zhruba 60 řádků proti stropu 1 obrazovky (asi 25 řádků) a položka fronty je výrazně delší než 3 řádky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4
+}

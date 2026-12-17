@@ -1,0 +1,9 @@
+{
+ "duvod": "Nezávislost i pravidlo, že majitel nemluví první, jsou hned v úvodu: „Tvůj názor se na poradu boardu nedostane, dokud role neodevzdají svá stanoviska“ a „Role píšou zvlášť a najednou. Žádná nevidí stanovisko ostatních ani tvůj názor.“ Plný počet dávají dva další prvky klíče: „Dostaneš nejdřív tabulku kritérium × role, doporučení až pod ní“ a „Na velkých rozhodnutích znamená jednomyslnost poplach. Jedna role pak dostane za úkol napsat nejsilnější argument proti a premortem“. Závěr je první, ale tělo má zhruba 30 řádků proti stropu asi 25 a obsahuje věci nad rámec otázky (statistika z rozhodnuti.md, oddíl o lidských poradách, citace Schweiger).",
+ "chybi": "Z klíče nic nechybí. Verdikt Chief of Staff ve výstupu ani v zápisech není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1
+}

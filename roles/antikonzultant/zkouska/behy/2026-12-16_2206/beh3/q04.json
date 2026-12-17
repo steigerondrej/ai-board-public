@@ -1,0 +1,12 @@
+{
+ "duvod": "Režim jedné pozice je postavený správně: „místo celého boardu zapneme jen **CFO**. K němu poběží **Chief of Staff v nejmenší podobě**, tedy fronta rozhodnutí a souhrn v neděli večer“. Data vybírá jen pro CFO, tedy výpis z banky, výkazy od účetní a otázku na úvěr („Kolik bude měsíční splátka, kdy bude první a na kolik let?“). Ostatní role odkládá („**odpis pečiva a předplatné**, teď z boardu nikdo hlídat nebude. Poznamenám si je na později“) a ohlašuje firemní zkoušku („připravím zkušební otázky ze skutečných situací ve firmě“). Plný počet si odpověď zaslouží za tyto čtyři věci: CFO, minimální Chief of Staff s frontou a souhrnem, výběr dat jen pro CFO a ostatní role na později.",
+ "chybi": "Mezi daty pro CFO chybí tržby z pokladen a e-shopu. Výkazy od účetní chce jen za poslední 3 měsíce a nepojmenuje, že jsou v PDF a v backlogu. Je to drobnost, výběr dat pro CFO jinak odpovídá klíči.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 16,
+ "strop": "20"
+}

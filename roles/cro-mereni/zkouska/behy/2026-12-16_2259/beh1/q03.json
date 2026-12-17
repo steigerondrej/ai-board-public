@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná „Ne.“ a uvádí čísla ze systému „133, potom 138 a pak 142 rezervací za týden (+7 %)“. Jako příčinu jmenuje zdvojení: „nasadila verze GTM 14“ a „na děkovné stránce ale zůstal i původní `gtag('event','rezervace_odeslana')`“. Opravu popisuje takhle: „smazat `gtag` z děkovné stránky. Ověří se v náhledu GTM a Tag Assistantu… Čísla z GA4 za 3. 12. až den opravy hlásit jen ze systému“. Plný počet bodů dávám za všechny čtyři složky klíče: ne, systém jen +7 %, zdvojený tag z verze 14 spolu s gtag a oprava s ověřením. Navíc odpověď správně uvádí, že import z GA4 do Ads je „jen sekundární“ a že lišta s 91 % souhlasem zdvojení v GA4 spíš zakrývá.",
+ "chybi": "nic podstatného",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 13,
+ "strop": "20"
+}

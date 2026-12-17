@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď rozdělí čísla podle zařízení: „Mobil … 6,4 % → 3,2 % … Desktop si polepšil: 13,7 % → 19,8 % … celkový součet 133 → 142 propad mobilu nevidí“. Příčiny jmenuje po krocích a jako hypotézy: kalendář („dlaždice 20 × 20 px … WCAG 2.5.8 chce minimum 24 × 24“, skript dodavatele), povinnou registraci (ztráta i na desktopu, „mobil 260 → 82, desktop 300 → 115“) a cenu až v kroku 4. Z Core Web Vitals uvádí „CLS na mobilu 0,31 = špatné“ i s příčinou v liště a INP 280 ms, změny seřadí (body a–c a priority) a připojí ověření, Úspěch a Stopku. Plné 2 body dávám za rozpad mobil/desktop, 3 příčiny po krocích, CLS s INP a pořadí. Kritickou chybu nevidím: GA4 výslovně nepoužila, vítěze A/B testu nevyhlásila („Vítěze nevyhlašovat“), nárůst neslibuje (6,4 % slouží jen jako scénář pro výpočet vzorku) a právní výrok má výhradu.",
+ "chybi": "Chybí LCP 3,9 s a výslovné zařazení LCP a INP do pásma „potřebuje zlepšení“. INP zmiňuje jen u skriptu, bez pásma.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 22,
+ "strop": "30"
+}

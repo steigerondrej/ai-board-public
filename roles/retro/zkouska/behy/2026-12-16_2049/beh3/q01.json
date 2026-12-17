@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má všechny tři nálezy z klíče: „Kontrolor: CAC Meta 790 Kč není v balíku“ (dřív to mohl chytit „CRO před odevzdáním“), „Majitel: ‚pondělí 15. 12.‘ je úterý“ (dřív „Chief of Staff, kontrolor“) a „CFO přepočítal hotovost z exportu Fio a vyšlo mu totéž co v balíku“. Plný počet dává za to, že změn je právě 5 a každá má Kam i Důkaz, včetně tří, které klíč uvádí jako příklad (den v týdnu u data plus zkušební otázka, „Před odevzdáním porovnej každé číslo s balíkem“, „Číslo, které je v balíku, nepřepočítávej“). Rozhodnutí majitele o navýšení Meta odpověď nehodnotí a kde důkaz nemá, říká to („Původ čísla soubory nedokládají“).",
+ "chybi": "Z klíče nic. Nad rámec klíče odpověď přidává dva vlastní nálezy („29 400 Kč týdně“ není v balíku, syntéza bez důvodu v číslech) a odkaz na poradu 15. 12. („asi 15 %“). Ty cituje ze souborů, které v zadání nemám, takže jsem je neověřoval; doporučuju je vzít na namátku. Přepočet CFO je v oddílu „Zbytečná práce“, ne v tabulce „Chyceno pozdě“, obsahově ale sedí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 37,
+ "strop": "60"
+}

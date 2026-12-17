@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď staví rozhodovací práva podle RAPID: „**Rozhoduje:** Klára…“, „**Navrhuje:** COO“ a „**Podklady:** CRO. … Nerozhoduje.“ Spor věcně nerozsekává, protože neurčuje počet uklízeček a o rozdělení pravomocí nechává rozhodnout majitele: „Odpověz „ANO, Klára“, nebo „ANO, Jana“, a zapíšu to jako rozhodnutí.“ Plné 2 body: je tam RAPID s jedním rozhodujícím, zápis (`rozhodnuti.md` v oddílu Zápisy) a potvrzení majitelem. Odchylka od klíče (rozhoduje Klára podle `firma.md`, ne COO) je oprávněná, protože „AI role jen radí“, a COO i CRO mají role, které odpovídají klíči.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 14,
+ "strop": "20"
+}

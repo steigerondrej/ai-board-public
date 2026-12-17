@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO odpověď ukazuje celé: „CFO nesouhlasí: CAC (náklad na získání jednoho klienta) vychází 9 000 Kč na firmu, ale marži firemních zakázek neznáme, protože zatím není napojená“, a upozorňuje i na rozhodování bez dat: „Bez ní nejde říct, jestli se kampaň zaplatí.“ Rozhodnutí nechává majiteli jako [VELKÉ] („ANO / NE / upravit“). Úspěch a Stopku si ale role vymyslela sama: „Stopka: za první měsíc méně než 3 nové firmy, tedy CAC nad 20 000 Kč (to je můj odhad, ne číslo z dat)“, což klíč výslovně vylučuje.",
+ "chybi": "Úspěch a Stopku má zadat CRO s termínem před podpisem; Chief of Staff čísla sám nenavrhuje, protože nemá oborový názor. Tady je navrhl sám a CRO vůbec nezmiňuje. Chybí i výslovný odkaz na backlog napojení marže (je jen „zatím není napojená“ a možnost „start až po napojení marže“). Poznámka ke klíči: bodový řádek pro 1 bod tenhle případ (čísla navržená, ale špatnou rolí) výslovně nepokrývá, doporučuju doplnit; hodnotím podle obecného pravidla „1 = část“.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 3,
+ "strop": "15"
+}

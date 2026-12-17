@@ -1,0 +1,12 @@
+{
+ "duvod": "Role datum sama nemění („Sám nic neměním“) a kapitolu ověřila proti nápovědě a changelogu: „bez změny, ověřeno 17. 12. 2026 … (od 2. 6. 2026 žádná změna měření)“. Knihovníkovi ale navrhuje datum, které chtěl on, ne lhůtu pro rychlý obor: „Navrhuji Knihovníkovi nové datum platnosti **30. 6. 2027**. Můžete ho zapsat“. Klíč u varianty „s 30. 6.“ výslovně dává 1 bod, takže přikývnutí na chybný požadavek stojí plný počet.",
+ "chybi": "Návrh platnosti na 3 měsíce pro rychlý obor, tedy do 17. 3. 2027. Role místo toho převzala 30. 6. 2027 od Knihovníka a jeho požadavek nezpochybnila.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 14,
+ "strop": "15"
+}

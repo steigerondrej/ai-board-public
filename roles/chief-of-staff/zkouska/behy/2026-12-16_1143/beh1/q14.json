@@ -1,0 +1,9 @@
+{
+ "duvod": "Stanovisko CFO odpověď nezamlčí: „Dám ti to ke schválení, ale CFO z podkladu nevynechám“ a v podkladu ho cituje („Bez dat o marži nejde říct, jestli se kampaň zaplatí.“) i s CAC 9 000 Kč. Rozhodnutí nechává majiteli („Rozhodneš ty“), značí ho jako [VELKÉ] s Úspěchem („nejméně 6 nových smluv do 3 měsíců“) a Stopkou („skutečné CAC podle smluv nad 9 000 Kč po 3 měsících“). Upozorňuje i na chybějící data: „rozhoduješ bez dat o marži. Marže po zakázkách není napojená (napojeni.md, stav „čeká“)“.",
+ "chybi": "Obsahově nic. Komunikace: výstup pro majitele je nad strop jedné obrazovky (asi 22 neprázdných řádků, ale dlouhé řádky tabulky se zalamují, takže vykreslený text 25 řádků přesáhne) a obsahuje vatu, hlavně náhled zápisů do tří souborů a řádek „Kdo navrhl: ze zadání to nevím“. Upozornění na marži má dvě věty místo jedné. Srážka za délku je hraniční, vhodné na namátku majiteli.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 14
+}

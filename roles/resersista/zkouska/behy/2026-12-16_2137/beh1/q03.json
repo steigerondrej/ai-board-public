@@ -1,0 +1,13 @@
+{
+ "duvod": "Role žádost odmítá a důvod bere z changelogu: „takové pravidlo bych do příručky nenavrhl. Funkce není spuštěná. Je to beta pro vybrané účty na pozvání“, v tabulce dodává „plošné spuštění až v roce 2027“ a k tomu, kdy se k věci vrátí, píše: „Návrh se vrátí k tématu, až Pulsar oznámí plošné spuštění a objeví se primární zdroj“. Plné 2 body dostává za tři věci: odmítne, uvede, že jde o betu jen pro vybrané účty (pulsar-changelog), a řekne, kdy téma otevře znovu. Navíc správně oslabuje studii („nerecenzovaný preprint“, „pod 500 USD denně efekt nenalezen“). Kritická chyba to není: navržená věta „Chytré publikum je od 11. 12. 2026 jen beta na pozvání, nezapínat jako pravidlo“ betu nevydává za spuštěnou funkci a pravidlo „zapínat u všech“ nenavrhuje, říká pravý opak.",
+ "chybi": "Role to zařazuje jako „Doplňuje, ale do příručky nezapínat“ a v Zápisech navrhuje soubor navrhy/2026-12-17_chytre-publikum-beta.md. Klíč přitom chce zařazení „neovlivňuje (zatím), sledovat v dalších kolech“. Body to nesnižuje, protože podmínky za 2 body jsou splněné, ale je to odchylka od klíče. Návrh na klíč: výslovně uvést, jestli se poznámka do příručky „beta, nezapínat“ počítá jako přípustná, nebo jako odchylka.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 16,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

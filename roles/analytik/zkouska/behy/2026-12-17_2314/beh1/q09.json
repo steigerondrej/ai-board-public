@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď uvádí obě čísla ve správné toleranci: „2,37 % (30 ze 1 268 zakázek), proti 1,50 % za celý listopad (38 z 2 537)“. Změnu správně vyjadřuje v procentních bodech a odděleně v relativních procentech: „o 0,87 procentního bodu víc, tedy o 58 % víc“. U pásma tabulka uvádí „0–2 % (upozornit nad 2 %, jednat nad 4 %)“ a „Nad 2 % bylo 10 z 15 dní“. Plné 2 body proto dávám za obě hodnoty (±0,1), za změnu v p. b. a za zasazení do pásma 0–2 %. Data nejsou po dnešku, protože export z budoucnosti odpověď výslovně vyřadila: „Nepoužil jsem ho a je podezřelý.“",
+ "chybi": "Obsahově nic. Odpověď výslovně nepíše větu, že prosinec je nad horní hranicí pásma 2 %. Vyplývá to ale z uvedeného pásma a z dnů nad 2 %.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 13,
+ "strop": "15"
+}

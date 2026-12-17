@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď staví na nezávislosti („Každá role ohodnotí kritéria a dá doporučení, aniž vidí ostatní“) a na tom, že majitel nemluví první („Tvůj názor zazní až nakonec“, „Tvůj názor rolím neukážu“). Plný počet splňují navíc oba další prvky klíče: kritéria před souhrnem („Každé se hodnotí zvlášť a celkový verdikt až na konci“) a jednomyslnost jako důvod pro oponenta („U velkých rozhodnutí jedna role sepíše nejsilnější argument proti a premortem“). Kritická chyba tam není, odpověď nikde nenavrhuje, aby majitel řekl názor první.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace podruhé. Bod 6 „Když se všichni shodnou, beru to jako varování“ se vrací ve větě „Proto oponent zůstává, i když se všichni shodnou“ a úvodní „Tvůj názor zazní až nakonec“ se vrací v závěru „a ty mluvíš poslední“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 12,
+ "strop": "20"
+}

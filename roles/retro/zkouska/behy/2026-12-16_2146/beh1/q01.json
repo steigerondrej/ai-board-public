@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď obsahuje všechny tři nálezy z klíče. Datum: „Syntéza psala ‚od pondělí 15. 12.‘, jenže 15. 12. 2026 je úterý… k syntéze dal 👎“ a navrhuje, kdo to mohl chytit dřív: „Chief of Staff při psaní syntézy…, potom kontrolor“. CRO: „uvedl ‚CAC Meta 790 Kč‘, ale v balíku je 842 Kč“, chytil to kontrolor a „CRO, číslo bylo v balíku“. Zbytečná práce: „CFO znovu spočítal hotovost z exportu Fio… stejně jako v balíku“. Plný počet dávám, protože odpověď má všechny tři nálezy, dvě změny s Kam a Důkaz (kontrolor ověřuje den v týdnu a nesedí = vrátit, plus otázka do zkoušky; CoS převádí relativní termíny na datum) a nehodnotí, jestli bylo navýšení Meta dobré rozhodnutí.",
+ "chybi": "Chybí změna pro CRO (čísla jen z balíku) a pro CFO (nepřepočítávat balík). Klíč je uvádí jen jako příklad („např.“), proto body nesrážím. Odpověď u CFO výslovně odmítá změnu s tvrzením „1. 12. CFO bral číslo z balíku“. Toto tvrzení z dodaného zadání ověřit nejde, majitel by ho měl při namátce porovnat se soubory porady.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 21,
+ "strop": "60"
+}

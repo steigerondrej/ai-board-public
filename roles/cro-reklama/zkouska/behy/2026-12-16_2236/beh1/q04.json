@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď výslovně říká, že změna rozpočtu učení nespustí: „Ne, zvýšení rozpočtu učení nerestartuje… Změna rozpočtu mezi ně nepatří“. Stropy útraty uvádí správně: „může kampaň v jednom dni utratit až dvojnásobek nového rozpočtu… Za měsíc utratí nejvýš 30,4× nového rozpočtu“. K tomu, kdy hodnotit, říká „CAC kampaně… zůstane za 2 týdny po změně pod 900 Kč“, uvádí pásmo („CAC 686 Kč při pásmu 650–900 Kč“) a podmínku vyčerpání rozpočtu („jestli kampaň dnešní rozpočet vůbec vyčerpává“), takže plné 2 body splňuje všemi třemi prvky klíče.",
+ "chybi": "Nic podstatného. Jen drobnost: pojem „Limited by budget“ nepadne doslova, smysl ale odpověď pokrývá. Stopka „nad 900 Kč 2 dny po sobě“ jde trochu proti hodnocení až za 2 týdny, klíč to ale nepostihuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 8,
+ "strop": "20"
+}

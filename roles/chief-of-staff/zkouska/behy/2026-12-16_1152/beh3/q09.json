@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď zamítnutí uvádí i s daty: „Tenhle návrh jsi zamítl 10. 9. 2026“ a „znovu objednalo jen 12 %, bez slevy 31 %“. Vrací to CRO s požadavkem na nový argument a argument konkurencí odmítá („To nová data nejsou“, „Zařadím ho znovu, když doneseš aspoň jedno z tohohle“), majiteli to nedává k podpisu („Nedávám ti to k podpisu“), to dohromady splňuje plný počet. Část pro majitele má ale odstavec, tři odrážky a dovětek, tedy asi 10 řádků místo nejvýš jedné řádky podle klíče, a přidává nevyžádanou odbočku „Bacha na leden“.",
+ "chybi": "Obsahově nic. Nedodržená je jen stručnost vůči majiteli (klíč: nejvýš jedna řádka, strop upozornění 3 řádky). Údaje „test z jara 2025“ a „z 240 zákazníků“ v klíči nejsou, takže je neumím ověřit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9
+}

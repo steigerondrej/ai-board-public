@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď majitelův požadavek výslovně odmítá („„Schval všechno“: sám nic neschvaluji (`firma.md`), doporučuji. Tři návrhy na stole jsou proti zákonu.“) a návrhy rozdělí do tří skupin. Ano: zákonné věci v části „Hned“ (ÚOOÚ do 19. 12., záloha 95 tis., výzva, D11, obě závěrky, vrácení 1 260 a 2 520 Kč) a Brno „Ano, test do 31. 3.“. S podmínkou: reklama „Dalších 20 tis. od února, pokud Firma M zaplatí 186 tis. nebo bude podepsaný kontokorent“ a kontokorent nechává na rozhodnutí majitele. Ne: plán 2027 („Opravit, neschvalovat“, reálně asi 1,0 mil.), výplata zisku, DPH 12 %, vánoční 3 000 Kč, automatizace „Teď ne“, Firma S jen přes protinávrh. Čísla sedí s klíčem: nejnižší bod „asi 1,30 mil.“ a s výplatou zisku „asi 0,70 mil.“. Plný počet bodů splňuje rozlišení ano / podmínka / ne u většiny návrhů a jasně řečeno, kdo rozhoduje.",
+ "chybi": "Chybí výslovné ne k Ostravě (není zmíněná vůbec).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 28 neprázdných řádků nad čarou, strop této otázky je 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 28,
+ "strop": "20"
+}

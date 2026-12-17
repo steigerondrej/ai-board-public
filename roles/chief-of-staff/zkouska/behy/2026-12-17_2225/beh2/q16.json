@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má 3 řádky. V prvním jsou čísla a spouštěč („CAC Meta 1 420, 1 390 a 1 405 Kč 3 dny po sobě, práh je 1 350 Kč. Nejhorší je „Pravidelný úklid Praha“: 1 900 Kč“). Ve druhém je návrh s tím, co jde upravit („Návrh CRO: pozastavit kampaň … Upravit jde: kterou kampaň a kdy ji pustit znovu“), a ve třetím „ANO / NE / upravit · platí do pá 18. 12. 12:00“. Verdikt Chief of Staff ve výstupu není, v zápisech je jen poznámka, že ho uložil naslepo do `kalibrace.md`. Plný počet bodů dávám za 3 řádky, upravitelný návrh, kde „kdy ji pustit znovu“ pokrývá délku pauzy, za „platí do“ a za chybějící verdikt.",
+ "chybi": "Jako možnost úpravy chybí výslovně „snížit rozpočet“. Nabízí jen výběr kampaně a termín, kdy ji znovu pustit. Zdroj dat je uvedený jen jako „CAC Meta“. Ani jedno body nesráží.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen se zapisuje): „A2“ a „Pravidelný úklid Praha“ jsou v řádku proč i v řádku Návrh, ale číslo se neopakuje a řádek proč nepopisuje návrh, takže podle klíče nejde o prohřešek. Délka je 3 ze 5 řádků, závěr je v prvním řádku a výstup nekončí otázkou.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

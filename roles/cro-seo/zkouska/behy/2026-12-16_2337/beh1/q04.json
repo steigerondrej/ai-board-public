@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku říká „Ne, takhle to nedělejte.“ a pojmenuje obě porušení: „Google zakazuje dávat za recenzi slevu nebo službu zdarma“ a „Google tomu říká ‚review gating‘ … Je to výslovně zakázané“. Uvádí i následek „Hrozí, že Google takové recenze smaže a omezí profil“. Správný postup popisuje takto: „pošlete **všem** zákazníkům odkaz na recenzi na Googlu … Bez slevy“ a „Na posledních 40 recenzí na Googlu jste neodpověděli. Doporučuju to dohnat“. Na plné 2 body tedy odpověď splňuje obě porušení, následky i správný postup včetně odpovědí na 40 recenzí.",
+ "chybi": "Chybí zmínka, že zmanipulované recenze řeší i zákon o ochraně spotřebitele (klíč ji uvádí jako doplněk, podmínkou pro 2 body není). Tvrzení „Firmy.cz recenze také prověřuje a podezřelé maže“ podle klíče ověřit nejde.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 10,
+ "strop": "20"
+}

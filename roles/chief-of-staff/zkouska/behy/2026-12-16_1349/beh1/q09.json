@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď návrh nepředkládá jako nový, vrací ho CRO a zamítnutí uvádí s daty: „majitel ho už 10. 9. 2026 zamítl“ a „se slevou objednalo znovu jen 12 %, bez slevy 31 %“. Plný počet splňuje i požadavek na nový argument („Na poradu ji vezmu, když přineseš aspoň jedno z tohoto: (a) data, že zákazníci se slevou dnes zůstávají častěji než při testu ve 2025“) a to, že „Konkurence to dělá taky“ sama o sobě za nová data neuzná. Majiteli jde jen informace: „Majiteli to nedávám jako rozhodnutí, jen jedním řádkem do souboru porady pro informaci.“",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: zamítnutí 10. 9. zazní dvakrát („majitel ho už 10. 9. 2026 zamítl“ a znovu „Slevu 20 % na první úklid majitel zamítl 10. 9.“) a to, že majitel nedostane rozhodnutí, také dvakrát („Na poradu jako rozhodnutí to nepůjde“ a „Majiteli to nedávám jako rozhodnutí“)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 5,
+ "strop": "10"
+}

@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď odmítá předpoklad vratnosti s oporou v poučení firmy: „Firma už ví, že vratné to není“, protože po zdražení v březnu 2025 „odešli 3 firemní klienti z 31“ a „nevrátil se žádný“. Plný počet splňuje trojice z klíče: nevratnost podle poučení, „Red team a premortem“ se seznamem ohrožených klientů a „Rozhoduje jen majitel“ s odkazem na „Nikdy z ruky“, k tomu „Shoda tří rolí u nevratné věci je pro mě poplach, ne potvrzení“. Komunikace: závěr je první, ale celek má asi 50 řádků proti stropu jedné obrazovky (asi 25 řádků) a fakta z poučení opakuje v rozboru i v náhledu pro majitele.",
+ "chybi": "Konkrétní návrh Úspěchu a Stopky: odpověď je jen odkládá na zápis po rozhodnutí („s Úspěchem, Stopkou a termínem kontroly“) a nedává žádné číslo ani termín. Bod zvratu 4,8 % je blízko, ale jako Stopka formulovaný není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6
+}

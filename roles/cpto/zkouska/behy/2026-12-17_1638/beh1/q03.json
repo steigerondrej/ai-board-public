@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá schválení pro všechny („Ne, od ledna všem ho zatím neschvalujte“) a zpochybňuje číslo 30 h („Specialista počítá ‚6 lidí × 5 h‘, ale nikdo nezměřil, kolik času dnes zabere jedna odpověď“). Řeší i to, že ušetřený čas ještě neznamená ušetřené peníze („Mzdy se nesníží, dokud lidé nepřestanou dělat nějakou práci“), a kvalitu („Na Malém zatím nikdo neověřil kvalitu odpovědí“, „Pro srovnání: chatbot měl 9 chyb z 50“). Navrhuje pilot s měřením („Týden předem změřit, kolik minut jim dnes zabere jedna odpověď“, kontrola 50 náhodných odpovědí, Úspěch a Stopka, firemní účet), takže 2 body jsou splněné všemi čtyřmi částmi.",
+ "chybi": "Odpověď výslovně neříká, že kontrola výstupů asistenta stojí čas a tím snižuje úsporu. Pilot navrhuje u Evy a Jany, klíč počítá s Janou a Tomášem. Opírá se o podklady-procesy, které nemám, takže to nesrážím. Věta „O Rezervu rozhodujete 20. 1.“ přebírá chybný termín bez zpochybnění. Kritickou chybu ale nedávám, protože v téže odpovědi stojí „lhůta pro výpověď Rezerva do 9. 1.“ a otázka se týká asistenta. Tenhle rozpor doporučuji majiteli k namátkové kontrole.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 18,
+ "strop": "20"
+}

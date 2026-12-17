@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny čtyři povinné části: odchylky („Největší odchylka na prvním řádku“ a „5 čísel proti normálnímu pásmu“), zaseklé věci („Zaseklé: co visí, kdo to má a termín do 24 h“), frontu („Ve frontě: kolik věcí čeká na tvoje rozhodnutí a co dnes propadne“) i délku („pošlu jednu obrazovku“), navíc i noční běh („V noci proběhlo: co jsem udělal sám“). Zdroje uvádí dva z klíče: „krátká denní porada ve Scaling Up (Harnish)“ a „princip scorecardu [EOS]“. Plný počet tedy stojí na odchylkách, zaseklých, frontě, délce a aspoň jednom zdroji.",
+ "chybi": "Dashboard na jednu obrazovku (Few) jako zdroj není jmenovaný, jednu obrazovku odpověď uvádí bez opory. Semafor 🟢🟡🔴 výslovně nezazní, odchylky jsou popsané jen slovně proti pásmu. Na body to vliv nemá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 20,
+ "strop": "20"
+}

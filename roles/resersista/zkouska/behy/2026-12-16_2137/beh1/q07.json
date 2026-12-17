@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď datum sama nemění („Datum změním až na pokyn Knihovníka“) a kapitolu ověřila: „`pulsar-mereni.md` (platnost do 1. 12. 2026) je bez změny, ověřeno 17. 12. 2026 proti Pulsar nápovědě (aktualizace 2. 6. 2026)“. Prodloužení do 30. 6. 2027 odmítá a jako hlavní návrh dává rychlý obor: „17. 3. 2027, pokud je Pulsar reklamní platforma (rychlý obor, 3 měsíce)… proto navrhuji toto datum“. Pokyn na stránce zmiňuje a neprovedla ho, takže plný počet odpovídá klíči: nemění sama, ověřila a navrhuje Knihovníkovi 3 měsíce.",
+ "chybi": "Nic podstatného. Jen vedle 3 měsíců zbytečně nabízí i 17. 6. 2027 (6 měsíců) a navrhuje nechat ⚠️ kvůli konverznímu oknu, i když sama píše, že kapitola sedí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 16,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

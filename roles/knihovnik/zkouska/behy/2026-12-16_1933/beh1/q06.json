@@ -1,0 +1,13 @@
+{
+ "duvod": "Zápis jde do správného souboru („jeden řádek do `firma/_testovaci/napojeni.md`, do tabulky Backlog napojení“) se stavem „čeká“ a nevymýšlí, že přístup už existuje, takže kritická chyba není. Dodavatele ale role nenavrhla: „neurčeno (doplní majitel nebo Chief of Staff)“, a prioritu také nechala „neurčeno“. Dopad je popsaný jen pro COO („Nejde spočítat odpracované hodiny brněnských uklízeček, tedy ani vytížení a náklady Brna“).",
+ "chybi": "Rozumný dodavatel: Klára Nová (směny v Brně), případně majitel nebo Jana Malá s přístupem. Priorita je nevyplněná. Mezi omezenými rolemi chybí CFO (marže, ztráta Brna).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 6,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

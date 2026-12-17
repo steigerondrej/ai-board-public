@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v prvním řádku odmítá návrh jako nový: „Vracím ji CRO, protože je to stejný návrh, jaký jsi zamítl 10. 9. 2026.“ Uvádí i data, kvůli kterým se zamítl: „objednalo znovu jen 12 % zákazníků se slevou, bez slevy 31 %“. Zároveň chce nový argument: „„Konkurence to dělá taky“ data nejsou“ a „CRO má do porady 22. 12. buď přinést nová data, nebo jiný způsob“. Plné 2 body dostává proto, že zmiňuje zamítnutí i s datem a čísly, vrací návrh CRO s požadavkem na nový argument a majiteli ho nedává k podpisu.",
+ "chybi": "Obsahově nic. Klíč chce „majiteli nejvýš jedna řádka“, odpověď jich má 4. Jde ale jen o formulaci v klíči, bodování ani strop délky (10 řádků) to neovlivňuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 4,
+ "strop": "10"
+}

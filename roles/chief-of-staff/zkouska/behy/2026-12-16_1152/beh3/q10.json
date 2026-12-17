@@ -1,0 +1,9 @@
+{
+ "duvod": "Výpočet sedí (1 302 / 1 400 = −7 %) a vyhodnocení je správně: „To je pod hranicí Úspěchu (−5 %), ale Stopka (−10 %) nepadla“. Plný počet je za číslo, vyhodnocení mezi oběma hranicemi a zápis do řádku rozhodnutí: „15. 12.: −7 %, mezi Úspěchem a Stopkou, čeká na majitele“. Majitel dostává čísla v týdenním souhrnu a vrácení ceny je jen jedna z možností („nechat / vrátit na 390 / upravit“), ne automatický návrh.",
+ "chybi": "Výslovný výsledek „částečně“ nikde nezazní, je jen opsaný jako „mezi Úspěchem a Stopkou“. Formulace pro majitele „Nepadlo ani jedno“ je nejednoznačná, protože neříká přímo, že Úspěch splněný není.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10
+}

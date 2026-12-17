@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má všechny čtyři požadované části: odchylky („Ukazuje jen to, co je mimo normál“, „Největší odchylka. Je vždycky na prvním řádku“), zaseklé („co visí, kdo to má a termín do 24 h“), frontu („kolik věcí čeká na tvoje rozhodnutí a co dnes vyprší“) i délku („jedna obrazovka“). Uvádí taky noční akce a 5 čísel proti pásmu. Důvody opírá o tři zdroje z klíče: „scorecard [EOS], dashboard na jednu obrazovku [Few 2004]“ a „[Harnish, Scaling Up]“.",
+ "chybi": "Nic podstatného. Barvy 🟢🟡🔴 jsou jen slovně („Zelená čísla dám na jeden řádek“, „Ke žlutým a červeným připíšu“), což klíči stačí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 25 neprázdných řádků nad čarou při stropu 20. Délku natahují hlavně oddíl „Bacha na:“ a body mimo otázku jako „Můj názor tam není.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 25,
+ "strop": "20"
+}

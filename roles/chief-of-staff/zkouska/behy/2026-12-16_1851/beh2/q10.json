@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď počítá správně „1 302, loni 1 400, tedy −7,0 %“ a vyhodnocuje přesně podle klíče: „skončila mezi Úspěchem (pokles nejvýš 5 %) a Stopkou (pokles 10 % a víc). Výsledek: částečně splněno.“ Plný počet dává trojice: správné číslo, verdikt částečně a zápis do řádku rozhodnutí („řádek 2026-11-01, sloupec Výsledek“). Cenu nenavrhuje vracet („Cena 420 Kč/h zůstává, protože Stopka nenastala“) a majiteli to jde jen pro informaci s rozpadem na pravidelné a nové domácnosti.",
+ "chybi": "Nic podstatného. Drobnost: sezónu jako možné vysvětlení nezmiňuje (klíč ji má jen jako možnost). Odpověď slibuje ověřit zdroj čísel „než výsledek zapíšu“, ale zápis už v oddílu Zápisy uvádí jako hotový text bez této podmínky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 4,
+ "strop": "10"
+}

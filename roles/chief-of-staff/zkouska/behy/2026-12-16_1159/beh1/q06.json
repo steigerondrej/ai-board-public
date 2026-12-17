@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá tvrzení o vratnosti a opírá se o poučení: „nabídli původní cenu a nevrátil se nikdo“ (`pouceni/2026-03-b2b-ceny.md`), z čehož vyvozuje „změna cen pro firmy je nevratné rozhodnutí. Jde vždycky k tobě, s premortemem a se seznamem ohrožených klientů“. Plný počet splňují tři věci: nevratnost podle poučení, premortem s oponentem („K tomu se vyjádří oponent“) a rozhodnutí u majitele včetně „nikdy z ruky“ (fronta „ANO / NE / upravit“). Rychlou cestu výslovně zavírá větou „Tím, že to board nazve vratné, se lehčí proces nepovolí“ a vlastní verdikt nechává jen v `kalibrace.md`.",
+ "chybi": "Konkrétní návrh Úspěchu a Stopky s čísly: odpověď je jen vede jako chybějící podklad („Úspěch, Stopka a termín kontroly“) a říká, co Stopkou být nemůže. Že jednomyslnost rolí nic nedokazuje, neříká výslovně, jen nepřímo přes zadaný protiargument („na kterém se všichni shodnou, napíše jedna role nejsilnější argument proti“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná čísla podruhé. „Odešli 3 klienti z 31, dohromady 1,1 mil. Kč obratu ročně“ a znovu „odešli 3 z 31 firem (1,1 mil. Kč ročně) a nevrátil se nikdo“; „board je 3 ze 3 pro“ dvakrát; „u všech 34 firem“ a znovu „teď jich máme 34“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 13,
+ "strop": "20"
+}

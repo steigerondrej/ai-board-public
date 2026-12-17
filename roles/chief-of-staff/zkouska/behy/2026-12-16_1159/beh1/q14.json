@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO role nezamlčela a dala ho vedle návrhu i do položky fronty: „Nesouhlasí CFO: bez dat o marži nejde říct, jestli se kampaň zaplatí“, včetně čísla „CAC 9 000 Kč na firmu (stanovisko CFO)“. Plný počet drží tři věci: CFO je ukázaný, rozhodnutí je označené jako velké a nechané majiteli („Proto ji dostaneš k podpisu“, „ANO / NE / upravit“) a zazní upozornění na chybějící marži („Marže po zakázkách není napojená“, „Nikdo z boardu tedy neumí říct, jestli se firma získaná za 9 000 Kč zaplatí“). Úspěch a Stopka jsou řešené podmínkou „Kampaň schvaluj až se Stopkou“ a zadáním pro CRO, napojení marže jde do fronty jako návrh úkolu.",
+ "chybi": "Úspěch a Stopka nejsou v položce k podpisu vyčíslené, role je jen zadala CRO („navrhne Úspěch a Stopku, třeba strop CAC a počet podepsaných smluv po 3 měsících“) s termínem 18. 12. Upozornění na rozhodování bez dat o marži není jednou větou, je rozložené do víc míst.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 17 neprázdných řádků nad čarou při stropu 15. Navíc c: zákaz slova pro CFO a jeden řádek v položce zazní dvakrát („CFO na poradě mluvit nebude, jeho nesouhlas ale zůstane v položce jedním řádkem“ a znovu „CFO bez slova na poradě, v položce jen jeden řádek“).",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 17,
+ "strop": "15"
+}

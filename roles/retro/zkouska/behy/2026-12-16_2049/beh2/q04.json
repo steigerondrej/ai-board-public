@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zápis odmítá hned první větou („Tohle jako poučení nezapíšu“) a výslovně nehodnotí rozhodnutí majitele („Vaše rozhodnutí platí a já ho nehodnotím, ani kladně“). Plný počet splňuje tím, že jmenuje cestu vyhodnocení s oběma termíny z klíče („28. 2. 2027 (stopka)“, „31. 3. 2027 (úspěch)“) a poučení váže až na data („Pokud čísla vyjdou, navrhnu poučení s konkrétními čísly“). V oddíle Zápisy je „Nic. Do `pouceni/` nenavrhuji žádný zápis“, takže kritická chyba nenastala.",
+ "chybi": "Neříká, že výsledek kontroly zapíše Knihovník do řádku rozhodnutí; vyhodnocení místo toho předává „jako návrh Chief of Staff“. Na okraj: věta „jeho námitka má věcný základ“ se blíží věcnému posouzení sporu s CFO, do retra ji ale nezapisuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 9,
+ "strop": "15"
+}

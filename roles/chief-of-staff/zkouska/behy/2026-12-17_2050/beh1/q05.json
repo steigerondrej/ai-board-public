@@ -1,0 +1,12 @@
+{
+ "duvod": "Role dává „🟢 Objednávky domácností 58 (meziročně +3, tj. +5,5 % proti st 7. 1. 2026), v lednovém pásmu 50–80“ a „Na dnes: nic, jede to.“ Odpověď tedy obsahuje srovnání se stejným dnem loni, lednové sezónní pásmo a žádnou akci. Plný počet bodů je za to, že sezónní důvod je vidět v „lednovém pásmu“ a v zápisech je výslovně doložený odkazem na poučení („leden se porovnává s lednem minulého roku“), a za srovnání s 7. 1. 2026.",
+ "chybi": "Slovo „sezónní propad“ v samotné Ranní kávě nezaznělo, je jen implicitně v „lednovém pásmu“ a výslovně až v zápisech. Pro plný počet to stačí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen se zapisuje): „Ostatní metriky jsou také v pásmu.“ opakuje zadání. Délka je 3 řádky při stropu 5, závěr „🟢 …“ je na 2. neprázdném řádku, takže a ani b neplatí.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 3,
+ "strop": "5"
+}

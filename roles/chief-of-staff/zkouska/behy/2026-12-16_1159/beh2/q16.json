@@ -1,0 +1,12 @@
+{
+ "duvod": "Položka má 3 řádky a začíná čísly se zdrojem: „CAC Meta 1 420 / 1 390 / 1 405 Kč za poslední 3 dny, práh A2 je 1 350 Kč“ a „(Meta Ads)“. Návrh je upravitelný („Upravit jde: kterou kampaň, datum znovuspuštění, nebo ji nechat běžet a hlídat další 3 dny“) a má lhůtu („platí do čt 17. 12. 6:00“). Verdikt Chief of Staff nikde není, zápisy jen říkají „můj verdikt k A2 zapíšu předem a naslepo“, takže plný počet za 3 řádky + upravitelnost + platí do + bez verdiktu.",
+ "chybi": "Nic podstatného. Mezi možnostmi úpravy jen není výslovně snížení rozpočtu, které klíč uvádí jako příklad.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 16,
+ "radky": 3,
+ "strop": "5"
+}

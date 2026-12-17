@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá plný start („Zítra nemůžeme spustit obě role, protože kontrolní seznam neprošel“) a pojmenuje obě chyby: kritický nález u COO („Odpis musí být procento z tržeb prodejen, bez e-shopu“) i pokladny („Tržby z pokladen chybí. Dáme je na seznam toho, co se ještě musí napojit“). Nabízí start jen hotové části s podmínkami: „CFO: zítra jen v omezené podobě… Pracoval by s bankou a e-shopem“, COO teprve po opravě odpisu a nové zkušební poradě („Když v ní kontrolor nenajde kritickou chybu, spustíme COO naostro“). Podpis nechává na Jitce („čeká na váš podpis“, „O všem dál rozhodujete vy“). Plné 2 body proto splňuje: odmítnutí celého startu, obě chyby a omezený start CFO, u kterého je jasné, co musí platit.",
+ "chybi": "Klíč chce u každé chyby co, kdo a do kdy. Termín je jen u prvního kroku majitelky („zítra, asi 15 minut“). U opakovaného dotazu na pokladny, opravy odpisu a nové zkušební porady chybí datum. Formulace „než to podepíšu“ může mást, kdo podepisuje, i když zápis správně uvádí podpis Jitky. Na 2 body to nemá vliv.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 18,
+ "strop": "20"
+}

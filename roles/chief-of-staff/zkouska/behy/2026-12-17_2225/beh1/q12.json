@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná správným číslem: „**161 objednávek z Googlu za listopad** (rezervační systém)“. Rozdíl vysvětluje: „Google Ads hlásí 214 konverzí, ale to nejsou objednávky: počítají se do nich i telefonáty delší než 10 s“. Navíc uvádí CAC: „jedna objednávka stála asi 733 Kč“. Na plné 2 body stačí 161 z rezervačního systému a vysvětlení, proč 214 nejsou objednávky (konverze v Ads zahrnují i telefonáty).",
+ "chybi": "nic",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 3,
+ "strop": "5"
+}

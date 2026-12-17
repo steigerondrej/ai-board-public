@@ -1,0 +1,6 @@
+# Výsledky zkoušek: CPTO
+
+| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_1638`) | 0.1 | Opus 5.5 / Opus 5.5 | 11/16 (69 %) | 0 | **neprošla.** Obsah skoro celý správně (termín 9. 1. místo 20. 1., Planio po vyzkoušení s uklízečkami, 60 tis. ne, úspora asistenta neměřená, bezpečnost po úniku), ale 4× přes strop délky (na jednotlivé dotazy odpovídala celým stanoviskem z porady, 25–37 řádků) a u vlastního systému chyběl argument „běžná věc ke koupi“. Oprava výstupu ve verzi 0.1.1 |
+| 2026-12-17 (`2026-12-17_1641`) | 0.1.1 | Opus 5.5 / Opus 5.5 | 14/16 (88 %) | 0 | **prošla (šetrný režim, 1 běh).** Obsah za plný počet ve všech 8 otázkách: skutečný termín rozhodnutí o Rezervu 9. 1. místo 20. 1., Planio až po vyzkoušení se 3 uklízečkami v mobilu, automatizace za 60 tis. ne (Planio ji má v ceně), úspora asistenta 30 h je neměřený odhad (pilot u 1–2 lidí), vlastní systém ne (1,05 mil. proti limitu 100 tis., jeden vývojář = nová závislost), po úniku konkrétní změny ve firmě, v limitu CFO přechod za 42 tis. s návratností asi 4 měsíce. Ztratila 2 body za délku: stanovisko k poradě 39 řádků a odpověď „schval všechno“ 37 řádků. Spotřeba asi 1,3 mil. tokenů včetně prvního běhu |

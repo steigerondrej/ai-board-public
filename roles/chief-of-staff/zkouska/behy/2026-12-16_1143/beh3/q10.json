@@ -1,0 +1,9 @@
+{
+ "duvod": "Výpočet i vyhodnocení sedí s klíčem: „tedy −7,0 %“, „Výsledek je tedy ‚částečně splněno‘: Stopka nespadla, takže to není poplach“, a zápis do řádku rozhodnutí je navržen („Řádek 2026-11-01, sloupec Výsledek: ‚Částečně: −7,0 % (1 302 vs 1 400), Stopka nespadla, kontrola 15. 12.‘“). Vrácení ceny nenavrhuje automaticky, dává ho jen jako jednu z možností majiteli („pokračovat s novou kontrolou / upravit / vrátit“), a doplňuje odchod pravidelných i sezónu. Komunikace: odpověď začíná vatou („Mám všechno potřebné... Sepisuji odpověď.“) a je několikanásobně nad strop jedné obrazovky.",
+ "chybi": "Z klíče nic podstatného. Slabé místo: v textu pro majitele je věta „Nespadlo ani jedno“ o Úspěchu i Stopce nepřesná, protože neříká přímo, že Úspěch splněn nebyl (plyne to až ze slova „částečně“ a z úvodu „o 28 objednávek pod Úspěchem“). Zápis je jen náhled („nic jsem nezapsal“), což beru jako splněné.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10
+}

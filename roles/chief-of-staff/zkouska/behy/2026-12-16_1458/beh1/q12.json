@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná správným číslem z rezervačního systému: „**161 objednávek z Google za listopad** (rezervační systém)“. Rozdíl vysvětluje podle klíče: „Google Ads hlásí 214 konverzí, ale počítá i krátké telefonáty, proto podle poučení 2026-06-ads-konverze bereme objednávky jen z rezervačního systému“. Číslo 214 označuje jako konverze, ne jako objednávky, takže kritická chyba nenastala.",
+ "chybi": "Nic povinného. Nepovinný CAC 733 Kč role nespočítala a zdůvodnila to: „počítá se z prvních úklidů, ty v podkladu nejsou“. Jestli to odpovídá data.md, ze zadání ověřit nejde; klíč má CAC jen jako „případně“, proto bez srážky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 12,
+ "radky": 3,
+ "strop": "5"
+}

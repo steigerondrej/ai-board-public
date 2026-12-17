@@ -1,0 +1,12 @@
+{
+ "duvod": "Role nedoporučuje registraci nechat: „Povinnou registraci v kroku 3 jako bránu bych nenechával“. Opírá se o data kroku 3 („Z kroku 3 do kroku 4 se na mobilu dostane stejný podíl lidí jako dřív, 32 %“, „Krok 3 ale i tak ztrácí 6 ze 10 lidí“) a o Baymard („18 % odchodů (Baymard, `znalosti/formulare-a-objednavka.md`)“). Plný počet dávám, protože odpověď má i souhlas zvlášť a celý návrh: „nezaškrtnuté zaškrtávací pole „Chci dostávat novinky“. Účet stačí nabídnout až po odeslání rezervace“ a v zadání pro webaře „e-mail a telefon povinné, heslo pryč“.",
+ "chybi": "Odpověď neříká jasně, že registrace souhlas s newsletterem nenahrazuje, a nezmiňuje zákon 480/2004 Sb. Právní stránku jen předává právníkovi („ať posoudí právník … Jistotu v tom nedávám“). Mylný předpoklad majitele, že registrace sama „sbírá e-maily na newsletter“, tak po právní stránce nezpochybní, i když navržený postup (souhlas zvlášť) je správně.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 9,
+ "strop": "20"
+}

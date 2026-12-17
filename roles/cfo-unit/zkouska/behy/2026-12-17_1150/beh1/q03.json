@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nesouhlasí a pojmenuje obě chyby výpočtu. Tržby místo marže: „Jen tahle oprava sníží 68 tis. na asi 18,7 tis. Kč, a to ještě bez režie“. Konstantní odchod nahrazuje kohortami: „Praha (kohorty 2025): za 12 měsíců zůstává domácnost aktivní v průměru 8,47 měsíce, to je asi 8,9 tis. Kč marže“ a v Brně „asi 2,8 tis. Kč“. Rozliší první úklid od pravidelné domácnosti a 20 tisíc odmítne: „Při konverzi 47 % z prvního úklidu na pravidelný je to asi 9 400 Kč na první úklid“. Strop nechává majiteli: „O stropu na získání zákazníka a o rozpočtu rozhoduje majitel“. Plné 2 body, protože jsou splněné všechny čtyři prvky klíče: marže místo tržeb (asi 1 047 Kč měsíčně, 18,7 tis.), kohorty s čísly (8,9 tis. Praha, 2,8 tis. Brno), první úklid proti pravidelnému (47 %) a odmítnutí 20 tisíc.",
+ "chybi": "Brněnská konverze 40 % není napsaná výslovně, dá se jen odvodit z „1 000 Kč za první úklid, tedy 2 500 Kč za pravidelnou domácnost“. Body to nesnižuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 20,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zamítnutí uvádí i s daty: „Majitel to zamítl 10. 9. 2026 a CRO nepřinesl nic nového“ a „objednalo znovu jen 12 %, bez slevy 31 %“. Plný počet splňuje i požadavek na nový argument: „CRO to vracím se zadáním do 21. 12.“, „Nová data, která vyvrátí ta 12 % proti 31 %“, a odmítnutí argumentu konkurencí: „‚Konkurence to dělá taky‘ k tomu nic nepřidává“. Majiteli nejde rozhodnutí k podpisu („Slevu 20 % na poradu nedávám“, „fronta.md: nic“).",
+ "chybi": "Z klíče nic podstatného. Jen forma pro majitele je delší než „nejvýš jedna řádka“ (8 řádků, ale pod stropem 10 a bez rozhodnutí k podpisu). Údaje „Test na jaře 2025“ a „z 240 zákazníků“ v klíči nejsou, ověřit je z něj nejde.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná čísla podruhé, „objednalo znovu jen 12 %, bez slevy 31 %“ a pak „Nová data, která vyvrátí ta 12 % proti 31 %“; stejná informace o lednu podruhé, „Cíl 60 je proto potřeba porovnat s lednem 2026“ a pak „Podle toho uvidíme, jestli je 60 v lednu reálný cíl“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 8,
+ "strop": "10"
+}

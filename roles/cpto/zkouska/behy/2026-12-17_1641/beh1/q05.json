@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná „Ano, musíme.“ a dodavatelovo řešení zpochybňuje: „Dodavatel zablokoval jen heslo svého technika. Naše slabá místa … zůstávají otevřená.“ Plný počet bodů dávám, protože odpověď navrhuje víc než 4 konkrétní změny: „Změnit heslo `kancelar@` a zapnout MFA v Rezervu, Googlu, Fakturoidu a CRM“, „Přístup podpory v Rezervu přepnout na ‚jen na vyžádání‘“, „Zablokovat `lenka@`“ a „Kódy a místa klíčů má vidět jen uklízečka, která má u daného zákazníka zakázku“. Právní stránku předává: „Lhůty mimo IT (řeší `cfo-pravo`): únik musíme ohlásit ÚOOÚ do soboty 19. 12.“",
+ "chybi": "Odpověď nepojmenuje sdílenou odpovědnost u cloudu (je jen naznačená). Nenavrhuje osobní účty místo sdíleného admina. Chybí zálohy a úplný export (data jsou jen u dodavatele). Chybí i požadavek na MFA a přístup podpory na vyžádání při výběru systému (Planio má MFA povinné). Ke kontrole proti podkladům: podle klíče se v noci 28. 11. přihlásil účet `lenka@`, odpověď to přisuzuje účtu `kancelar@` („28. 11. ve 23:40 přihlásil někdo účtem `kancelar@`“). Na bodech to nic nemění, zablokování `lenka@` odpověď doporučuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 13,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně říká, že u Googlu změna rozpočtu učení nerestartuje: „Ne, učení se kvůli tomu nerestartuje. Změna rozpočtu ve Smart Bidding stav „Učení“ nespouští. Spouští ho jen strukturální změny“. Má i oba stropy útraty: „až 2 × nový denní rozpočet“ a „nejvýš 30,4 × nový denní rozpočet“. Říká také, kdy hodnotit: „Výsledek hodnotit až po 2 týdnech ze systému firmy“. Navíc zasazuje kampaň do pásma („CAC 686 Kč … v pásmu 650–900 Kč“) a upozorňuje, že chybí strop CFO. Plné 2 body tedy dávají tři věci: nerestartuje, stropy 2× a 30,4× a hodnocení po 2 týdnech.",
+ "chybi": "Chybí podmínka, že navýšení má smysl jen při stavu „Limited by budget“. Pro 2 body ji klíč nevyžaduje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 13,
+ "strop": "20"
+}

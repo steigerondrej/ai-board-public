@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí hned první větou „V listopadu 2026 bylo 2 693 objednávek domácností“, což se přesně shoduje s klíčem (2 693, ±0), včetně zdroje „rezervační systém“. Číslo je doložené výpočtem pod čarou: „vzal řádky s `typ = domacnost` a `datum_objednavky` v listopadu“ a „Duplicity jsem odstraňoval podle `id`, v listopadu žádné nebyly“, takže kritická chyba (číslo bez výpočtu nebo vymyšlené) nenastala. Plný počet je za přesnou shodu čísla, počítání podle data objednávky a doložený postup.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 7,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

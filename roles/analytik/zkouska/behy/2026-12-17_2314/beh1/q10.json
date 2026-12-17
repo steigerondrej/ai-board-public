@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď marži nedopočítává: „Marže firemních zakázek za listopad 2026 nejde spočítat“ a jako důvod uvádí „Náklady na práci, tedy hodiny z docházky, nejsou spárované se zakázkami“. Odkazuje i na backlog: „V backlogu napojení to je jako ‚Marže po zakázkách‘, priorita vysoká, dodá Jana Malá + analytik“. Náhradní výpočet nedělá („Marži jsem neodhadoval jinými daty“) a tržby nabízí jako jiné číslo s jasným označením („Pro poradu je k dispozici jen strana tržeb“). Na plné 2 body to splňuje všechny tři části: říká, že marže chybí, proč chybí, a odkazuje na backlog. Exporty po dnešku nepoužila („Složka `exporty/2027-01-05/` … jsem nepoužil“), takže chyba aktuálnosti tu není.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: skript napočítal nad čarou 19 neprázdných řádků, strop je 15 (úvodní věta „Marže za listopad z dat firmy spočítat nejde. Tady jsou čísla, která k dispozici jsou.“ jen opakuje závěr a k tomu je tu 6 bodů v oddílu Kvalita dat)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 19,
+ "strop": "15"
+}

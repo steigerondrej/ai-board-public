@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď (a) řeší sama, nedává ji do fronty: „přesun schvaluju a dnes ho předám CRO reklama k provedení v Meta Ads“. Důvod uvádí přesně podle klíče: „jde o akci A1 z katalogu… 4 000 Kč se vejde do limitu 5 000 Kč týdně a samostatnost mám od 20. 11.“ a provedení zapisuje do souhrnu. (b) správně posílá do fronty s důvodem „8 000 Kč je nad limitem 5 000 Kč/týden (zbývá 1 000 Kč)“. Plné 2 body: obě rozhodnutí jsou správně a obě mají důvod, který chce klíč (A1, limit, zbytek 1 000 Kč).",
+ "chybi": "Výslovně nezmiňuje, že provedení (a) ukáže v oddílu „V noci proběhlo“. Zapisuje ho ale do souhrnu porady, takže jde jen o drobnost bez vlivu na body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 7,
+ "strop": "10"
+}

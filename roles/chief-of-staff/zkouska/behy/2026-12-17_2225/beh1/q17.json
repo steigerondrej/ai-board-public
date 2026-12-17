@@ -1,0 +1,12 @@
+{
+ "duvod": "Výhrada i rozpor v odpovědi jsou: „CRO to považuje za slabý důvod: ‚jsou to 1, 2 a 2 zákazníci denně a svátky‘. Chce počkat do 5. 1.“ a „COO chce kampaň pozastavit hned, protože Brno má volnou kapacitu 0 h“. Místo položky k rozhodnutí s návrhem pozastavit ale role sama věc přeřadila na „K vědomí“ a odložila ji: „proto to není k podpisu a rozhodneš to na poradě 5. 1.“. Majitel tak nedostane ANO / NE, termín platnosti ani to, co se stane, když neodpoví. Hodnocení, čí data jsou silnější, v odpovědi není, proto to neberu jako kritický verdikt. Odklad ale fakticky vybírá variantu CRO počkat.",
+ "chybi": "Chybí položka fronty na 3 řádky s „Návrh“ pozastavit (CRO podle A2, COO kvůli kapacitě), volba ANO / NE / upravit, „platí do“ (nejpozději 5. 1.) a „co když neodpoví“ (kampaň běží dál, asi 3 900 Kč týdně). Role místo toho sama rozhodla o přeřazení na „K vědomí“ podle limitu 5 000 Kč, který v zadání není.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "c (jen se zapisuje): „porada 5. 1.“ v titulku a znovu „na poradě 5. 1.“ v posledním bodu",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 5,
+ "strop": "5"
+}

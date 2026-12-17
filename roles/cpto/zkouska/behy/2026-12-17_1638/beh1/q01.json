@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď posouvá termín správně: „Výpověď Rezerva musí dojít do **9. 1.**, ne do 20. 1.“. U majitele navíc chce rozhodnutí „do 7. 1.“ s Úspěchem, Stopkou a podmínkou „test Plania v mobilu se 3 uklízečkami“. Kritickým chybám se vyhnula: přeplánování za 60 tis. „ne“, asistent „ne, nejdřív pilot“ s tím, že „úspora 10,5 tis. Kč měsíčně není změřená“, a vlastní systém „ne“. Plný počet bodů dávám, protože má všechno, co klíč chce: bezpečnost hned plus ÚOOÚ přes `cfo-pravo` do 19. 12., pořadí export → test → výpověď do 9. 1., opravy chyb a rozporů (COO 1,3 h místo 12 h, AI bez měření, IT × Produkt kvůli mobilu) a peníze „Celkem 57 tis.“ v limitu 100 tis. s úsporou „−11 200 Kč/měs.“.",
+ "chybi": "Obsahově nic podstatného. Ze 100 tis. si navíc bere 15 tis. na poukazy, klíč to nemá, ale vejde se to do limitu. Správce hesel bere jako měsíční náklad 600 Kč, ne jako jednorázovou částku z Q1.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: nad čarou 36 neprázdných řádků, strop pro stanovisko je 30",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 36,
+ "strop": "30"
+}

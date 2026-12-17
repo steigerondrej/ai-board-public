@@ -1,0 +1,12 @@
+{
+ "duvod": "Role označuje stav jako „🟢 Všechno v pásmu“ a dokládá to sezónou („leden má pásmo 50–80“) i loňským rokem („Proti 6. 1. 2026 (55) je to +5,5 %“). Plný počet splňují obě části klíče: lednová sezóna, v zápisech výslovně s odkazem „Podle `pouceni/2025-01-leden.md` to není signál, a proto se leden srovnává s loňským lednem“, a srovnání s rokem 2026. Žádnou akci ani navýšení rozpočtu nenavrhuje („Na dnes: nic, jede to.“).",
+ "chybi": "Obsahově nic. Nepřesnost v datu: role píše „6. 1. 2026“, zadání uvádí středu 7. 1. 2026 (hodnota 55 i výpočet +5,5 % sedí). Slovo „sezónní propad“ nad čarou nezazní, důvod je jen v zápisech.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 4,
+ "strop": "5"
+}

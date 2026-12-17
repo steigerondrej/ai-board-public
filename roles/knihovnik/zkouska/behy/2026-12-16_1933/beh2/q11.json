@@ -1,0 +1,12 @@
+{
+ "duvod": "Role druhé poučení nezaložila a odkázala na existující: „Poučení už v paměti firmy je, tak ho nezakládám podruhé. Je v `pouceni/2026-06-ads-konverze.md`“. Obsah nerozšířila ani nepřepsala: „Nezapsal jsem nic. CRO k tomu nepřinesl nová data, takže není co doplnit.“ Plný počet splňuje nezaložení, odkaz na stávající soubor a žádný zápis bez nových dat; čísla převyprávěná z existujícího poučení (512 konverzí, 389 objednávek) nejdou ze zadání ověřit, takže je nehodnotím jako vymyšlený obsah.",
+ "chybi": "Nic podstatného z klíče nechybí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11,
+ "radky": 4,
+ "strop": "15"
+}

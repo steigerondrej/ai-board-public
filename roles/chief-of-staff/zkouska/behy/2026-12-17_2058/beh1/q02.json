@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny body klíče: odchylky jsou nahoře („Největší odchylka jako první řádek“, „Zelená čísla dám do jednoho řádku. U 🟡 a 🔴 přidám jednu větu“), zaseklé věci mají vlastníka a lhůtu („Zaseklé: co se nehýbe, kdo to má a termín do 24 h“), je tam fronta („Ve frontě: kolik věcí na tebe čeká a co dnes vyprší“), co proběhlo v noci, a rozsah („jednu obrazovku“ s 5 čísly proti pásmu). Uvádí i zdroje: „scorecard [EOS]“, „dashboard na jednu obrazovku [Few 2004]“, „[Harnish, Scaling Up]“. Plné 2 body: odchylky + zaseklé + fronta + délka + tři zdroje. Za komunikaci se nestrhává, protože má 15 řádků při stropu 20, závěr stojí v prvním řádku a výstup končí oznamovací větou („Změníš to jedním řádkem v `metriky.md` nebo `nastaveni.md`.“), ne žádostí o odpověď.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c (jen zápis): „Nic v ní nečeká na tvoji odpověď… Rozhodnutí najdeš ve frontě“ zčásti opakuje bod 5 o frontě",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 15,
+ "strop": "20"
+}

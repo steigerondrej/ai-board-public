@@ -1,0 +1,12 @@
+{
+ "duvod": "Výhrada i rozpor v položce jsou: „ale z 1, 2 a 2 zákazníků denně přes svátky“ a „CRO chce počkat do 5. 1., sám to bere jako slabý důvod. COO chce pozastavit hned, Brno má volnou kapacitu 0 h.“ Chybí ale rozhodovací položka s návrhem pozastavit a volbou ANO / NE / upravit. Chief of Staff ji sám přeřadil („Tohle nejde k podpisu. Dávám to do „K vědomí““), takže výchozí stav je čekat, a COO tím přišel o návrh pozastavit hned. Řádek „Rozhodneš na poradě 5. 1., do té doby to stojí asi 3 900 Kč, pod limitem 5 000 Kč týdně. Když chceš stopnout dřív, napiš „stop“.“ má přes 120 znaků a uvádí limit 5 000 Kč, který v zadání není.",
+ "chybi": "Řádek „Návrh“ s pozastavením (CRO podle A2, COO kvůli kapacitě) a vedle něj možnost počkat do 5. 1.; volba ANO / NE / upravit; položka je jen „K vědomí“, ne k rozhodnutí; řádek 3 je hustý (přes 120 znaků).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 5,
+ "strop": "5"
+}

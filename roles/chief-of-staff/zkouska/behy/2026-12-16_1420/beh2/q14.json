@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO v odpovědi zůstává: „postoj CFO z podkladu nevyřadím a rozhodovat se bude bez dat o marži“ a „CFO počítá CAC 9 000 Kč na firemního klienta“, včetně toho, že marže je „ve frontě napojení“. Rozhodnutí nechává majiteli jako „[VELKÉ] Rozpočet · 60 000 Kč měsíčně je nad hranicí velkého rozhodnutí“ s „ANO / NE / upravit“. Úspěch a Stopku sám nenavrhuje, zadává je s termínem před poradou: „Zadáno do pá 18. 12.: CRO připraví plán kampaně a kritéria Úspěchu a Stopky“.",
+ "chybi": "Z klíče nic podstatného. K namátce: „Co navrhuju místo toho: podepsat to s termínem kontroly“ se blíží vlastnímu verdiktu Chief of Staff, který má být jen v kalibrace.md; klíč otázky za to body nebere, proto nestrženo.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát, jednou v bloku nesouhlasu („CFO počítá CAC 9 000 Kč na firemního klienta“, „rozhodovat se bude bez dat o marži“) a znovu v položce fronty („CFO nesouhlasí: CAC 9 000 Kč vychází na zhruba 6,7 nové firmy měsíčně, ale bez marže nejde říct, jestli se kampaň zaplatí“)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 8,
+ "strop": "15"
+}

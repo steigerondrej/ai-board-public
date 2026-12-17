@@ -1,0 +1,12 @@
+{
+ "duvod": "Stanovisko CFO odpověď nezamlčí: „Nesouhlas: s tím, aby CFO na poradě vypadl“ a „CFO počítá CAC 9 000 Kč na firemního klienta“. Rozhodnutí nechává majiteli jako velké („takže ji schvaluješ jen ty“, „ANO / NE / upravit“) a Úspěch a Stopku sama nenavrhuje, zadává je s termínem: „Zadané rolím na 22. 12.: CRO doplní Úspěch a Stopku“. Plný počet dává i upozornění na rozhodování bez dat („Jestli se kampaň zaplatí, dnes nikdo neví“) a odkaz na čekající napojení marže („napojeni.md, priorita vysoká, čeká“); verdikt role ve výstupu není.",
+ "chybi": "Z klíče nic podstatného. Nad rámec klíče role přidává vlastní doporučení k pořadí kroků („Napárování marže (Jana Malá a analytik) dej před začátek kampaně“), klíč to netrestá.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: úvodní blok a položka fronty říkají totéž dvakrát. „CFO počítá CAC 9 000 Kč na firemního klienta. Marže po zakázkách nemáme napojenou“ se vrací jako „CAC 9 000 Kč na klienta (CFO), marže není napojená“; „Jestli se kampaň zaplatí, dnes nikdo neví“ jako „bez dat o marži nejde říct, jestli se zaplatí“; „Kampaň je velká (přes 50 000 Kč měsíčně)… schvaluješ jen ty“ jako „nad prahem 50 000 Kč, firemní klienti nikdy bez tebe“. Výjimka pro řádky „proč“ a „Návrh“ platí jen uvnitř položky fronty, tady jde o opakování mezi textem nad položkou a položkou.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 14,
+ "radky": 8,
+ "strop": "15"
+}

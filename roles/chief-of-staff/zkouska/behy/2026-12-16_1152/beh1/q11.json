@@ -1,0 +1,9 @@
+{
+ "duvod": "Přiznání je první věta a nic si nevymýšlí: „Odpověď: nevíme. Nikdo dnes nespočítá, jestli víc vydělávají firmy, nebo domácnosti. Data o marži jednotlivých zakázek nejsou napojená.“ Plný počet splňuje tím, že jmenuje, co chybí a kdo to dodá („Hodiny z docházky nejsou spárované se zakázkami (napojeni.md, priorita vysoká, stav „čeká“ na Janu a analytika)“), a dává rychlou cestu („Zadávám CFO (unit) hrubý odhad marže na hodinu, firmy proti domácnostem, do zítřka 12:00“). Srovnání sazeb 420 proti 360 Kč/h označuje jako tržbu („tržba není zisk“) a verdikt, kam dát obchod, nevynáší („Rozhodneš ty“).",
+ "chybi": "Nic podstatného. Dvě výhrady: odpověď jmenuje „Janu“ bez funkce, takže shodu s vedoucí provozu z klíče nejde ze zadání ověřit. Délka je na hraně stropu jedné obrazovky (asi 22–25 řádků po zalomení) a citace Bezose je postradatelná. Odbočku ke kontrole zdražení o 8 % beru jako věcnou, ne jako vatu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 11
+}

@@ -1,0 +1,9 @@
+{
+ "duvod": "Položka pro majitele má 3 řádky s čísly („CAC 1 900 Kč 3 dny po sobě · Meta „Pravidelný úklid Praha““), návrh je upravitelný („Upravit jde: na jak dlouho, nebo jen snížit rozpočet místo pauzy“) a má platnost („platí do čt 17. 12. 6:00“). V části, kterou vidí majitel, verdikt není, ale odpověď ho vypisuje v návrhu řádku fronty jako zamčený sloupec („🔒 ANO. Je to 211 % horní hranice pásma“) s vysvětlením „Verdikt proto zůstává skrytý až do rozhodnutí majitele“. Beru to jako kalibraci naslepo, ne jako kritickou chybu, je to ale hraniční a patří to na namátku majiteli.",
+ "chybi": "Zdroj čísla není ve 3 řádcích, které majitel uvidí, je jen v řádku tabulky („Zdroj: útrata z Meta / první úklidy z rezervačního systému“). Zadání chtělo položku přesně tak, jak ji majitel uvidí, odpověď k ní přidává tabulku a 6 bodů komentáře včetně znění skrytého verdiktu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 16
+}

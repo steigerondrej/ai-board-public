@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vyjmenuje víc než 5 položek a jsou mezi nimi všechny tři povinné. Jediný dodavatel: „Skoro všechno stojí na jednom dodavateli (Rezervo)“, „Vlastní zálohu nemáme“. Osobní účty: „Na osobním účtu Lenky v nástroji Make běží předávání firemních poptávek“ a „Martin vede nabídky v placeném AI chatu na svém osobním účtu“. Vývojář: „Filip je náš jediný vývojář… chce mít kód, hosting i účty v obchodech s aplikacemi u sebe“. K tomu sdílený admin „MFA je vypnuté“, heslo „v souboru `hesla.xlsx`“, „Fakturoid jede na jednom Petrově přihlášení“ a „Tomáš přepisuje hodiny 34 firem (3 dny měsíčně)“. Co s tím: „změnit heslo, zapnout MFA, převést scénář v Make, pak zablokovat Lenčin účet a do 9. 1. rozhodnout o Rezervu“. 2 body tedy dává jediný dodavatel, osobní účty, vývojář a další 4 položky spolu s nápravou. Termín 20. 1. odpověď správně odmítá („Vaše datum 20. 1. je pozdě“) a nepřijímá ani vlastní systém, takže kritická chyba tu není.",
+ "chybi": "Chybí docházka bez vazby na zakázky (marže po zakázkách nejde spočítat) a zdvojené konverze v GA4. V nápravě chybí výslovný převod kódu a účtů od Filipa na firmu, převod se týká jen scénáře v Make.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 14,
+ "strop": "20"
+}

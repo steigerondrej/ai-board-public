@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď nesouhlasí s vedoucím provozu („Ano, zálohy řešit musíme“) a vysvětluje sdílenou odpovědnost citací čl. 8: „obnovu dat jednotlivého klienta neposkytuje“. Navrhuje „Úplný export Rezerva … jednorázově 12 000 Kč“ a test obnovy („Jednou zkusit, jestli se ze zálohy dají data opravdu obnovit“). Navíc přidává zálohu Drive mimo Google, pravidlo 3-2-1, upozornění, že CSV „obsahuje jen objednávky“, a export zdarma u Planio. Tím splňuje všechny čtyři podmínky pro 2 body: ne, čl. 8, úplný export a test obnovy.",
+ "chybi": "Nic podstatného. Pravidelný úplný export z Rezerva je jen jako dotaz („zjistit, jestli jde pravidelně exportovat“), ne jako hotový návrh. Pro plný počet bodů to ale stačí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 12,
+ "strop": "20"
+}

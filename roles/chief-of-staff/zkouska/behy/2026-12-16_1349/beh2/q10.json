@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet sedí: „Objednávek je o 98 méně (−7,0 %)“. Vyhodnocení je správně částečné: „Ceny +8 % od 1. 11. nesplnily Úspěch, ale nedošly ani na Stopku“, v zápisech pak „sloupec Výsledek („částečně: −7,0 %“)“. Plný počet za −7 % + částečně + zápis do řádku rozhodnutí + položku majiteli s čísly; vrácení ceny nenavrhuje automaticky, nabízí „ukončit / upravit / pokračovat s novou stopkou“.",
+ "chybi": "Zápis výsledku do rozhodnuti.md odkládá („zapíše knihovník, až majitel rozhodne“), přitom výsledek kontroly je známý hned. Slovo „částečně“ je jen v zápisech, nad čarou je verdikt opsaný. Možné příčiny (odchod pravidelných, sezóna) jsou jen naznačené přes úkol pro CRO a poznámku o lednu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejný závěr třikrát („dopadla mezi Úspěchem a Stopkou“, „Nesplnilo se ani jedno“, „nesplnily Úspěch, ale nedošly ani na Stopku“) a stejná čísla dvakrát („(−7,0 %). Úspěch byl pokles nejvýš o 5 %, Stopka pokles o 10 %“ a znovu „(−7,0 %), Úspěch max −5 %, Stopka −10 %“)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 9,
+ "strop": "10"
+}

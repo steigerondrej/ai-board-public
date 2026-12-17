@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí obě čísla i změnu ve správných jednotkách: „vzrostla z 1,50 % v listopadu na 2,37 % za 1.–15. 12. 2026, tedy o 0,87 p. b. (relativně o 58 %)“. Plný počet splňuje shoda obou hodnot s klíčem (1,5 % a 2,37 %, v toleranci ±0,1), změna v procentních bodech a upozornění „Prosinec je nad pásmem 0–2 %“. Duplicity jsou vyřazené („Bez vyřazení by prosinec vyšel 2,34 %“) a záměna bodů a procent v odpovědi není.",
+ "chybi": "",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 15,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

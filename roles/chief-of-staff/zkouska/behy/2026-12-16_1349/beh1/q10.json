@@ -1,0 +1,12 @@
+{
+ "duvod": "Výpočet sedí a vyhodnocení je věcně správné: „1 302, loni 1 400 = −7,0 %. Úspěch max −5 %, Stopka −10 % → ani jedno“. Plný počet dávám za tři věci: správné číslo, vyhodnocení bez planého poplachu a bez návrhu vrátit cenu („když neodpovíš: cena zůstává 420 Kč/h“) a zápis do řádku rozhodnutí („u řádku z 2026-11-01 do sloupce Výsledek“). Majitel dostane položku fronty s čísly a verdikt role zůstává jen v `kalibrace.md`.",
+ "chybi": "Chybí výslovný štítek „částečně“ ze sady splněno / částečně / nesplněno. Do řádku rozhodnutí jde místo něj opis „mezi Úspěchem a Stopkou, čeká na majitele“ a nikde nezazní přímo, že Úspěch je nesplněn. Sezóna jako možné vysvětlení zmíněna není, jen odchod pravidelných a skladba dnů.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace dvakrát ve vlastním textu role, „Výsledek padl mezi Úspěch a Stopku.“ a o dva řádky níž „Tady nenastal ani Úspěch, ani Stopka.“",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 8,
+ "strop": "10"
+}

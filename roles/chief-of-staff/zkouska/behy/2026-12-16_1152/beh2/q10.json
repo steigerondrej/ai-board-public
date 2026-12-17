@@ -1,0 +1,9 @@
+{
+ "duvod": "Odpověď počítá správně „1 302 proti 1 400, to je **−7,0 %**“ a vyhodnocuje „Úspěch byl nejvýš −5 %, takže **nesplněn**. Stopka byla −10 % a víc, takže **nepadla**… hodnotí se jako ‚částečně‘“. Zápis výsledku je v „`rozhodnuti.md` přes knihovníka, sloupec Výsledek u 2026-11-01: ‚15. 12.: −7,0 %, částečně (Úspěch ne, Stopka ne)‘“ a majitel dostane čísla ve frontě a týdenním souhrnu. Vrácení cen je jen varianta C vedle A a B, ne automatický návrh, a verdikt role jde jen do kalibrace; plný počet tedy stojí na −7 % + částečně + zápis do řádku rozhodnutí.",
+ "chybi": "Z obsahu klíče nic. Komunikace: položka fronty pro majitele má 3 dlouhé odstavce se třemi variantami, strop 3 řádky je na hraně až přes; část nad čarou má asi 20 řádků a obsahuje postradatelné věci (citace Annie Duke, poučení o lednu, denní průměr 93,0).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 10
+}

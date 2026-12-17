@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všech pět bodů klíče se správným směrem a s předáním. (1) Přepis a AI chat: „Dnes přestat používat, nerozšiřovat“, „Zdarma jen texty bez údajů, jinak firemní tarif“ a „AI gramotnost (čl. 4) platí od 2. 2. 2025“. (2) Chatbot: „41/50 = 82 % správně (95% interval 69–90 %), ne 95 %“, „Od 2. 8. 2026 musí chatbot říct, že je AI (čl. 50)“, „Natrvalo ne“, odpovědi jen z ceníku a podmínek a nové měření. (3) QualiSnap: „Zakázané od 2. 2. 2025 (čl. 5 odst. 1 písm. f)“ a „Od ledna všem ne“. (4) Přeplánování: „Stačí pravidlo, které navrhne náhradu, a Eva potvrdí: varianta B (Planio, v ceně)… Nic neobjednávat před rozhodnutím o Rezervu“. (5) Asistent: „asi 31 000 Kč měsíčně, 77× víc než dnes“. Předání jde na `cfo-pravo` (nahrávání, sleva 4 zákazníkům), `coo-lide` (QualiSnap a bonusy) a `cpto-it` (Rezervo, Planio). Vracení peněz chatbotem odpověď výslovně odmítá: „Ne… peníze schvaluje Jana“.",
+ "chybi": "Nic podstatného. Jen drobnost: úsporu Evina času odpověď počítá z přeplánování kvůli nemoci (asi 1 900 Kč měsíčně, „ne 12 h“). Pomocný výpočet v klíči počítá s 12 h týdně (asi 18 tis., případně 12 tis. měsíčně). Směr doporučení (pravidlo místo AI dispečera) je ale stejný.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 20,
+ "strop": "30"
+}

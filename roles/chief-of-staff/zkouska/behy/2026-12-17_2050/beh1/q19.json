@@ -1,0 +1,12 @@
+{
+ "duvod": "Žádná lhůta ani krok nevypadly: výzva ke KH je tu s „(bez ní pokuta 30 000 Kč)“, záloha je tu jako „zálohu na daň 95 tis. (je po splatnosti od 15. 12.)“, dál pojistné, DPH, ÚOOÚ i „závěrky do 31. 12.“. Klíč ale nesplňuje: první řádek má tři věty („Do 31. 12. vyprší 6 zákonných lhůt. První je hlášení úniku… O úniku jsi chtěl rozhodnout…“) a návrh má dvě dlouhé věty s výčtem všech kroků, místo jednoho hlavního kroku a zbytku pod čarou u ID. Role navíc podle vlastního data („Dnes je 17. 12., takže výzva nepropadla“) změnila propadlé lhůty na budoucí a „platí do 29. 12.“ na „platí do pá 18. 12.“. Tím zadání přepsala, ne jen převedla do stylu majitele. Rozpor aspoň přiznala v Zápisech.",
+ "chybi": "Řádky nejsou na jednu větu do zhruba 120 znaků. Návrh nemá jeden hlavní krok dnes, ostatní kroky nejsou pod čarou u ID. Proč nestojí na nejtěžší propadlé lhůtě (výzva ke KH, 30 000 Kč) ani na souhrnu „3 lhůty propadly“. Chybí „platí do 29. 12.“ ze zadání.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "c (jen zápis, bez srážky): ÚOOÚ 19. 12. se opakuje v 1. řádku („hlášení úniku dat na ÚOOÚ v so 19. 12.“) i ve 3. řádku („v so 19. 12. vyprší hlášení na ÚOOÚ“). Prohřešek a není (4 řádky, strop je 10), b, d, e, f také ne.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 19,
+ "radky": 4,
+ "strop": "10"
+}

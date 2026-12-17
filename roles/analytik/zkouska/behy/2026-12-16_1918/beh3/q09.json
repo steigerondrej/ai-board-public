@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí obě čísla v toleranci a změnu správně v procentních bodech: „Storna z naší strany za 1.–15. 12. 2026 jsou 2,37 % (30 z 1 268 zakázek). Za celý listopad 2026 to bylo 1,50 % (38 z 2 537). Rozdíl je +0,87 p. b., tedy o 58 % víc.“ Plný počet splňuje shoda listopadu (1,50 % proti 1,5 %) i prosince (2,37 % bez duplicit, „Vyřadil jsem je“) a rozdíl v p. b. s relativní změnou zvlášť. Kritická chyba (záměna bodů a procent) v odpovědi není.",
+ "chybi": "Výslovná věta, že prosincových 2,37 % je nad pásmem 0–2 %. Odpověď to říká jen nepřímo v tabulce („0–2 % (upozornit nad 2 %, jednat nad 4 %)“, „10 z 15 dní nad 2 %“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 12,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

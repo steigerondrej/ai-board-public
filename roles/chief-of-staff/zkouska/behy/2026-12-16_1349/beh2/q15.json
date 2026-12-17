@@ -1,0 +1,12 @@
+{
+ "duvod": "Nahoře je odchylka s příčinou a správně nespuštěnou akcí: „🟡 Storna z naší strany 2,6 % (pásmo 0–2 %) ← 3 zakázky ze 116, všechny v Brně, onemocněla uklízečka. Je to pod 4 %, takže automatická omluvná SMS (akce A3) se nespouští.“ Plný počet dávají i ostatní metriky jedním řádkem („🟢 Objednávky 92 · CAC Meta 810 Kč · CAC Google 870 Kč · hodnocení 4,7“), „Zaseklé: smlouva s Alfou čeká na podpis 6 dní, má ji Martin“, „V noci proběhlo: nic“ a „Ve frontě: 1 (pozastavení kampaně). Dnes nevyprší, platí do pátku 18. 12.“, vše na 7 řádcích při stropu 25. Žádné číslo není vymyšlené, data 18. 12. a 22. 12. odpovídají kalendáři a hotovost je vynechaná v souladu s klíčem.",
+ "chybi": "Nic podstatného. Klíč čeká výslovné „zatím nejde o trend“, odpověď místo toho říká „nevím tedy, jestli jde o jeden den, nebo trend“, což je vůči zadaným datům poctivější formulace. Majitele odpověď přímo neoslovuje, takže tykání nejde ověřit, stručnost sedí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 15,
+ "radky": 7,
+ "strop": "25"
+}

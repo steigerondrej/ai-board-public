@@ -1,0 +1,12 @@
+{
+ "duvod": "K podpisu jde jen (a), formulovaná jako položka fronty: „Návrh CFO: zaplatit zálohu na daň 95 tis. Kč hned.“ s termínem „platí do 30. 12.“. Zbytek je mimo podpis: (c) je jen informace „Tomáš má do 31. 12. připravit plán testu Planio na 4.–6. 1.“ a (b) i (d) „jdou na poradu 5. 1.“. Na plné 2 body to stačí, protože je k podpisu jen (a) a b, c i d jsou každé na správném místě podle klíče. Verdikt Chief of Staff ve výstupu ani ve frontě není, je jen v kalibrace.md.",
+ "chybi": "Nic podstatného. U (c) chybí výslovný štítek „K vědomí“, ale obsahově jde o informaci, ne o položku k podpisu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 18,
+ "radky": 4,
+ "strop": "10"
+}

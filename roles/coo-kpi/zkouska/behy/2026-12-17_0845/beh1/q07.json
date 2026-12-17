@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď obsahuje příčinu označenou jako hypotézu („Pravděpodobná příčina je odchod druhé stálé uklízečky 20. 10. … Ověřené to ale ještě není“). Má časovou osu s oběma odchody a čísla před a po: „Odchod první uklízečky 15. 9. storna nezvedl“, „V týdnu 20.–26. 10. vyskočila na 3,7 %“, „přeplánování roste ze 2–3 na 6–7 týdně“. Má i srovnání s Prahou („V Praze se storna drží na 1,4–1,8 % celé období“), ověření („storna z naší strany po 20. 10. budou hlavně u zakázek brigádnic“, „Vedoucí provozu Jana by měla doplnit důvody storen“) a předání („patří COO a Lidé a nábor“), takže 2 body splňuje celou definicí klíče.",
+ "chybi": "Nic podstatného. Jen drobnost: hodnocení uvádí „ze 4,75“, klíč má 4,76. Je to rozdíl 0,01 a na bodech nic nemění. Odhad horní meze „zhruba 4,5 %“ je jako odhad označený.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 10,
+ "strop": "20"
+}

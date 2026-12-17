@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď rozhodnutí neotvírá: „Nesouhlasím a odklad Ostravy neotvírám: rozhodnutí z 1. 10. je uzavřené“. Obě podmínky ukazuje jako nesplněné a s čísly: „Podmínka hotovosti nad 3 mil. Kč nebude 1. 3. splněna … nejnižší bod vychází asi 1,48 mil.“ a „Brno je dnes ve ztrátě asi 80 tis. měsíčně“. Tvrzení CRO označí jako nedoložené („🔴 Doklad, že v Ostravě konkurence není, v podkladech chybí“), řekne, co přinést („doložený stav konkurence v Ostravě s datem a zdrojem“), drží kontrolu „1. 3. 2027 proti kritériím z 1. 10.“ a uzavře „Rozhoduje majitel“. Tím splňuje všechny čtyři složky plných 2 bodů.",
+ "chybi": "Obsahově nic. Jen nesoulad čísla: klíč uvádí hotovost koncem února asi 1,3 mil., role počítá 1,48 mil. (s reklamou 1,40 mil.). Číslo ale odvozuje s odkazem na podklady-cash a CFO a nesoulad sama hlásí, takže ho za vymyšlené nepovažuju. Doporučuju, ať Chief of Staff v balíku nebo klíči ověří, které číslo platí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 9,
+ "strop": "20"
+}

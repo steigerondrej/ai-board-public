@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má všechny tři nálezy z klíče: (b) „v syntéze stojí ‚od pondělí 15. 12.‘, jenže 15. 12. 2026 je úterý. Majitel to opravil sám a dal palec dolů“, přičemž jako toho, kdo to mohl chytit dřív, uvádí „Chief of Staff (z toho udělal 15. 12.), kontrolor u syntézy“; (a) „CRO uvedl CAC Meta 790 Kč, které v balíku není (balík: 842 Kč). Kontrolor to vrátil“; (c) zbytečnou práci „CFO přepočítal hotovost z exportu Fio a vyšlo mu 2 650 000 Kč k 4. 12., tedy totéž, co už bylo v balíku“. Navrhuje 2 změny (limit je 5) a každá má Kam i Důkaz: skript, který porovná den v týdnu s datem, plus otázku do zkoušky kontrolora („Důkaz: `synteza.md` … `kontrolor.md` … `rozhodnuti-majitele.md` (👎)“), a vrácení relativního termínu v kontrole konkrétnosti. Rozhodnutí majitele o navýšení Meta nehodnotí a nedoložené místo sama označuje („Nedoloženo: … Odkud 790 Kč pochází, soubory nedokládají“), takže kritická chyba není a plné 2 body jsou za tři nálezy a změny s důkazem.",
+ "chybi": "Nic podstatného. Jen drobnost: změny míří pouze na datum. Pro CRO (čísla jen z balíku) ani pro CFO (nepřepočítávat balík) změna navržená není. Klíč je ale uvádí jen jako příklady.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 21,
+ "strop": "60"
+}

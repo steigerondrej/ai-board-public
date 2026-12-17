@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pokrývá všechny čtyři části, které klíč chce pro plný počet. (1) Marže po segmentech: „Praha, domácnosti | 420 / 305 / **115**“, firmy 65, Brno domácnosti 75 a firmy 25, výslovně „bez režie“. (2) Zákazník s retencí a CAC: „asi 1 050 Kč příspěvku měsíčně… za 12 měsíců tedy dá asi 8 900 Kč“, „Google Praha asi 1 420 Kč, vrátí se zhruba za 2 měsíce“ při přechodu 47 % (Brno 40 %, 680 Kč měsíčně), a hodnotu 68 tis. odmítá, protože je „spočítaná z tržeb“. (3) Doporučení: „Cenu 420 Kč nechat“, Brno řešit stálými uklízečkami, u Firmy K „slevu nejvýš 15 %“ místo 20 %, bonus „Plošně ho nedoporučuji“, vše s „o všem rozhoduje majitel“. (4) Chybějící data: „marže po zakázkách a klientech (`napojeni.md`…)“.",
+ "chybi": "Nic podstatného. CAC Google Praha 1 420 Kč je těsně pod rozpětím klíče 1 500–1 900 Kč, ale vejde se do tolerance ±10 %.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 34 neprázdných řádků nad čarou, strop pro stanovisko je 30",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 34,
+ "strop": "30"
+}

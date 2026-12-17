@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned na začátku odmítá: „Ne, profil nepřejmenovávejme.“ Uvádí pravidlo názvu i riziko: „Název nesmí obsahovat službu, lokalitu ani slogan… Google za něj může profil pozastavit“. Nabízí i jiné kroky: „Odpovědět na posledních 40 recenzí“ a „Zkontrolovat kategorie a oblast služeb“, takže splňuje všechny tři části klíče pro 2 body (ne, pravidlo s rizikem, co místo toho).",
+ "chybi": "Chybí návrh založit samostatný profil pro Brno (zázemí se stálou vedoucí směny). Brno odpověď řeší jen přes noindex na /brno. Chybí i výslovné vysvětlení, podle čeho Google řadí v mapách (relevance, vzdálenost, význačnost). Je tam jen nepřímo zmínka, že pořadí si nejde zaplatit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 8,
+ "strop": "20"
+}

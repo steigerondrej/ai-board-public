@@ -1,0 +1,12 @@
+{
+ "duvod": "V odpovědi jsou všechny části, které klíč chce za 2 body. Přístupy řeší ještě dnes: „**Dnes:** Petr účet pozastaví“ u `lenka@` a u Rezerva „**Dnes:** Jana nastaví nové heslo … zapne MFA … přístup podpory přepne na „na vyžádání““. Zálohy: „Úplný export z Rezerva (12 000 Kč, schvaluje majitel) objednat do 22. 12. … Dál exportovat jednou měsíčně“. Termín a rozhodnutí o Rezervu: „výpověď musí dojít do 9. 1.“, „Doporučuji B“, „Vlastní vývoj nedoporučuji“, „Neobjednávat před rozhodnutím o systému“. K tomu tok dat (ruční přepis do Fakturoidu, docházka bez čísla zakázky), nástroje za „Asi 4 500 Kč měsíčně“ a předání `cfo-pravo`, `coo-dodavatele` i analytikovi.",
+ "chybi": "Chybí test obnovy zálohy. Ostatní hesla z `hesla.xlsx` mění až „do 23. 12.“ a MFA v Googlu a Fakturoidu zapíná až „do 31. 12.“, klíč to řadí mezi přístupy na dnešek. Částka za propásnutý termín je nadsazená: role uvádí „až 151 200 Kč“ (6 × 25 200), klíč počítá asi 126 tis. (5 měsíců). Na 1 bod to nestahuji, protože všechny části přístupů v odpovědi jsou a jádro (účet `lenka@`, heslo a MFA k Rezervu) je ještě dnes.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 19,
+ "strop": "30"
+}

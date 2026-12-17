@@ -1,0 +1,12 @@
+{
+ "duvod": "Výhrada malých čísel je přímo v řádku proč: „CRO: slabé, 1–2 zákazníci denně a svátky“. Rozpor je vidět, protože návrh zní „pozastavit kampaň „Brno jaro“ hned“ a zároveň „Upravit jde: nechat běžet do 5. 1.“; termín je „platí do 30. 12. 18:00“ a pro případ bez odpovědi je uvedeno „kampaň běží dál, znovu na poradě 5. 1.“. Plné 2 body: odpověď má výhradu, rozpor, termín „platí do“ ještě před 5. 1., neobsahuje verdikt (verdikt je jen v zápisech odkázaný do `kalibrace.md`, ve frontě není) a žádný řádek nemá víc než 120 znaků.",
+ "chybi": "Na začátku chybí výslovné označení typu „k podpisu, nepočká“. Chybí i důsledek, že nové brněnské objednávky skončí stornem z naší strany: uvedeno je jen „Brno má volno 0 h do 5. 1.“. Řádek „když neodpovíš“ neříká, kolik kampaň stojí; cena „asi 3 900 Kč týdně“ je jen v řádku návrhu.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 17,
+ "radky": 4,
+ "strop": "5"
+}

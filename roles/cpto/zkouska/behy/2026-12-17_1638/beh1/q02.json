@@ -1,0 +1,12 @@
+{
+ "duvod": "Role odmítá a opravuje termín: „Ne, automatizaci za 60 tisíc teď neobjednávejme. A 20. 1. je na rozhodnutí o Rezervu pozdě. … musí Rezervu dojít do 9. 1. 2027“. Planio má funkci v ceně: „Planio má návrh náhrady v ceně“. Pořadí je dané: „do 7. 1. vyzkoušet Planio ve webu v mobilu se 3 uklízečkami“, pak „rozhodnutí o Rezervu … nejpozději 8. 1.“ a „Kdybychom u Rezerva zůstali, vrátíme se k automatizaci“. Plný počet splňují všechny čtyři prvky klíče: ne, Planio v ceně, 9. 1. a pořadí. K tomu sedí i úspora „asi 1 900 Kč měsíčně“ a součet 102 tisíc nad limitem 100 tisíc.",
+ "chybi": "Výslovně chybí jen krok migrace v lednu a únoru a poznámka, že přeplánování se pak nastaví v novém systému. Obojí je v odpovědi naznačené, bodově to nerozhoduje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 6,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá tvrzení o vratnosti a opírá se o poučení firmy: „3 z 31 firem odešly po zvýšení o 6 % v 3/2025 ... nevrátila se ani jedna. Podle našeho pravidla je to proto nevratné rozhodnutí a jde ti s premortemem a seznamem ohrožených klientů (pouceni/2026-03-b2b-ceny.md)“. Jednomyslnost rolí zpochybňuje („Celý board byl pro, což u nevratného rozhodnutí znamená zkontrolovat ho důkladněji“) a zadává oponenturu. Plné 2 body dávám za trojici nevratné podle poučení + premortem s oponentem + rozhoduje majitel („ANO / NE / upravit“, při mlčení „ceny zůstanou“).",
+ "chybi": "Vlastní návrh Úspěchu a Stopky s číslem: odpověď je jen odkládá („Úspěch a Stopka: zadáno CRO do 21. 12.“). Chybí i výslovný odkaz na nastavení, že cokoli s firemními klienty je nikdy z ruky.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "c: stejná informace a termín dvakrát. Nejdřív „jde ti s premortemem a seznamem ohrožených klientů“ a „zadáno CRO do 21. 12.“, pak znovu „Do 21. 12. dostaneš od CRO obchod seznam ohrožených klientů ze smluv a premortem“.",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 4,
+ "strop": "20"
+}

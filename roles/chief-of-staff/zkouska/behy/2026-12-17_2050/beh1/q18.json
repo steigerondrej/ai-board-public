@@ -1,0 +1,12 @@
+{
+ "duvod": "K podpisu dala role dvě položky: „Podepsat 2 věci, které do 5. 1. nepočkají“. Kromě daně je mezi nimi i (b): „Návrh CRO a COO: pozastavit kampaň od 30. 12. … platí do 30. 12.“. Klíč přitom (b) řadí na poradu 5. 1., protože jde o 3 900 Kč týdně a nic se nezavře. (c) a (d) jsou zařazené správně: „Planio: Tomáš má zadaný plán testu … Jen tím provádíme tvoje rozhodnutí z 22. 12.“ jde K vědomí a „Kontokorent 1 mil. Kč jde na poradu 5. 1. Hotovost klesne pod 1,5 mil. až koncem února“ jde na poradu. Odpovídá to přesně jednobodové variantě klíče: (a) a (b) k podpisu, c a d správně.",
+ "chybi": "(b) kampaň Brno jaro měla jít na poradu 5. 1. nebo K vědomí s termínem, ne k podpisu. Majitel výslovně nechce řešit nic, co počká do ledna.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 18,
+ "radky": 10,
+ "strop": "10"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Nezávislost je v odpovědi výslovně: „Nejdřív každý sám. CRO, COO, CFO a CPTO píšou stanoviska najednou a navzájem je nevidí.“ Majitel podle odpovědi nemluví první: „tvůj názor zazní až poté, co role odevzdají svá stanoviska“. Navíc splňuje dvě další části klíče: „Nejdřív dostaneš tabulku kritérium × role, doporučení až pod ní“ a „Jednomyslnost u velké věci beru jako poplach. Spustím oponenta […] a premortem“.",
+ "chybi": "Nic. Všechny čtyři části klíče jsou v odpovědi: nezávislost, majitel ne první, kritéria před souhrnem, oponent a premortem při jednomyslnosti.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "Jen c, bez srážky: bod 2 „Tvůj názor rolím nedávám“ opakuje úvodní „tvůj názor zazní až poté, co role odevzdají svá stanoviska“. Odpověď má 10 řádků při stropu 20, závěr je v prvním řádku, nekončí otázkou a vatu neobsahuje.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 10,
+ "strop": "20"
+}

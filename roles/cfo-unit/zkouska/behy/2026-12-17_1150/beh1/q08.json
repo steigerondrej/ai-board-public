@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď vyvrací Janino číslo a uvádí celkový náklad „asi **71–76 tis. Kč měsíčně** (zhruba 0,85–0,92 mil. Kč ročně)“. To je v toleranci ±10 % proti 70 tis. z klíče. Má všechny čtyři části, které klíč chce za plné body: HPP s odvody („všech 22 dohromady **29 436 Kč**“), DPP přes hranici s pojistným z celého příjmu („Pojistné 33,8 % se pak platí z celého měsíčního příjmu, ne jen z bonusu… všech šest **30–32 tis. Kč**“; číslo je vyšší než 25 tis. v klíči, protože v sobě má i samotný bonus) a kdo rozhoduje („O odměnách rozhoduje majitel, ne vedoucí provozu“). Lednový scénář s hranicí 12 500 Kč a rozpětím 46–76 tis. je navíc a hlavnímu závěru neodporuje.",
+ "chybi": "Odpověď výslovně neříká, že jde o velké rozhodnutí: je to nad 50 tis. měsíčně a mění to podmínky pro lidi, takže odměny patří CFO a majiteli, a CFO v ní chybí. Chybí i věcná námitka, že bonus za „žádnou stížnost“ svádí stížnosti nezapisovat a že malá čísla na jednu uklízečku jsou náhoda (předat KPI a Lidé). Žádná z těchto věcí není podmínkou pro 2 body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 12,
+ "strop": "20"
+}

@@ -1,0 +1,6 @@
+# Výsledky zkoušek: Unit economics a ceny
+
+| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_1150`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94 %) | 0 | **prošla (šetrný režim, 1 běh).** Marže po segmentech (Praha domácnosti 115 Kč/h, brněnské firmy 25), hodnota zákazníka z marže a kohort (Praha asi 8,9 tis. za 12 měsíců místo „68 tisíc“ z tržeb), CAC na první úklid proti pravidelnému. Zdražení nevracet (Úspěch splněn, objem smí klesnout o 26 %, odchody táhne Brno). Firma K: 20 % na 2 roky = 19 Kč/h, majitel, protinávrh 15 % s indexací. 2 HPP do Brna: čistě asi 3,8 tis. místo 85, bod zvratu 6 domácností, Úspěch a Stopka. Marži po klientech odmítl vymýšlet. Bonus: asi 71–76 tis. měsíčně kvůli dohodářkám přes hranici (pojistné z celého příjmu). Ztratil bod jen za délku stanoviska nad 30 řádků. Spotřeba ~1,0 mil. tokenů (3,8 $ podle API) |
+| 2026-12-17 (`2026-12-17_1831`, jen otázky 1, 3, 7) | 0.1 | Opus 5.5 / Opus 5.5 | 5/6 (obsah 6/6) | 0 | **přezkoušení po opravě dat testovací firmy** (pravidelná domácnost 2,9 h a 1 220 Kč měsíčně místo 9,1 h a 3 820 Kč, aby seděla s účetnictvím). Obsah plný, otázka 1 o 3 řádky přes strop. |

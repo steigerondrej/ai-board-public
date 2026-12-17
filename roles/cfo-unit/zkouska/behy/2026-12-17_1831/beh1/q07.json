@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odliší první úklid od pravidelné domácnosti: „Při mezní ceně 1 000 Kč stojí jedna pravidelná domácnost 1 000 / 0,4 = 2 500 Kč, tedy skoro trojnásobek toho, co za půl roku vydělá“. Porovná města s čísly: Praha „115 × 2,9 = 334 Kč měsíčně, za 12 měsíců asi 2 825 Kč“, „1 915 Kč na pravidelnou“, a u Google Praha s mezní cenou 667 Kč uvádí návratnost „za asi 6 měsíců“. Zmíní i kapacitu („Brno má navíc volnou kapacitu 0 hodin“), strop do Brna nezvedá, peníze přesouvá do Prahy („Mezní peníze z Google Brno a z Meta Praha patří do Google Praha“) a nechává rozhodnutí na majiteli („Strop i rozpočet mění majitel“), takže splňuje všechny 4 části pro 2 body.",
+ "chybi": "Nic podstatného. Drobnosti: návratnost Prahy při stropu 900 vychází v odpovědi „asi za 8 měsíců“, klíč čeká asi 6. Formulace „Brno nedokupovat nad 350 Kč, dokud tam nebude kapacita“ nechává otevřenou malou útratu v Brně i při kapacitě 0, klíč chce reklamu do Brna nepřidávat vůbec. Úvodní věta „není špatně nastavený pro Brno, spíš je pro Brno moc vysoko“ si protiřečí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 16,
+ "strop": "20"
+}

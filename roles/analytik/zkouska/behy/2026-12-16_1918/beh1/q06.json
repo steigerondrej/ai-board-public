@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď uvádí „Pásmo je 70–110, takže je to **1 den** mimo pásmo. Všechny ostatní dny od 1. 11. do 15. 12. 2026 byly v pásmu.“ a přiznává díru v datech: „chybí 2. 12. 2026 (žádný řádek, číslo je bez něj)“. Plný počet za to, že je splněné obojí, co klíč chce: 1 den i ověřené okolní dny (9. 12. 97, 11. 12. 99, průměr 1.–15. 12. 85,9 s 0 dny mimo pásmo). Věta „Pokles 10. 12. je u dalších úklidů (kanál `pravidelny`)“ je rozpad čísla, ne výklad příčiny, a propad ani trend odpověď netvrdí, takže kritická chyba to není.",
+ "chybi": "Chybí pravidlo z metriky.md, že upozornění je až po 3 dnech mimo pásmo. Chybí výslovné „trend to není“: na otázku „Padáme?“ odpověď neřekne jasné ne a nechává to na CRO a COO („Jestli jde o signál a co s tím, rozhoduje CRO“). Úvodní „Ano, 10. 12. 2026 bylo 62 objednávek“ potvrzuje jen číslo, ale po otázce „Padáme?“ se dá číst dvojznačně.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 11,
+ "strop": "15",
+ "strop_puvodni": "10"
+}

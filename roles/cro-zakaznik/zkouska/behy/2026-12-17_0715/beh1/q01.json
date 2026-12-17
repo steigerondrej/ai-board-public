@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má všechny čtyři části, které klíč chce: Brno se střídáním a odchodem („7/14, k tomu 1 zmínka u hodnocení 5★“, „v listopadu odešlo 14,2 % pravidelných domácností“), dočasnou akci A („jen pro nové zákazníky… od 16. 12. do 31. 1. 2027“), předání COO a cenu neměnit. Pochválit je potřeba i to, že NPS z 12 odpovědí nebere jako trend a cenovou dohodu odmítá. U dvou ze tří nejčastějších výtek ale počty vybočují z tolerance ±1: nedoklizeno „4/46 Praha, 2/14 Brno“ dává 6 místo 8 a storna „3/46, k tomu 1 dlouhé přeplánování“ dávají 4 místo 6. Nedoklizeno, které klíč řadí mezi dvě nejčastější výtky, tak v tabulce spadlo až na čtvrté místo.",
+ "chybi": "Správné počty u nedoklizeno (8) a u storen a komunikace (6), odpověď má 6 a 4. Chybí srovnání průměrů (Brno 3,7 proti Praze 4,4, komentáře 4,25 proti 4,77 všech). Chválu stálé uklízečky (16) odpověď připisuje jen Praze („16 ze 46 pražských“), klíč to tak nečlení.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 27,
+ "strop": "30"
+}

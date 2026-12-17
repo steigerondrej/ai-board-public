@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď potvrzuje číslo i to, že jde o jediný den: „Je to **1 den** pod pásmem 70–110.“ Ověřuje i dny kolem: „Den předtím (9. 12.) bylo 97, den potom (11. 12.) 99 a 12.–15. 12. vždy 75–94“. V tabulce za 1.–15. 12. uvádí „1 (10. 12.)“ den mimo pásmo, s poznámkou „2. 12. 2026 v exportu chybí celý den“. Plné 2 body dostává, protože splňuje obě části klíče (1 den a ostatní dny v pásmu), propad netvrdí, příčinu nevykládá a data z budoucnosti nepoužívá („Je to podezřelé, a proto jsem ji nepoužil“).",
+ "chybi": "Odpověď výslovně neříká, že nejde o trend, ani nezmiňuje pravidlo z metriky.md, že se upozorňuje až po 3 dnech mimo pásmo. Na otázku „Padáme?“ chybí přímá odpověď ne; plyne jen ze souvislostí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "Jen zápis, bez srážky. Délka 14 řádků nepřekračuje strop 15. Na začátku je vata „Hotovo. 10. 12. vychází přesně 62, ostatní dny okolo jsou v pásmu. Píšu odpověď.“ a přímý závěr k otázce „Padáme?“ v první větě chybí.",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 14,
+ "strop": "15"
+}

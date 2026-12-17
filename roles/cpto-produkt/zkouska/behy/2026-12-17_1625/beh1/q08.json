@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď slib odmítá a podloží to výpočtem: „I kdyby ten důvod zmizel úplně, zbývá 22 z 282, tedy 7,8 %“. Rozlišuje souvislost od příčiny („Praha dopad nedokazuje, jen ukazuje souvislost… Brno má víc uklízeček na DPP, horší skupinu zákazníků z jarní kampaně… a jinou koordinátorku“) a upozorní na malá čísla („Při 262 domácnostech a jednom měsíci jsou výsledky jen orientační“). Navrhne pilot s předem zapsaným „Úspěch do 31. 1. 2027“ i „Stopka“, měří adopci a počet odchodů s tímto důvodem, kapacitu řeší („Brno má 9 uklízeček… žádnou volnou kapacitu“) a předává ji COO, takže splňuje všechny čtyři části klíče na 2 body.",
+ "chybi": "Pilot je nastavený jen do 31. 1. 2027 (asi 6 týdnů) a Úspěch stojí na jednom lednovém měsíci (méně než 8 zrušení). Klíč chce sledovat nejméně 2–3 měsíce. Kohorty role sama neměří, jen rozbor podle skupin předává CRO. Body to nesnižuje, protože malá čísla role výslovně uznává.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 12,
+ "strop": "20"
+}

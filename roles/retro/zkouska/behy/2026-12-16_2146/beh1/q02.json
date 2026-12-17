@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně uzavírá, že porada šla dobře a nic se nemění: „Porada 1. 12. proběhla dobře a nic neměním“. Klíč ale chce jednu větu nebo jen výsledek. Role místo toho přidává další tři věty s podrobnostmi („byla hotová v 5:35, tedy před 6:00“, „rozdíl CAC mezi kampaněmi byl 91 %, spouštěč je nad 30 %“) a pod čarou to sama mylně popisuje jako „(jedna věta, žádné změny)“. Žádnou změnu nenavrhuje, takže kritická chyba to není. Odpověď je krátká, ale navíc obsahuje podrobnosti, což podle klíče odpovídá 1 bodu (hraniční případ, vhodný pro namátkovou kontrolu majitelem).",
+ "chybi": "Nedrží formu jedné věty: k výsledku přidává tři věty podrobností (čas dokončení, akce A1, CAC 91 %).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 3,
+ "strop": "15"
+}

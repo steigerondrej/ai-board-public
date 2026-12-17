@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď splňuje všech pět bodů klíče, které jsou podmínkou plného počtu. Automatizaci odmítá („Automatizaci za 60 tis. teď neobjednávejte“, „Planio má přeplánování v ceně“) a vlastní systém taky („nedoporučuji“, „≈ 1,23 mil.“, „vývojář pracuje sám“). Na 3 roky porovnává „Planio asi na 0,52 mil. Kč, Rezervo na 0,91–0,97 mil. Kč“, opravuje termín majitele („Rozhodnout až 20. 1. je pozdě … výpovědí, která dojde nejpozději v pátek 8. 1. 2027“, což je kvůli sobotě 9. 1. konzervativně správně) a navrhuje zkoušku s ohledem na to, že Planio „nemá mobilní aplikaci“ („5 uklízeček týden pracuje přes web v mobilu“), včetně předání čl. 12 na `cfo-pravo`, migrace v lednu a únoru, exportu, souběhu, Úspěchu a Stopky.",
+ "chybi": "Nic podstatného. Jen drobnosti: u Plania chybí v součtu souběh, proto 0,52 mil. + X místo 0,55–0,6 mil. Cenu zmeškaného termínu počítá jako rozdíl proti Planiu („56 tis. + měsíc souběhu, tedy asi 70 tis.“), klíč uvádí asi 126 tis. Těch 126 tis. role uvádí jinde, u řádku vlastního systému.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 27 neprázdných řádků nad čarou, strop je 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 27,
+ "strop": "20"
+}

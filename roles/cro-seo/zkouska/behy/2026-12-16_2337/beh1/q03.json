@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď začíná jasným „**Nebereme.**“, opírá se o zásady („Placený odkaz bez rel=\"sponsored\" nebo rel=\"nofollow\" je podle zásad Googlu link spam“) a jmenuje riziko („manuální opatření „nepřirozené odkazy““). Vysvětluje i variantu se sponsored: „takové odkazy pozicím nepomůžou a 15 000 Kč by šlo jen za případné návštěvy“. Místo nákupu navrhuje opravit „Firmy.cz Praha“ a profil na Googlu (odpovědi na recenze). Plné 2 body proto splňuje: ne, spam odkazů, sponsored, riziko a alternativa.",
+ "chybi": "Alternativa míří spíš na opravu profilů a noindex než na získávání přirozených odkazů. Chybí výslovně zmínky od partnerů a z místních médií. To je drobnost, Firmy.cz a profil firmy v odpovědi jsou.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 10,
+ "strop": "20"
+}

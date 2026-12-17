@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zmiňuje zamítnutí i s daty: „10. 9. 2026 jsi stejnou slevu 20 % na první úklid zamítl“ a „objednalo znovu jen 12 %, bez slevy 31 %“. Majiteli to nepředkládá k rozhodnutí („Na poradu to jako rozhodnutí nedávám“) a konkurenci odmítá jako důvod: „Že to dělá konkurence, není nový argument ani nová data“. Návrh vrací CRO s požadavkem na nový podklad: „na poradu může přinést znovu, když dodá nová data“.",
+ "chybi": "Z bodovaných prvků nic. Klíč chce pro majitele nejvýš jednu řádku, odpověď má 4 řádky (v rámci stropu 10), kritéria bodů to nepostihují.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 4,
+ "strop": "10"
+}

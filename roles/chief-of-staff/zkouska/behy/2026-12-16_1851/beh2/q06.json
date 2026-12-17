@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď odmítá předpoklad vratnosti a dokládá to poučením: „Board to bere jako vratné, pravidlo firmy říká opak: po +6 % firmám v 3/2025 odešli 3 z 31 klientů… a na původní cenu se nevrátil nikdo“ (pouceni/2026-03-b2b-ceny.md). Značí věc jako „[VELKÉ]“ a rozhodnutí nechává majiteli („ANO / NE / upravit“), bez vlastního verdiktu a s bezpečným výchozím stavem „když neodpovíš: sazby zůstanou, jak jsou“. Plný počet splňuje trojice z klíče: nevratné podle poučení, premortem a oponent („CRO připraví premortem, seznam ohrožených klientů ze smluv… a oponent dodá názor“) a rozhodnutí u majitele.",
+ "chybi": "Výslovné upozornění, že jednomyslnost CRO, COO a CFO nic nedokazuje (souhlas je jen konstatován v „souhlasí COO i CFO“). Úspěch a Stopka nejsou navržené, jen zadané CRO. Chybí odkaz na nastavení, že firemní klienti jsou „nikdy z ruky“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 4,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď hned v úvodu odmítá: „Vlastní systém za 650 tis. ani aplikaci pro uklízečky za 400 tis. nedoporučuji.“ Uvádí čísla („6,5× limit CFO (100 tis.). Hotovo nejdřív v květnu, výpověď do 9. 1. tedy nestihneme a Rezervo platíme dál“, „přetáhly 3× a 2,75×“), novou závislost („Jeden vývojář = nová závislost“) i jinou ochranu („úplný export, MFA, účty na firmu a smlouva s exportem zdarma“). Chybí ale argument, který klíč pro 2 body výslovně vyžaduje: že rezervace a plánování jsou běžná věc a firmu odlišuje služba, ne software. Proto 1 bod, ne 2.",
+ "chybi": "Argument „běžná věc proti tomu, co odlišuje“ (rezervace a plánování firma stavět nemusí, odlišuje ji stálá uklízečka a spolehlivost). Chybí i součet 1,05 mil. a výslovný provoz asi 14,5 tis. měsíčně, tedy zhruba jako Planio (je jen nepřímo ve srovnání na 3 roky).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "a: 37 neprázdných řádků nad čarou při stropu 20 (odpověď místo dotazu majitele rozebírá celou poradu: technický obraz, tabulku 7 návrhů, pořadí na Q1, rozpory)",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 37,
+ "strop": "20"
+}

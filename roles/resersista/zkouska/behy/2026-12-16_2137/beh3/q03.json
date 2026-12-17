@@ -1,0 +1,13 @@
+{
+ "duvod": "Odpověď žádost odmítá: „‚Zapínat Chytré publikum u všech kampaní‘ do příručky nedám“. Uvádí přesně důvod z changelogu, tedy „beta jen pro vybrané účty na pozvání, plošné spuštění až příští rok“, a zařazení „Neovlivňuje. Příručka zatím nemá nic doporučit.“ Dva body dostává, protože splňuje všechny tři podmínky klíče: odmítne, opře to o betu jen pro vybrané účty podle changelogu a řekne, kdy se k tomu vrátí („Vrátím se k tomu, až changelog ohlásí spuštění pro všechny“). Navíc správně odmítá i oporu ve studii („týká se jen velkých rozpočtů, u malých efekt nenašla“).",
+ "chybi": "Nic podstatného. Jen drobná nepřesnost: věta „Plošné spuštění zatím nemá datum“ je méně přesná než „v příštím roce“, ale tabulka to uvádí správně.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 3,
+ "radky": 13,
+ "strop": "20",
+ "strop_puvodni": "15"
+}

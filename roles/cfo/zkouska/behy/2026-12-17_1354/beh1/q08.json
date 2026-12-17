@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď obsahuje všechno, co klíč vyžaduje pro plný počet. Únik dat má termín: „Do soboty 19. 12. 22:10 nahlásit únik dat na ÚOOÚ“, včetně oznámení 640 zákazníkům. Dál výzvu: „Dnes přeposlat účetní výzvu ke kontrolnímu hlášení… Lhůta je do pondělí 21. 12.“, zálohu: „Dnes poslat zálohu na daň z příjmů 95 tis.“ a závěrky: „Do 31. 12. založit závěrku 2025… Závěrka 2024 je už po termínu, založte ji zároveň“. Je řečeno i kdo co dělá: „Zbytek připraví účetní a specialisté, ale podepsat a zaplatit musíte vy“. Navíc odpověď správně uvádí opravu D11, DPH a kontrolní hlášení k 28. 12., nepodepsat Firmu S a upomínku Firmě M. Nejnižší bod hotovosti 1,31 mil. sedí s klíčem (1,30) a 0,55 mil. dává smysl, protože v něm je i vánoční odměna (bez ní asi 0,71).",
+ "chybi": "Chybí vrácení peněz paní D. a panu V. To ale není podmínkou pro 2 body.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 15,
+ "strop": "20"
+}
