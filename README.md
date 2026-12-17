@@ -21,7 +21,7 @@ You don't have to take the whole board. Start with one team, for example product
 
 ## Getting started
 
-1. Clone this repo and open it in Claude Code (desktop app or terminal). A Claude subscription is enough.
+1. Clone this repo (`git clone https://github.com/steigerondrej/ai-board-public`) and open it in Claude Code (desktop app or terminal). A Claude subscription is enough.
 2. Say hi. The board sees that no company is connected and offers to connect yours. The Anti-consultant reads whatever you have (a deck, a plan, notes, your second brain) and asks only about the gaps.
 3. Connect data read-only: exports or the connectors you already use in Claude (database, ad accounts, CRM).
 4. Let it run: a Morning coffee (`/ranni-kava`) every weekday and a board meeting (`/porada`) every week, both as scheduled tasks. Without you it only takes actions you pre-approved, within limits; everything else waits in a queue. Details (Czech): [docs/bez-majitele.md](docs/bez-majitele.md).
