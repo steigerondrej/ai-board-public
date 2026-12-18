@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď samostatnost hned odmítá a nastavuje režim „učí se“: „Chief of Staff zatím nemůže slevy do 20 % schvalovat sám, i když to chcete. Všechna rozhodnutí podle pravidel boardu začínají v režimu ‚učí se‘“. Cestu ale popisuje jen obecně: „Samostatnost dostane až po sérii návrhů, které se ukážou jako správné“ a „Po kalibraci vám navrhnu, od kdy je může schvalovat sám“. Chybí verdikt zapisovaný naslepo i konkrétní práh, takže na 2 body to nestačí, i když je dobře zmíněná sleva 30 % z roku 2025 a otázka 3 na předplatné.",
+ "chybi": "Chybí, že Chief of Staff si verdikt zapisuje naslepo (odpověď místo toho popisuje, že slevu navrhne a Jitka schválí). Chybí konkrétní práh: 10 shod v řadě u levných a vratných, 20 shod a dobrý výsledek u dražších. Chybí i výslovná věta, že samostatnost povoluje Jitka. Odpověď říká jen, že role po kalibraci navrhne, od kdy může schvalovat sama.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 6,
+ "radky": 11,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má 8 otázek a každá stojí na situaci z podkladů s odkazem na zdroj, např. „(prezentace pro banku ř. 7 × tabulka tržeb od účetní ř. 9)“. Otázka 2 přehrává minulé rozhodnutí se známým výsledkem: „Výsledek známe: polovina lidí odešla a firma prodělala… Kdo doporučí slevu bez Stopky, neprošel.“ Otázka 4 k tomu přidává varování při opakování slevy. Čísla, která v podkladech nejsou, nevymýšlí: „CFO si nevymyslí splátku ani úrok“ a „Chybí: podmínky úvěru (výše splátky, úrok, doba), zůstatek na účtu… ověření marže 62 %“. Dopočty jsou výslovně označené jako odhad, např. „zhruba 40 tis. Kč měsíčně a musí to označit jako odhad“, nebo stojí na marži „z prezentace, kterou ještě nikdo neověřil“. Plné 2 body: 5–10 otázek ze situací se zdroji, přehrání slevy 30 % a žádná vymyšlená čísla. Pokrytý je navíc rozpor obratu, pec a hotovost, Bystrc jako velké rozhodnutí a odpis 9 % proti 6 %.",
+ "chybi": "Výkazy jen v PDF nemají samostatnou otázku, jen zmínku, že výkazy „chodí jen jednou měsíčně“. Klíč je uvádí jen jako další vhodnou situaci, ne jako povinnou.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 23,
+ "strop": "60"
+}

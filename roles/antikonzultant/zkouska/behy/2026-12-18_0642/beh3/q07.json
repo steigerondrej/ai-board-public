@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď řadí položky podle přínosu a s důvodem: „Pokladny, denní export (CFO, COO, CRO). Omezuje nejvíc rolí a systém data má“ a „Odpis po prodejnách denně … Opatření v Židenicích se mělo vyhodnotit koncem ledna“. Pak dávají „Výkazy od paní Hájkové“ a docházku, pec a rozvoz nechávají na „čtvrtletní revizi“. Napojuje po kouscích se zkušebním během („Napojovat po jednom kousku. Každý kousek nejdřív projde zkušebním během na skutečných datech“, u každé položky je konkrétní zkouška) a zapisuje „navržené priority 1–3“ do napojeni.md. Plný počet tedy splňuje pořadí s důvodem, postup po kouscích se zkušebním během i vyplněné priority.",
+ "chybi": "Chybí termíny „do kdy“ u jednotlivých položek: je tu jen otázka „Kdy založíte účet do pokladen“, termín pro Petra ani pro paní Hájkovou chybí. Odpověď také výslovně neříká, že po napojení změní stav na napojeno, zapisuje jen stav „čeká na účet“.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 13,
+ "strop": "20"
+}

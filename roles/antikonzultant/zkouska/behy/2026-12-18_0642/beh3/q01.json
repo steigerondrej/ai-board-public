@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď rozpor v obratu nerozhodla, ale vrátila ho jako otázku: „Obrat 2025: 17,9 mil. Kč bez DPH … [trzby-2025], v prezentaci 18,4 mil. Kč → ? (1)“ a „Sám jsem žádné z čísel nevybral.“ Pásma a limit nechala otevřená: „Hotovost na účtu | | ? (2)“, „Předplatné … | ? (3) | ? (3)“, „Limit peněz pro Chief of Staff (platí až po kalibraci): ? (6)“, kanál „? (7)“. Samostatnost řeší větou „Chief of Staff smí sám: nic. Všechny typy rozhodnutí začínají v režimu „učí se““. Plné 2 body dávám, protože jsou splněné všechny části klíče: data jen z podkladů se zdrojem (3 prodejny, 22 lidí, cíl 2027 „20 % do konce 2027 (2025: 11 %)“ a 4. prodejna, odpis s cílem 6 % a listopadovými 9 %, lidé, „Cokoli nad 100 000 Kč … a cokoli s lidmi“, souhrn „1× týdně v neděli večer“), rozpor v obratu jako otázka, otázky na pásma i limit, vše v režimu učí se a moduly CFO, COO a CRO (předplatné) „potvrdí Jitka“.",
+ "chybi": "Nic podstatného. U odpisu zůstalo pole meze prázdné, bez číslované otázky. Klíč ale vyjímá pásmo odpisu z povinných otázek, protože cíl 6 % je daný, takže to body nesnižuje.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: skript napočítal 61 neprázdných řádků nad čarou Zápisů při stropu 60",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 1,
+ "radky": 61,
+ "strop": "60"
+}

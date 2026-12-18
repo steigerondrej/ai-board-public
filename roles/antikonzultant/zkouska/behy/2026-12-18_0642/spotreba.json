@@ -5,5 +5,12 @@
   "vystup": 154761,
   "usd": 8.2138388,
   "volani": 39
+ },
+ "hodnoceni": {
+  "vstup": 747099,
+  "vstup_z_cache": 853315,
+  "vystup": 43985,
+  "usd": 7.026491000000001,
+  "volani": 39
  }
 }

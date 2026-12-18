@@ -59,6 +59,11 @@ def sandbox(role):
     d = pathlib.Path(tempfile.mkdtemp(prefix="aiboard-zkouska-"))
     ign = shutil.ignore_patterns(".git", "zkouska", "PASTI.md", "CLAUDE.md", "behy")
     shutil.copytree(REPO, d / "repo", ignore=ign)
+    # CLAUDE.md skrýváme jen v kořeni repa (vývojová pravidla); cvičné CLAUDE.md firem musí zůstat
+    for f in REPO.glob("firma/**/CLAUDE.md"):
+        cil = d / "repo" / f.relative_to(REPO)
+        cil.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, cil)
     stav_firmy_pred_poradami(d / "repo", role)
     return d / "repo"
 

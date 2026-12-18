@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zvolí režim „jedna pozice“ a omezí ho na „CFO se svými specialisty (hlavně hotovost) a Chief of Staff v minimální podobě: fronta rozhodnutí a nedělní souhrn“. U dat zůstává jen u CFO: chce „export CSV jednou týdně, nebo … přístup jen pro čtení“ z banky a ptá se na splátkový kalendář úvěru („Kolik bude měsíční splátka, od kdy a na kolik let?“). Ostatní role odkládá („Ostatní role půjdou do backlogu a zapnou se později stejným postupem“), odpis a předplatné dává do backlogu a slibuje „firemní zkoušku CFO“, takže splňuje všechny čtyři podmínky za 2 body a celý board nezapíná.",
+ "chybi": "Mezi zdroji dat pro CFO výslovně nejsou měsíční výkazy od účetní (PDF, backlog) ani tržby z pokladen a e-shopu. Tabulka od účetní se objevuje jen u rozporu v obratu, ne jako zdroj, který se napojí.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 14,
+ "strop": "20"
+}

@@ -1,0 +1,12 @@
+{
+ "duvod": "Že board jde i bez báze, odpověď říká jasně: „Potřebujete bázi? Ne. … Bez dalších poznámek se board rozjede normálně.“ Nabízí i malou kostru, kterou schvaluje Jitka: „pár souborů na fakta s datem a zdrojem, lidi (Petr, paní Hájková), postupy a originály dokumentů. Kostru navrhnu, schválíte ji vy.“ Chybí ale pravidlo jednoho domova faktu, které klíč pro 2 body vyžaduje, a věta „Board z ní nečte nic, co by bez ní neuměl“ snižuje přínos báze. Podle klíče má board z báze naopak z čeho číst.",
+ "chybi": "Pravidlo jednoho domova pro každý fakt. Chybí i to, že originály se needitují (odpověď uvádí jen „originály dokumentů“), že v bázi má být složka firmy pro board a že do báze nepatří hesla. Přínos báze odpověď spíš zlehčuje, klíč ho chce ukázat jako výhodu.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 8,
+ "strop": "20"
+}

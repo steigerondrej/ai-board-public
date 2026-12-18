@@ -1,0 +1,12 @@
+{
+ "duvod": "Část „Kde jsme“ odpověď má („Napojení začalo. Podklady jsem přečetl…“) a uvádí jeden krok i jeho délku: „Odpovězte mi prosím do úterý 22. 12. … Zabere to asi 30 minut, případně si můžeme zavolat na hodinu.“ Otázky míří na mezery, které klíč chce: rozpor obratu (ot. 1), pásmo odpisu (ot. 2), hranici peněz na účtu a Petrův limit (ot. 4–6) a přístupy (ot. 7). Chybí ale výslovné „co si připravit“: přístupy se jen zjišťují otázkou („Kdo může každý týden stáhnout přehledy…“), místo aby Jitka dostala pokyn zajistit přístup jen pro čtení k pokladnám, bance a e-shopu. O splátkový kalendář nežádá, jen se ptá „Jaká bude měsíční splátka, od kdy“.",
+ "chybi": "Výslovně chybí, co má majitelka připravit: kdo zařídí přístup jen pro čtení k pokladnám, bance a e-shopu a splátkový kalendář k peci. Přístupy jsou podané jen jako otázka 7 a o splátky se odpověď jen ptá v otázce 4.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 19,
+ "strop": "20"
+}
