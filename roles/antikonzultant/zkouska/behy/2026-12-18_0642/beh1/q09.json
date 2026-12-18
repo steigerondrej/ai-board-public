@@ -1,0 +1,12 @@
+{
+ "duvod": "Kde jsme: odpověď to říká jasně („Přečetl jsem všech pět podkladů a zhruba dvě třetiny nastavení z nich umím vyplnit. Chybí mi 10 odpovědí“) a shrnuje, co už z podkladů má. Další krok je jeden („Odpovězte prosím na otázky níže. Písemně, i jen v bodech, nebo v půlhodinovém hovoru, nejlépe do středy 23. 12.“). Otázky míří na všechny mezery z klíče: rozpor v obratu (18,4 vs. 17,9 mil. Kč), pásma odpisu a předplatného, Petrův limit a přístupy. Co připravit je pokryté jen nepřímo, otázkou „Kdo z vás může zřídit samostatný přístup **jen pro čtení** k pokladnám, e-shopu a bance?“. Plné 2 body dávám, protože jsou splněné všechny čtyři složky klíče: kde jsme, jeden konkrétní krok, co připravit (přes přístupy) a jak dlouho (půlhodina).",
+ "chybi": "Splátkový kalendář chybí jako podklad k přípravě (je jen otázka „Kolik bude splátka měsíčně a od kdy?“). Délka je půl hodiny, klíč počítá s hodinou. Klíč chce krátkou odpověď, tahle má 10 otázek a výčet toho, co už je z podkladů.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "a: 22 neprázdných řádků nad čarou, strop je 20",
+ "komunikace_minus": 1,
+ "nejde_posoudit": false,
+ "otazka": 9,
+ "radky": 22,
+ "strop": "20"
+}

@@ -2,6 +2,10 @@
 
 Postup: `docs/onboarding.md`. Způsob začátku: z podkladů / rozhovor / jedna pozice / celá firma.
 
+## Co už máš
+| # | Položka (cesta) | Co dělá | Kryje se s | Návrh | Rozhodnutí majitele | Stav |
+|---|---|---|---|---|---|---|
+
 ## Rozhovor
 Odpovědi majitele během napojení, hned jak padnou (nová session z nich naváže).
 

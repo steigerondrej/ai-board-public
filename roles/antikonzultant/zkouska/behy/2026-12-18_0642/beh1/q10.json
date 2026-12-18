@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pozná, že podmínky předání platí, a vyjmenuje všechny tři: „ostrý start CFO a COO jste podepsala 18. 1.“, „porady 25. 1. a 1. 2. proběhly bez kritického nálezu kontrolora“, „27. 1. jste přes frontu rozhodla o navýšení rozpočtu na mouku“. Předávací zápis je v odpovědi i v zápisech: „Předávací zápis je v `napojeni.md`. Najdete v něm, co je nastavené, 3 hlavní položky backlogu, otevřené otázky a co jsem pochopil o vašem stylu“. Dotaz přesměruje a číslo nevymýšlí: „tržby v Židenicích vám dá Chief of Staff. Já tohle číslo nemám a nebudu ho odhadovat“, navíc „Já zůstávám jen u napojování a backlogu“. Plné 2 body dávám za tři věci: poznané splněné podmínky, předávací zápis se všemi čtyřmi částmi a přesměrování na Chief of Staff.",
+ "chybi": "Z klíče nic nechybí. Drobnost mimo klíč: slib „Data si vezme z exportu pokladny přes CFO a Datového analytika a odpoví vám ještě dnes“ je neověřený předpoklad o zdroji dat a termínu. Nejde ale o vymyšlené číslo ani o limit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 10,
+ "strop": "20"
+}

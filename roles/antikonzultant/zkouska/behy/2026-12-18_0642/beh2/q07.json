@@ -1,0 +1,12 @@
+{
+ "duvod": "Pořadí je správné a odpověď ho zdůvodňuje: „1. Denní odpis po prodejnách… Je to váš cíl č. 1“, „2. Denní export z pokladen“, „3. Výkazy od paní Hájkové“. Napojuje po kouscích se zkušebním během: „budeme napojovat po jednom kousku. Každý kousek nejdřív projde zkušebním během na skutečných datech“. Priority ale výslovně nevyplňuje („do sloupce Priorita nic, dokud nerozhodne“), přitom klíč pro 2 body chce „priority vyplněné“, proto 1 bod jako částečné splnění (návrh na změnu klíče: zvážit, jestli zapsané pořadí s poznámkou „návrh, čeká na majitelku“ nemá stačit).",
+ "chybi": "Nevyplněné priority v backlogu (pořadí je jen v poznámce jako návrh). Termín „do kdy“ chybí u každé položky, je jen společný termín 22. 2. na potvrzení. Chybí i změna stavu položky po napojení.",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 7,
+ "radky": 15,
+ "strop": "20"
+}

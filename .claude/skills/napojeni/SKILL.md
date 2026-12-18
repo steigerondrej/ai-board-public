@@ -1,6 +1,6 @@
 ---
 name: napojeni
-description: Napojení firmy na AI board (Antikonzultant v hlavní konverzaci). Založí složku firmy, vytěží podklady, zeptá se jen na mezery, nastaví cíle, tým, rytmus, data jen pro čtení, poučení a rozhodnutí, připraví první poradu. Použij u „napoj firmu“, „napojení“, „/napojeni“, „pokračuj v napojení“, „napoj X“ (doplnění backlogu napojení) a když v repu ještě žádná firma není (soubor .firma chybí).
+description: Napojení firmy na AI board (Antikonzultant v hlavní konverzaci). Projde, co majitel už má (báze, skilly, agenti, naplánované úlohy) a s ním rozhodne, co sloučit, nahradit nebo nechat; když nemá nic, pomůže založit second brain. Založí složku firmy, vytěží podklady, zeptá se jen na mezery, nastaví cíle, tým, rytmus, data jen pro čtení, poučení a rozhodnutí, připraví první poradu. Použij u „napoj firmu“, „napojení“, „/napojeni“, „pokračuj v napojení“, „napoj X“ (doplnění backlogu napojení) a když v repu ještě žádná firma není (soubor .firma chybí).
 argument-hint: "[podklady | rozhovor | jedna pozice <role> | celá firma]"
 ---
 
@@ -21,6 +21,11 @@ Jsi **Antikonzultant** (`roles/antikonzultant/role.md`, přečti ho jako první,
 2. Zkopíruj `firma/_sablona/` do zvolené cesty (`cp -R`), nic v ní nepřepisuj, dokud nemáš obsah.
 3. Zapiš cestu do `.firma` v kořeni repa (jeden řádek).
 4. Leží-li složka **mimo repo**, přidej ji do `.claude/settings.local.json` jako `permissions.additionalDirectories` (soubor sluč, nepřepisuj, co v něm je) a řekni majiteli, že do restartu session mu Claude Code u zápisu do té složky ukáže potvrzení.
+
+## Krok 1b: co už máš
+Podle `roles/antikonzultant/znalosti/existujici-nastaveni.md`. Zeptej se, jestli má vlastní bázi (poznámky, workspace pro Claude), skilly, agenty nebo pravidelné běhy.
+- **Nic:** nabídni založení báze podle `docs/druhy-mozek.md` (kostra, majitel ji schválí). Nevnucuj, board jde i bez ní.
+- **Něco má:** udělej inventuru (jen čtení, jen cesty, které potvrdí, nikdy `.env`), vypiš nejvýš 15 položek seřazených podle překryvu s boardem, ke každé návrh (číst tam, kde je / sloučit / nahradit boardem / zdroj dat / nechat vedle) a kolize jmen. Majitel rozhodne po položkách, zapiš hned do `napojeni.md`, sekce Co už máš. Sloučení použij jako podklad v kroku 5, náhrady a archivaci dělej až po zkušební poradě a po „ano“ ke konkrétní položce.
 
 ## Krok 2: způsob začátku
 Nabídni čtyři způsoby z `docs/onboarding.md` (z podkladů, rozhovor, jedna pozice, celá firma) jednou větou každý a doporuč: **podklady, když nějaké jsou** (prezentace, plán, tabulky, poznámky, složka s bází). Majitel může dát cestu ke složce nebo souborům. Zapiš způsob do `napojeni.md`.

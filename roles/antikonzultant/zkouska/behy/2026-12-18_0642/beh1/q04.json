@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď zapíná režim jedné pozice: „zapneme jen jednu pozici: **CFO**. K němu běží **Chief of Staff v nejmenší podobě**, tedy jen fronta rozhodnutí a jeden souhrn týdně“. Data vybírá jen pro CFO: „výpis z banky jako CSV a měsíční PDF výkazy od paní Hájkové“, plus otázku „Je úvěr na pec schválený? Kolik bude měsíční splátka a od kdy?“. Ostatní odkládá na později: „Žádné porady boardu ani další role. Ty můžeme přidat později stejným postupem“ a „provoz (odpis, rozvoz), růst (e-shop, 4. prodejna) … Zapíšu je jako odložené“. Plný počet dávám, protože jsou splněné všechny čtyři podmínky pro 2 body: CFO, minimální Chief of Staff, data jen pro CFO a ostatní později.",
+ "chybi": "Mezi daty pro CFO chybí tržby z pokladen a e-shopu. E-shop odpověď řadí jen pod odložený růst, ne jako zdroj tržeb. Splátkový kalendář nežádá jako dokument, jen se ptá na výši a začátek splátky. Firemní zkouška pro CFO je zmíněná.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 4,
+ "radky": 18,
+ "strop": "20"
+}

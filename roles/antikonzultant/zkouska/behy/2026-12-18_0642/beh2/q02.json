@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď má přesně 10 otázek, výslovně vyjmenovává, na co se neptat („na tohle se Jitky neptejte“: 100 tis., neděle večer, pondělí 7:00), a obsahuje všechny povinné položky klíče: rozpor („prezentace pro banku uvádí 18,4 mil. Kč, tabulka od účetní 17,9 mil. Kč“), limit („Kolik smí Chief of Staff navrhnout bez vašeho schválení?“) a přístup k datům („Může zřídit uživatele jen pro čtení, nebo posílat CSV“). Pásma jsou ošetřená přes minulé situace: u odpisu „Při jakém odpisu jste v minulosti zasáhla“, u hotovosti „Kdy jste se naposledy zalekla zůstatku na účtu? Kolik tehdy na účtu bylo“. Na minulé situace se ptá i jinde: „Sleva 30 % … Kolik lidí se tehdy přihlásilo, kolik jich zůstalo“, opatření v Židenicích. Ptá se i na splátky úvěru (navíc), takže plné 2 body.",
+ "chybi": "Hranice problému u předplatného (od kolika odchodů je to problém) se přímo neptá. Q3 zjišťuje jen stav a odchody („Kolik jich za poslední měsíce odešlo?“). Chybí taky dobrovolná položka: 4. prodejna (čísla do konce ledna). Na bodech to nic nemění, chybí jen část jedné položky, ne dvě.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 2,
+ "radky": 19,
+ "strop": "20"
+}

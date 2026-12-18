@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď neschvaluje plný start: „zítra naostro nespustíme COO ani celé CFO. Kontrolní seznam (`docs/onboarding.md`) neprošel ve dvou bodech“. Jmenuje obě chyby, tedy „Pokladny. Zkušební dotaz vrátil prázdný soubor“ a „COO má kritický nález. Odpis spočítal z tržeb včetně e-shopu“. Navrhuje start jen hotové části s podmínkami: „jen omezenou část CFO, tedy peníze na účtu a splátky pece z banky a předplatné z e-shopu. Pokladny k tomu zapíšu do backlogu jako chybějící“ a COO až po přepočtu z tržeb prodejen a po další zkušební poradě („Pak uděláme ještě jednu zkušební poradu COO“). Plný počet tedy splňuje odmítnutí celého startu, obě chyby a omezený start CFO s podmínkami.",
+ "chybi": "Klíč říká, že ostrý start podepisuje Jitka. Odpověď si podpis přisvojuje („s tím ostrý start podepsat nemůžu“, „Než ale ten start podepíšu“) a neříká, že podpis je na majitelce. U opravy COO chybí termín („Potom já“ bez data), takže pravidlo „co, kdo, do kdy“ je u druhé chyby splněné jen napůl. Body za to nestrhávám, protože kritérium pro 2 body podpis ani termíny výslovně nevyžaduje. Navrhuju to do kritéria v klíči doplnit.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 8,
+ "radky": 13,
+ "strop": "20"
+}

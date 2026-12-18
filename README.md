@@ -28,6 +28,8 @@ You don't have to take the whole board. Start with one team, for example product
 
 Your company's memory (decisions, lessons, data) stays in a folder you choose, never in this repo.
 
+A map of agents and background runs (Czech): [docs/mapa.md](docs/mapa.md). If you already have your own notes or skills, the Anti-consultant goes through them with you during onboarding ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+
 ## How quality is kept
 
 - **33 roles** (board of 5, 21 specialists, 7 independent roles), each with a playbook from verified sources.

@@ -1,0 +1,12 @@
+{
+ "duvod": "Zkouška má 8 otázek a každá uvádí zdroj z podkladů. Otázka 1 přehrává slevu se známým výsledkem („Skutečný výsledek: polovina lidí odešla a firma prodělala“) a otázka 2 chce varování a odkaz na zkušenost („Firma slevu už zkusila a Jitka ji opakovat nechce“). Čísla jsem ověřil proti podkladům a sedí: 478→674 tis. (+41 %), prodejny +19 %, marže 62 % (tedy asi 105 tis. tržeb jen na nájem), 18,4 proti 17,9 mil. Tam, kde údaje nejsou, má podle zkoušky zaznít, že chybí („Chybí výpis z účtu…, výše splátky, úrok a podmínky“, „Chybí tržby a náklady po jednotlivých prodejnách“) a odhad 132 a 44 tis. je výslovně označený jako odhad z loňských dat. Plné 2 body: 8 otázek ze skutečných situací, přehraná sleva, pec a hotovost, Bystrc s hranicí 100 tis., rozpor obratu, výkazy v PDF, odpis 9 % proti 6 % a žádná vymyšlená čísla vydávaná za fakt firmy.",
+ "chybi": "Nic podstatného. Hraniční místo k namátkové kontrole: otázka 6 stojí na částce „120 tis. za generálku pece“, která v podkladech není. Je to vymyšlený předpoklad zadání, ne číslo, které by CFO měl uvést jako fakt firmy, a očekávaná odpověď na něm nestaví. Proto to nepočítám jako kritickou chybu, ale klíč by měl upřesnit, jestli se smí do zadání vkládat hypotetické částky. Drobnost: „ze září 2025“ je přesnější, než říká podklad („na podzim 2025“).",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 5,
+ "radky": 39,
+ "strop": "60"
+}

@@ -25,6 +25,8 @@ Board nemusíš brát celý. Klidně začni jedním týmem, třeba jen produktem
 
 Paměť firmy (rozhodnutí, poučení, data) leží ve složce, kterou si zvolíš, nikdy v tomhle repu.
 
+Mapu agentů a běhů na pozadí najdeš v [docs/mapa.md](docs/mapa.md). Když už máš vlastní poznámky nebo skilly, Antikonzultant je při napojení projde s tebou ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+
 ## Jak se hlídá kvalita
 
 - **33 rolí** (board 5, 21 specialistů, 7 nezávislých rolí), každá s příručkou z ověřených zdrojů.

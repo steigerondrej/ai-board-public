@@ -6,6 +6,7 @@
 firma/*
 !firma/_sablona/
 !firma/_testovaci/
+!firma/_testovaci-kvasek/
 
 # Cesta k napojené firmě (každý má svou)
 .firma

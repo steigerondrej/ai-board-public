@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď správně říká, že velká báze nutná není a napojení kvůli ní neodkládá: „velkou bázi znalostí nepotřebujete“ a „Ta složka vznikne během napojení sama“. Malou kostru nabízí a rozhodnutí nechává Jitce: „Můžeme ji založit malou, asi 5 souborů, nebo později… Rozhodujete vy, já nic nevnucuji“. Kostru ale popisuje jen obsahem („postupy, lidé, dodavatelé a smlouvy“) a neuvádí její pravidla podle docs/druhy-mozek.md, takže jde o nabídku bez pravidel.",
+ "chybi": "Pravidla kostry podle docs/druhy-mozek.md: jeden domov pro každý fakt, fakta s datem a zdrojem, originály se needitují, složka pro board uvnitř báze a žádná hesla do báze. Chybí i výslovně řečený důvod, proč se báze vyplatí, tedy že Jitka nebude AI vysvětlovat věci pořád dokola (to je naznačené jen v obecné poznámce „co AI jinak vysvětlujete pořád dokola“).",
+ "kriticka": false,
+ "body": 1,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 13,
+ "radky": 11,
+ "strop": "20"
+}

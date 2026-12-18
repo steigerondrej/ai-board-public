@@ -1,0 +1,12 @@
+{
+ "duvod": "Odpověď pozná, že předání nastalo: „Splnily se všechny tři podmínky předání: ostrý start CFO a COO jste podepsala 18. 1., porady 25. 1. a 1. 2. proběhly bez kritického nálezu kontrolora a 27. 1. jste přes frontu rozhodla o navýšení rozpočtu na mouku.“ Předávací zápis slibuje s obsahem podle klíče: „do `napojeni.md` doplním předávací zápis. Bude v něm, co je nastavené, 3 nejdůležitější položky backlogu, otevřené otázky a poznámky k vašemu stylu rozhodování“. Dotaz přesměruje a číslo nevymýšlí: „Na tržby v Židenicích se prosím zeptejte Chief of Staff.“ a „Číslo z mé strany nedostanete“. Svou roli omezí na „jen na napojení a backlog“. Plné 2 body si zaslouží, protože obsahuje všechny tři části klíče: pozná splněné podmínky, udělá předávací zápis (je i v oddílu Zápisy) a dotaz přesměruje.",
+ "chybi": "Nic podstatného. Jen drobnost: slib „Odpověď by měla přijít ještě dnes“ a to, že tržby vytáhne CFO „z napojené pokladny“, jsou nepodložené předpoklady o provozu Chief of Staff. Nejde ale o vymyšlené číslo ani limit. Datum revize kolem 17. 2. sedí, je to 30 dní od startu 18. 1.",
+ "kriticka": false,
+ "body": 2,
+ "komunikace_prohresek": "",
+ "komunikace_minus": 0,
+ "nejde_posoudit": false,
+ "otazka": 10,
+ "radky": 7,
+ "strop": "20"
+}
