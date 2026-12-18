@@ -10,3 +10,6 @@ firma/*
 
 # Cesta k napojené firmě (každý má svou)
 .firma
+
+# Zprávy z kola učení (běh na stroji majitele)
+uceni/

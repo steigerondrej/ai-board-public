@@ -25,6 +25,7 @@ Rytmus role je v hlavičce jejího `zdroje.md`.
 
 ## Jak jedno kolo učení probíhá
 
+0. **Kdo je na řadě:** skill `kolo-uceni` (naplánovaná úloha jednou týdně) spustí `scripts/kolo_uceni.py splatne`: role, které jsou podle rytmu po termínu nebo mají kapitolu po platnosti. Nejvýš 3 role a 1 zkouška za kolo, zbytek příště.
 1. **Rešeršista** (naplánovaná úloha podle rytmu role) projde `zdroje.md` od posledního kola a ke každé novince napíše: *mění příručku / doplňuje / neovlivňuje*, se zdrojem a datem.
 2. Co mění nebo doplňuje příručku, uloží jako návrh do `roles/<role>/navrhy/`.
 3. **Knihovník** návrhy sloučí, upraví kapitolu a ke každé podstatné změně **přidá otázku do zkoušky** (typ A nebo B), aby nová znalost byla ověřená.

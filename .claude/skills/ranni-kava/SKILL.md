@@ -35,6 +35,6 @@ Agent `kontrolor` nad `data.md` a `odchylky.md` (čísla, zdroje, mandát akce).
 - **Zaseklé:** položky fronty, které dnes vyprší, a úkoly bez pohybu přes 24 h (z fronty a rozhodnutí).
 
 ## Krok 6: Ranní káva
-Ulož `<FIRMA>/ranni-kava/<DATUM>.md` přesně ve formátu z `docs/proaktivita.md#ranni-kava`: nejvýš 15 řádků, 🟢 metriky jedním řádkem, 🟡 a 🔴 každá zvlášť s jednou větou proč, Zaseklé, V noci proběhlo, Ve frontě (počet, co dnes vyprší), Na dnes (jedna věc nebo „nic, jede to“). Když je všechno v pásmu, stačí tři řádky. Kanál podle `nastaveni.md`: soubor vždy; jiný kanál (e-mail, Slack) jen konceptem nebo zprávou, kterou majitel v nastavení výslovně povolil.
+Ulož `<FIRMA>/ranni-kava/<DATUM>.md` přesně ve formátu z `docs/proaktivita.md#ranni-kava`: nejvýš 15 řádků, 🟢 metriky jedním řádkem, 🟡 a 🔴 každá zvlášť s jednou větou proč, Zaseklé, V noci proběhlo (včetně kola učení, je-li v `<FIRMA>/uceni/` zpráva od včerejška: jedna věta, jen změny, které mění doporučení), Ve frontě (počet, co dnes vyprší), Na dnes (jedna věc nebo „nic, jede to“). Když je všechno v pásmu, stačí tři řádky. Kanál podle `nastaveni.md`: soubor vždy; jiný kanál (e-mail, Slack) jen konceptem nebo zprávou, kterou majitel v nastavení výslovně povolil.
 
 Nakonec vypiš cestu k Ranní kávě a její text.

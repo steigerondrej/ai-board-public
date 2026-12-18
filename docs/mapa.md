@@ -31,7 +31,7 @@ flowchart LR
   subgraph P["Porada · jednou týdně · /porada"]
     p1[Analytik] --> p2[Board a specialisté] --> p3[Kontrolor] --> p4[Rozpory, oponent] --> p5[["Souhrn k podpisu"]] --> p6[Knihovník, retro]
   end
-  subgraph U["Kolo učení · podle oboru · zatím ručně"]
+  subgraph U["Kolo učení · pondělí 4:00, role podle rytmu · /kolo-uceni"]
     u1[Rešeršista] --> u2[Návrh změny] --> u3[Knihovník] --> u4[Zkouška 3×] --> u5[["Nová verze role"]]
   end
   subgraph N["Dotahování napojení · po 30 dnech, pak čtvrtletně · /napojeni"]
@@ -43,5 +43,5 @@ flowchart LR
 |---|---|---|
 | Ranní káva | akce z katalogu, které majitel povolil, do limitu | `<firma>/ranni-kava/` |
 | Porada | připravit souhrn, nic neprovede | `<firma>/porady/<datum>/souhrn.md` |
-| Kolo učení | navrhnout změnu příručky, do provozu jen po zkoušce | `roles/<role>/changelog.md` |
+| Kolo učení | změnit příručku jen po prošlé zkoušce, nejvýš 3 role a 1 zkouška za kolo | `uceni/<datum>.md`, changelog role |
 | Dotahování napojení | napojit další zdroj jen pro čtení po souhlasu | `<firma>/napojeni.md` |

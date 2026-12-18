@@ -53,7 +53,7 @@ Když jsou hotové `firma.md`, `metriky.md`, `data.md` (aspoň jeden zdroj s ús
 Kontrolní seznam z `docs/onboarding.md` pro každou zapnutou roli. Splněný → majitel podepíše (datum do tabulky Ostrý start v `napojeni.md`). Nesplněný → napiš co a nabídni start jen hotové části. Firemní zkoušku (`zkousky/`, 5–10 otázek na roli ze skutečných situací) nabídni po prvních poradách, ne před startem, pokud ji majitel nechce hned.
 
 ## Krok 7b: běh bez majitele
-Vysvětli majiteli `docs/bez-majitele.md` (3 věty: co se děje ráno a jednou týdně, co board smí sám, kde výsledek najde). Do `<firma>/opravneni.txt` navrhni čtecí nástroje konektorů, které prošly zkušebním dotazem (jen čtení), a zapiš je po jeho souhlasu. Naplánování (úloha v aplikaci Claude, nebo launchd se `scripts/spust.py`) **nastav jen po jeho výslovném „ano“**; když to v aplikaci neumíš sám, napiš mu přesný postup z `docs/bez-majitele.md`. Před prvním ostrým ranem pusť `/ranni-kava` jednou ručně a ukaž výsledek.
+Vysvětli majiteli `docs/bez-majitele.md` (3 věty: co se děje ráno a jednou týdně, co board smí sám, kde výsledek najde). Do `<firma>/opravneni.txt` navrhni čtecí nástroje konektorů, které prošly zkušebním dotazem (jen čtení), a zapiš je po jeho souhlasu. Naplánování všech tří běhů (Ranní káva, porada, kolo učení; úloha v aplikaci Claude, nebo launchd se `scripts/spust.py`) **nastav jen po jeho výslovném „ano“**; když to v aplikaci neumíš sám, napiš mu přesný postup z `docs/bez-majitele.md`. Před prvním ostrým ranem pusť `/ranni-kava` jednou ručně a ukaž výsledek.
 
 ## Krok 8: předání Chief of Staff
 Podle `roles/antikonzultant/role.md` (krok 7): po 2 poradách bez kritického nálezu a jednom rozhodnutí přes frontu napiš předávací zápis do `napojeni.md`.

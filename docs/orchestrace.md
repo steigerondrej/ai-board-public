@@ -57,7 +57,7 @@ Model je jeden řádek v definici agenta, mění se bez zásahu do role.
 | **Rozhovor** | majitel se ptá | Chief of Staff → podle potřeby role → kontrolor → odpověď | majitel je u toho |
 | **Porada** | týdně (výchozí úterý, hotovo do 6:00) nebo „svolej poradu“ | analytik → board najednou (+ jejich specialisté) → kontrolor → syntéza a rozpory (max. 3 kola) → oponent u velkých věcí → triáž → zápis → retro | **ne**, výsledek čeká ve frontě |
 | **Ranní standup** | pracovní dny 6:00 | analytik → role u metrik mimo pásmo → kontrolor → triáž → katalogové akce se samostatností provede, zbytek do fronty → Ranní kávaní souhrn | **ne** |
-| **Kolo učení** | podle rytmu role | rešeršista → knihovník → zkouška → zápis | **ne**, souhrn měsíčně |
+| **Kolo učení** | týdně (výchozí pondělí 4:00), skill `kolo-uceni` vybere role podle rytmu a platnosti kapitol | rešeršista → knihovník → zkouška → zápis | **ne**, souhrn měsíčně |
 | **Zkouška** | po změně role, kvartálně, mimořádně; průběžná namátka týdně | obecná (testovací firma) i firemní (skutečná firma): role odpoví na otázky v čistém kontextu → hodnotitel → u firemní příčina chyby → výsledky, chybějící kontext a data do backlogu napojení | **ne**, namátková kontrola ve frontě |
 | **Napojení firmy** | nová firma, nová pozice, backlog napojení | Antikonzultant: z podkladů nebo rozhovorem, setup, data, znalosti, proaktivita, zkušební běh ([onboarding.md](onboarding.md)) | ano u rozhovoru; dotahování backlogu běží samo |
 
