@@ -12,7 +12,7 @@
 
 The rule: **only what needs judgment is an agent.** What can be described as a procedure is a scenario; what can be calculated is a script.
 
-Agents are all the roles in the [org chart](organigram.md) (36). **Not** agents: the board meeting, morning standup, learning round, exam and connecting your company (scenarios), and the length, validity and score checks (scripts).
+Agents are all the roles in the [org chart](organigram.md) (33). **Not** agents: the board meeting, morning standup, learning round, exam and connecting your company (scenarios), and the length, validity and score checks (scripts).
 
 ## Levels and who may call whom
 
