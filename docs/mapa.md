@@ -4,6 +4,10 @@ Podrobně: [orchestrace.md](orchestrace.md) (kdo koho volá), [organigram.md](or
 
 ## Kdo s kým mluví
 
+![Kdo s kým mluví](img/mapa-cs-agenti.svg)
+
+Totéž jako diagram:
+
 ```mermaid
 flowchart TB
   M["Majitel<br/>rozhoduje"]
@@ -22,6 +26,10 @@ flowchart TB
 ```
 
 ## Co běží na pozadí (nikdy nečeká na majitele)
+
+![Běhy na pozadí](img/mapa-cs-behy.svg)
+
+Totéž jako diagram:
 
 ```mermaid
 flowchart LR

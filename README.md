@@ -4,6 +4,12 @@
 
 An AI leadership team for CEOs who don't want to build their own agents. A board (Chief of Staff, CRO, COO, CFO, CPTO) with specialists under each member who **provably know their field**, work with the company's own memory and data, and recommend. A human decides.
 
+![Who talks to whom: the owner talks only to the Chief of Staff, who runs the board and the independent roles; board members bring in their specialists; everyone reads the company folder, the librarian writes to it](docs/img/mapa-en-agenti.svg)
+
+**What runs on its own**, without waiting for you:
+
+![Background runs drawn as subway lines: morning coffee on weekdays at 6:00, the weekly board meeting, the learning loop on Mondays at 4:00, onboarding follow-up](docs/img/mapa-en-behy.svg)
+
 ## Why
 
 Generic AI roles ("you are an experienced CMO") sound convincing, but you can't tell whether they are right. AI board is built on what is usually missing:
@@ -28,7 +34,7 @@ You don't have to take the whole board. Start with one team, for example product
 
 Your company's memory (decisions, lessons, data) stays in a folder you choose, never in this repo.
 
-A map of agents and background runs (Czech): [docs/mapa.md](docs/mapa.md). If you already have your own notes or skills, the Anti-consultant goes through them with you during onboarding ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+If you already have your own notes or skills, the Anti-consultant goes through them with you during onboarding ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
 
 ## How quality is kept
 

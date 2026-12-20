@@ -4,6 +4,12 @@
 
 AI vedení firmy pro CEO, kteří si nechtějí stavět vlastní agenty. Board (Chief of Staff, CRO, COO, CFO, CPTO) s podřízenými specialisty, kteří **prokazatelně umí svůj obor**, pracují s pamětí konkrétní firmy a jejími daty a doporučují. Rozhoduje člověk.
 
+![Kdo s kým mluví: majitel mluví jen s Chief of Staff, ten řídí board a nezávislé role; členové boardu si zvou specialisty; všichni čtou složku firmy, zapisuje do ní knihovník](docs/img/mapa-cs-agenti.svg)
+
+**Co běží samo**, bez čekání na tebe:
+
+![Běhy na pozadí jako linky metra: Ranní káva v pracovní dny v 6:00, týdenní porada, kolo učení v pondělí ve 4:00, dotahování napojení](docs/img/mapa-cs-behy.svg)
+
 ## Proč to vzniká
 
 Obecné AI role („jsi zkušený CMO“) znějí přesvědčivě, ale nevíš, jestli mají pravdu. Tenhle projekt staví na věcech, které jinde chybí:
@@ -25,7 +31,7 @@ Board nemusíš brát celý. Klidně začni jedním týmem, třeba jen produktem
 
 Paměť firmy (rozhodnutí, poučení, data) leží ve složce, kterou si zvolíš, nikdy v tomhle repu.
 
-Mapu agentů a běhů na pozadí najdeš v [docs/mapa.md](docs/mapa.md). Když už máš vlastní poznámky nebo skilly, Antikonzultant je při napojení projde s tebou ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+Když už máš vlastní poznámky nebo skilly, Antikonzultant je při napojení projde s tebou ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
 
 ## Jak se hlídá kvalita
 
@@ -46,6 +52,9 @@ Autor: Ondřej Steiger.
 | Principy, ze kterých stavíme | [docs/principy.md](docs/principy.md) |
 | Organigram a mandáty | [docs/organigram.md](docs/organigram.md) |
 | Kdo koho volá, co je agent a co ne | [docs/orchestrace.md](docs/orchestrace.md) |
+| Mapa agentů a běhů (diagramy) | [docs/mapa.md](docs/mapa.md) |
+| Jak board běží bez majitele | [docs/bez-majitele.md](docs/bez-majitele.md) |
+| Second brain a co už máš | [docs/druhy-mozek.md](docs/druhy-mozek.md) |
 | Napojení firmy | [docs/onboarding.md](docs/onboarding.md) |
 | Standard znalostí (zdroje, datum, platnost, vylepšování) | [docs/standard-znalosti.md](docs/standard-znalosti.md) |
 | Přijímací zkouška | [docs/certifikace.md](docs/certifikace.md) |
