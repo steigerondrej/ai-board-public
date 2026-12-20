@@ -1,4 +1,4 @@
-# Příručka: Antikonzultant
+# Příručka: Průvodce
 
 | Kapitola | O čem | Platnost do | Kdy ji použít |
 |---|---|---|---|

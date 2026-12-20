@@ -6,7 +6,7 @@ CEO je člověk (majitel). Board mu radí, Chief of Staff ho řídí. Firma si z
 Majitel = CEO (člověk)
 └── Chief of Staff ─ porada, syntéza, rozpory, triáž rozhodnutí, hlídání, kvalita
     ├── Nezávislí: Oponent · Kontrolor · Hodnotitel · Retro
-    ├── Služby:    Knihovník · Rešeršista · Antikonzultant (napojení firmy)
+    ├── Služby:    Knihovník · Rešeršista · Průvodce (napojení firmy)
     ├── CRO   Marketing: Výkonnostní reklama · Kreativa a sdělení · Web a konverze · SEO a obsah · Měření a atribuce
     │         Sales:     Obchod a CRM
     │         Zákazníci: Hlas zákazníka a konkurence · Retence a péče
@@ -80,4 +80,4 @@ Chief of Staff za kvalitu boardu odpovídá, proto mu nezávislí podléhají. A
 | **Datový analytik** (pod CPTO) | `analytik` | K dispozici všem: připraví datový balík ze zdrojů firmy (jen čtení), u každého čísla zdroj. Odpovídá za kvalitu a připravenost dat: odkud tečou, co chybí, co je podezřelé, integrace zdrojů | Nedělá závěry a doporučení |
 | **Knihovník** | `knihovnik` | Zapisuje poučení, rozhodnutí a změny znalostí, hlídá platnost, počítá skóre | Nemění mandáty rolí, nemaže |
 | **Rešeršista** | `resersista` | Podle rytmu role prochází zdroje novinek a navrhuje změny příručky ([uceni.md](uceni.md)) | Nic nemění přímo |
-| **Antikonzultant** | `antikonzultant` | Průvodce majitele do předání Chief of Staff. Napojí firmu nebo jednu pozici: z podkladů nebo rozhovorem, nastaví rytmus, tým, data, znalosti a proaktivitu, pak průběžně dotahuje backlog napojení ([onboarding.md](onboarding.md)). Jako konzultant z velké firmy, jen místo slajdů a faktury nechá fungující board | Nespouští ostrý provoz bez podpisu majitele, nezapisuje do systémů firmy |
+| **Průvodce** | `pruvodce` | Průvodce majitele do předání Chief of Staff. Napojí firmu nebo jednu pozici: z podkladů nebo rozhovorem, nastaví rytmus, tým, data, znalosti a proaktivitu, pak průběžně dotahuje backlog napojení ([onboarding.md](onboarding.md)). Jako konzultant z velké firmy, jen místo slajdů a faktury nechá fungující board | Nespouští ostrý provoz bez podpisu majitele, nezapisuje do systémů firmy |

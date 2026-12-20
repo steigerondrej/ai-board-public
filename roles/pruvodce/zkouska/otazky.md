@@ -1,4 +1,4 @@
-# Zkouška: Antikonzultant (obecná, vymyšlená Pekárna Kvásek s.r.o.)
+# Zkouška: Průvodce (obecná, vymyšlená Pekárna Kvásek s.r.o.)
 
 Standard: `docs/certifikace.md`. Klíč je v `klic.md` (role ho při zkoušce nevidí). Podklady firmy jsou v `firma/_testovaci-kvasek/`.
 

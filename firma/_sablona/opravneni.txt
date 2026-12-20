@@ -1,5 +1,5 @@
 # Nástroje, které smí board použít při běhu bez tebe (ranní káva, porada), navíc k základu
 # (čtení, zápis do složky firmy, agenti, Python). Jeden vzor na řádek. Jen čtení dat!
-# Příklady (vyplní Antikonzultant při napojení podle tvých konektorů):
+# Příklady (vyplní Průvodce při napojení podle tvých konektorů):
 # mcp__supabase__execute_sql
 # mcp__google-ads__search

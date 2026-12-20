@@ -11,7 +11,7 @@ Totéž jako diagram:
 ```mermaid
 flowchart TB
   M["Majitel<br/>rozhoduje"]
-  A["Antikonzultant<br/>napojení firmy"] -. "vede do předání" .-> M
+  A["Průvodce<br/>napojení firmy"] -. "vede do předání" .-> M
   M -- "ptá se, podepisuje" --> CoS["Chief of Staff<br/>řídí, třídí, hlídá termíny"]
   CoS -- "souhrn, fronta, Ranní káva" --> M
   CoS --> AN["Analytik<br/>čísla, jen čtení"] & KO["Kontrolor<br/>ověří čísla a zdroje"] & OP["Oponent<br/>velké věci, jiný model"]
@@ -43,7 +43,7 @@ flowchart LR
     u1[Rešeršista] --> u2[Návrh změny] --> u3[Knihovník] --> u4[Zkouška 3×] --> u5[["Nová verze role"]]
   end
   subgraph N["Dotahování napojení · po 30 dnech, pak čtvrtletně · /napojeni"]
-    n1[Antikonzultant] --> n2[Kousek backlogu] --> n3[Zkušební dotaz] --> n4[["Zapsáno v napojení"]]
+    n1[Průvodce] --> n2[Kousek backlogu] --> n3[Zkušební dotaz] --> n4[["Zapsáno v napojení"]]
   end
 ```
 

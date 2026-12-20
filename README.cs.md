@@ -25,13 +25,13 @@ Board nemusíš brát celý. Klidně začni jedním týmem, třeba jen produktem
 ## Jak začít
 
 1. Stáhni repo (`git clone https://github.com/steigerondrej/ai-board-public`) a otevři ho v Claude Code (desktop appka nebo terminál). Stačí předplatné Claude.
-2. Pozdrav. Board pozná, že žádná firma není napojená, a nabídne napojení. Antikonzultant přečte, co máš (prezentaci, plán, poznámky, svůj second brain), a zeptá se jen na mezery.
+2. Pozdrav. Board pozná, že žádná firma není napojená, a nabídne napojení. Průvodce přečte, co máš (prezentaci, plán, poznámky, svůj second brain), a zeptá se jen na mezery.
 3. Připoj data jen pro čtení: exporty nebo konektory, které už v Claude používáš (databáze, reklamní účty, CRM).
 4. Nech ho běžet: každý pracovní den ráno Ranní káva (`/ranni-kava`), jednou týdně porada (`/porada`) se souhrnem k podpisu. Obojí běží samo jako naplánovaná úloha, bez tebe provede jen předem povolené akce do limitu, zbytek čeká ve frontě. Detail: [docs/bez-majitele.md](docs/bez-majitele.md).
 
 Paměť firmy (rozhodnutí, poučení, data) leží ve složce, kterou si zvolíš, nikdy v tomhle repu.
 
-Když už máš vlastní poznámky nebo skilly, Antikonzultant je při napojení projde s tebou ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+Když už máš vlastní poznámky nebo skilly, Průvodce je při napojení projde s tebou ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
 
 ## Jak se hlídá kvalita
 

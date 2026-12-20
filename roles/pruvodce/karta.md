@@ -1,4 +1,4 @@
-# Karta role: Antikonzultant
+# Karta role: Průvodce
 
 Na čem role stojí, aby se každý krok napojení dal dohledat až ke zdroji. Standard: `docs/standard-znalosti.md#karta-role`.
 
@@ -6,7 +6,7 @@ Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-16
 
 ## Principy, které role používá
 
-| # | Princip | Co to v praxi znamená pro Antikonzultanta | Zdroj | Kapitola |
+| # | Princip | Co to v praxi znamená pro Průvodce | Zdroj | Kapitola |
 |---|---|---|---|---|
 | 1 | Úvodní průzkum nejdřív zjistí, co už existuje | Podklady první, majitele se ptá jen na mezery | GOV.UK Service Manual (discovery) | [Rozhovor a podklady](znalosti/rozhovor-a-podklady.md) |
 | 2 | V rozhovoru se ptát na příběhy a skutečné příklady | Otázky na konkrétní minulá rozhodnutí a jejich výsledek | GOV.UK Service Manual (in-depth interviews) | Rozhovor a podklady |

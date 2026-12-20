@@ -1,6 +1,6 @@
 # Second brain: znalostní báze firmy
 
-Board je jen tak dobrý, jak dobře zná firmu. Paměť boardu (složka firmy: cíle, metriky, rozhodnutí, poučení) je jeden kus. Second brain je širší: všechno, co o firmě a své práci víš a co jinak vysvětluješ AI pořád dokola. Když ho máš, board z něj čte. Když ho nemáš, Antikonzultant ti ho při napojení pomůže založit.
+Board je jen tak dobrý, jak dobře zná firmu. Paměť boardu (složka firmy: cíle, metriky, rozhodnutí, poučení) je jeden kus. Second brain je širší: všechno, co o firmě a své práci víš a co jinak vysvětluješ AI pořád dokola. Když ho máš, board z něj čte. Když ho nemáš, Průvodce ti ho při napojení pomůže založit.
 
 ## Tři situace
 
@@ -8,7 +8,7 @@ Board je jen tak dobrý, jak dobře zná firmu. Paměť boardu (složka firmy: c
 |---|---|
 | **Nic** (poznámky v hlavě, v e-mailech, roztroušené dokumenty) | Založí se malá báze podle kostry níže. Složka firmy pro board bude její součást. |
 | **Vlastní bázi** (složka s poznámkami, Obsidian, workspace pro Claude) | Nic se nepřestavuje. Projdete ji spolu a u každé části rozhodneš: board ji čte tam, kde je / sloučit do paměti boardu / nechat stranou. Složka firmy pro board může ležet uvnitř tvé báze. |
-| **Vlastní skilly, agenty a naplánované úlohy** (třeba vlastní CMO a pravidelné porady) | Projdete je jeden po druhém: co dělá, s čím z boardu se kryje, a ty rozhodneš: nechat vedle, sloučit, nahradit boardem (starý se archivuje), nebo použít jako zdroj dat. Detail: `roles/antikonzultant/znalosti/existujici-nastaveni.md`. |
+| **Vlastní skilly, agenty a naplánované úlohy** (třeba vlastní CMO a pravidelné porady) | Projdete je jeden po druhém: co dělá, s čím z boardu se kryje, a ty rozhodneš: nechat vedle, sloučit, nahradit boardem (starý se archivuje), nebo použít jako zdroj dat. Detail: `roles/pruvodce/znalosti/existujici-nastaveni.md`. |
 
 ## Kostra pro začátek
 
@@ -25,7 +25,7 @@ Board je jen tak dobrý, jak dobře zná firmu. Paměť boardu (složka firmy: c
 └── firma/           paměť boardu (vytvoří napojení: firma.md, metriky, rozhodnutí, poučení, porady)
 ```
 
-Začni malý. Deset dobrých souborů je víc než sto importovaných. Strukturu schvaluješ ty, Antikonzultant ji jen navrhne.
+Začni malý. Deset dobrých souborů je víc než sto importovaných. Strukturu schvaluješ ty, Průvodce ji jen navrhne.
 
 ## Pravidla, díky kterým báze nestárne
 
@@ -39,7 +39,7 @@ Začni malý. Deset dobrých souborů je víc než sto importovaných. Strukturu
 
 ## Jak to board používá
 
-- Antikonzultant při napojení čte bázi jako podklady a do složky firmy převezme jen to, co board potřebuje (cíle, metriky, rozhodnutí, poučení). Odkud co je, píše do `napojeni.md`.
+- Průvodce při napojení čte bázi jako podklady a do složky firmy převezme jen to, co board potřebuje (cíle, metriky, rozhodnutí, poučení). Odkud co je, píše do `napojeni.md`.
 - Role při poradě čtou složku firmy. Když je složka uvnitř tvé báze, analytik a role si v ní můžou dohledat i `fakta.md` nebo `lide/` (jen čtení).
 - Board do tvé báze mimo složku firmy nepíše. Návrhy změn (nové poučení, opravený fakt) dá do fronty.
 

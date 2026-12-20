@@ -15,7 +15,7 @@ Board má tři pravidelné běhy. Všechny běží samy, nikoho se neptá a na n
 - **Smí:** číst data (jen pro čtení), psát do složky firmy, volat svoje role, a provést akci z katalogu `akce.md`, kterou jsi předem povolil („automaticky“, nebo typ, který už Chief of Staff dělá samostatně podle `autonomie.md`). Vždy v limitu akce a se zápisem do `rozhodnuti.md`.
 - **Nesmí:** cokoli dalšího. Nová akce, nic mimo katalog, nic nad limit, nic nevratného. To jde do `fronta.md` s termínem „platí do“; když do té doby nerozhodneš, nic se nestane.
 - **Když narazí na zeď** (chybí data, nástroj není povolený): nezastaví se a nezeptá se, zapíše „chybí: …“ a pokračuje bez toho. Uvidíš to v Ranní kávě.
-- Povolené nástroje pro běh bez tebe jsou pevný základ plus řádky v `<firma>/opravneni.txt` (konektory jen pro čtení). Nastaví je Antikonzultant při napojení a ty je odsouhlasíš.
+- Povolené nástroje pro běh bez tebe jsou pevný základ plus řádky v `<firma>/opravneni.txt` (konektory jen pro čtení). Nastaví je Průvodce při napojení a ty je odsouhlasíš.
 
 ## Jak to naplánovat (jednou, při napojení)
 

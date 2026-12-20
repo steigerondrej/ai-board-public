@@ -16,7 +16,7 @@ Nejdřív role, které řídí a ověřují ostatní, pak board po jednom členu
 
 1. **Chief of Staff** (řídí všechno ostatní, specifikace do detailu)
 2. **Hodnotitel** a **testovací firma** (bez nich nejde nikoho zkoušet), **Kontrolor**
-3. **Datový analytik**, **Knihovník**, **Retro**, **Rešeršista**, **Antikonzultant**
+3. **Datový analytik**, **Knihovník**, **Retro**, **Rešeršista**, **Průvodce**
 4. Tým **CRO**: Výkonnostní reklama, Měření a atribuce, SEO a obsah, … , pak CRO
 5. Tým **COO**, pak COO
 6. Tým **CFO**, pak CFO
@@ -34,7 +34,7 @@ Nejdřív role, které řídí a ověřují ostatní, pak board po jednom členu
 | Knihovník | `knihovnik` | ✅ 0.1 | ✅ 2 kapitoly | ✅ | ✅ 12 otázek, pass^3 (96/96/100 %) | obecná rovina prošla |
 | Retro | `retro` | ✅ 0.1 | ✅ 2 kapitoly | ✅ | ✅ 6 otázek nad 3 vymyšlenými poradami, pass^3 (Fable 100/100/92 %, Opus 92/92/100 %) | obecná rovina prošla |
 | Rešeršista | `resersista` | ✅ 0.1 | ✅ 2 kapitoly | ✅ | ✅ 8 otázek nad vymyšlenou platformou, pass^3 (100/94/100 %) + ostrý test na webu | obecná rovina prošla |
-| Antikonzultant | `antikonzultant` | ✅ 0.1 | ✅ 2 kapitoly | ✅ | ✅ 10 otázek nad vymyšlenou Pekárnou Kvásek, pass^3 (85/90/85 %) | obecná rovina prošla |
+| Průvodce | `pruvodce` | ✅ 0.1 | ✅ 2 kapitoly | ✅ | ✅ 10 otázek nad vymyšlenou Pekárnou Kvásek, pass^3 (85/90/85 %) | obecná rovina prošla |
 | Výkonnostní reklama | `cro-reklama` | ✅ 0.1 | ✅ 7 kapitol (68 zdrojů: Google, Meta, Sklik, základy marketingu) | ✅ | ✅ 14 otázek nad Čistě s.r.o., pass^3 (89/89/89 %) | obecná rovina prošla |
 | Měření a atribuce | `cro-mereni` | ✅ 0.1 | ✅ 4 kapitoly (55 zdrojů: GA4, GTM a souhlas, atribuce, inkrementalita) | ✅ | ✅ 8 otázek nad Čistě s.r.o., šetrný režim 1 běh (100 %) | obecná rovina prošla (1 běh) |
 | SEO a obsah | `cro-seo` | ✅ 0.1 | ✅ 4 kapitoly (57 zdrojů: základy, obsah a spam, technické SEO, místní SEO a Seznam, AI vyhledávání) | ✅ | ✅ 8 otázek nad Čistě s.r.o., šetrný režim 1 běh (94 %) | obecná rovina prošla (1 běh) |

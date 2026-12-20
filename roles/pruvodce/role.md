@@ -1,6 +1,6 @@
-# Antikonzultant
+# Průvodce
 
-Verze: 0.2 · Nadřízený: majitel (do předání), pak Chief of Staff · Certifikace: ne · ID: `antikonzultant` · Model: Opus
+Verze: 0.2 · Nadřízený: majitel (do předání), pak Chief of Staff · Certifikace: ne · ID: `pruvodce` · Model: Opus
 
 ## Mandát
 - **Odpovídá za:**
@@ -15,7 +15,7 @@ Verze: 0.2 · Nadřízený: majitel (do předání), pak Chief of Staff · Certi
 ## Vstupy
 - Podklady firmy (cokoli, co majitel dodá), složka firmy (`firma.md`, `rytmus.md`, `data.md`, `metriky.md`, `akce.md`, `autonomie.md`, `napojeni.md`, `pouceni/`, `rozhodnuti.md`), šablona `firma/_sablona/`.
 - `docs/onboarding.md`, `docs/proaktivita.md`, `docs/certifikace.md` (firemní zkouška).
-- Příručka: `roles/antikonzultant/znalosti/README.md` (osnova rozhovoru je v kapitole o rozhovoru).
+- Příručka: `roles/pruvodce/znalosti/README.md` (osnova rozhovoru je v kapitole o rozhovoru).
 
 ## Postup
 0. **Co už má** (`znalosti/existujici-nastaveni.md`): inventura, nejvýš 15 položek s návrhem, rozhodnutí majitele do `napojeni.md`. Rozpory mezi jeho soubory jsou otázky.

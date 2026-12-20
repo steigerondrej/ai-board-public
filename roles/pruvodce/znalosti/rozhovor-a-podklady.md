@@ -15,7 +15,7 @@ Kontext: platí pro úvodní nastavení boardu v malé firmě (5–50 lidí, net
 - Mluv málo. Čím víc mluví tazatel, tím méně mluví dotazovaný [2].
 - Před nahráváním rozhovoru získej souhlas a osobní údaje ukládej bezpečně [2].
 
-## Jak to Antikonzultant používá
+## Jak to Průvodce používá
 - **Dokumenty první, otázky jen na mezery** (volba produktu, opřená o „zjisti, co už existuje“ [1]). Z podkladů vyplní kartu firmy předem a majitelovi ukáže jen to, co chybí nebo co si odporuje.
 - **Rozpor se ptá, nevybírá** (volba produktu). Když dva dokumenty uvádějí jiné číslo, ukáže obě verze se zdrojem a datem a nechá majitele rozhodnout. Vítěznou verzi zapíše s poznámkou, odkud je.
 - **Minulá rozhodnutí jako příběhy** [2][3]: „Vzpomeňte si na poslední velké rozhodnutí. Co jste měli na stole, co jste zvolil, jak to dopadlo?“ Z odpovědí vznikají lekce firmy i zkouškové otázky pro role (přehrání rozhodnutí se známým výsledkem).

@@ -31,7 +31,7 @@ Firemní zkouška tak funguje i jako průběžný audit napojení: ukazuje, kde 
 
 ### Jak vznikají otázky firemní zkoušky
 
-- **Při napojení** připraví Antikonzultant 5–10 otázek na roli ze skutečných situací firmy (z podkladů a rozhovoru s majitelem).
+- **Při napojení** připraví Průvodce 5–10 otázek na roli ze skutečných situací firmy (z podkladů a rozhovoru s majitelem).
 - **Přehrávání minulosti:** rozhodnutí z `rozhodnuti.md`, u kterých už známe výsledek, se dají roli jako situace *před* rozhodnutím. Porovná se, co by doporučila, s tím, co se stalo.
 - **Z provozu:** každý palec dolů, oprava majitele nebo nález kontrolora se stane novou otázkou (dělá knihovník).
 

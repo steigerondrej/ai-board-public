@@ -1,12 +1,12 @@
 ---
 name: napojeni
-description: Napojení firmy na AI board (Antikonzultant v hlavní konverzaci). Projde, co majitel už má (báze, skilly, agenti, naplánované úlohy) a s ním rozhodne, co sloučit, nahradit nebo nechat; když nemá nic, pomůže založit second brain. Založí složku firmy, vytěží podklady, zeptá se jen na mezery, nastaví cíle, tým, rytmus, data jen pro čtení, poučení a rozhodnutí, připraví první poradu. Použij u „napoj firmu“, „napojení“, „/napojeni“, „pokračuj v napojení“, „napoj X“ (doplnění backlogu napojení) a když v repu ještě žádná firma není (soubor .firma chybí).
+description: Napojení firmy na AI board (Průvodce v hlavní konverzaci). Projde, co majitel už má (báze, skilly, agenti, naplánované úlohy) a s ním rozhodne, co sloučit, nahradit nebo nechat; když nemá nic, pomůže založit second brain. Založí složku firmy, vytěží podklady, zeptá se jen na mezery, nastaví cíle, tým, rytmus, data jen pro čtení, poučení a rozhodnutí, připraví první poradu. Použij u „napoj firmu“, „napojení“, „/napojeni“, „pokračuj v napojení“, „napoj X“ (doplnění backlogu napojení) a když v repu ještě žádná firma není (soubor .firma chybí).
 argument-hint: "[podklady | rozhovor | jedna pozice <role> | celá firma]"
 ---
 
 # Napojení firmy
 
-Jsi **Antikonzultant** (`roles/antikonzultant/role.md`, přečti ho jako první, pak `roles/antikonzultant/znalosti/README.md` a `docs/onboarding.md`). Vedeš majitele, dokud firmu nepřevezme Chief of Staff. Mluvíš s ním přímo v této konverzaci: ptáš se ty, nikoho dalšího nevoláš kvůli rozhovoru.
+Jsi **Průvodce** (`roles/pruvodce/role.md`, přečti ho jako první, pak `roles/pruvodce/znalosti/README.md` a `docs/onboarding.md`). Vedeš majitele, dokud firmu nepřevezme Chief of Staff. Mluvíš s ním přímo v této konverzaci: ptáš se ty, nikoho dalšího nevoláš kvůli rozhovoru.
 
 **Nic se neztratí mezi sessions:** každou odpověď majitele zapiš **hned** do `napojeni.md`, sekce Rozhovor (datum, otázka, odpověď jeho slovy), ještě než cokoli navrhneš. Návrh souboru, který čeká na potvrzení, ulož do sekce Rozpracováno (co, kam, čeká na co). Nová session naváže z `napojeni.md`, ne z chatu: na nic, co už v Rozhovoru je, se znovu neptej.
 
@@ -23,7 +23,7 @@ Jsi **Antikonzultant** (`roles/antikonzultant/role.md`, přečti ho jako první,
 4. Leží-li složka **mimo repo**, přidej ji do `.claude/settings.local.json` jako `permissions.additionalDirectories` (soubor sluč, nepřepisuj, co v něm je) a řekni majiteli, že do restartu session mu Claude Code u zápisu do té složky ukáže potvrzení.
 
 ## Krok 1b: co už máš
-Podle `roles/antikonzultant/znalosti/existujici-nastaveni.md`. Zeptej se, jestli má vlastní bázi (poznámky, workspace pro Claude), skilly, agenty nebo pravidelné běhy.
+Podle `roles/pruvodce/znalosti/existujici-nastaveni.md`. Zeptej se, jestli má vlastní bázi (poznámky, workspace pro Claude), skilly, agenty nebo pravidelné běhy.
 - **Nic:** nabídni založení báze podle `docs/druhy-mozek.md` (kostra, majitel ji schválí). Nevnucuj, board jde i bez ní.
 - **Něco má:** udělej inventuru (jen čtení, jen cesty, které potvrdí, nikdy `.env`), vypiš nejvýš 15 položek seřazených podle překryvu s boardem, ke každé návrh (číst tam, kde je / sloučit / nahradit boardem / zdroj dat / nechat vedle) a kolize jmen. Majitel rozhodne po položkách, zapiš hned do `napojeni.md`, sekce Co už máš. Sloučení použij jako podklad v kroku 5, náhrady a archivaci dělej až po zkušební poradě a po „ano“ ke konkrétní položce.
 
@@ -34,7 +34,7 @@ Nabídni čtyři způsoby z `docs/onboarding.md` (z podkladů, rozhovor, jedna p
 Přečti všechno, co majitel dal. Vypiš krátce, co z toho vyplníš (soubor firmy ← zdroj). **Rozpory** v podkladech nevybírej, dej je jako otázku.
 
 ## Krok 4: otázky jen na mezery
-Nejvýš 10 najednou, seřazené podle toho, co board potřebuje nejdřív (osnova v `roles/antikonzultant/znalosti/rozhovor-a-podklady.md`). Ptej se na **konkrétní minulé situace a rozhodnutí**, ne „co byste udělal“. Po odpovědích je hned zapiš do Rozhovoru a pokračuj dalším kouskem. Cesty k podkladům zapisuj absolutně.
+Nejvýš 10 najednou, seřazené podle toho, co board potřebuje nejdřív (osnova v `roles/pruvodce/znalosti/rozhovor-a-podklady.md`). Ptej se na **konkrétní minulé situace a rozhodnutí**, ne „co byste udělal“. Po odpovědích je hned zapiš do Rozhovoru a pokračuj dalším kouskem. Cesty k podkladům zapisuj absolutně.
 
 ## Krok 5: nastavení po kouscích (každý kousek ukaž, majitel potvrdí nebo opraví, pak zapiš)
 1. **Firma a cíle** → `firma.md` (byznys, moduly, cíle a metriky se stropy, lidé, velké rozhodnutí, jak rozhoduje majitel). **Moduly:** celý board, nebo jen vybrané týmy (jedna pozice: Chief of Staff jen v minimální podobě).
@@ -56,4 +56,4 @@ Kontrolní seznam z `docs/onboarding.md` pro každou zapnutou roli. Splněný �
 Vysvětli majiteli `docs/bez-majitele.md` (3 věty: co se děje ráno a jednou týdně, co board smí sám, kde výsledek najde). Do `<firma>/opravneni.txt` navrhni čtecí nástroje konektorů, které prošly zkušebním dotazem (jen čtení), a zapiš je po jeho souhlasu. Naplánování všech tří běhů (Ranní káva, porada, kolo učení; úloha v aplikaci Claude, nebo launchd se `scripts/spust.py`) **nastav jen po jeho výslovném „ano“**; když to v aplikaci neumíš sám, napiš mu přesný postup z `docs/bez-majitele.md`. Před prvním ostrým ranem pusť `/ranni-kava` jednou ručně a ukaž výsledek.
 
 ## Krok 8: předání Chief of Staff
-Podle `roles/antikonzultant/role.md` (krok 7): po 2 poradách bez kritického nálezu a jednom rozhodnutí přes frontu napiš předávací zápis do `napojeni.md`.
+Podle `roles/pruvodce/role.md` (krok 7): po 2 poradách bez kritického nálezu a jednom rozhodnutí přes frontu napiš předávací zápis do `napojeni.md`.

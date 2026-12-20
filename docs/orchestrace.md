@@ -22,7 +22,7 @@ Claude Code umí agenty vnořit nejvýš tři úrovně pod hlavní konverzací. 
 |---|---|---|---|
 | **0** | **Chief of Staff** = hlavní konverzace. Majitel mluví vždycky s ním | board, nezávislé, služby, analytika | majitel nebo spouštěč |
 | **1** | CRO, COO, CFO, CPTO | své specialisty a Datového analytika (doplňující dotaz na data) | Chief of Staff |
-| **1** | Oponent, kontrolor, hodnotitel, retro, analytik, knihovník, rešeršista, antikonzultant | nikoho | Chief of Staff (scénář), analytika i členové boardu |
+| **1** | Oponent, kontrolor, hodnotitel, retro, analytik, knihovník, rešeršista, průvodce | nikoho | Chief of Staff (scénář), analytika i členové boardu |
 | **2** | Specialisté | nikoho (nemají nástroj na volání agentů) | jen jejich nadřízený |
 
 Specialista z jiného týmu se nevolá napřímo. Když CRO potřebuje názor CFO, řekne to ve stanovisku a Chief of Staff to vyřeší jako rozpor nebo doplňující dotaz.
@@ -41,7 +41,7 @@ Specialista z jiného týmu se nevolá napřímo. Když CRO potřebuje názor CF
 
 | Skupina | Model | Proč |
 |---|---|---|
-| Chief of Staff, board, analytik, antikonzultant | Opus | rozhodování a syntéza |
+| Chief of Staff, board, analytik, průvodce | Opus | rozhodování a syntéza |
 | Specialisté | Opus (později nejlevnější, který projde zkouškou) | zatím neoptimalizujeme |
 | Hodnotitel | Opus | od 17. 12. 2026 místo Fable kvůli limitům (majitel: „Držel bych se Opusu, kde můžem“). U rolí na Opusu hrozí, že zvýhodní vlastní styl (Panickssery a kol. 2024), proto namátková kalibrace majitelem |
 | Oponent | Fable | jiný model než board, nejsilnější na úsudek o cizí práci; běží jen u velkých rozhodnutí (1–3× měsíčně) |
@@ -59,7 +59,7 @@ Model je jeden řádek v definici agenta, mění se bez zásahu do role.
 | **Ranní standup** | pracovní dny 6:00 | analytik → role u metrik mimo pásmo → kontrolor → triáž → katalogové akce se samostatností provede, zbytek do fronty → Ranní kávaní souhrn | **ne** |
 | **Kolo učení** | týdně (výchozí pondělí 4:00), skill `kolo-uceni` vybere role podle rytmu a platnosti kapitol | rešeršista → knihovník → zkouška → zápis | **ne**, souhrn měsíčně |
 | **Zkouška** | po změně role, kvartálně, mimořádně; průběžná namátka týdně | obecná (testovací firma) i firemní (skutečná firma): role odpoví na otázky v čistém kontextu → hodnotitel → u firemní příčina chyby → výsledky, chybějící kontext a data do backlogu napojení | **ne**, namátková kontrola ve frontě |
-| **Napojení firmy** | nová firma, nová pozice, backlog napojení | Antikonzultant: z podkladů nebo rozhovorem, setup, data, znalosti, proaktivita, zkušební běh ([onboarding.md](onboarding.md)) | ano u rozhovoru; dotahování backlogu běží samo |
+| **Napojení firmy** | nová firma, nová pozice, backlog napojení | Průvodce: z podkladů nebo rozhovorem, setup, data, znalosti, proaktivita, zkušební běh ([onboarding.md](onboarding.md)) | ano u rozhovoru; dotahování backlogu běží samo |
 
 ## Porada krok za krokem
 

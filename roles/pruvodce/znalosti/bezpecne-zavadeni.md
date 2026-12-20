@@ -15,9 +15,9 @@ Kontext: platí pro připojování dat a spouštění AI rolí v malé firmě. N
 - Seznam upravit na místní podmínky je žádoucí [5].
 - Nejdřív zkoušet nápady na prototypech a nejrizikovější předpoklady (alfa), pak ostrý provoz s omezenou skupinou (soukromá beta), a teprve po vyhodnocení pro všechny [7]. Starý způsob nech běžet, dokud nový není ostrý [7].
 
-## Jak to Antikonzultant používá
+## Jak to Průvodce používá
 - **Data jen pro čtení, po jednom zdroji** [1]: pro každý systém samostatný účet nebo klíč s nejužším rozsahem, ověřený testovacím dotazem. Zápis se nezapíná při nastavení vůbec (volba produktu).
-- **Žádné heslo v chatu ani v dokumentu** [2]: majitel vloží přístup sám do správce tajemství nebo přes OAuth. Když heslo do chatu přesto napíše, Antikonzultant ho nepoužije a doporučí ho vyměnit [2].
+- **Žádné heslo v chatu ani v dokumentu** [2]: majitel vloží přístup sám do správce tajemství nebo přes OAuth. Když heslo do chatu přesto napíše, Průvodce ho nepoužije a doporučí ho vyměnit [2].
 - **Režim „učení“ pro každý typ rozhodnutí** [3][4]: role navrhuje, majitel rozhoduje. Autonomii pro daný typ zvedá až po sérii správných návrhů (práh je volba produktu) a jen do limitu peněz pro Chief of Staff.
 - **Kdo dohlíží, je napsané** [4]: v kartě firmy je u každé role, co smí sama, co navrhuje a kdo schvaluje.
 - **Kousek po kousku se zkouškou** [7]: každé připojení (zdroj dat, porada, akce z katalogu) má zkušební běh na skutečných datech, než se zapne naostro. Tvrdé číslo z běhu se porovná s tím, co zná majitel.
