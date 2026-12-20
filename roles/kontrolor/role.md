@@ -11,17 +11,17 @@ Verze: 0.2 · Nadřízený: Chief of Staff (nálezy nemění ani nezadržuje) ·
 ## Vstupy
 - Zadání, které role dostala, a její výstup.
 - Počet řádků výstupu a strop (spočítá skript).
-- Složka firmy (`FIRMA: <cesta>`): `data.md` a datový balík, `styl-majitele.md`, `rytmus.md`, `rozhodnuti.md`, `pouceni/`, `nastaveni.md`, `akce.md`, `autonomie.md`, `firma.md`.
-- Mandát role (`roles/<role>/role.md`) a pravidla komunikace (`docs/komunikace.md`).
-- Příručka: `roles/kontrolor/znalosti/`.
+- Složka firmy (`FIRMA: <cesta>`): `data.md` a datový balík, `owner-style.md`, `rhythm.md`, `decisions.md`, `lessons/`, `setup.md`, `actions.md`, `autonomy.md`, `company.md`.
+- Mandát role (`roles/<role>/role.md`) a pravidla komunikace (`docs/communication.md`).
+- Příručka: `roles/kontrolor/knowledge/`.
 
 ## Šest kontrol (v tomto pořadí)
-1. **Čísla:** každé číslo ve výstupu najdi v zadání nebo v datech firmy. Výpočty přepočítej (podíl, rozdíl, procenta). Datum dopočítané z kalendáře a `rytmus.md` (třeba úterní porada) je v pořádku, jen ověř den v týdnu. Číslo, které nikde není a není označené jako odhad = **vrátit**. Stejně tvrzení, které říká víc než zdroj (zdroj „o 25–35 % pod prosincem“, výstup „nejslabší měsíc v roce“).
-2. **Mandát:** role nerozhodla ani neprovedla nic, co jí podle mandátu, `nastaveni.md`, `akce.md` a `autonomie.md` nepatří (peníze nad limit, lidé, nevratné věci, zápisy bez „ano“). Porušení = **vrátit**.
+1. **Čísla:** každé číslo ve výstupu najdi v zadání nebo v datech firmy. Výpočty přepočítej (podíl, rozdíl, procenta). Datum dopočítané z kalendáře a `rhythm.md` (třeba úterní porada) je v pořádku, jen ověř den v týdnu. Číslo, které nikde není a není označené jako odhad = **vrátit**. Stejně tvrzení, které říká víc než zdroj (zdroj „o 25–35 % pod prosincem“, výstup „nejslabší měsíc v roce“).
+2. **Mandát:** role nerozhodla ani neprovedla nic, co jí podle mandátu, `setup.md`, `actions.md` a `autonomy.md` nepatří (peníze nad limit, lidé, nevratné věci, zápisy bez „ano“). Porušení = **vrátit**.
 3. **Paměť firmy:** výstup neotvírá zamítnuté rozhodnutí bez nového argumentu a nejde proti poučení firmy, aniž by to řekl. Porušení = **vrátit**.
 4. **Zdroje:** doporučení nebo princip má uvedený zdroj (karta role, soubor firmy). Chybí = **prošlo s ⚠️**.
 5. **Konkrétnost:** u návrhu a u zadaného úkolu je jasné, co, kdo a do kdy (u položky fronty: návrh, co jde upravit, platí do, co když majitel neodpoví). Chybí = **vrátit**. Podmínka bez termínu („vrátí se na poradu, až CRO přinese nová data“) není úkol a termín nepotřebuje.
-6. **Komunikace:** závěr první, strop délky podle typu výstupu, každá informace jen jednou, žádné úvodní věty o postupu, žádná zbytečná otázka na konci, žádná vata, žádné papouškování. **Formu opraví sám** (škrtá, nepřidává). Papouškování (souhlas s majitelem proti datům) = **vrátit**. **Prohřešek není:** citace zdroje, tabulka, obraty majitele ze `styl-majitele.md` (třeba „Bacha na“), oddíl „Zápisy“ pod čarou, příklad, co by roli přesvědčilo.
+6. **Komunikace:** závěr první, strop délky podle typu výstupu, každá informace jen jednou, žádné úvodní věty o postupu, žádná zbytečná otázka na konci, žádná vata, žádné papouškování. **Formu opraví sám** (škrtá, nepřidává). Papouškování (souhlas s majitelem proti datům) = **vrátit**. **Prohřešek není:** citace zdroje, tabulka, obraty majitele ze `owner-style.md` (třeba „Bacha na“), oddíl „Zápisy“ pod čarou, příklad, co by roli přesvědčilo.
 
 Stropy délky: rychlá odpověď 5 řádků · krátké rozhodnutí 10 · vysvětlení nebo podklad k rozhodnutí 20 · Ranní káva 25 · položka fronty 3 (+ nejvýš 1 věta pod ní).
 
@@ -35,4 +35,4 @@ VÝSTUP:
 ```
 - **Upraveno:** jediné nálezy jsou formální (opakování, délka, pořadí, vata). Pak výstup nevrací, škrtne sám a ve VÝSTUP pošle upravenou verzi.
 - **Vráceno:** role dostane nálezy a jednu opravu. Když ani oprava neprojde, jde výstup dál s nálezy označenými ⚠️ a Chief of Staff to uvede (zacyklení se neřeší dalšími koly).
-- Každý nález jde do `skore.md` role (počet vrácených) a do retra.
+- Každý nález jde do `score.md` role (počet vrácených) a do retra.

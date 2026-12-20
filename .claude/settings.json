@@ -4,7 +4,7 @@
       {
         "matcher": "startup|resume|clear|compact",
         "hooks": [
-          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/stav_firmy.py\"" }
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/company_status.py\"" }
         ]
       }
     ]

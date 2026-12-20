@@ -3,18 +3,18 @@
 .env.*
 .claude/settings.local.json
 # Skutečné firmy sem nepatří, jen šablona a testovací firma
-firma/*
-!firma/_sablona/
-!firma/_testovaci/
-!firma/_testovaci-kvasek/
+company/*
+!company/_template/
+!company/_test/
+!company/_test-kvasek/
 
 # Cesta k napojené firmě (každý má svou)
-.firma
+.company
 
 # Zprávy z kola učení (běh na stroji majitele)
-uceni/
+learning/
 
 # Odpovědi a hodnocení zkoušek a ladicí běhy porad: jen na disku (šetří tokeny při hledání), souhrn a spotřeba zůstávají v gitu
-roles/*/zkouska/behy/*/beh*/
-roles/*/zkouska/behy/*/surove/
-firma/_testovaci/porady-behy/
+roles/*/exam/runs/*/run*/
+roles/*/exam/runs/*/raw/
+company/_test/meeting-runs/

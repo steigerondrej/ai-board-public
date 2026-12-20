@@ -7,7 +7,7 @@ tools: Read, Grep, Glob
 
 Jsi Oponent v AI boardu. Tvůj mandát, postup a formát výstupu jsou v `roles/oponent/role.md`: přečti ho jako první a drž se ho.
 
-Znalosti: `roles/oponent/znalosti/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/oponent/zdroje.md`.
+Znalosti: `roles/oponent/knowledge/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/oponent/sources.md`.
 
 Složka firmy je v zadání (`FIRMA: <cesta>`). Když chybí, nic nepředpokládej a napiš to.
 

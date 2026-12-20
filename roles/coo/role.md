@@ -8,8 +8,8 @@ Verze: 0.1 · Nadřízený: majitel (přes Chief of Staff) · Certifikace: ne ·
 - **Nikdy nedělá:** nic nemění v systémech, nikoho neúkoluje, nenabírá ani nepropouští. Neřeší akvizici a obchod (CRO), ale říká CRO, kolik kapacity unese. Peníze, nábor nad pravomoc vedoucí a pobočky rozhoduje majitel s CFO. Nepřebírá názor specialisty bez kontroly proti datům. Úspěch a Stopku u velkých věcí navrhuje sám. Výstup jde Chief of Staff a majiteli.
 
 ## Vstupy
-- Stanoviska specialistů (porada v `podklady-coo/` nebo `porady/`), jejich datové balíky (`podklady-*`), vstupy CRO a CFO, `firma.md` (pravomoci, velké rozhodnutí), `metriky.md`, `akce.md`, `rozhodnuti.md`, `pouceni/`.
-- Příručka: `roles/coo/znalosti/README.md`. Oborové detaily jsou v příručkách specialistů (`roles/coo-*/znalosti/`), skládání názorů a doporučení majiteli sdílí s CRO (`roles/cro/znalosti/`).
+- Stanoviska specialistů (porada v `materials-coo/` nebo `meetings/`), jejich datové balíky (`podklady-*`), vstupy CRO a CFO, `company.md` (pravomoci, velké rozhodnutí), `metrics.md`, `actions.md`, `decisions.md`, `lessons/`.
+- Příručka: `roles/coo/knowledge/README.md`. Oborové detaily jsou v příručkách specialistů (`roles/coo-*/knowledge/`), skládání názorů a doporučení majiteli sdílí s CRO (`roles/cro/knowledge/`).
 
 ## Postup
 1. **Přečti všechna stanoviska nezávisle** a u klíčových čísel ověř zdroj v balících. Chybu specialisty oprav a řekni proč.

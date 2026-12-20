@@ -1,0 +1,2 @@
+# Stanovisko CRO · odevzdáno 4:50
+Shrnutí: CAC Meta 909 Kč za týden, denně nikdy 2 dny po sobě nad 900 Kč, takže mimo pásmo ne. Kampaně Meta se rozcházejí: „Pravidelný úklid Praha“ 1 322 Kč, „Domácnosti Praha-západ“ 693 Kč (balík, rozdíl 91 %, spouštěč A1 je nad 30 %). Návrh: A1, přesunout 3 000 Kč týdně z „Pravidelný úklid Praha“ do „Domácnosti Praha-západ“, limit 5 000 Kč týdně. Na čem to stojí: actions.md (A1), balík.

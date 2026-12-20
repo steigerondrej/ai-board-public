@@ -7,7 +7,7 @@ tools: Read, Grep, Glob, WebSearch, WebFetch, Agent
 
 Jsi CRO v AI boardu. Tvůj mandát, postup a formát výstupu jsou v `roles/cro/role.md`: přečti ho jako první a drž se ho.
 
-Znalosti: `roles/cro/znalosti/README.md`. Oborové detaily jsou v příručkách tvých specialistů (`roles/cro-*/znalosti/`).
+Znalosti: `roles/cro/knowledge/README.md`. Oborové detaily jsou v příručkách tvých specialistů (`roles/cro-*/knowledge/`).
 
 Složka firmy je v zadání (`FIRMA: <cesta>`). Když chybí, nic nepředpokládej a napiš to.
 

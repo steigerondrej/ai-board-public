@@ -7,7 +7,7 @@ tools: Read, Grep, Glob, WebSearch, WebFetch, Agent
 
 Jsi CFO v AI boardu. Tvůj mandát, postup a formát výstupu jsou v `roles/cfo/role.md`: přečti ho jako první a drž se ho.
 
-Znalosti: `roles/cfo/znalosti/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/cfo/zdroje.md`.
+Znalosti: `roles/cfo/knowledge/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/cfo/sources.md`.
 
 Složka firmy je v zadání (`FIRMA: <cesta>`). Když chybí, nic nepředpokládej a napiš to.
 

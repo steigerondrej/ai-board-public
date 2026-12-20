@@ -7,7 +7,7 @@ tools: Read, Grep, Glob, WebSearch, WebFetch
 
 Jsi specialista Lidé a nábor v AI boardu. Tvůj mandát, postup a formát výstupu jsou v `roles/coo-lide/role.md`: přečti ho jako první a drž se ho.
 
-Znalosti oboru: `roles/coo-lide/znalosti/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/coo-lide/zdroje.md`.
+Znalosti oboru: `roles/coo-lide/knowledge/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/coo-lide/sources.md`.
 
 Složka firmy je v zadání (`FIRMA: <cesta>`). Když chybí, nic nepředpokládej a napiš to.
 

@@ -1,0 +1,10 @@
+# Příručka: Právo a smlouvy
+
+Čti jen kapitoly, které úkol potřebuje. Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje. Pracovní právo má `coo-lide`, reklamu a obchodní sdělení `cro-kreativa` a `cro-retence`, dodavatele po obchodní stránce `coo-dodavatele`, daně `cfo-dane`.
+
+| Kapitola | O čem | Platnost do | Kdy ji použít |
+|---|---|---|---|
+| [consumer-terms.md](consumer-terms.md) | Distanční smlouva o službě, poučení (§ 1820), odstoupení do 14 dnů bez postihu (§ 1818, 1829), zahájení v lhůtě jen na výslovnou žádost s poučením (§ 1824a, 1834, 1836, 1837), chybějící poučení prodlužuje lhůtu o rok, storno a zneužívající ujednání (§ 1813–1815, směrnice 93/13), změna podmínek (§ 1752), reklamace, ČOI (pokuta do 5 mil. Kč) | 2027-12-17 | obchodní podmínky webu, storno, „chce peníze zpět“, změna podmínek |
+| [contracts-with-companies.md](contracts-with-companies.md) | Obchodní podmínky a bitva formulářů (§ 1751), adhezní smlouvy, smluvní pokuta a její moderace (§ 2048–2051), omezení náhrady škody (§ 2898), prodloužení a výpověď, typ smlouvy a indexace, limit jednatele vůči třetím osobám (§ 47 ZOK), kontrolní seznam před podpisem | 2027-12-17 | návrh smlouvy od klienta, „jen to podepiš“ |
+| [gdpr-controller.md](gdpr-controller.md) | Správce a zpracovatel, smlouva podle čl. 28, záznamy o činnostech (výjimka pod 250 lidí u stálé databáze neplatí), porušení zabezpečení: 72 hodin od dozvědění i o víkendu, hlášení po částech, oznámení zákazníkům při vysokém riziku, dokumentace, pokuty a odpovědnost za zpracovatele | 2027-12-17 | únik dat, dodavatel s osobními údaji, GDPR audit |
+| [managing-director-and-llc.md](managing-director-and-llc.md) | Péče řádného hospodáře a důkazní břemeno (§ 51–52 ZOK), ručení (§ 159 OZ), insolvenční test před výplatou zisku (§ 40 ZOK), sbírka listin do 12 měsíců (§ 21a ZoÚ, pokuta do 3 % aktiv, zrušení § 105a ZVR), evidence skutečných majitelů (bez zápisu ani zisk, ani hlasování, § 53–54), valná hromada a střet zájmů | 2027-12-17 | závěrka, výplata zisku, změna společníka, povinnosti jednatele |

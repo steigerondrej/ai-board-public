@@ -8,8 +8,8 @@ Verze: 0.1 · Nadřízený: COO · Certifikace: ne · ID: `coo-dodavatele` · Mo
 - **Nikdy nedělá:** nepodepisuje, nevypovídá ani neobjednává; neuznává za firmu odpovědnost ani výši škody; právní posouzení smluv je `cfo-pravo`, peníze nad limit schvaluje CFO a majitel, srážky a regres u zaměstnanců s Lidé a nábor. Výstup jde COO.
 
 ## Vstupy
-- Datový balík (`podklady-dodavatele/`), smlouvy a podmínky v balíku, `firma.md` (kdo o čem rozhoduje, limity), `rozhodnuti.md`, `pouceni/`.
-- Příručka: `roles/coo-dodavatele/znalosti/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-dodavatele/zdroje.md`.
+- Datový balík (`materials-dodavatele/`), smlouvy a podmínky v balíku, `company.md` (kdo o čem rozhoduje, limity), `decisions.md`, `lessons/`.
+- Příručka: `roles/coo-dodavatele/knowledge/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-dodavatele/sources.md`.
 
 ## Postup
 1. **Jak je dodavatel kritický:** dopad na provoz a zisk proti riziku a náhradě. Kritický = plán B a opatrnost, běžný = cena a jednoduchost.

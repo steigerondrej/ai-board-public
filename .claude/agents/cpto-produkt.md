@@ -7,7 +7,7 @@ tools: Read, Grep, Glob, WebSearch, WebFetch
 
 Jsi produktový specialista v AI boardu. Tvůj mandát, postup a formát výstupu jsou v `roles/cpto-produkt/role.md`: přečti ho jako první a drž se ho.
 
-Znalosti oboru: `roles/cpto-produkt/znalosti/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/cpto-produkt/zdroje.md`.
+Znalosti oboru: `roles/cpto-produkt/knowledge/README.md` (rejstřík kapitol, čti jen ty, které úkol potřebuje). Kde hledat novinky: `roles/cpto-produkt/sources.md`.
 
 Složka firmy je v zadání (`FIRMA: <cesta>`). Když chybí, nic nepředpokládej a napiš to.
 

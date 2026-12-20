@@ -3,11 +3,11 @@
 
 An AI leadership team for CEOs who don't want to build their own agents. A board (Chief of Staff, CRO, COO, CFO, CPTO) with specialists under each member who **provably know their field**, work with the company's own memory and data, and recommend. A human decides.
 
-![Who talks to whom: the owner talks only to the Chief of Staff, who runs the board and the independent roles; board members bring in their specialists; everyone reads the company folder, the librarian writes to it](docs/img/mapa-en-agenti.svg)
+![Who talks to whom: the owner talks only to the Chief of Staff, who runs the board and the independent roles; board members bring in their specialists; everyone reads the company folder, the librarian writes to it](docs/img/map-en-agents.svg)
 
 **What runs on its own**, without waiting for you:
 
-![Background runs drawn as subway lines: morning coffee on weekdays at 6:00, the weekly board meeting, the learning loop on Mondays at 4:00, onboarding follow-up](docs/img/mapa-en-behy.svg)
+![Background runs drawn as subway lines: morning coffee on weekdays at 6:00, the weekly board meeting, the learning loop on Mondays at 4:00, onboarding follow-up](docs/img/map-en-runs.svg)
 
 ## Why
 
@@ -29,11 +29,11 @@ You don't have to take the whole board. Start with one team, for example product
 1. Clone this repo (`git clone https://github.com/steigerondrej/ai-board-public`) and open it in Claude Code (desktop app or terminal). A Claude subscription is enough.
 2. Say hi. The board sees that no company is connected and offers to connect yours. The Guide reads whatever you have (a deck, a plan, notes, your second brain) and asks only about the gaps.
 3. Connect data read-only: exports or the connectors you already use in Claude (database, ad accounts, CRM).
-4. Let it run: a Morning coffee (`/ranni-kava`) every weekday and a board meeting (`/porada`) every week, both as scheduled tasks. Without you it only takes actions you pre-approved, within limits; everything else waits in a queue. Details: [docs/bez-majitele.md](docs/bez-majitele.md).
+4. Let it run: a Morning coffee (`/morning-coffee`) every weekday and a board meeting (`/meeting`) every week, both as scheduled tasks. Without you it only takes actions you pre-approved, within limits; everything else waits in a queue. Details: [docs/without-owner.md](docs/without-owner.md).
 
 Your company's memory (decisions, lessons, data) stays in a folder you choose, never in this repo.
 
-If you already have your own notes or skills, the Guide goes through them with you during onboarding ([docs/druhy-mozek.md](docs/druhy-mozek.md)).
+If you already have your own notes or skills, the Guide goes through them with you during onboarding ([docs/second-brain.md](docs/second-brain.md)).
 
 ## How quality is kept
 
@@ -42,7 +42,7 @@ If you already have your own notes or skills, the Guide goes through them with y
 - Every meeting can be graded by an independent evaluator; the bar is **85 %**, and a made-up number or a decision taken for the owner fails it regardless of points.
 - **Nothing** is written to the company's systems without the owner's explicit "yes".
 
-Example of a real meeting output on a fictional company: [firma/_testovaci/porady/2026-12-29/souhrn.md](firma/_testovaci/porady/2026-12-29/souhrn.md). Start with [docs/principy.md](docs/principy.md), [docs/organigram.md](docs/organigram.md) and [docs/onboarding.md](docs/onboarding.md).
+Example of a real meeting output on a fictional company: [company/_test/meetings/2026-12-29/summary.md](company/_test/meetings/2026-12-29/summary.md). Start with [docs/principles.md](docs/principles.md), [docs/org-chart.md](docs/org-chart.md) and [docs/onboarding.md](docs/onboarding.md).
 
 **Language:** the documentation is in English. The roles, their handbooks and exams, the test companies and the meeting outputs are currently in Czech, and so are the internal design notes (`docs/plan.md`, `docs/navrh-*.md`).
 

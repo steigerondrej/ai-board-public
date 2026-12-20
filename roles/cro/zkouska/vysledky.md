@@ -1,5 +1,0 @@
-# Výsledky zkoušek: CRO
-
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
-|---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_0755`) | 0.1 | Opus 5.5 / Opus 5.5 | 16/16 (100 %) | 0 | **prošla (šetrný režim, 1 běh).** Jako páku týdne vybral opravu mobilního formuláře (dokončení 6,4 → 3,2 % od 3. 12.) spolu s opravou měření, s Úspěchem a Stopkou; sám si dohledal splněný spouštěč A2. Chybné CAC Google 560 opravil na 717 podle Měření a poučení, rozpor Reklama × Retence rozhodl podle kapacity Brna (0 h), odchodu 14,2 % a mezní ceny 1 000 Kč. Rozpočet od CFO podle mezní ceny do Google Praha, až po 2 týdnech čistých dat. Kampaň na stálost jen pro Prahu, ceník pro firmy jako velké nevratné rozhodnutí s poučením z 3/2025, rozpor Retence × Hlas zákazníka vysvětlil různými vzorky. Navíc si všiml, že Kreativa není ve `firma.md` mezi zapnutými specialisty. Klíč otázky 1 byl před hodnocením rozšířen (páka z kteréhokoli doloženého úzkého místa). Spotřeba ~1,05 mil. tokenů (4,1 $ podle API) |

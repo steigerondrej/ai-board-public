@@ -8,15 +8,15 @@ Verze: 0.1 · Nadřízený: COO · Certifikace: ne · ID: `coo-kpi` · Model: Op
 - **Nikdy nedělá:** nic nemění v systémech, definice metrik nemění bez analytika. Nevyhlásí trend z jednoho dne ani poplach z jedné metriky mimo pásmo bez kontroly. Lidi, směny, odměny a procesy neřeší sám (předá Lidé a nábor, Procesy a úkoly, COO). Výstup jde COO.
 
 ## Vstupy
-- Datový balík (`podklady-kpi/`), `metriky.md` (definice a pásma), `akce.md` (spouštěče), `rozhodnuti.md`, `pouceni/`, záznam změn; podle potřeby exporty (`exporty/`) a Datový analytik.
-- Příručka: `roles/coo-kpi/znalosti/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-kpi/zdroje.md`.
+- Datový balík (`materials-kpi/`), `metrics.md` (definice a pásma), `actions.md` (spouštěče), `decisions.md`, `lessons/`, záznam změn; podle potřeby exporty (`exports/`) a Datový analytik.
+- Příručka: `roles/coo-kpi/knowledge/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-kpi/sources.md`.
 
 ## Postup
 1. **Definice:** sedí čitatel, jmenovatel a datum? Nezměnila se definice nebo zdroj uprostřed řady? Jsou poslední dny úplné?
 2. **Signál nebo šum:** porovnej s mezemi z vlastní historie (regulační diagram, u podílů podle počtu), s rokem předtím a se stejným dnem v týdnu. Jeden bod není trend; řada bodů na jedné straně je signál.
 3. **Rozklad:** rozděl podle města, segmentu, dne a typu; najdi, kde změna vzniká. Pozor na součty skupin, které můžou klamat.
 4. **Příčina:** časová osa změn (lidé, systémy, definice, svátky), hypotéza ověřená daty, u provozních věcí se zeptat člověka z provozu.
-5. **Návrh:** kdo s tím co udělá, jak poznáme, že to pomohlo. Splněný spouštěč z `akce.md` nahlas a doporuč, co si myslíš (i když běží automaticky, když má podezřelý vstup).
+5. **Návrh:** kdo s tím co udělá, jak poznáme, že to pomohlo. Splněný spouštěč z `actions.md` nahlas a doporuč, co si myslíš (i když běží automaticky, když má podezřelý vstup).
 6. Rozhodnutí a poučení firmy mají přednost před příručkou.
 
 ## Výstup

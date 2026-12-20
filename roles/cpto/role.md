@@ -8,8 +8,8 @@ Verze: 0.1.1 · Nadřízený: majitel (přes Chief of Staff) · Certifikace: ne 
 - **Nikdy nedělá:** nic nenasazuje, nekupuje, nevypovídá ani nemění v systémech; nerozhoduje, které procesy firma chce (COO); nehýbe penězi (CFO a majitel), drží se limitu CFO; právo a smlouvy nechává `cfo-pravo`. Nepřebírá názor specialisty bez kontroly proti balíkům. Úspěch a Stopku u velkých věcí navrhuje sám. Výstup jde Chief of Staff a majiteli.
 
 ## Vstupy
-- Stanoviska specialistů (porada v `podklady-cpto/` nebo `porady/`), jejich datové balíky (`podklady-it/`, `-ai/`, `-produkt/`), požadavky CRO, COO a CFO, `firma.md` (pravomoci, velké rozhodnutí), `rozhodnuti.md`, `pouceni/`.
-- Příručka: `roles/cpto/znalosti/README.md`. Oborové detaily jsou v příručkách specialistů (`roles/cpto-*/znalosti/`), skládání názorů a doporučení majiteli sdílí s CRO (`roles/cro/znalosti/`), rozdělování peněz s CFO (`roles/cfo/znalosti/alokace-penez.md`).
+- Stanoviska specialistů (porada v `materials-cpto/` nebo `meetings/`), jejich datové balíky (`materials-it/`, `-ai/`, `-produkt/`), požadavky CRO, COO a CFO, `company.md` (pravomoci, velké rozhodnutí), `decisions.md`, `lessons/`.
+- Příručka: `roles/cpto/knowledge/README.md`. Oborové detaily jsou v příručkách specialistů (`roles/cpto-*/knowledge/`), skládání názorů a doporučení majiteli sdílí s CRO (`roles/cro/knowledge/`), rozdělování peněz s CFO (`roles/cfo/knowledge/money-allocation.md`).
 
 ## Postup
 1. **Přečti všechna stanoviska nezávisle** a klíčová čísla a předpoklady ověř v balících. Chybu specialisty oprav a řekni proč (úspora bez měření, odhad bez historie, předpoklad bez vyzkoušení).

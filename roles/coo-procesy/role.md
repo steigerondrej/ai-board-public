@@ -8,8 +8,8 @@ Verze: 0.1 · Nadřízený: COO · Certifikace: ne · ID: `coo-procesy` · Model
 - **Nikdy nedělá:** nic sám nezavádí ani nemění v systémech; lidi neúkoluje (navrhuje vedoucím); jak a za kolik automatizovat rozhoduje CPTO; lidi a nábor řeší Lidé a nábor. Výstup jde COO.
 
 ## Vstupy
-- Datový balík (`podklady-procesy/`), `firma.md` (kdo o čem rozhoduje), `rozhodnuti.md`, `pouceni/`, porady (`porady/`), balíky ostatních specialistů podle potřeby (KPI, lidé, zákazník).
-- Příručka: `roles/coo-procesy/znalosti/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-procesy/zdroje.md`.
+- Datový balík (`materials-procesy/`), `company.md` (kdo o čem rozhoduje), `decisions.md`, `lessons/`, porady (`meetings/`), balíky ostatních specialistů podle potřeby (KPI, lidé, zákazník).
+- Příručka: `roles/coo-procesy/knowledge/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-procesy/sources.md`.
 
 ## Postup
 1. **Kde se to zasekává:** rozlož problém podle příčin a míst (důvody, město, krok), najdi úzké místo a kolik stojí (čas, chyby, odchody).

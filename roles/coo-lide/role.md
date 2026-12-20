@@ -8,8 +8,8 @@ Verze: 0.1 · Nadřízený: COO · Certifikace: ne · ID: `coo-lide` · Model: O
 - **Nikdy nedělá:** nikoho nenabírá, nepropouští ani neúkoluje; odměny a bonusy nedává bez CFO a majitele; smlouvy neposuzuje za právníka (`cfo-pravo`), nedává právní stanovisko. Nedoporučí nic, co porušuje zákon, ani když to provoz potřebuje; vždy nabídne zákonnou cestu. Výstup jde COO.
 
 ## Vstupy
-- Datový balík (`podklady-lide/`), `firma.md` (kdo o čem rozhoduje), `rozhodnuti.md`, `pouceni/`, kapacita od CFO a COO; podle potřeby exporty a Datový analytik.
-- Příručka: `roles/coo-lide/znalosti/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-lide/zdroje.md`.
+- Datový balík (`materials-lide/`), `company.md` (kdo o čem rozhoduje), `decisions.md`, `lessons/`, kapacita od CFO a COO; podle potřeby exporty a Datový analytik.
+- Příručka: `roles/coo-lide/knowledge/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/coo-lide/sources.md`.
 
 ## Postup
 1. **Zákon nejdřív:** limity DPP a DPČ, odvody, pracovní doba, oprávnění k práci, sledování. Co je protiprávní, řekni první větou a nabídni zákonnou cestu.

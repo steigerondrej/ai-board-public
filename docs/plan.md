@@ -6,8 +6,8 @@
 |---|---|---|---|
 | 1 | **Základ projektu** bez kontextu jakékoli firmy: principy, architektura, organigram, standard znalostí, zkouška, kvalita, šablony | toto repo | ✅ 16. 12. 2026 |
 | 2 | **Role jedna po druhé** (organigram v0.2): mandát, příručka z primárních zdrojů, zdroje pro aktualizace, zkouška, opravy, dokud neprojde | certifikované role | ✅ 17. 12. 2026 (33 rolí prošlo obecnou zkouškou) |
-| 3 | **Porada na testovací firmě:** skill `porada`, kontrolor, retro, knihovník | board běží celý na vymyšlené firmě | ✅ 17. 12. 2026, uzavřeno rozhodnutím majitele „dost dobré, jdeme dál“: porada 22. 12. prošla 86,4 %, 29. 12. neprošla (80 a 70 %), po ní Chief of Staff 0.10 prošel zkouškou 92/92/92 %, zápis 29. 12. prošel; porada 5. 1. připravená, nepuštěná. Formální Úspěch (3 porady) nesplněn. Přehled `firma/_testovaci/porady-behy/README.md` |
-| 4 | **Napojení první skutečné firmy:** složka firmy v její bázi, převod existujících poučení a rozhodnutí, data jen čtení | board běží na skutečné firmě | připraveno 17. 12.: vstup pro nového uživatele (`CLAUDE.md`, hook se stavem firmy, `/napojeni`, `/porada` najde firmu sama, analytik čte konektory jen pro čtení), otestováno na čisté kopii repa s vymyšlenou pekárnou |
+| 3 | **Porada na testovací firmě:** skill `meeting`, kontrolor, retro, knihovník | board běží celý na vymyšlené firmě | ✅ 17. 12. 2026, uzavřeno rozhodnutím majitele „dost dobré, jdeme dál“: porada 22. 12. prošla 86,4 %, 29. 12. neprošla (80 a 70 %), po ní Chief of Staff 0.10 prošel zkouškou 92/92/92 %, zápis 29. 12. prošel; porada 5. 1. připravená, nepuštěná. Formální Úspěch (3 porady) nesplněn. Přehled `company/_test/meeting-runs/README.md` |
+| 4 | **Napojení první skutečné firmy:** složka firmy v její bázi, převod existujících poučení a rozhodnutí, data jen čtení | board běží na skutečné firmě | připraveno 17. 12.: vstup pro nového uživatele (`CLAUDE.md`, hook se stavem firmy, `/connect`, `/meeting` najde firmu sama, analytik čte konektory jen pro čtení), otestováno na čisté kopii repa s vymyšlenou pekárnou |
 | 5 | **Appka a produkt:** podle toho, co bolí; úkoly lidí (dnes ClickUp) přímo v appce; produkt pro jiné CEO přes `zvaliduj` | rozhodnutí | |
 
 ## Pořadí rolí ve fázi 2
@@ -20,7 +20,7 @@ Nejdřív role, které řídí a ověřují ostatní, pak board po jednom členu
 4. Tým **CRO**: Výkonnostní reklama, Měření a atribuce, SEO a obsah, … , pak CRO
 5. Tým **COO**, pak COO
 6. Tým **CFO**, pak CFO
-7. Tým **CPTO**: Systémy a IT, AI a automatizace, Produkt (plná verze, změna majitele 17. 12.), pak CPTO (`docs/navrh-tym-cpto.md`, schváleno 17. 12.)
+7. Tým **CPTO**: Systémy a IT, AI a automatizace, Produkt (plná verze, změna majitele 17. 12.), pak CPTO (`docs/proposal-team-cpto.md`, schváleno 17. 12.)
 8. **Oponent**
 
 ## Stav rolí (33)

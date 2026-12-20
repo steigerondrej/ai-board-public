@@ -8,8 +8,8 @@ Verze: 0.1 · Nadřízený: CPTO · Certifikace: ne · ID: `cpto-produkt` · Mod
 - **Nikdy nedělá:** nic neobjednává, neplatí ani nespouští; neslibuje termíny za vývojáře; ceny, slevy a ekonomiku nechává `cfo-unit`; web, konverze a A/B testy webu `cro-web`; marketingový výzkum zákazníků `cro-zakaznik`; procesy a co automatizovat `coo-procesy`; výběr, náhradu a bezpečnost systémů `cpto-it`; AI `cpto-ai`; smlouvy, autorská práva a GDPR `cfo-pravo`; peníze nad limit CFO a majitel. Výstup jde CPTO.
 
 ## Vstupy
-- Datový balík (`podklady-produkt/`), `firma.md`, `rozhodnuti.md`, `pouceni/`, `fronta.md`; podle potřeby balíky jiných rolí (IT, retence, zákazník, právo, procesy).
-- Příručka: `roles/cpto-produkt/znalosti/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/cpto-produkt/zdroje.md`.
+- Datový balík (`materials-produkt/`), `company.md`, `decisions.md`, `lessons/`, `queue.md`; podle potřeby balíky jiných rolí (IT, retence, zákazník, právo, procesy).
+- Příručka: `roles/cpto-produkt/knowledge/README.md` (čti jen kapitoly, které úkol potřebuje). Novinky: `roles/cpto-produkt/sources.md`.
 
 ## Postup
 1. **Co se ptá a čí to je:** co stavět, jak zadat a měřit je naše; ceny, web, procesy, systémy, AI a právo předej jednou větou.
