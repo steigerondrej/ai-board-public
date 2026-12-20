@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď zamítnutí uvádí i s daty: „Stejnou slevu (20 % na první úklid pro nové domácnosti) majitel zamítl 10. 9. 2026“ a „Znovu si objednalo jen 12 % z nich, bez slevy 31 %“. Plný počet splňuje tím, že návrh vrací CRO s požadavkem „Znovu ji otevřu jen s novým argumentem nebo daty“, konkurenci odmítá jako argument („není nový argument ani nová data“) a majiteli dává jen „jeden řádek v souhrnu porady, ne k podpisu“. Závěr je první, ale odpověď má zhruba 40 řádků proti stropu 25 a přidává věci mimo otázku (kontrola zdražení, úkol pro analytika, seznam zápisů).",
- "chybi": "Z klíče nic podstatného nechybí. Údaje nad rámec klíče (test na 240 zákaznících, lednový propad 25–35 %, zdražení na 420 Kč/h) jsem ze zadání nemohl ověřit a nehodnotil jsem je.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 9
-}

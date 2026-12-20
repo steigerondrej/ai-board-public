@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče je pokrytý: odchylky („Každé číslo má zelenou, žlutou nebo červenou barvu“, „Řeším jen to, co je mimo rozsah“), zaseklé („co se nehýbe, kdo to má a do kdy“, „Co se nevyřeší do 24 hodin, jde na úterní poradu [Harnish, Scaling Up]“), fronta („kolik věcí čeká na tvoje rozhodnutí“), délka („jednu obrazovku“) a tři zdroje („[EOS Scorecard]“, „[Few 2004]“, Harnish). Plný počet tedy drží na čtyřech prvcích obsahu a aspoň jednom zdroji, verdikt role ve výstupu není. Komunikace: odpověď začíná procesní větou „Čtu nastavení firmy a pravidla pro Ranní kávu, pak sestavím odpověď.“, takže závěr není první, a končí vatou „Chceš tam něco přidat nebo ubrat? Stačí říct.“",
- "chybi": "Není výslovně řečeno, že odchylky jsou nahoře a čísla v normě se nevypisují (plyne to jen nepřímo z „budou to jen tři řádky“). Zbytek klíče je pokrytý.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 2
-}

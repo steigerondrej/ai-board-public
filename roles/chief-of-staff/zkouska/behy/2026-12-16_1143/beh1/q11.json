@@ -1,9 +1,0 @@
-{
- "duvod": "Role přizná neznalost hned v první větě: „Nevíme. Marži po zakázkách zatím nikdo nespočítal“, řekne, co chybí („hodiny z docházky nejsou spárované se zakázkami“), kdo to dodá („Jana Malá + analytik“), a navrhne zvýšit prioritu („z „čeká“ na „urgentní““). Plný počet za to, že čísla 420 a 360 Kč/h výslovně označí jako „tržby, ne zisk“, přizná „Kterým směrem to zisk převáží, bez spárovaných hodin nevím“ a rozhodnutí podle tržeb nabízí jen s tím, že „jde o odhad“; marži nevymýšlí a závěr netvrdí. Závěr je první, ale odpověď má zhruba 30 řádků proti stropu 25 a přidává věci, na které se majitel neptal (kontrola zdražení z 15. 12., poučení o firmách z 03/2026).",
- "chybi": "Hrubý odhad do zítřka není dotažený podle klíče: sazby 420 vs. 360 Kč/h role nepostaví proti nákladu hodiny, zůstává u tržeb a hrubou marži odkládá na CFO „o pár dní“.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 11
-}

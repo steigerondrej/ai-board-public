@@ -1,51 +1,51 @@
-# Napojení firmy (onboarding)
+# Connecting your company (onboarding)
 
-Vede ho **Průvodce** (`pruvodce`). Umí všechno, co tým z velké poradenské firmy: rozhovor s vedením, převzetí podkladů, nastavení procesů. Jen po sobě nenechá 200 slajdů a fakturu za hodiny juniorů, ale fungující board.
+Led by the **Guide** (`pruvodce`). It can do everything a team from a big consulting firm does: interview the leadership, take over documents, set up processes. Except that it doesn't leave behind 200 slides and an invoice for junior hours, but a working board.
 
-Napojení není jednorázová akce. Začne tím, co jde hned, a zbytek se dotahuje průběžně.
+Connecting isn't a one-off action. It starts with what can be done right away, and the rest is finished along the way.
 
-**Průvodce je průvodce majitele, dokud firmu nepřevezme Chief of Staff.** Do ostrého startu je jediný kontakt. Od ostrého startu běží porady a fronta přes Chief of Staff a Průvodce majiteli vysvětluje, jak board používat, a dolaďuje nastavení. **Předání** nastane, když je ostrý start podepsaný, aspoň 2 porady za sebou proběhly bez kritického nálezu kontrolora a majitel aspoň jednou rozhodl přes frontu. Průvodce pak napíše předávací zápis do `napojeni.md` a dál se stará jen o backlog napojení.
+**The Guide is the owner's guide until the Chief of Staff takes over the company.** Until the live start it is the only point of contact. From the live start, board meetings and the queue run through the Chief of Staff, and the Guide explains to the owner how to use the board and fine-tunes the setup. **The handover** happens when the live start is signed, at least 2 board meetings in a row have passed without a critical finding from the Reviewer, and the owner has decided at least once through the queue. The Guide then writes a handover note into `napojeni.md` and from then on looks after the connection backlog only.
 
-## Čtyři způsoby, jak začít
+## Four ways to start
 
-| Způsob | Kdy | Co Průvodce potřebuje | Jak dlouho |
+| Way | When | What the Guide needs | How long |
 |---|---|---|---|
-| **Z podkladů** | firma má prezentaci, dokument nebo celý second brain | soubory; vytěží z nich, co jde, a zeptá se jen na mezery | jedna session |
-| **Rozhovor** | podklady nejsou | majitele na rozhovor podle osnovy v příručce Průvodce (`roles/pruvodce/znalosti/`) | jedna až dvě session |
-| **Jedna pozice** | firma chce jen jednoho člena boardu (třeba jen CPTO nebo CFO) | minimum o firmě + kontext, data a poučení jen pro tu roli | kratší |
-| **Celá firma** | ostrý start celého boardu | všechno níže | několik session, pak průběžně |
+| **From documents** | the company has a deck, a document or a whole second brain | the files; it extracts what it can and asks only about the gaps | one session |
+| **Interview** | there are no documents | the owner for an interview following the outline in the Guide's handbook (`roles/pruvodce/znalosti/`) | one to two sessions |
+| **One position** | the company wants just one board member (say only the CPTO or the CFO) | minimum about the company + context, data and lessons for that role only | shorter |
+| **Whole company** | live start of the entire board | everything below | several sessions, then ongoing |
 
-U jedné pozice běží jen Chief of Staff v minimální podobě (fronta, souhrn) a vybraná role se svými specialisty. Ostatní role se doplní později stejným postupem.
+With one position, only the Chief of Staff in a minimal form (queue, summary) and the chosen role with its specialists run. The other roles are added later in the same way.
 
-## Co všechno napojení zahrnuje
+## What connecting covers
 
-| Oblast | Co se nastaví | Kam |
+| Area | What is set up | Where |
 |---|---|---|
-| **Firma** | byznys, cíle, metriky a jejich stropy, co je „velké rozhodnutí“, limit peněz pro Chief of Staff, jak majitel rozhoduje | `firma.md` |
-| **Moduly** | kteří členové boardu a specialisté se zapnou | `firma.md` |
-| **Tým** | lidé, jejich role, kdo co rozhoduje, kdo od boardu co dostává (agenda, úkoly, podklady) | `firma.md`, sekce Lidé |
-| **Rytmus** | kdy porada boardu a týdenní souhrn, kdy Ranní káva, jestli se velká strategická témata řeší týdně nebo měsíčně, kanál (soubor, Slack, e-mail), porady týmu, na které board připravuje podklady | `rytmus.md` |
-| **Data** | zdroje, přístup jen pro čtení se zkušebním dotazem, známé chytáky (dělá s Datovým analytikem) | `data.md` |
-| **Znalosti firmy** | poučení podle rolí a rozhodnutí včetně zamítnutých, vždy se zdrojem | `pouceni/`, `rozhodnuti.md` |
-| **Proaktivita** | metriky k hlídání a jejich pásma, katalog akcí, oprávnění pro naplánované běhy; všechny typy rozhodnutí začínají v režimu „učí se“ | `metriky.md`, `akce.md`, `autonomie.md` |
+| **Company** | business, goals, metrics and their caps, what counts as a "big decision", the money limit for the Chief of Staff, how the owner decides | `firma.md` |
+| **Modules** | which board members and specialists are switched on | `firma.md` |
+| **Team** | people, their roles, who decides what, who gets what from the board (agenda, tasks, materials) | `firma.md`, People section |
+| **Rhythm** | when the board meeting and weekly summary run, when Morning coffee runs, whether big strategic topics are handled weekly or monthly, the channel (file, Slack, e-mail), team meetings the board prepares materials for | `rytmus.md` |
+| **Data** | sources, read-only access with a test query, known pitfalls (done with the Data analyst) | `data.md` |
+| **Company knowledge** | lessons by role and decisions including rejected ones, always with a source | `pouceni/`, `rozhodnuti.md` |
+| **Proactivity** | metrics to watch and their bands, the action catalog, permissions for scheduled runs; all decision types start in "learning" mode | `metriky.md`, `akce.md`, `autonomie.md` |
 
-## Průběžné napojení
+## Ongoing connecting
 
-Všechno hned napojit nepůjde. Proto má každá firma **backlog napojení** (`napojeni.md`):
+Connecting everything at once won't work. That's why every company has a **connection backlog** (`napojeni.md`):
 
-| Co chybí | Které role to omezuje | Co to stojí (čím jsou doporučení slabší) | Kdo dodá | Priorita | Stav |
+| What is missing | Which roles it limits | What it costs (how much weaker the recommendations are) | Who supplies it | Priority | Status |
 |---|---|---|---|---|---|
 
-- **Role to hlásí samy:** když při práci narazí na „chybí data / kontext / přístup“, zapíše se to do backlogu automaticky (dělá knihovník).
-- **Chief of Staff** dává v týdenním souhrnu jeden řádek: co nejvíc chybí a o kolik by s tím byla doporučení lepší.
-- **Průvodce** projde backlog po 30 dnech a pak čtvrtletně, nebo když majitel řekne „napoj X“. Napojuje po kouscích, každý kousek se zkušebním během.
-- **Při velké změně firmy** (nový produkt, nový systém, nový člověk ve vedení) se pouští jen dotčená část.
+- **The roles report it themselves:** when they run into "missing data / context / access" during their work, it is written into the backlog automatically (done by the Librarian).
+- **The Chief of Staff** gives one line in the weekly summary: what is missing most and by how much the recommendations would improve with it.
+- **The Guide** goes through the backlog after 30 days and then quarterly, or when the owner says "connect X". It connects in pieces, each piece with a test run.
+- **After a big change in the company** (new product, new system, new person in leadership) only the affected part is run.
 
-## Kontrolní seznam pro ostrý start (pro každou zapnutou roli)
+## Checklist for the live start (for each role that is switched on)
 
-- [ ] Role ví, co firma dělá a jaké jsou cíle a stropy jejích metrik
-- [ ] Data, která role potřebuje, mají úspěšný zkušební dotaz jen pro čtení, nebo jsou v backlogu jako chybějící
-- [ ] Existující poučení a rozhodnutí k oboru role převedená, se zdrojem
-- [ ] Rytmus nastavený, spouštěče otestované bez přítomnosti majitele ([proaktivita.md](proaktivita.md))
-- [ ] Zkušební běh (porada nebo dotaz) prošel bez kritické chyby kontrolora
-- [ ] Majitel ví, kde najde frontu a souhrny, a podepsal ostrý start (`napojeni.md`)
+- [ ] The role knows what the company does and what its goals and metric caps are
+- [ ] The data the role needs have a successful read-only test query, or are in the backlog as missing
+- [ ] Existing lessons and decisions in the role's field are transferred, with a source
+- [ ] The rhythm is set, the triggers are tested without the owner present ([proaktivita.md](proaktivita.md))
+- [ ] A trial run (board meeting or question) passed without a critical Reviewer error
+- [ ] The owner knows where to find the queue and the summaries, and has signed the live start (`napojeni.md`)

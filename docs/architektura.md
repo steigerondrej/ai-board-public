@@ -1,41 +1,41 @@
-# Architektura
+# Architecture
 
-## Pět vrstev každé role
+## Five layers of every role
 
-| Vrstva | Co to je | Kde |
+| Layer | What it is | Where |
 |---|---|---|
-| **1. Mandát** | Za co role odpovídá, co nikdy nedělá, komu podává, jaký výstup odevzdá | `roles/<role>/role.md` |
-| **2. Znalost oboru** | Ověřená příručka z primárních zdrojů, kapitoly s datem a platností, seznam míst pro aktualizace | `roles/<role>/znalosti/`, `roles/<role>/zdroje.md` |
-| **3. Paměť firmy** | Poučení, rozhodnutí včetně zamítnutých, kontext byznysu | `<firma>/pouceni/`, `<firma>/rozhodnuti.md`, `<firma>/firma.md` |
-| **4. Data** | Čísla firmy, jen čtení, připravená datovým analytikem | `<firma>/data.md` (zdroje a přístupy), balík v `<firma>/porady/<datum>/data.md` |
-| **5. Důkaz kvality** | Přijímací zkouška a skóre z provozu | `roles/<role>/zkouska/`, `<firma>/skore.md` |
+| **1. Mandate** | What the role is responsible for, what it never does, who it reports to, what output it delivers | `roles/<role>/role.md` |
+| **2. Field knowledge** | A verified handbook from primary sources, chapters with a date and expiry, a list of places for updates | `roles/<role>/znalosti/`, `roles/<role>/zdroje.md` |
+| **3. Company memory** | Lessons, decisions including rejected ones, business context | `<firma>/pouceni/`, `<firma>/rozhodnuti.md`, `<firma>/firma.md` |
+| **4. Data** | The company's numbers, read-only, prepared by the data analyst | `<firma>/data.md` (sources and access), package in `<firma>/porady/<datum>/data.md` |
+| **5. Proof of quality** | Entrance exam and score from operation | `roles/<role>/zkouska/`, `<firma>/skore.md` |
 
-Vrstvy 1, 2 a 5 (zkouška) jsou **produkt**: stejné pro každou firmu, v tomto repu. Vrstvy 3, 4 a skóre jsou **firma**: leží u firmy (v její bázi), ne v tomto repu.
+Layers 1, 2 and 5 (the exam) are the **product**: the same for every company, in this repo. Layers 3, 4 and the score belong to the **company**: they sit with the company (in its knowledge base), not in this repo.
 
-## Jak to běží v Claude Code
+## How it runs in Claude Code
 
-Role jsou agenti Claude Code (`.claude/agents/<role>.md`). Claude Code umí agenty vnořit až do tří úrovní pod hlavní konverzací a pouštět jich desítky najednou (ověřeno v dokumentaci 16. 12. 2026: code.claude.com/docs/en/sub-agents).
+Roles are Claude Code agents (`.claude/agents/<role>.md`). Claude Code can nest agents up to three levels below the main conversation and run dozens of them at once (verified in the documentation on 16 Dec 2026: code.claude.com/docs/en/sub-agents).
 
-Kdo je agent, co je scénář a skript, kdo koho smí volat, jaké modely a jak probíhá porada, hlídač, učení a zkouška: [orchestrace.md](orchestrace.md).
+What an agent is, what a scenario and a script are, who may call whom, which models, and how the board meeting, the watchdog, learning and the exam work: [orchestrace.md](orchestrace.md).
 
-Majitel mluví vždy s Chief of Staff. Ten podle otázky zavolá konkrétní roli („zeptej se CFO…“).
+The owner always talks to the Chief of Staff. Depending on the question, it calls a specific role ("ask the CFO...").
 
-## Napojení firmy
+## Connecting your company
 
-Repo s boardem nezná žádnou firmu. Firma je složka s pevnou strukturou (šablona `firma/_sablona/`), která leží v bázi firmy, například v second brainu majitele. Board dostane cestu k ní a čte:
+The repo with the board doesn't know any company. A company is a folder with a fixed structure (template `firma/_sablona/`) that lives in the company's knowledge base, for example in the owner's second brain. The board is given the path to it and reads:
 
-- `firma.md`: byznys, cíle, metriky a jejich stropy, kdo je kdo, co je „velké rozhodnutí“, odkazy do zbytku báze,
-- `data.md`: odkud brát čísla (konektory, databáze), jen čtení,
-- `rozhodnuti.md`: log rozhodnutí včetně zamítnutých,
-- `pouceni/`: co se firma naučila, jeden soubor na poučení (`RRRR-MM-<tema>.md`) s řádkem „Platí pro role“; nahrazené poučení zůstává s odkazem na nové,
-- `porady/`, `skore.md`: výstupy a výsledky.
+- `firma.md`: business, goals, metrics and their caps, who is who, what counts as a "big decision", links into the rest of the knowledge base,
+- `data.md`: where to get numbers from (connectors, databases), read-only,
+- `rozhodnuti.md`: the decision log including rejected ones,
+- `pouceni/`: what the company has learned, one file per lesson (`RRRR-MM-<tema>.md`) with a "Applies to roles" line; a superseded lesson stays with a link to the new one,
+- `porady/`, `skore.md`: outputs and results.
 
-Pro testy existuje vymyšlená `firma/_testovaci/` se záměrně připravenými poučeními a pastmi. Na ní se ověřuje, že role s pamětí firmy opravdu pracují.
+For tests there is a fictional `firma/_testovaci/` with deliberately prepared lessons and traps. It is used to verify that roles really work with company memory.
 
-## Distribuce (později)
+## Distribution (later)
 
-Claude Code umí board zabalit jako **plugin** (agenti, skills a testy v jednom) a má k tomu oficiální testování `claude plugin eval` (případy, hodnoticí kritéria, srovnání s pluginem a bez něj). To je přirozená cesta k produktu pro jiné CEO, než bude appka. ⚠️ [ověřit ve fázi zkoušek]: jestli `plugin eval` stačí na naše zkoušky, nebo si necháme vlastní hodnotitele.
+Claude Code can package the board as a **plugin** (agents, skills and tests in one) and has official testing for it, `claude plugin eval` (cases, grading criteria, comparison with and without the plugin). That is the natural path to a product for other CEOs, before there is an app. ⚠️ [to verify in the exam phase]: whether `plugin eval` is enough for our exams, or whether we keep our own graders.
 
-## Co bude appka (fáze 5)
+## What the app will be (phase 5)
 
-Rozhodne se podle toho, co bude po provozu v Claude Code bolet. Varianty: hotový open source řídicí panel nad našimi agenty, vlastní appka, nebo jednoduchý dashboard nad soubory porad. Když vlastní appka, budou v ní i úkoly lidí (dnes ClickUp a podobné nástroje).
+It will be decided based on what hurts after operating in Claude Code. Options: a ready-made open source dashboard on top of our agents, our own app, or a simple dashboard over the board meeting files. If our own app, it will also contain people's tasks (today ClickUp and similar tools).

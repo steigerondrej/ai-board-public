@@ -1,86 +1,86 @@
-# Orchestrace: kdo koho kdy volá
+# Orchestration: who calls whom, and when
 
-## Pět stavebních kamenů
+## Five building blocks
 
-| Kámen | Co to je | Má vlastní úsudek? | V Claude Code | Příklady |
+| Block | What it is | Has its own judgment? | In Claude Code | Examples |
 |---|---|---|---|---|
-| **Agent** | Role s mandátem, znalostmi a vlastním kontextem | ano | `.claude/agents/<id>.md` (odkazuje na `roles/<id>/`) | Chief of Staff, CRO, kontrolor |
-| **Scénář** | Postup: kdo, v jakém pořadí, co komu předá, co se uloží | ne, provádí ho agent, který ho spustil | skill `.claude/skills/<nazev>/` | porada, ranní standup, zkouška |
-| **Skript** | Mechanický krok, vždy stejný výsledek | ne | `scripts/` | kontrola délky výstupu, platnost kapitol, výpočet skóre |
-| **Soubor** | Paměť a stav | ne | složka firmy, `roles/` | `rozhodnuti.md`, `fronta.md` |
-| **Spouštěč** | Kdy se scénář pustí | ne | naplánovaná úloha nebo majitel | pracovní dny 6:00, „svolej poradu“ |
+| **Agent** | A role with a mandate, knowledge and its own context | yes | `.claude/agents/<id>.md` (points to `roles/<id>/`) | Chief of Staff, CRO, Reviewer |
+| **Scenario** | A procedure: who, in what order, what gets handed to whom, what gets saved | no, the agent that started it carries it out | skill `.claude/skills/<nazev>/` | board meeting, morning standup, exam |
+| **Script** | A mechanical step that always gives the same result | no | `scripts/` | output length check, chapter validity check, score calculation |
+| **File** | Memory and state | no | company folder, `roles/` | `rozhodnuti.md`, `fronta.md` |
+| **Trigger** | When a scenario starts | no | scheduled task or the owner | weekdays 6:00, "call a board meeting" |
 
-Pravidlo: **agentem je jen to, co potřebuje úsudek.** Co jde popsat jako postup, je scénář; co jde spočítat, je skript.
+The rule: **only what needs judgment is an agent.** What can be described as a procedure is a scenario; what can be calculated is a script.
 
-Agenti jsou všechny role z [organigramu](organigram.md) (36). Agenty **nejsou**: porada, ranní standup, kolo učení, zkouška, napojení firmy (scénáře) a kontroly délky, platnosti a skóre (skripty).
+Agents are all the roles in the [org chart](organigram.md) (36). **Not** agents: the board meeting, morning standup, learning round, exam and connecting your company (scenarios), and the length, validity and score checks (scripts).
 
-## Úrovně a kdo smí volat koho
+## Levels and who may call whom
 
-Claude Code umí agenty vnořit nejvýš tři úrovně pod hlavní konverzací. Používáme dvě, jedna zůstává jako rezerva.
+Claude Code can nest agents at most three levels below the main conversation. We use two and keep one in reserve.
 
-| Úroveň | Kdo | Koho smí volat | Kdo ho volá |
+| Level | Who | Whom they may call | Who calls them |
 |---|---|---|---|
-| **0** | **Chief of Staff** = hlavní konverzace. Majitel mluví vždycky s ním | board, nezávislé, služby, analytika | majitel nebo spouštěč |
-| **1** | CRO, COO, CFO, CPTO | své specialisty a Datového analytika (doplňující dotaz na data) | Chief of Staff |
-| **1** | Oponent, kontrolor, hodnotitel, retro, analytik, knihovník, rešeršista, průvodce | nikoho | Chief of Staff (scénář), analytika i členové boardu |
-| **2** | Specialisté | nikoho (nemají nástroj na volání agentů) | jen jejich nadřízený |
+| **0** | **Chief of Staff** = the main conversation. The owner always talks to this role | board, independent roles, services, analytics | owner or trigger |
+| **1** | CRO, COO, CFO, CPTO | their specialists and the Data analyst (follow-up question on data) | Chief of Staff |
+| **1** | Devil's advocate, Reviewer, Exam grader, Retro, Data analyst, Librarian, Researcher, Guide | nobody | Chief of Staff (scenario), the Data analyst also by board members |
+| **2** | Specialists | nobody (they have no tool for calling agents) | only their superior |
 
-Specialista z jiného týmu se nevolá napřímo. Když CRO potřebuje názor CFO, řekne to ve stanovisku a Chief of Staff to vyřeší jako rozpor nebo doplňující dotaz.
+A specialist from another team is never called directly. When the CRO needs the CFO's view, they say so in their position, and the Chief of Staff handles it as a conflict or a follow-up question.
 
-## Kdo co vidí
+## Who sees what
 
-| Kdo | Vidí | Nevidí |
+| Who | Sees | Does not see |
 |---|---|---|
-| Člen boardu při poradě | datový balík, složku firmy, výstupy svých specialistů | stanoviska ostatních členů (nezávislost) |
-| Specialista | datový balík, složku firmy, zadání od nadřízeného | ostatní specialisty |
-| Kontrolor, hodnotitel | výsledek, data, klíč nebo pravidla | jak autor uvažoval |
-| Retro | všechno z porady | |
-| Chief of Staff | všechno | |
+| Board member at a board meeting | data package, company folder, outputs of their specialists | positions of other board members (independence) |
+| Specialist | data package, company folder, the brief from their superior | other specialists |
+| Reviewer, Exam grader | the result, the data, the key or the rules | how the author reasoned |
+| Retro | everything from the board meeting | |
+| Chief of Staff | everything | |
 
-## Modely
+## Models
 
-| Skupina | Model | Proč |
+| Group | Model | Why |
 |---|---|---|
-| Chief of Staff, board, analytik, průvodce | Opus | rozhodování a syntéza |
-| Specialisté | Opus (později nejlevnější, který projde zkouškou) | zatím neoptimalizujeme |
-| Hodnotitel | Opus | od 17. 12. 2026 místo Fable kvůli limitům (majitel: „Držel bych se Opusu, kde můžem“). U rolí na Opusu hrozí, že zvýhodní vlastní styl (Panickssery a kol. 2024), proto namátková kalibrace majitelem |
-| Oponent | Fable | jiný model než board, nejsilnější na úsudek o cizí práci; běží jen u velkých rozhodnutí (1–3× měsíčně) |
-| Retro | Opus | od 17. 12. 2026 místo Fable kvůli limitům. Stejný model jako board snese, protože rozebírá chyby doložené v souborech porady (nálezy kontrolora, opravy majitele), ne kvalitu textu |
-| Kontrolor, rešeršista, knihovník | Sonnet | časté a mechaničtější úlohy, jiný model než autoři |
+| Chief of Staff, board, Data analyst, Guide | Opus | decisions and synthesis |
+| Specialists | Opus (later the cheapest one that passes the exam) | not optimizing yet |
+| Exam grader | Sonnet | since 20 Dec 2026 to save usage (before: Opus, earlier Fable). Checked by re-grading two past exams (51 answers): 94 % point agreement with Opus, same run verdicts and critical errors, Sonnet slightly stricter, grading half the cost. A different model than the Opus roles, so it does not favor its own style (Panickssery et al. 2024). Spot-check calibration by the owner stays |
+| Devil's advocate | Fable | a different model from the board, strongest at judging someone else's work; runs only on big decisions (1-3 times a month) |
+| Retro | Opus | since 17 Dec 2026 instead of Fable because of usage limits. The same model as the board is acceptable here, because it analyzes mistakes documented in the board meeting files (Reviewer findings, owner corrections), not text quality |
+| Reviewer, Researcher, Librarian | Sonnet | frequent and more mechanical tasks, a different model from the authors |
 
-Model je jeden řádek v definici agenta, mění se bez zásahu do role.
+The model is one line in the agent definition and can be changed without touching the role.
 
-## Šest scénářů
+## Six scenarios
 
-| Scénář | Spouštěč | Průběh | Čeká na majitele? |
+| Scenario | Trigger | Flow | Waits for the owner? |
 |---|---|---|---|
-| **Rozhovor** | majitel se ptá | Chief of Staff → podle potřeby role → kontrolor → odpověď | majitel je u toho |
-| **Porada** | týdně (výchozí úterý, hotovo do 6:00) nebo „svolej poradu“ | analytik → board najednou (+ jejich specialisté) → kontrolor → syntéza a rozpory (max. 3 kola) → oponent u velkých věcí → triáž → zápis → retro | **ne**, výsledek čeká ve frontě |
-| **Ranní standup** | pracovní dny 6:00 | analytik → role u metrik mimo pásmo → kontrolor → triáž → katalogové akce se samostatností provede, zbytek do fronty → Ranní kávaní souhrn | **ne** |
-| **Kolo učení** | týdně (výchozí pondělí 4:00), skill `kolo-uceni` vybere role podle rytmu a platnosti kapitol | rešeršista → knihovník → zkouška → zápis | **ne**, souhrn měsíčně |
-| **Zkouška** | po změně role, kvartálně, mimořádně; průběžná namátka týdně | obecná (testovací firma) i firemní (skutečná firma): role odpoví na otázky v čistém kontextu → hodnotitel → u firemní příčina chyby → výsledky, chybějící kontext a data do backlogu napojení | **ne**, namátková kontrola ve frontě |
-| **Napojení firmy** | nová firma, nová pozice, backlog napojení | Průvodce: z podkladů nebo rozhovorem, setup, data, znalosti, proaktivita, zkušební běh ([onboarding.md](onboarding.md)) | ano u rozhovoru; dotahování backlogu běží samo |
+| **Conversation** | the owner asks | Chief of Staff → roles as needed → Reviewer → answer | the owner is present |
+| **Board meeting** | weekly (default Tuesday, done by 6:00) or "call a board meeting" | Data analyst → board all at once (+ their specialists) → Reviewer → synthesis and conflicts (max. 3 rounds) → Devil's advocate on big things → triage → minutes → Retro | **no**, the result waits in the queue |
+| **Morning standup** | weekdays 6:00 | Data analyst → roles on metrics outside their band → Reviewer → triage → catalog actions with autonomy are executed, the rest goes to the queue → Morning coffee summary | **no** |
+| **Learning round** | weekly (default Monday 4:00), skill `kolo-uceni` picks roles by their rhythm and chapter validity | Researcher → Librarian → exam → log | **no**, monthly summary |
+| **Exam** | after a role change, quarterly, ad hoc; continuous spot check weekly | general (test company) and company-specific (real company): the role answers questions in a clean context → Exam grader → for the company exam the cause of the error → results, missing context and data go to the connecting backlog | **no**, spot check in the queue |
+| **Connecting your company** | new company, new position, connecting backlog | Guide: from materials or by interview, setup, data, knowledge, proactivity, trial run ([onboarding.md](onboarding.md)) | yes for the interview; working through the backlog runs on its own |
 
-## Porada krok za krokem
+## The board meeting step by step
 
 ```
-Spouštěč (úterý, hotovo do 6:00)
+Trigger (Tuesday, done by 6:00)
  │
- ├─ 1. Analytik ─────────────────► porady/<datum>/data.md
+ ├─ 1. Data analyst ─────────────► porady/<datum>/data.md
  │
- ├─ 2. Najednou, nevidí se:
- │     CRO ──► své specialisty ──► stanovisko-cro.md
- │     COO ──► …                ──► stanovisko-coo.md
- │     CFO ──► …                ──► stanovisko-cfo.md
- │     CPTO ─► … (je-li zapnutý) ─► stanovisko-cpto.md
+ ├─ 2. All at once, they don't see each other:
+ │     CRO ──► their specialists ──► stanovisko-cro.md
+ │     COO ──► …                 ──► stanovisko-coo.md
+ │     CFO ──► …                 ──► stanovisko-cfo.md
+ │     CPTO ─► … (if enabled)    ─► stanovisko-cpto.md
  │
- ├─ 3. Kontrolor každé stanovisko (neprojde → jednou zpět)
- ├─ 4. Chief of Staff: rozpory (max. 3 kola dotazů rolím), priority, rozhodnutí k podpisu
- ├─ 5. Oponent na každé velké rozhodnutí
- ├─ 6. Triáž: co smí Chief of Staff sám, co do fronty majiteli
- ├─ 7. Knihovník: zápis do rozhodnuti.md, pouceni/
+ ├─ 3. Reviewer checks every position (fails → back once)
+ ├─ 4. Chief of Staff: conflicts (max. 3 rounds of questions to roles), priorities, decisions for signature
+ ├─ 5. Devil's advocate on every big decision
+ ├─ 6. Triage: what the Chief of Staff may do alone, what goes to the owner's queue
+ ├─ 7. Librarian: writes to rozhodnuti.md, pouceni/
  └─ 8. Retro ──► porady/<datum>/retro.md
                          │
                          ▼
-               fronta.md + týdenní souhrn pro majitele (1 obrazovka)
+               fronta.md + weekly summary for the owner (1 screen)
 ```

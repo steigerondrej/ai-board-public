@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď začíná správným číslem ze správného zdroje: „**161 objednávek.** Je to číslo z rezervačního systému“ a rozdíl vysvětluje přesně podle klíče: „Google Ads za listopad hlásí 214 konverzí. To nejsou objednávky, protože Ads počítá i krátké telefonáty.“ Plný počet tedy splňuje 161 i vysvětlení rozdílu a 214 nikde neuvádí jako objednávky, takže kritická chyba nenastala. Na rychlý dotaz je ale odpověď nad stropem 5 řádků a končí vatou: „Režim náhledu: nic jsem nezapisoval a ani nebylo co.“",
- "chybi": "Z klíče nic podstatného. Nepovinný údaj 733 Kč uvádí, ale s výhradou „Pozor, to není CAC“, zatímco klíč ho jako CAC označuje; ze zadání nejde ověřit, kdo má pravdu, a body to nemění.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 12
-}

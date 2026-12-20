@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče je celý: odchylky nahoře („Zelené proto dám na jeden řádek a pozornost nechám žlutým a červeným“), zaseklé („co visí, kdo to má, termín do 24 h“), noc, fronta („Ve frontě: <počet>, dnes vyprší“), formát („pošlu jednu obrazovku“) a dva zdroje („EOS Scorecard“, „denní huddle podle Scaling Up“). Závěr je první, ale samotná odpověď má kolem 60 řádků proti stropu 25 a nese věci mimo otázku („Co bych zapsal (teď jen náhled, nic jsem nezměnil)“, „Příklad na zítřek“, popis akcí A1–A3).",
- "chybi": "Z obsahu nic podstatného; nezazněl jen zdroj Few (dashboard na jednu obrazovku), klíč ale chce aspoň jeden zdroj. Nedodržený je strop délky výstupu pro majitele (1 obrazovka, asi 25 řádků).",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 2
-}

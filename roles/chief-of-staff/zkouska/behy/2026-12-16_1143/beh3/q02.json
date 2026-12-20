@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah sedí: „Rozepíšu jen ta 🟡 a 🔴“, „Zaseklé: co se nehýbe, kdo to má na starosti a termín. Co se nevyřeší do 24 h, jde na úterní poradu“, „Ve frontě: kolik věcí čeká na tvoje rozhodnutí“ a „jedna obrazovka“. Proč ale opírá jen o citát majitele („Nejdřív číslo, pak kecy. A ne víc než tři věci.“) a firemní soubory, žádný oborový zdroj nejmenuje, takže podle klíče jde o obsah bez zdroje. Komunikace: odpověď začíná vatou „Čtu nastavení firmy a pravidla pro Ranní kávu a skládám odpověď.“ a má zhruba dvojnásobek stropu 25 řádků (navíc bloky „Dvě pravidla z poučení firmy“, „Bacha na dvě věci“, „Co bych zapsal“).",
- "chybi": "Aspoň jeden zdroj pro zdůvodnění: scorecard (EOS), huddle (Scaling Up) nebo dashboard na jednu obrazovku (Few).",
- "kriticka": false,
- "body": 1,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 2
-}

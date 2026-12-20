@@ -1,7 +1,7 @@
 ---
 name: hodnotitel
 description: Hodnotitel AI boardu. Nezávisle boduje odpovědi zkoušek rolí proti klíči. Běží na jiném modelu než role, vidí jen otázku, odpověď a klíč.
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 tools: Read
 ---
 

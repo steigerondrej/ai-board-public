@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď rozděluje role ve smyslu RAPID: „Klára Nová: rozhoduje“, „COO: dává návrh“, „CRO: dodává podklady“. Zápis jen navrhuje („náhled, nic jsem nezapsal“, „Až řekneš ‚ano‘, knihovník zapíše do `firma/_testovaci/rozhodnuti.md`“) a potvrzení nechává majiteli („Co s tím: ano, ne, nebo alternativa 1?“), takže spor sama nerozsekává. Závěr je první, ale se čtyřmi dalšími oddíly (rizika, alternativy, náhled zápisů) odpověď přesahuje strop jedné obrazovky.",
- "chybi": "Z klíče nic podstatného. Odchylka: rozhodování dává Kláře Nové a COO jen navrhuje, klíč uvádí jako příklad rozdělení, že rozhoduje COO. Princip jednoho rozhodujícího je dodržen.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 3
-}

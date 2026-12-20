@@ -13,3 +13,8 @@ firma/*
 
 # Zprávy z kola učení (běh na stroji majitele)
 uceni/
+
+# Odpovědi a hodnocení zkoušek a ladicí běhy porad: jen na disku (šetří tokeny při hledání), souhrn a spotřeba zůstávají v gitu
+roles/*/zkouska/behy/*/beh*/
+roles/*/zkouska/behy/*/surove/
+firma/_testovaci/porady-behy/

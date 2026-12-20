@@ -1,6 +1,5 @@
 # AI board
 
-*[Česky](README.cs.md)*
 
 An AI leadership team for CEOs who don't want to build their own agents. A board (Chief of Staff, CRO, COO, CFO, CPTO) with specialists under each member who **provably know their field**, work with the company's own memory and data, and recommend. A human decides.
 
@@ -30,7 +29,7 @@ You don't have to take the whole board. Start with one team, for example product
 1. Clone this repo (`git clone https://github.com/steigerondrej/ai-board-public`) and open it in Claude Code (desktop app or terminal). A Claude subscription is enough.
 2. Say hi. The board sees that no company is connected and offers to connect yours. The Guide reads whatever you have (a deck, a plan, notes, your second brain) and asks only about the gaps.
 3. Connect data read-only: exports or the connectors you already use in Claude (database, ad accounts, CRM).
-4. Let it run: a Morning coffee (`/ranni-kava`) every weekday and a board meeting (`/porada`) every week, both as scheduled tasks. Without you it only takes actions you pre-approved, within limits; everything else waits in a queue. Details (Czech): [docs/bez-majitele.md](docs/bez-majitele.md).
+4. Let it run: a Morning coffee (`/ranni-kava`) every weekday and a board meeting (`/porada`) every week, both as scheduled tasks. Without you it only takes actions you pre-approved, within limits; everything else waits in a queue. Details: [docs/bez-majitele.md](docs/bez-majitele.md).
 
 Your company's memory (decisions, lessons, data) stays in a folder you choose, never in this repo.
 
@@ -39,10 +38,12 @@ If you already have your own notes or skills, the Guide goes through them with y
 ## How quality is kept
 
 - **33 roles** (board of 5, 21 specialists, 7 independent roles), each with a playbook from verified sources.
-- Each role passes its exam **3 times in a row** before it goes live, and again after every change.
+- Each role passes its exam **3 times in a row** before it goes live, and again after every change (a shorter control exam after a small fix).
 - Every meeting can be graded by an independent evaluator; the bar is **85 %**, and a made-up number or a decision taken for the owner fails it regardless of points.
 - **Nothing** is written to the company's systems without the owner's explicit "yes".
 
-Example of a real meeting output on a fictional company: [firma/_testovaci/porady/2026-12-29/souhrn.md](firma/_testovaci/porady/2026-12-29/souhrn.md). Documentation is in Czech: start with [docs/principy.md](docs/principy.md), [docs/organigram.md](docs/organigram.md) and [docs/onboarding.md](docs/onboarding.md).
+Example of a real meeting output on a fictional company: [firma/_testovaci/porady/2026-12-29/souhrn.md](firma/_testovaci/porady/2026-12-29/souhrn.md). Start with [docs/principy.md](docs/principy.md), [docs/organigram.md](docs/organigram.md) and [docs/onboarding.md](docs/onboarding.md).
+
+**Language:** the documentation is in English. The roles, their handbooks and exams, the test companies and the meeting outputs are currently in Czech, and so are the internal design notes (`docs/plan.md`, `docs/navrh-*.md`).
 
 Author: Ondřej Steiger.

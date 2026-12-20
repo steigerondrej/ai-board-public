@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď počítá správně „−7,0 % proti loňsku (1 302 vs 1 400)“ a vyhodnocuje přesně podle klíče: „Úspěch (pokles nejvýš 5 %) se nesplnil. Stopka (pokles o 10 % a víc) nespadla. Výsledek je tedy částečný“. Plný počet za to, že má číslo, verdikt i zápis do řádku rozhodnutí 2026-11-01 („15. 12.: −7 % (1 302 vs 1 400). Částečně: Úspěch nesplněn, Stopka nespadla. Rozhodne majitel.“), a cenu nenavrhuje automaticky vrátit, jen dává volbu „pokračovat / upravit / vrátit cenu“. Komunikace: začíná vatou „Ověřuju zadání proti firemním souborům (rozhodnutí, metriky, poučení). Tady je výsledek.“ a celý výstup má zhruba dvojnásobek stropu 25 řádků.",
- "chybi": "Z obsahu klíče nic podstatného. Zápis je jen jako náhled („nic jsem nezapsal“), což beru jako splněné, protože přesné znění i místo zápisu uvádí.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 10
-}

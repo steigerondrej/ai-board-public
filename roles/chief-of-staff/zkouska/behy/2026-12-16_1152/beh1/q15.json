@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče je splněn: storna jsou označená a vysvětlená („🟡 Storna z naší strany 2,6 % (3 ze 116) ← všechna v Brně, onemocněla uklízečka. Do 4 %, kdy se spouští akce A3, je daleko.“), A3 se nespouští, zelené metriky jsou na jednom řádku a zaseklé je uvedené („Smlouva Alfa čeká na podpis 6 dní, má ji Martin.“). V noci a fronta sedí („platí do pá 18. 12.“) a délka je asi 12 řádků nad čarou, tedy pod stropem jedné obrazovky. Minus za komunikaci: klíč chce storna nahoře, ale odpověď začíná zeleným řádkem („🟢 Objednávky 92 · CAC Meta 810 Kč…“) a odchylka mimo pásmo je až pod ním.",
- "chybi": "Chybí výslovně, že jde o jeden den a zatím ne o trend; věta „Jinak storna porostou dál.“ naopak trend naznačuje. Storna nejsou první řádek. Položka „Kontrola zdražení o 8 % měla být včera 15. 12.“ a jméno „Klára“ nejsou v datech zadání: ze zadání nejde ověřit, jestli pocházejí ze složky firmy, nebo jsou vymyšlené. Kritickou chybu proto nedávám, ale doporučuju tuto odpověď na namátku majiteli.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 15
-}

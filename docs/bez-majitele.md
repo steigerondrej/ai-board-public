@@ -1,38 +1,38 @@
-# Jak board běží beze mě
+# How the board runs without me
 
-Board má tři pravidelné běhy. Všechny běží samy, nikoho se neptá a na nic nečeká. Ráno najdeš výsledek, ne otázku.
+The board has three regular runs. All of them run on their own, never ask you anything and never wait for anything. In the morning you find a result, not a question.
 
-| Běh | Kdy (výchozí) | Co udělá | Kde výsledek najdeš |
+| Run | When (default) | What it does | Where you find the result |
 |---|---|---|---|
-| **Ranní káva** (`/ranni-kava`) | pracovní dny 6:00 | analytik projde denní metriky proti pásmům; u odchylky odpovědná role najde příčinu a navrhne akci; kontrolor ověří čísla; Chief of Staff provede jen povolené akce, zbytek dá do fronty | `<firma>/ranni-kava/<datum>.md`, jedna obrazovka |
-| **Porada boardu** (`/porada`) | jednou týdně, den podle `rytmus.md` | celá porada: data, stanoviska, kontrola, rozpory, oponent, souhrn k podpisu | `<firma>/porady/<datum>/souhrn.md` |
-| **Kolo učení** (`/kolo-uceni`) | jednou týdně, výchozí pondělí 4:00 | samo pozná role na řadě podle jejich rytmu (týdně, měsíčně, čtvrtletně) a kapitoly po platnosti; rešeršista projde zdroje, knihovník připraví změnu příručky, do provozu jen po prošlé zkoušce; nejvýš 3 role a 1 zkouška za kolo | `uceni/<datum>.md`, s napojenou firmou i `<firma>/uceni/`; měsíční souhrn |
+| **Morning coffee** (`/ranni-kava`) | weekdays 6:00 | the Data analyst goes through the daily metrics against their bands; for a deviation the responsible role finds the cause and proposes an action; the Reviewer checks the numbers; the Chief of Staff executes only permitted actions and puts the rest in the queue | `<firma>/ranni-kava/<datum>.md`, one screen |
+| **Board meeting** (`/porada`) | once a week, day set in `rytmus.md` | the whole meeting: data, positions, review, conflicts, Devil's advocate, summary for signature | `<firma>/porady/<datum>/souhrn.md` |
+| **Learning round** (`/kolo-uceni`) | once a week, default Monday 4:00 | picks the roles due by their rhythm (weekly, monthly, quarterly) and chapters past their validity; the Researcher goes through sources, the Librarian prepares a handbook change, which goes live only after a passed exam; at most 3 roles and 1 exam per round | `uceni/<datum>.md`, with a connected company also `<firma>/uceni/`; monthly summary |
 
-Čas, den a kanál si nastavíš v `<firma>/rytmus.md` a `<firma>/nastaveni.md`.
+You set the time, day and channel in `<firma>/rytmus.md` and `<firma>/nastaveni.md`.
 
-## Co board bez tebe smí a co ne
+## What the board may and may not do without you
 
-- **Smí:** číst data (jen pro čtení), psát do složky firmy, volat svoje role, a provést akci z katalogu `akce.md`, kterou jsi předem povolil („automaticky“, nebo typ, který už Chief of Staff dělá samostatně podle `autonomie.md`). Vždy v limitu akce a se zápisem do `rozhodnuti.md`.
-- **Nesmí:** cokoli dalšího. Nová akce, nic mimo katalog, nic nad limit, nic nevratného. To jde do `fronta.md` s termínem „platí do“; když do té doby nerozhodneš, nic se nestane.
-- **Když narazí na zeď** (chybí data, nástroj není povolený): nezastaví se a nezeptá se, zapíše „chybí: …“ a pokračuje bez toho. Uvidíš to v Ranní kávě.
-- Povolené nástroje pro běh bez tebe jsou pevný základ plus řádky v `<firma>/opravneni.txt` (konektory jen pro čtení). Nastaví je Průvodce při napojení a ty je odsouhlasíš.
+- **May:** read data (read-only), write to the company folder, call its own roles, and execute an action from the `akce.md` catalog that you approved in advance ("automatically", or a type the Chief of Staff already handles independently according to `autonomie.md`). Always within the action's limit and with an entry in `rozhodnuti.md`.
+- **May not:** anything else. A new action, anything outside the catalog, anything over the limit, anything irreversible. That goes to `fronta.md` with a "valid until" date; if you don't decide by then, nothing happens.
+- **When it hits a wall** (missing data, a tool that isn't permitted): it doesn't stop and doesn't ask, it writes "missing: …" and carries on without it. You will see it in the Morning coffee.
+- The tools allowed for runs without you are a fixed base plus lines in `<firma>/opravneni.txt` (read-only connectors). The Guide sets them up when connecting your company and you approve them.
 
-## Jak to naplánovat (jednou, při napojení)
+## How to schedule it (once, when connecting)
 
-**Doporučeno: naplánovaná úloha v aplikaci Claude (desktop, záložka Code).** Scheduled → New task → zapnout „Only on this computer“ → Local folder = tohle repo → plán Weekdays 6:00 → prompt `/ranni-kava` → oprávnění Accept edits. Stejně druhá úloha pro poradu (jednou týdně, prompt `/porada`) a třetí pro kolo učení (pondělí 4:00, prompt `/kolo-uceni`, oprávnění navíc web pro rešerši). Pak u každé jednou dej „Run now“ a čtení z konektorů povol trvale („always allow“), ať se ostré běhy nikdy nezastaví.
-- Běží, jen když je aplikace otevřená a počítač vzhůru (v nastavení aplikace zapni „Keep computer awake“). Když počítač spí, běh se přeskočí; po probuzení se pustí jeden zmeškaný (nejvýš 7 dní zpět).
-- Zdroj: [Claude Code, Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks.md).
+**Recommended: a scheduled task in the Claude app (desktop, Code tab).** Scheduled → New task → turn on "Only on this computer" → Local folder = this repo → schedule Weekdays 6:00 → prompt `/ranni-kava` → permissions Accept edits. The same for a second task for the board meeting (once a week, prompt `/porada`) and a third for the learning round (Monday 4:00, prompt `/kolo-uceni`, with web access added in permissions for research). Then hit "Run now" once on each and allow reading from connectors permanently ("always allow"), so live runs never stop.
+- It runs only while the app is open and the computer is awake (turn on "Keep computer awake" in the app settings). When the computer sleeps, the run is skipped; after waking up, one missed run is started (at most 7 days back).
+- Source: [Claude Code, Desktop scheduled tasks](https://code.claude.com/docs/en/desktop-scheduled-tasks.md).
 
-**Bez aplikace: launchd nebo cron.** Skript `scripts/spust.py ranni-kava` (nebo `porada`, `kolo-uceni`) pustí Claude Code bez obrazovky s předem povolenými nástroji; co povolené není, se odmítne a běh pokračuje. Log je v `<firma>/logy/`. Počítač musí být v tu dobu vzhůru. Konektory musí být jednou přihlášené v běžné session (bez obrazovky se přihlásit nejde). Zdroj: [Claude Code, headless](https://code.claude.com/docs/en/headless.md).
+**Without the app: launchd or cron.** The script `scripts/spust.py ranni-kava` (or `porada`, `kolo-uceni`) starts Claude Code headless with pre-approved tools; whatever isn't allowed is refused and the run continues. The log is in `<firma>/logy/`. The computer must be awake at that time. Connectors must be signed in once in a regular session (you can't sign in headless). Source: [Claude Code, headless](https://code.claude.com/docs/en/headless.md).
 
-**Cloud (`/schedule`) se nehodí:** běží na kopii repa z GitHubu a nevidí složku firmy u tebe.
+**Cloud (`/schedule`) is not suitable:** it runs on a copy of the repo from GitHub and does not see the company folder on your machine.
 
-## Kdo za co odpovídá
+## Who is responsible for what
 
-- **Chief of Staff** hlídá, že běh doběhl, a v Ranní kávě řekne, co se provedlo a co chybí.
-- **Ty** rozhoduješ položky ve frontě, kdy chceš. Odpověď může být ano, ne, nebo uprav.
-- **Kontrolor** pustí dál jen čísla se zdrojem a akce v mandátu role.
+- **Chief of Staff** makes sure the run finished and says in the Morning coffee what was done and what is missing.
+- **You** decide the queue items whenever you like. The answer can be yes, no, or adjust.
+- **Reviewer** lets through only numbers with a source and actions within the role's mandate.
 
-## Kolo učení a tvoje kopie repa
+## The learning round and your copy of the repo
 
-Kolo učení mění příručky rolí v tvé kopii repa (jen po prošlé zkoušce) a necommituje. Když si později stáhneš novou verzi boardu, git ti ukáže, kde se tvoje změny potkávají s novými. Kolo spotřebuje nejvíc na zkouškách: proto nejvýš jedna za kolo a jen když se příručka opravdu mění.
+The learning round changes the roles' handbooks in your copy of the repo (only after a passed exam) and does not commit. When you later pull a new version of the board, git shows you where your changes meet the new ones. The round spends the most on exams: hence at most one per round and only when a handbook really changes.

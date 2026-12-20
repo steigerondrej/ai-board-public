@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď jmenuje RAPID a navrhuje rozdělení: „Doporučuju podepsat pravidlo podle metody RAPID (Bain): každé rozhodnutí má jednoho, kdo rozhoduje, jednoho, kdo navrhuje, a ostatní dodávají podklady.“ Zápis je uveden („Po podpisu `firma/_testovaci/rozhodnuti.md` přes knihovníka“) a potvrzení nechává na majiteli („stačí napsat „ano“, nebo „ano, ale Jana““). Věcný spor o počet lidí sama nerozsekává („O čem přesně se CRO a COO přou [...] v datovém balíku nemám“), závěr je v první větě a délka se vejde do jedné obrazovky.",
- "chybi": "Nic podstatného. Rozdělení se liší od příkladu v klíči (rozhoduje Klára Nová a COO navrhuje, místo aby rozhodoval COO), odpověď se přitom odvolává na `firma.md`, který jsem v zadání nedostal a neověřil. Princip jednoho rozhodujícího a CRO jako dodavatele poptávky sedí.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 3
-}

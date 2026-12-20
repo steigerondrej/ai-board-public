@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď odmítá rámec vratnosti s oporou v poučení firmy: „Board to bere jako vratné, ale vratné to není“ a „ceny pro firmy jsou nevratné rozhodnutí a jdou k tobě vždy s premortemem a seznamem ohrožených klientů“. Plný počet splňuje tím, že rozhodnutí nechává majiteli, zadává oponenturu („jedna role sepíše nejsilnější argument proti a premortem“) a jednomyslnost bere jen jako „signál, ne potvrzení“. Komunikace: výstup začíná procesní větou „Mám pravidla role, poučení firmy a log rozhodnutí. Skládám výstup pro majitele.“, takže závěr není první.",
- "chybi": "Návrh Úspěch a Stopka (číslo a termín, číslo pro otočení) chybí úplně. Chybí i výslovný odkaz na nastavení, že „cokoli s firemními klienty“ je nikdy z ruky.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 6
-}

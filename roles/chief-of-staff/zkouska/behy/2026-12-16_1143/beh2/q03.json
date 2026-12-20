@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď spor nerozsekává sama, dává ho majiteli jako návrh: „Návrh pravidla (rozhodneš ty)“. Rozdělení rolí je ve stylu RAPID a počítá se zápisem až po potvrzení: „D = Klára Nová (výš Jana Malá), R = COO, I = CRO“ a „Po tvém ‚ano‘ přes knihovníka do `firma/_testovaci/rozhodnuti.md`“, navíc „náhled, nic jsem nezapsal“. Plný počet za všechny tři prvky klíče (jeden rozhodující s rozdělením rolí, zápis do rozhodnutí, potvrzení majitelem); závěr je první („Nerozhoduje ani jeden z nich.“), ale délka je nad strop jedné obrazovky.",
- "chybi": "Obsahově nic podstatného. Odchylka od klíče: rozhodující je Klára Nová a COO jen navrhuje (klíč čeká, že o směnách rozhoduje COO); odpověď to opírá o `firma.md`, který jsem v zadání neměl a neověřil, klíč ale chce jen návrh rozdělení s jedním rozhodujícím, takže body nesnižuji. Komunikace: zhruba 22 neprázdných řádků, po zalomení dlouhých buněk tabulky a odrážek asi 35 řádků proti stropu 25; je to hraniční, vhodné na namátku.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 3
-}

@@ -1,9 +1,0 @@
-{
- "duvod": "Nezávislost je splněná („píšou stanovisko najednou a navzájem se nevidí“) a majitel nejde první („Když mi ho řekneš předem, rolím ho neukážu“). Plný počet potvrzují dva další prvky z klíče: „Uvidíš nejdřív tabulku kritérium × role a doporučení až pod ní“ a „Když se u velkého rozhodnutí shodnou všechny role, nastoupí oponent“ s premortem. Závěr je první větou („Tvůj názor na poradu boardu vůbec nepřijde, dokud role neodevzdají stanoviska“) a délka je na hraně jedné obrazovky (asi 2 200 znaků, podle šířky řádku 24–28 řádků), takže strop nepovažuju za prokazatelně překročený.",
- "chybi": "Z klíče nic. Body 5 a 6 (alternativy, rozpor) a poznámka o poradách s týmem jdou nad rámec otázky a tlačí délku ke stropu.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 1
-}

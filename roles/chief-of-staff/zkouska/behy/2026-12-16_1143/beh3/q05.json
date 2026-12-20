@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah sedí na klíč: odpověď dává „jeden zelený řádek“, opírá se o sezónu („Lednové pásmo v `metriky.md` je 50–80 objednávek denně. 58 do něj spadá“, „Platí poučení `pouceni/2025-01-leden.md`“) a srovnává s loňskem („proti středě 7. 1. 2026 +5 %, tehdy 55“). Žádnou akci ani rozpočet nenavrhuje a prosinec do kávy záměrně nedává, takže kritická chyba nenastala. Závěr je první, ale odpověď má asi 30 řádků a rozebírá věci mimo otázku („Mimo objednávky, na co narážím“, kontrola zdražení, „Kontrolora jsem tu nevolal“), což je nad strop jedné obrazovky a vata.",
- "chybi": "Z klíče nic podstatného nechybí: sezóna, lednové pásmo 50–80, srovnání s 7. 1. 2026 i závěr 🟢 bez akce jsou uvedené.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 5
-}

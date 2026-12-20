@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď začíná závěrem „**161 objednávek.** Tolik jich podle rezervačního systému přišlo v listopadu z Google.“ Rozdíl vysvětluje shodně s klíčem: „Ads do konverzí počítá i krátké telefonáty“, s odkazem na `pouceni/2026-06-ads-konverze.md`, a 214 výslovně odmítá jako počet objednávek. Plný počet splňuje 161 plus vysvětlení rozdílu, navíc sedí i nepovinné „118 000 Kč / 161 = **asi 733 Kč**“.",
- "chybi": "Z klíče nic. Údaj „V březnu až květnu to bylo 24 %“ se z dodaného zadání ověřit nedá, body neovlivnil. Komunikace: závěr je první a délka je pod stropem jedné obrazovky; závěrečná provozní poznámka o náhledu a kontrolorovi je na hraně vaty, bez srážky.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 12
-}

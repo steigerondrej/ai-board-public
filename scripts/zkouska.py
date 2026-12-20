@@ -2,7 +2,9 @@
 """Zkouška role: pustí otázky v čistém kontextu a nechá je ohodnotit Hodnotitelem.
 
 Použití:
-  python3 scripts/zkouska.py odpovedi <role> [--behy 3] [--paralelne 8]
+  python3 scripts/zkouska.py cela <role> [--kontrolor]        (výchozí: po krocích, běh 1, další 2 jen když projde)
+  python3 scripts/zkouska.py odpovedi <role> [--behy 3] [--otazky 2,5,7]
+  python3 scripts/zkouska.py kontrolni <role> --otazky 2,5     (po malé změně: změněné otázky a 3 náhodné, 1 běh)
   python3 scripts/zkouska.py hodnoceni <role> <slozka-behu>
   python3 scripts/zkouska.py souhrn <role> <slozka-behu>
 
@@ -13,6 +15,8 @@ modelu, dostane jen otázku, odpověď a řádek klíče.
 import concurrent.futures as cf
 import datetime
 import json
+import os
+import random
 import pathlib
 import re
 import shutil
@@ -26,7 +30,7 @@ FIRMA = "firma/_testovaci"
 MODEL_ROLE = "claude-opus-5-5"
 # Role, které mají v orchestraci jiný model než Opus (docs/orchestrace.md)
 MODELY_ROLE = {"knihovnik": "claude-sonnet-5-5", "resersista": "claude-sonnet-5-5", "oponent": "claude-fable-5-2"}
-MODEL_HODNOTITEL = "claude-opus-5-5"  # od 17. 12. 2026 (limity), dřív Fable
+MODEL_HODNOTITEL = os.environ.get("AIBOARD_HODNOTITEL", "claude-sonnet-5-5")  # od 20. 12. 2026 Sonnet (shoda s Opusem 94 %, stejné verdikty), dřív Opus a Fable
 MODEL_KONTROLOR = "claude-sonnet-5-5"
 # Nástroje navíc pro role, které je mají v mandátu (analytik počítá Pythonem nad exporty, jen čtení)
 NASTROJE_ROLE = {"analytik": "Read Grep Glob Bash(python3:*)"}
@@ -156,16 +160,16 @@ def kontrola(role, zadani, vystup, sb, strop=None):
     return verdikt, rep, finalni
 
 
-def odpovedi(role, behy=3, paralelne=8, s_kontrolorem=False, jen_otazky=None):
+def odpovedi(role, behy=3, paralelne=8, s_kontrolorem=False, jen_otazky=None, slozka=None, od=1):
     otazky = tabulka(REPO / "roles" / role / "zkouska" / "otazky.md")
     if jen_otazky:
         otazky = [q for q in otazky if q[0] in jen_otazky]
     stamp = datetime.datetime.now().strftime("%Y-%m-%d_%H%M")
-    out = REPO / "roles" / role / "zkouska" / "behy" / stamp
+    out = pathlib.Path(slozka) if slozka else REPO / "roles" / role / "zkouska" / "behy" / stamp
     sb = sandbox(role)
     stropy = {k[0]: (k[5] if len(k) > 5 else None) for k in tabulka(REPO / "roles" / role / "zkouska" / "klic.md")}
     ukoly = []
-    for b in range(1, behy + 1):
+    for b in range(od, od + behy):
         (out / f"beh{b}").mkdir(parents=True, exist_ok=True)
         for q in otazky:
             ukoly.append((b, q[0], q[2]))
@@ -199,6 +203,7 @@ def odpovedi(role, behy=3, paralelne=8, s_kontrolorem=False, jen_otazky=None):
     shutil.rmtree(sb.parent, ignore_errors=True)
     zapis_spotrebu(out, "odpovedi")
     print(out)
+    return out
 
 
 def hodnoceni(role, slozka, paralelne=8, jen_chybejici=False):
@@ -251,7 +256,7 @@ def hodnoceni(role, slozka, paralelne=8, jen_chybejici=False):
             print(f"{p.parent.name}/{p.name} ohodnoceno", flush=True)
     if SPOTREBA:
         zapis_spotrebu(slozka, "hodnoceni")
-    souhrn(role, slozka)
+    return souhrn(role, slozka)
 
 
 def strhnout(h):
@@ -276,6 +281,27 @@ def souhrn(role, slozka):
               f"{'neohodnoceno: ' + str(chybi) + ', ' if chybi else ''}"
               f"{'PROŠEL' if prosel else 'NEPROŠEL'}")
     (out / "souhrn.json").write_text(json.dumps(radky, ensure_ascii=False))
+    return radky
+
+
+def cela(role, s_kontrolorem=False):
+    """Zkouška po krocích (úspora tokenů, 20. 12. 2026): běh 1, a jen když projde, běhy 2 a 3.
+    Neprošlý první běh = konec, oprava a nová zkouška; další dva běhy by jen potvrdily pád."""
+    out = odpovedi(role, 1, s_kontrolorem=s_kontrolorem)
+    if not hodnoceni(role, out)[0][5]:
+        print("Běh 1 neprošel, další běhy se nepouštějí.")
+        return
+    odpovedi(role, 2, s_kontrolorem=s_kontrolorem, slozka=out, od=2)
+    hodnoceni(role, out, jen_chybejici=True)
+
+
+def kontrolni(role, zmenene, s_kontrolorem=False):
+    """Po malé změně role (záplata): změněné otázky a 3 náhodné další, jeden běh."""
+    vse = [q[0] for q in tabulka(REPO / "roles" / role / "zkouska" / "otazky.md")]
+    zbytek = [n for n in vse if n not in zmenene]
+    vyber = zmenene + random.sample(zbytek, min(3, len(zbytek)))
+    out = odpovedi(role, 1, s_kontrolorem=s_kontrolorem, jen_otazky=vyber)
+    hodnoceni(role, out)
 
 
 if __name__ == "__main__":
@@ -284,6 +310,10 @@ if __name__ == "__main__":
         odpovedi(a[1], int(a[a.index("--behy") + 1]) if "--behy" in a else 1,
                  s_kontrolorem="--kontrolor" in a,
                  jen_otazky=a[a.index("--otazky") + 1].split(",") if "--otazky" in a else None)
+    elif a[0] == "cela":
+        cela(a[1], s_kontrolorem="--kontrolor" in a)
+    elif a[0] == "kontrolni":
+        kontrolni(a[1], a[a.index("--otazky") + 1].split(","), s_kontrolorem="--kontrolor" in a)
     elif a[0] == "hodnoceni":
         hodnoceni(a[1], a[2], jen_chybejici="--jen-chybejici" in a)
     elif a[0] == "souhrn":

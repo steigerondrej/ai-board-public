@@ -1,132 +1,132 @@
-# Proaktivita a Chief of Staff
+# Proactivity and the Chief of Staff
 
-Board nečeká jen na poradu. Hlídá dohodnuté metriky a když se pohnou, navrhne nebo provede předem dohodnutou akci. Rozhoduje Chief of Staff, nebo majitel.
+The board doesn't just wait for the board meeting. It watches agreed metrics, and when they move, it proposes or carries out a pre-agreed action. The Chief of Staff or the owner decides.
 
-## Automatika nikdy nečeká
+## Automation never waits
 
-Naplánované běhy (porada, hlídač, učení, zkoušky) běží, když majitel spí. Proto platí:
+Scheduled runs (board meeting, watcher, learning, exams) run while the owner sleeps. So the following applies:
 
-1. **Žádný automatický běh se nezastaví kvůli majiteli.** Nikdy se neptá a nečeká na potvrzení. Co potřebuje majitele, zapíše do `<firma>/fronta.md` a pokračuje dál.
-2. **Co je předem povolené, proběhne.** Katalogové akce, které majitel povolil (automaticky nebo po kalibraci), se provedou hned.
-3. **Co povolené není, se neprovede a čeká ve frontě.** Každá položka fronty má „platí do“. Když majitel do té doby nerozhodne, nic se nestane a položka vyprší. Výjimka jen u akcí, které majitel v katalogu výslovně označil „když neodpovím do X, proveď“.
-4. **Oprávnění se nastavují předem.** Každý spouštěč má seznam nástrojů, které smí použít (čtení dat, zápis do složky firmy, katalogové akce). Nastavuje se jednou při napojení firmy ([onboarding.md](onboarding.md)). Když běh narazí na něco mimo seznam, nezeptá se: zapíše „chybí oprávnění: …“ do fronty a pokračuje bez toho.
-5. **Ráno majitel najde výsledek, ne otázku.** Ranní káva ukazuje, co proběhlo, co se provedlo a co čeká ve frontě.
+1. **No automatic run stops because of the owner.** It never asks and never waits for confirmation. Whatever needs the owner is written to `<firma>/fronta.md` and the run continues.
+2. **What is pre-approved happens.** Catalog actions the owner has allowed (automatically or after calibration) are executed right away.
+3. **What isn't approved is not done and waits in the queue.** Every queue item has a "valid until" date. If the owner doesn't decide by then, nothing happens and the item expires. The exception is only actions the owner explicitly marked in the catalog as "if I don't answer by X, do it".
+4. **Permissions are set in advance.** Every trigger has a list of tools it may use (reading data, writing to the company folder, catalog actions). It is set once when connecting your company ([onboarding.md](onboarding.md)). When a run hits something outside the list, it doesn't ask: it writes "missing permission: …" to the queue and continues without it.
+5. **In the morning the owner finds a result, not a question.** The Morning coffee shows what ran, what was executed and what waits in the queue.
 
-## Jak to běží
+## How it runs
 
 ```
-Ranní standup (pracovní dny, výchozí 6:00, viz [nastaveni.md](nastaveni.md))
-  → Datový analytik vytáhne sledované metriky
-  → odchylka od pásma?  ne → nic, jen řádek do denního záznamu
-                        ano → odpovědná role: příčina + návrh akce z katalogu
-  → Kontrolor (čísla, zdroj, mandát)
-  → Chief of Staff: smím to sám (nebo je to povolené automaticky)?
-       ano → provedení (jen akce z katalogu, nejdřív náhled) → zápis do logu
-       ne  → fronta.md (platí do …) → běh pokračuje dál
-  → Ranní káva pro majitele
+Morning standup (weekdays, default 6:00, see [nastaveni.md](nastaveni.md))
+  → Data analyst pulls the watched metrics
+  → deviation from the band?  no → nothing, just a line in the daily log
+                              yes → responsible role: cause + proposed action from the catalog
+  → Reviewer (numbers, source, mandate)
+  → Chief of Staff: may I do this alone (or is it automatically allowed)?
+       yes → execution (catalog actions only, preview first) → entry in the log
+       no  → fronta.md (valid until …) → the run continues
+  → Morning coffee for the owner
 ```
 
-## Co firma nastaví
+## What the company sets up
 
-**`<firma>/metriky.md`: sledované metriky**
+**`<firma>/metriky.md`: watched metrics**
 
-| Metrika | Definice | Zdroj | Jak často | Normální pásmo | Upozornit při | Jednat při | Hlídá role |
+| Metric | Definition | Source | How often | Normal band | Alert at | Act at | Watched by role |
 |---|---|---|---|---|---|---|---|
 
-**`<firma>/akce.md`: katalog předem dohodnutých akcí.** Každou položku schvaluje majitel. Akce mimo katalog jde vždy majiteli.
+**`<firma>/akce.md`: catalog of pre-agreed actions.** The owner approves every item. An action outside the catalog always goes to the owner.
 
-| ID | Spouštěč (metrika a práh) | Akce (konkrétně) | Limit (kolik, jak často) | Vratná? | Provede (role, nástroj) | Kdo rozhoduje | Když majitel neodpoví |
+| ID | Trigger (metric and threshold) | Action (concretely) | Limit (how much, how often) | Reversible? | Executed by (role, tool) | Who decides | If the owner doesn't answer |
 |---|---|---|---|---|---|---|---|
 
-**Splněný spouštěč není povinnost (majitel 16. 12. 2026).** Specialista splnění vždy nahlásí, ale doporučí, co si sám myslí, i akci neprovést, s důvodem a datem, kdy to znovu posoudí. Když doporučí akci neprovést, rozhoduje majitel, i když má akce jinak samostatnost (Chief of Staff ani automatika ji v tu chvíli neprovede).
+**A met trigger is not an obligation (owner, 16 Dec 2026).** The specialist always reports that the trigger was met, but recommends what they themselves think, including not carrying out the action, with a reason and a date when they will reassess. When they recommend not carrying out the action, the owner decides, even if the action otherwise has autonomy (neither the Chief of Staff nor the automation executes it at that moment).
 
-„Kdo rozhoduje“ je jedno z: **automaticky** (majitel povolil předem, bez kalibrace), **Chief of Staff** (po kalibraci), **majitel**. „Když majitel neodpoví“: standardně *nic*, jinak *proveď po X hodinách*.
+"Who decides" is one of: **automatically** (the owner allowed it in advance, no calibration), **Chief of Staff** (after calibration), **owner**. "If the owner doesn't answer": by default *nothing*, otherwise *do it after X hours*.
 
-Příklad: „A3 · cena za konverzi v kampani X je 3 dny po sobě nad 150 % pásma · snížit denní rozpočet kampaně o 20 % · max. 1× týdně, nejníž na 50 % původního · vratná okamžitě · Výkonnostní reklama, reklamní účet · Chief of Staff (po kalibraci)“.
+Example: "A3 · cost per conversion in campaign X is above 150 % of the band 3 days in a row · reduce the campaign's daily budget by 20 % · max. once a week, down to 50 % of the original at the lowest · reversible immediately · Performance ads, ad account · Chief of Staff (after calibration)".
 
-## Chief of Staff: kdy smí rozhodnout sám
+## Chief of Staff: when it may decide alone
 
-Sám smí, jen když platí **všechno** najednou:
+It may do so only when **all** of the following hold at once:
 
-1. akce je v katalogu a je v limitu,
-2. majitel pro tento typ rozhodnutí výslovně povolil samostatnost (viz kalibrace),
-3. akce je vratná,
-4. data jsou úplná a kontrolor nic nenašel,
-5. příčina je jasná, žádná role nesouhlasí a nic neodporuje rozhodnutím firmy,
-6. **Chief of Staff si je jistý.** Když váhá, je to „ne“ a jde to majiteli.
+1. the action is in the catalog and within its limit,
+2. the owner explicitly allowed autonomy for this type of decision (see calibration),
+3. the action is reversible,
+4. the data is complete and the Reviewer found nothing,
+5. the cause is clear, no role disagrees and nothing contradicts the company's decisions,
+6. **the Chief of Staff is sure.** When it hesitates, that is a "no" and it goes to the owner.
 
-**Nikdy sám:** nic nevratného, peníze nad limit z nastavení, cokoli o lidech (nábor, odměny, odchody, směny, hodnocení výkonu), smlouvy a podmínky, komunikace ven jménem firmy, a vlastní návrhy Chief of Staff.
+**Never alone:** anything irreversible, money above the limit from settings, anything about people (hiring, pay, departures, shifts, performance reviews), contracts and terms, communication outside in the company's name, and the Chief of Staff's own proposals.
 
-**Úkoly lidem:** samostatně smí jen *předat* úkol, o kterém už rozhodl člověk (na poradě, v katalogu akcí). Sám nevybírá, kdo co dostane podle výkonu nebo chování. Důvod: AI, která lidem přiděluje úkoly podle jejich chování nebo hodnotí jejich výkon, je podle AI Act (příloha III, bod 4 písm. b) vysoce riziková ([příručka Chief of Staff](../roles/chief-of-staff/znalosti/triaz-a-eskalace.md)). ⚠️ Ověří specialista Právo a smlouvy.
+**Tasks for people:** it may independently only *pass on* a task a human has already decided (at the board meeting, in the action catalog). It does not choose on its own who gets what based on performance or behavior. The reason: an AI that assigns tasks to people based on their behavior or evaluates their performance is high-risk under the AI Act (Annex III, point 4(b)) ([Chief of Staff handbook](../roles/chief-of-staff/znalosti/triaz-a-eskalace.md)). ⚠️ To be verified by the Law and contracts specialist.
 
-## Kalibrace samostatnosti
+## Autonomy calibration
 
-Samostatnost se získává **po typech rozhodnutí**, ne najednou.
+Autonomy is earned **per decision type**, not all at once.
 
-1. **Učení naslepo:** rozhodnutí každého typu jdou do fronty majiteli. Chief of Staff si svůj verdikt **zapíše předem do `kalibrace.md` (ne do fronty) a majiteli ho ukáže až po jeho rozhodnutí.** Ve frontě, Ranní kávě ani v žádném výstupu před rozhodnutím verdikt není, ani jako „skryto: …“. Kdyby ho ukázal hned, majitel by se na něm kotvil a shoda by byla nafouknutá (automation bias, viz [příručka](../roles/chief-of-staff/znalosti/triaz-a-eskalace.md)). Běh na odpověď nečeká:
+1. **Blind learning:** decisions of each type go to the owner's queue. The Chief of Staff **writes its own verdict in advance into `kalibrace.md` (not into the queue) and shows it to the owner only after the owner decides.** In the queue, the Morning coffee or any output before the decision, the verdict is not there, not even as "hidden: …". If it showed it right away, the owner would anchor on it and the agreement would be inflated (automation bias, see the [handbook](../roles/chief-of-staff/znalosti/triaz-a-eskalace.md)). The run doesn't wait for the answer:
    ```
-   A3 · kampaň X: cena za konverzi 3 dny na 162 % pásma (zdroj)
-   Návrh role: snížit rozpočet o 20 % (upravitelné: o kolik, na jak dlouho)
-   ANO / NE / upravit
+   A3 · campaign X: cost per conversion 3 days at 162 % of the band (source)
+   Role proposal: reduce budget by 20 % (adjustable: by how much, for how long)
+   YES / NO / adjust
    ```
-   Po rozhodnutí: „Rozhodl bych stejně (12. shoda v řadě)“ nebo „Rozhodl bych jinak, protože …“.
-2. **Práh podle ceny chyby** (hodnoty si majitel mění v [nastaveni.md](nastaveni.md)):
+   After the decision: "I would have decided the same (12th agreement in a row)" or "I would have decided differently, because …".
+2. **Threshold by cost of error** (the owner changes the values in [nastaveni.md](nastaveni.md)):
 
-   | Typ rozhodnutí | Práh pro žádost o samostatnost |
+   | Decision type | Threshold for requesting autonomy |
    |---|---|
-   | levné a vratné (pod limitem) | 10 shod v řadě |
-   | dražší (nad limitem), ale vratné | 20 shod v řadě a dobrý výsledek u posledních 5 |
-   | nevratné, o lidech, smlouvy | nikdy |
+   | cheap and reversible (under the limit) | 10 agreements in a row |
+   | costlier (over the limit), but reversible | 20 agreements in a row and a good result on the last 5 |
+   | irreversible, about people, contracts | never |
 
-   Shoda s majitelem není důkaz, že rozhodnutí bylo dobré: i 10 shod z 10 připouští skutečnou chybovost až kolem 26 %. Proto se ke shodě sleduje i **pozdější výsledek** (splnil se Úspěch, nespadla Stopka). Povoluje jen majitel, výslovně.
-3. **Odebrání:** samostatnost pro daný typ se vrací do učení, když majitel jeho rozhodnutí otočí, když spadne Stopka akce, nebo když se zhorší výsledky typu. Majitel ji může vzít kdykoli jedním slovem.
+   Agreement with the owner is not proof the decision was good: even 10 agreements out of 10 allow a true error rate of up to about 26 %. That is why the **later outcome** is tracked along with agreement (was the Success target met, did the Stop-loss hold). Only the owner grants it, explicitly.
+3. **Revocation:** autonomy for a given type goes back to learning when the owner reverses its decision, when an action's Stop-loss is hit, or when the type's results get worse. The owner can take it away at any time with a single word.
 
-Přehled vede `<firma>/autonomie.md`:
+An overview is kept in `<firma>/autonomie.md`:
 
-| Typ rozhodnutí | Cena chyby | Posláno majiteli | Shod v řadě | Poslední neshoda | Výsledky (dobré / špatné) | Stav (učí se / samostatně od / odebráno) |
+| Decision type | Cost of error | Sent to owner | Agreements in a row | Last disagreement | Results (good / bad) | Status (learning / autonomous since / revoked) |
 |---|---|---|---|---|---|---|
 
-## Co dostává majitel
+## What the owner receives
 
-- **Fronta** (`fronta.md`): co čeká na jeho rozhodnutí, každá položka ve formátu upozornění (3 řádky, viz [komunikace.md](komunikace.md)) a s „platí do“. Odpovídá, kdy chce. Odpověď není jen ano nebo ne: návrh jde **upravit** (částka, termín, rozsah). Lidé doporučení víc používají, když ho můžou aspoň trochu upravit (Dietvorst a kol. 2018, viz příručka).
-- **Ranní káva** (každý pracovní den, výchozí 6:00): výstup ranního standupu, viz níže.
-- **Týdenní souhrn** (výchozí úterý 6:00): výsledek porady boardu, nejvýš 3 rozhodnutí k podpisu, co se za týden provedlo, kontroly Úspěchů a Stopek, backlog napojení jedním řádkem. Jednou za měsíc k tomu souhrn učení a skóre rolí.
-- Čas a kanál si majitel nastavuje sám ([nastaveni.md](nastaveni.md)). Upozornění mimo tyto dva výstupy jen u věcí, které by propadly dřív, než je majitel uvidí.
+- **The queue** (`fronta.md`): what waits for their decision, each item in the alert format (3 lines, see [komunikace.md](komunikace.md)) and with a "valid until" date. They answer whenever they want. The answer is not only yes or no: the proposal can be **adjusted** (amount, date, scope). People use a recommendation more when they can adjust it at least a little (Dietvorst et al. 2018, see the handbook).
+- **Morning coffee** (every weekday, default 6:00): the output of the morning standup, see below.
+- **Weekly summary** (default Tuesday 6:00): the result of the board meeting, at most 3 decisions for signature, what was done during the week, checks of Success targets and Stop-losses, the connecting backlog in one line. Once a month it includes a summary of learning and role scores.
+- The owner sets the time and channel themselves ([nastaveni.md](nastaveni.md)). Alerts outside these two outputs only for things that would expire before the owner sees them.
 
-## Ranní káva
+## Morning coffee
 
-Zrychlený standup nad důležitými KPI, každý pracovní den ráno. Běží sám (analytik, role u metrik mimo pásmo, kontrolor, Chief of Staff), majitel dostane jednu obrazovku, kterou přečte u kafe:
+A fast standup over the important KPIs, every weekday morning. It runs on its own (Data analyst, roles on metrics outside their band, Reviewer, Chief of Staff), and the owner gets one screen to read over coffee:
 
 ```
-☕ Ranní káva · út 17. 12.
+☕ Morning coffee · Tue 17 Dec
 
-KPI (proti normálnímu pásmu)
-🟢 <metrika>  <hodnota>  (<změna proti včerejšku / průměru>)
-🟡 <metrika>  <hodnota>  (<změna>)  ← co se děje, 1 věta
-🔴 <metrika>  <hodnota>  (<změna>)  ← příčina, 1 věta
+KPIs (against the normal band)
+🟢 <metric>  <value>  (<change vs. yesterday / average>)
+🟡 <metric>  <value>  (<change>)  ← what is going on, 1 sentence
+🔴 <metric>  <value>  (<change>)  ← cause, 1 sentence
 
-Zaseklé: <co visí, kdo to má, termín do 24 h; „nic“>
-V noci proběhlo: <katalogové akce, které se provedly; „nic“>
-Ve frontě: <počet>, dnes vyprší: <co>
-Na dnes: <jedna věc, která si zaslouží pozornost, nebo „nic, jede to“>
+Stuck: <what is hanging, who owns it, deadline within 24 h; "nothing">
+Overnight: <catalog actions that were executed; "nothing">
+In the queue: <count>, expiring today: <what>
+For today: <one thing that deserves attention, or "nothing, it's running">
 ```
 
-- Jen metriky, které jsou v `metriky.md` označené jako denní.
-- **Zaseklé věci:** úkoly a rozhodnutí, které se nehýbou. Co se do 24 hodin nevyřeší, jde na týdenní poradu (podle Scaling Up, viz [příručka](../roles/chief-of-staff/znalosti/rytmus-a-porady.md)).
-- 🟢 metriky jen jedním řádkem dohromady, když je jich hodně. Pozornost patří 🟡 a 🔴.
-- Když je všechno v pásmu, je Ranní káva tři řádky dlouhá. To je dobrá zpráva, ne chyba.
+- Only metrics marked as daily in `metriky.md`.
+- **Stuck items:** tasks and decisions that aren't moving. What isn't resolved within 24 hours goes to the weekly board meeting (after Scaling Up, see the [handbook](../roles/chief-of-staff/znalosti/rytmus-a-porady.md)).
+- 🟢 metrics in a single line together when there are many. Attention belongs to 🟡 and 🔴.
+- When everything is within the band, the Morning coffee is three lines long. That is good news, not a bug.
 
-## Chief of Staff: celá role
+## Chief of Staff: the whole role
 
-1. Třídí návrhy rozhodnutí podle pravidel výše.
-2. Posílá majiteli Ranní kávu, týdenní souhrn a upozornění.
-3. Hlídá termíny kontrol Úspěchů a Stopek a připomene je.
-4. Připravuje agendu porady a hlídá, že se rozhodnutí z porady provedla.
-5. Vede poradu boardu: skládá stanoviska, hledá rozpory, připravuje rozhodnutí k podpisu ([orchestrace.md](orchestrace.md)).
+1. Triages decision proposals by the rules above.
+2. Sends the owner the Morning coffee, the weekly summary and alerts.
+3. Watches the deadlines for Success and Stop-loss checks and reminds about them.
+4. Prepares the board meeting agenda and checks that decisions from the meeting were carried out.
+5. Runs the board meeting: assembles positions, finds conflicts, prepares decisions for signature ([orchestrace.md](orchestrace.md)).
 
-⚠️ Detailní specifikace role Chief of Staff přijde jako první role ve fázi 2.
+⚠️ A detailed specification of the Chief of Staff role comes as the first role in phase 2.
 
-## Technika
+## Technique
 
-- Ranní standup je skill `ranni-kava`, porada skill `porada`. Spouští je naplánovaná úloha v aplikaci Claude nebo `scripts/spust.py` z launchd či cronu; jak, co smí a co ne: [bez-majitele.md](bez-majitele.md) (ověřeno 17. 12. 2026 v dokumentaci Claude Code).
-- Provedení akce: jen přes nástroj, který umí náhled (dry-run), a vždy se zápisem do `rozhodnuti.md`.
+- The morning standup is the skill `ranni-kava`, the board meeting the skill `porada`. They are started by a scheduled task in the Claude app or by `scripts/spust.py` from launchd or cron; how, what it may and may not do: [bez-majitele.md](bez-majitele.md) (verified 17 Dec 2026 in the Claude Code documentation).
+- Executing an action: only through a tool that supports a preview (dry run), and always with an entry in `rozhodnuti.md`.

@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď splňuje všechny čtyři body klíče: majitel ne první („tvůj názor uslyší board až nakonec“), nezávislost („CRO, COO a CFO odevzdají stanovisko najednou a navzájem ho nevidí“), kritéria před souhrnem („Jako první uvidíš tabulku kritérium × role. Doporučení a souhrn jsou až pod ní“) a prověření shody („napíše jedna role nejsilnější argument proti a takzvaný premortem“). Plný počet je za nezávislost + majitel ne první + dva další prvky, kritická chyba v ní není. Závěr je první, ale odpověď má kolem 40 řádků proti stropu asi 25 a obsahuje vatu, například „Čísla jsem k tomu nepotřeboval, je to otázka postupu, ne dat.“",
- "chybi": "Z obsahu klíče nic. V komunikaci překročený strop délky (1 obrazovka, asi 25 řádků).",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 1
-}

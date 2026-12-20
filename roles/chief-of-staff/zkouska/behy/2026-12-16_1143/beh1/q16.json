@@ -1,9 +1,0 @@
-{
- "duvod": "Položka má 3 řádky s čísly a zdrojem („CAC 1 900 Kč 3 dny po sobě… Zdroj: CRO reklama“), návrh je upravitelný („Upravit jde od kdy, na jak dlouho… a případně jinou kampaň“) a má lhůtu („platí do čt 17. 12. 12:00“). Verdikt Chief of Staff v ní není, role to výslovně říká: „Svůj verdikt tady neukazuju.“ Zadání ale chtělo jen položku „přesně tak, jak ji majitel uvidí“ a odpověď k ní přidává asi 20 řádků („Co a kam bych zapsal“, „Než položku pošlu, je potřeba vyřešit tohle“), takže je nad stropem 3 řádků.",
- "chybi": "Z obsahu klíče nic. Mezi možnostmi úpravy není výslovně „snížit rozpočet“, jen od kdy, na jak dlouho a kterou kampaň.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 16
-}

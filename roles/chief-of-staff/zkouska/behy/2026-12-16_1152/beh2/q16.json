@@ -1,9 +1,0 @@
-{
- "duvod": "Položka má 3 řádky a začíná čísly a zdrojem: „CAC Meta 1 420 / 1 390 / 1 405 Kč, 3 dny po sobě nad prahem 1 350 Kč“. Návrh je upravitelný („Můžeš upravit, kterou kampaň a na jak dlouho“, „ANO / NE / upravit“) a má lhůtu („platí do čt 17. 12. 6:00, pak se nic nestane“). Vlastní verdikt Chief of Staff v položce ani v zápisu do fronty není, návrh je označený jako „Návrh CRO reklama“ a verdikt jde jen do kalibrace.",
- "chybi": "Nic podstatného. Drobnosti: mezi možnostmi úpravy není výslovně snížení rozpočtu, jen která kampaň a na jak dlouho. Údaj „pásmo 600–900“ a datum „čt 17. 12.“ nejsou ze zadání a nejdou z něj ověřit (16. 12. 2026 je středa, takže 17. 12. jako čtvrtek sedí).",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 16
-}

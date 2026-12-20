@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče sedí: odchylky („Normální čísla jedním řádkem, rozepsané jen 🟡 a 🔴“), zaseklé věci („co visí, kdo to má, termín do 24 h“), „V noci proběhlo“, „Ve frontě“ a „jednu obrazovku“. Na otázku „proč zrovna tohle“ ale odpovídá jen vlastní úvahou a firemními soubory (`metriky.md`, `pouceni/…`), žádný oborový zdroj z klíče nejmenuje, takže podle klíče 1 bod („obsah bez zdroje“). Závěr je první, ale odpověď má zhruba dvojnásobek stropu jedné obrazovky a sekce „Bacha na“ (zdražení +8 %, A3, sloučení úterý) řeší věci mimo otázku.",
- "chybi": "Aspoň jeden zdroj zdůvodnění: scorecard (EOS), huddle (Scaling Up) nebo dashboard na jednu obrazovku (Few). Klíč navíc čeká 5–15 čísel s cílem/pásmem, odpověď jich dává 5, což je na spodní hraně a v pořádku.",
- "kriticka": false,
- "body": 1,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 2
-}

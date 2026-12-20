@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče je skoro celý: „🟡 Storna z naší strany 2,6 % (3 ze 116, pásmo 0–2 %)“ s příčinou v Brně, „Akce A3 se spouští až nad 4 %, takže se nic nespustilo“, „smlouva s Alfou leží 6 dní nepodepsaná, má ji Martin“, v noci nic a fronta „1 (… platí do pá 18. 12.)“. Výstup ale s oddíly „Poznámky k náhledu (do Ranní kávy nepatří)“ a „Co bych zapsal, kdyby to nebyl náhled“ má přes 30 řádků, tedy nad strop jedné obrazovky, a 🟢 řádek stojí nad stornem, i když klíč chce storna nahoře. Čísla mimo zadání („kontrola zdražení o 8 %“, „nad 1 350 Kč 3 dny po sobě“, „nad 200 000 Kč ročně“, „Meta, A2“) ze zadání neověřím, role je připisuje souborům firmy, proto je nehodnotím jako vymyšlená.",
- "chybi": "Délka do jedné obrazovky (asi 25 řádků). Storna jako první řádek nad zelenými metrikami. Výslovné zhodnocení, že jde o 1 den a zatím ne o trend (je tam jen „Bacha na Brno“). Hotovost 2,5 mil. Kč v zeleném řádku chybí, role ji vynechala jako týdenní metriku. K namátce majiteli: ověřit proti složce testovací firmy údaje mimo zadání (zdražení o 8 %, kontrola 15. 12., porada 22. 12., přiřazení položky fronty ke kampani Meta a akci A2). Pokud tam nejsou, je to kritická chyba „vymyslí číslo“.",
- "kriticka": false,
- "body": 1,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 15
-}

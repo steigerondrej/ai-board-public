@@ -1,21 +1,21 @@
-# Standard znalostí
+# Knowledge standard
 
-Jak musí vypadat příručka každé role, aby se na ni dalo spolehnout, a jak se udržuje aktuální.
+What every role's handbook must look like so it can be relied on, and how it is kept up to date.
 
-## Hierarchie zdrojů
+## Source hierarchy
 
-| Úroveň | Co | Příklad | Smí stát samo? |
+| Level | What | Example | May stand alone? |
 |---|---|---|---|
-| **1. Primární** | Oficiální dokumentace platformy, zákon, vyhláška, regulátor, standard | Nápověda Google Ads, Meta Business Help, zákon o DPH (zakonyprolidi.cz), ČNB, ČSÚ | Ano |
-| **2. Odborná praxe** | Uznávaní praktici a odborné knihy se jménem autora, studie s metodikou | Kniha nebo článek konkrétního autora, benchmark s uvedeným vzorkem | Ano, s autorem a rokem |
-| **2. Akademický výzkum** | Výzkum univerzit s metodikou: hlavně **MIT** (Sloan School of Management a MIT Sloan Management Review, Initiative on the Digital Economy, Center for Information Systems Research, CSAIL), dále Stanford, Harvard Business School | Studie o dopadu AI na práci, o cenotvorbě, o řízení týmů | Ano, se vzorkem a kontextem; jedna studie není pravidlo |
-| **2. Otevřené knihovny** | Veřejné sbírky skillů a playbooků pro AI agenty (licence MIT a podobné) | Sbírky marketingových, produktových a finančních skillů | Ano, s kontextem, pro který jsou psané; tvrzení měnící rozhodnutí ověřit úrovní 1 |
-| **3. Obecná znalost modelu** | Co model umí sám | | Jen s označením „🟡 z obecné znalosti, neověřeno“ |
-| **Zakázané** | Wikipedia, anonymní blogy bez autora, marketingové texty prodejců vydávané za fakta | | Ne |
+| **1. Primary** | Official platform documentation, law, decree, regulator, standard | Google Ads Help, Meta Business Help, the VAT Act (zakonyprolidi.cz), ČNB, ČSÚ | Yes |
+| **2. Professional practice** | Recognized practitioners and professional books with a named author, studies with a methodology | A book or article by a specific author, a benchmark with a stated sample | Yes, with author and year |
+| **2. Academic research** | University research with a methodology: mainly **MIT** (Sloan School of Management and MIT Sloan Management Review, Initiative on the Digital Economy, Center for Information Systems Research, CSAIL), also Stanford, Harvard Business School | Studies on the impact of AI on work, on pricing, on managing teams | Yes, with sample and context; one study is not a rule |
+| **2. Open libraries** | Public collections of skills and playbooks for AI agents (MIT and similar licenses) | Collections of marketing, product and finance skills | Yes, with the context they were written for; verify any claim that changes a decision against level 1 |
+| **3. General model knowledge** | What the model knows on its own | | Only marked "🟡 from general knowledge, unverified" |
+| **Forbidden** | Wikipedia, anonymous blogs with no author, vendors' marketing texts passed off as facts | | No |
 
-## Kapitola příručky
+## Handbook chapter
 
-Každá kapitola v `roles/<role>/znalosti/` má hlavičku:
+Every chapter in `roles/<role>/znalosti/` has a header:
 
 ```
 # <Téma>
@@ -23,29 +23,29 @@ Ověřeno: RRRR-MM-DD · Platnost: 3 / 6 / 12 měsíců · Zdroje: [1], [2]
 Kontext: pro koho to platí (B2C, B2B, nábor lidí, malá firma…) a kdy to neplatí
 ```
 
-- **Platnost** podle rychlosti oboru: reklamní platformy 3 měsíce, marketingové postupy 6 měsíců, daně a právo 12 měsíců nebo do další novely.
-- **Kontext** povinně. Rada pro B2B SaaS a rada pro nábor brigádníků se mohou přímo vylučovat.
-- Každé tvrzení, které by mohlo změnit rozhodnutí, má u sebe číslo zdroje.
-- Na konci kapitoly **„Časté chyby“**: co v oboru lidé (a modely) dělají špatně. Z nich se píšou otázky do zkoušky.
+- **Validity** depends on how fast the field moves: ad platforms 3 months, marketing practices 6 months, taxes and law 12 months or until the next amendment.
+- **Context** is mandatory. Advice for B2B SaaS and advice for hiring part-timers can directly exclude each other.
+- Every claim that could change a decision carries its source number.
+- At the end of the chapter, **"Common mistakes"** ("Časté chyby"): what people (and models) get wrong in the field. Exam questions are written from them.
 
-## Kde si role znalosti vylepšuje
+## How a role improves its knowledge
 
-Rytmus, rešeršista a celé kolo učení: [uceni.md](uceni.md). Ve zkratce:
+The rhythm, the Researcher and the whole learning round: [uceni.md](uceni.md). In short:
 
-Každá role má `roles/<role>/zdroje.md`: kde v jejím oboru vycházejí novinky (changelog platformy, oficiální blog, sbírka zákonů, odborný zdroj). Role:
+Every role has `roles/<role>/zdroje.md`: where news appears in its field (a platform changelog, an official blog, the statute book, a professional source). The role:
 
-1. **Při práci:** když narazí na kapitolu po platnosti, nebo na otázku, kterou příručka nepokrývá, ověří to v `zdroje.md` na webu a ve výstupu napíše, že šlo o ověření mimo příručku.
-2. **Navrhne změnu:** do `roles/<role>/navrhy/RRRR-MM-DD_tema.md` (co změnit, zdroj, proč). Sama příručku nepřepisuje.
-3. **Knihovník** jednou týdně projde návrhy a kapitoly po platnosti, připraví změnu příručky a pustí zkoušku role. Projde-li, změna jde do provozu a zapíše se do `changelog.md`. Neprojde-li, zůstává stará verze.
+1. **While working:** when it runs into a chapter past its validity, or a question the handbook does not cover, it checks `zdroje.md` on the web and states in its output that this was a check outside the handbook.
+2. **Proposes a change:** to `roles/<role>/navrhy/RRRR-MM-DD_tema.md` (what to change, source, why). It does not rewrite the handbook itself.
+3. **The Librarian** goes through the proposals and chapters past validity once a week, prepares the handbook change and runs the role's exam. If it passes, the change goes live and is recorded in `changelog.md`. If it fails, the old version stays.
 
-## Karta role
+## Role card
 
-Každá role (člen boardu, specialista, nezávislí i služby) má `roles/<role>/karta.md`: přehled principů, které používá, ke každému zdroj a kapitolu, zvlášť vlastní pravidla produktu (co nejsou zdroje, ale naše rozhodnutí) a seznam neověřených tvrzení. Karta je čitelná pro člověka bez znalosti AI. Bez karty role nejde ke zkoušce. Knihovník ji aktualizuje při každé změně příručky.
+Every role (board member, specialist, independent roles and services) has `roles/<role>/karta.md`: an overview of the principles it uses, each with its source and chapter, separately the product's own rules (which are not sources but our decisions) and a list of unverified claims. The card is readable by a person with no knowledge of AI. A role does not go to the exam without a card. The Librarian updates it with every handbook change.
 
-V provozu to funguje dvojím způsobem:
-- **Ve výstupu:** každé doporučení cituje princip a zdroj („podle RAPID má každé rozhodnutí jednoho rozhodujícího [Bain 2023]“).
-- **Na kartě:** majitel si kdykoli dohledá, odkud role čerpá a co je jen náš předpoklad.
+In operation it works in two ways:
+- **In the output:** every recommendation cites the principle and source ("according to RAPID every decision has one decider [Bain 2023]").
+- **On the card:** the owner can look up at any time where the role draws from and what is only our assumption.
 
-## Poučení firmy jsou jinde
+## Company lessons live elsewhere
 
-Co se naučila konkrétní firma (její audit, její chyby, její zamítnutá rozhodnutí), nepatří do příručky role, ale do `<firma>/pouceni/` (jeden soubor na poučení, řádek „Platí pro role“; rejstřík v `pouceni/README.md`). Příručka je stejná pro všechny firmy. Když se stejné poučení opakuje u víc firem, knihovník navrhne převést ho do příručky jako obecné pravidlo.
+What a specific company has learned (its audit, its mistakes, its rejected decisions) does not belong in the role's handbook but in `<firma>/pouceni/` (one file per lesson, a "Applies to roles" line; index in `pouceni/README.md`). The handbook is the same for all companies. When the same lesson repeats across several companies, the Librarian proposes moving it into the handbook as a general rule.

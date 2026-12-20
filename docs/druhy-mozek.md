@@ -1,49 +1,49 @@
-# Second brain: znalostní báze firmy
+# Second brain: the company's knowledge base
 
-Board je jen tak dobrý, jak dobře zná firmu. Paměť boardu (složka firmy: cíle, metriky, rozhodnutí, poučení) je jeden kus. Second brain je širší: všechno, co o firmě a své práci víš a co jinak vysvětluješ AI pořád dokola. Když ho máš, board z něj čte. Když ho nemáš, Průvodce ti ho při napojení pomůže založit.
+The board is only as good as its knowledge of the company. The board's memory (the company folder: goals, metrics, decisions, lessons) is one piece. The second brain is wider: everything you know about the company and your work that you otherwise keep explaining to AI over and over. If you have one, the board reads from it. If you don't, the Guide helps you set one up when connecting your company.
 
-## Tři situace
+## Three situations
 
-| Máš | Co se stane při napojení |
+| You have | What happens when connecting |
 |---|---|
-| **Nic** (poznámky v hlavě, v e-mailech, roztroušené dokumenty) | Založí se malá báze podle kostry níže. Složka firmy pro board bude její součást. |
-| **Vlastní bázi** (složka s poznámkami, Obsidian, workspace pro Claude) | Nic se nepřestavuje. Projdete ji spolu a u každé části rozhodneš: board ji čte tam, kde je / sloučit do paměti boardu / nechat stranou. Složka firmy pro board může ležet uvnitř tvé báze. |
-| **Vlastní skilly, agenty a naplánované úlohy** (třeba vlastní CMO a pravidelné porady) | Projdete je jeden po druhém: co dělá, s čím z boardu se kryje, a ty rozhodneš: nechat vedle, sloučit, nahradit boardem (starý se archivuje), nebo použít jako zdroj dat. Detail: `roles/pruvodce/znalosti/existujici-nastaveni.md`. |
+| **Nothing** (notes in your head, in emails, scattered documents) | A small knowledge base is created from the skeleton below. The company folder for the board becomes part of it. |
+| **Your own knowledge base** (a folder of notes, Obsidian, a workspace for Claude) | Nothing is rebuilt. You go through it together and decide for each part: the board reads it where it is / merge it into the board's memory / leave it aside. The company folder for the board can live inside your knowledge base. |
+| **Your own skills, agents and scheduled tasks** (say your own CMO and regular meetings) | You go through them one by one: what it does, what it overlaps with in the board, and you decide: keep alongside, merge, replace with the board (the old one is archived), or use as a data source. Details: `roles/pruvodce/znalosti/existujici-nastaveni.md`. |
 
-## Kostra pro začátek
+## Starter skeleton
 
 ```
 <báze>/
-├── CLAUDE.md        kdo jsi, jak pracuješ, jak s tebou mluvit (Claude ho čte sám při každém startu)
-├── index.md         katalog: jeden řádek na soubor, co v něm je
-├── fakta.md         tvrdá čísla s datem ověření a zdrojem (ceny, limity, termíny)
-├── lide/            jeden soubor na člověka nebo partnera
-├── know-how/        postupy krok za krokem
-├── zdroje/          originály (smlouvy, exporty, podklady), needitovat
-├── vystupy/         hotové analýzy a reporty
-├── inbox/           sem padá všechno nové, jednou týdně se roztřídí
-└── firma/           paměť boardu (vytvoří napojení: firma.md, metriky, rozhodnutí, poučení, porady)
+├── CLAUDE.md        who you are, how you work, how to talk to you (Claude reads it on its own at every start)
+├── index.md         catalog: one line per file, what is in it
+├── fakta.md         hard numbers with the date verified and a source (prices, limits, deadlines)
+├── lide/            one file per person or partner
+├── know-how/        step-by-step procedures
+├── zdroje/          originals (contracts, exports, materials), do not edit
+├── vystupy/         finished analyses and reports
+├── inbox/           everything new lands here, sorted once a week
+└── firma/           the board's memory (created by connecting: firma.md, metrics, decisions, lessons, board meetings)
 ```
 
-Začni malý. Deset dobrých souborů je víc než sto importovaných. Strukturu schvaluješ ty, Průvodce ji jen navrhne.
+Start small. Ten good files are worth more than a hundred imported ones. You approve the structure, the Guide only proposes it.
 
-## Pravidla, díky kterým báze nestárne
+## Rules that keep the knowledge base from going stale
 
-1. **Každý fakt má jeden domov.** Číslo stojí v `fakta.md` s datem a zdrojem, ostatní soubory na něj odkazují. Fakt opsaný na pěti místech se časem rozejde sám se sebou a AI odpoví sebejistě z té kopie, kterou zrovna přečte.
-2. **Originály se needitují.** Co přišlo zvenku, leží v `zdroje/` beze změny. Poznámky jsou výtah. Když poznámka nesedí, originál je pořád k dispozici.
-3. **Rozhodnutí se zapisují i s důvodem**, i ta zamítnutá. V boardu to dělá knihovník do `firma/rozhodnuti.md`. Board pak stejnou věc neotevírá znovu bez nového argumentu.
-4. **Když AI něco vysvětluješ podruhé, patří to do báze.** Pravidlo nebo preference do `CLAUDE.md`, postup do `know-how/`, číslo do `fakta.md`.
-5. **Jednou týdně krátký úklid**: inbox roztřídit, katalog doplnit, zastaralá fakta označit. V boardu na to je knihovník.
-6. **Hesla a klíče do báze nikdy nepatří.** Patří do konektorů Claude nebo do `.env`.
-7. **Verzuj ji** (git nebo aspoň zálohu). Každou změnu jde vrátit.
+1. **Every fact has one home.** A number lives in `fakta.md` with a date and a source, other files point to it. A fact copied in five places drifts apart over time, and AI answers confidently from whichever copy it happens to read.
+2. **Originals are not edited.** What came from outside lies in `zdroje/` unchanged. Notes are an extract. When a note doesn't fit, the original is still there.
+3. **Decisions are written down with the reason**, including rejected ones. In the board, the Librarian does this in `firma/rozhodnuti.md`. The board then doesn't reopen the same thing without a new argument.
+4. **When you explain something to AI a second time, it belongs in the knowledge base.** A rule or preference goes to `CLAUDE.md`, a procedure to `know-how/`, a number to `fakta.md`.
+5. **A short tidy-up once a week**: sort the inbox, complete the catalog, mark outdated facts. In the board, the Librarian does this.
+6. **Passwords and keys never belong in the knowledge base.** They belong in Claude connectors or in `.env`.
+7. **Version it** (git, or at least a backup). Every change can be undone.
 
-## Jak to board používá
+## How the board uses it
 
-- Průvodce při napojení čte bázi jako podklady a do složky firmy převezme jen to, co board potřebuje (cíle, metriky, rozhodnutí, poučení). Odkud co je, píše do `napojeni.md`.
-- Role při poradě čtou složku firmy. Když je složka uvnitř tvé báze, analytik a role si v ní můžou dohledat i `fakta.md` nebo `lide/` (jen čtení).
-- Board do tvé báze mimo složku firmy nepíše. Návrhy změn (nové poučení, opravený fakt) dá do fronty.
+- When connecting, the Guide reads your knowledge base as source material and takes into the company folder only what the board needs (goals, metrics, decisions, lessons). It writes where each thing came from into `napojeni.md`.
+- At a board meeting, roles read the company folder. When the folder is inside your knowledge base, the Data analyst and the roles can also look up `fakta.md` or `lide/` in it (read-only).
+- The board does not write to your knowledge base outside the company folder. Proposed changes (a new lesson, a corrected fact) go to the queue.
 
-## Zdroje
-- Anthropic, Claude Code: Manage Claude's memory (CLAUDE.md a jak se načítá), https://code.claude.com/docs/en/memory, ověřeno 2026-12-18.
-- Forte, T. (2022): Building a Second Brain. Atria Books (myšlenka externí paměti, třídění podle toho, k čemu je informace potřeba).
-- Karpathy, A. (2025): LLM wiki (originály jako neměnná vrstva, poznámky jako jejich výtah, katalog souborů pro AI), https://gist.github.com/karpathy.
+## Sources
+- Anthropic, Claude Code: Manage Claude's memory (CLAUDE.md and how it is loaded), https://code.claude.com/docs/en/memory, verified 2026-12-18.
+- Forte, T. (2022): Building a Second Brain. Atria Books (the idea of external memory, sorting by what the information is needed for).
+- Karpathy, A. (2025): LLM wiki (originals as an immutable layer, notes as their extract, a file catalog for AI), https://gist.github.com/karpathy.

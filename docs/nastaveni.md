@@ -1,38 +1,38 @@
-# Nastavení majitele
+# Owner settings
 
-Co si každý majitel nastaví sám podle sebe. Teď v souboru `<firma>/nastaveni.md`, v appce jako obrazovka Nastavení. Výchozí hodnoty platí, dokud majitel nic nezmění. Role čtou nastavení při každém běhu.
+What each owner sets for themselves. For now in the file `<firma>/nastaveni.md`, in the app as a Settings screen. Defaults apply until the owner changes something. Roles read the settings on every run.
 
 ## Chief of Staff
 
-| Nastavení | Možnosti | Výchozí |
+| Setting | Options | Default |
 |---|---|---|
-| Rozpory mezi rolemi na poradě | vždy majiteli s vyznačením, kdo má silnější data / malé rozpory řeší Chief of Staff sám | vždy majiteli, s vyznačením silnějších dat |
-| Nerozhodnuté věci | počet připomínek, po kolika dnech navrhnout zavřít | 1 připomínka, pak v týdenním souhrnu; po 14 dnech návrh zavřít |
-| Úkoly lidem v týmu | jen návrh do fronty / samostatně předat úkol, o kterém rozhodl člověk / nikdy | návrh do fronty; po kalibraci smí předat úkol, o kterém už rozhodl člověk (výběr lidí podle výkonu nikdy, AI Act) |
-| Práh samostatnosti: levná a vratná rozhodnutí | shod v řadě | 10 |
-| Práh samostatnosti: dražší vratná rozhodnutí | shod v řadě, dobrých výsledků | 20 shod a dobrý výsledek u posledních 5 |
-| Kalibrace naslepo (verdikt Chief of Staff až po rozhodnutí majitele) | ano / ne | ano |
-| Tón | stručný a přímý / podrobnější | stručný a přímý |
-| Upozornit, když majitel rozhoduje bez dat nebo proti vlastnímu dřívějšímu rozhodnutí | ano / ne | ano, jednou větou |
-| Napodobovat styl majitele | ano / ne | ano, struktura výstupů má přednost ([komunikace.md](komunikace.md#styl-majitele)) |
-| Nikdy z ruky (nad obecný seznam) | seznam typů rozhodnutí | nic navíc |
-| Limit peněz pro samostatná rozhodnutí | Kč | 0 Kč, dokud majitel nenastaví |
-| Max. rozhodnutí k podpisu z porady | číslo | 3 |
-| Velká strategická témata (cena, nový trh, klíčový nábor, směr) | týdně na poradě / měsíčně na samostatné strategické poradě; max. počet | týdně na poradě, nejvýš 2 |
+| Conflicts between roles at the board meeting | always to the owner, flagging who has the stronger data / the Chief of Staff settles small conflicts itself | always to the owner, flagging the stronger data |
+| Undecided items | number of reminders, after how many days to propose closing | 1 reminder, then in the weekly summary; after 14 days a proposal to close |
+| Tasks for people on the team | only a proposal to the queue / hand over on its own a task a human has decided on / never | proposal to the queue; after calibration it may hand over a task a human has already decided on (never selecting people by performance, AI Act) |
+| Autonomy threshold: cheap and reversible decisions | agreements in a row | 10 |
+| Autonomy threshold: costlier reversible decisions | agreements in a row, good results | 20 agreements and a good result in the last 5 |
+| Blind calibration (Chief of Staff's verdict only after the owner's decision) | yes / no | yes |
+| Tone | short and direct / more detailed | short and direct |
+| Warn when the owner decides without data or against their own earlier decision | yes / no | yes, in one sentence |
+| Imitate the owner's style | yes / no | yes, the structure of outputs takes precedence ([komunikace.md](komunikace.md#styl-majitele)) |
+| Never by hand (on top of the general list) | list of decision types | nothing extra |
+| Money limit for independent decisions | CZK | 0 CZK until the owner sets it |
+| Max. decisions for signature from a board meeting | number | 3 |
+| Big strategic topics (price, new market, key hire, direction) | weekly at the board meeting / monthly at a separate strategic meeting; max. count | weekly at the board meeting, at most 2 |
 
-## Rytmus a kanály
+## Rhythm and channels
 
-| Nastavení | Výchozí |
+| Setting | Default |
 |---|---|
-| Ranní káva (denní standup KPI) | pracovní dny 6:00 |
-| Porada boardu a týdenní souhrn | úterý, souhrn v 6:00 (porada běží před tím) |
-| Kanál | soubor ve složce firmy + notifikace; později Slack, e-mail nebo appka |
-| Měsíční souhrn učení a skóre | první úterý v měsíci, součást týdenního souhrnu |
+| Morning coffee (daily KPI standup) | weekdays 6:00 |
+| Board meeting and weekly summary | Tuesday, summary at 6:00 (the meeting runs before that) |
+| Channel | file in the company folder + notification; later Slack, e-mail or the app |
+| Monthly learning and score summary | first Tuesday of the month, part of the weekly summary |
 
-## Board a role
+## Board and roles
 
-| Nastavení | Výchozí |
+| Setting | Default |
 |---|---|
-| Zapnuté moduly a specialisté | podle napojení ([onboarding.md](onboarding.md)) |
-| Sledované metriky a pásma | podle napojení (`metriky.md`) |
-| Katalog akcí a kdo o nich rozhoduje | podle napojení (`akce.md`) |
+| Modules and specialists switched on | according to connecting your company ([onboarding.md](onboarding.md)) |
+| Metrics watched and their bands | according to connecting your company (`metriky.md`) |
+| Action catalog and who decides on actions | according to connecting your company (`akce.md`) |

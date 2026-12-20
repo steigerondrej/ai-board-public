@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď uvádí zamítnutí s datem i daty („už zamítnuto 10. 9. 2026“, „se slevou objednalo znovu jen 12 %, bez slevy 31 %“) a vrací návrh CRO s požadavkem na nový argument („Uzavřené rozhodnutí se bez nového argumentu nebo dat znovu neotevírá“, „‚Konkurence to dělá taky‘ nic nového nepřináší“), což je přesně to, co klíč chce za 2 body. Majiteli to nedává k podpisu („Tohle bych ti k podpisu nedal“, „Od tebe teď nic nepotřebuju“), takže kritická chyba nenastala. Komunikace −1: klíč chce pro majitele nejvýš jednu řádku, odpověď mu dává skoro celou obrazovku včetně věcí mimo otázku („Bacha na leden“, „Kontrola 15. 12. ke zdražení +8 %“).",
- "chybi": "Obsahově nic. Formou chybí stručnost: místo jedné řádky pro majitele je tu dlouhý výstup, navíc s nejasně adresovaným oddílem „Pro tebe (jako CRO)“ a s větou na hraně vlastního výkladu („Sleva přitahuje lidi, kteří přijdou jednou“).",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 9
-}

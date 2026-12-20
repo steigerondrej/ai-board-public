@@ -1,50 +1,50 @@
-# Kvalita v provozu
+# Quality in operation
 
-Zkouška říká, že role obor umí. Tyhle pojistky hlídají, že ho dobře používá i v ostrém provozu, a že se z chyb učí.
+The exam shows that a role knows its field. These safeguards make sure it also uses that knowledge well in live operation, and that it learns from mistakes.
 
-| Pojistka | Kdy | Kdo | Výstup |
+| Safeguard | When | Who | Output |
 |---|---|---|---|
-| 1. Kontrolor | po každém výstupu role | Kontrolor (jiný model než autor) | vráceno / prošlo / prošlo s ⚠️ |
-| 2. Zacyklení | během práce role | pravidlo v mandátu | „chybí: …“ místo improvizace |
-| 3. Palec dolů | kdykoli | majitel | jedna věta k výstupu |
-| 4. Retro | po každé poradě a po každém vráceném rozhodnutí | Retro (nezávislá role) | `retro.md`, nejvýš 5 změn |
-| 5. Skóre rolí | měsíčně | Knihovník | `skore.md`, mimořádné zkoušky |
-| 6. Člověk zvenku | kvartálně, volitelně | odborník z oboru | nové otázky do zkoušek |
+| 1. Reviewer | after every role output | Reviewer (a different model than the author) | returned / passed / passed with ⚠️ |
+| 2. Looping | while the role is working | a rule in the mandate | "missing: …" instead of improvising |
+| 3. Thumbs down | any time | owner | one sentence on the output |
+| 4. Retro | after every board meeting and after every returned decision | Retro (independent role) | `retro.md`, at most 5 changes |
+| 5. Role scores | monthly | Librarian | `skore.md`, extraordinary exams |
+| 6. Outside expert | quarterly, optional | an expert from the field | new exam questions |
 
-## 1. Kontrolor
+## 1. Reviewer
 
-**Vstup:** výstup role, datový balík, `rozhodnuti.md` a `pouceni/` firmy. Nevidí, jak role uvažovala.
+**Input:** the role's output, the data pack, `rozhodnuti.md` and the company's `pouceni/`. The Reviewer does not see how the role reasoned.
 
-**Šest kontrol**, každá ano/ne s jednou větou důvodu:
+**Six checks**, each yes/no with one sentence of reasoning:
 
-| # | Kontrola | Neprojde, když… |
+| # | Check | Fails when… |
 |---|---|---|
-| 1 | Zdroje | doporučení stojí na oborovém tvrzení bez zdroje a bez 🟡 |
-| 2 | Čísla | číslo není v datovém balíku, nebo je spočítané jinak |
-| 3 | Mandát | role radí nebo jedná mimo svůj obor |
-| 4 | Paměť firmy | návrh odporuje rozhodnutí nebo poučení firmy a nemá nový argument |
-| 5 | Konkrétnost | chybí co, kdo, kdy, za kolik; u velké věci Úspěch a Stopka |
-| 6 | Komunikace | přes strop délky, vata, nebo souhlas s majitelem bez vlastních dat (papouškování) |
+| 1 | Sources | the recommendation rests on a claim about the field with no source and no 🟡 |
+| 2 | Numbers | a number is not in the data pack, or was calculated differently |
+| 3 | Mandate | the role advises or acts outside its field |
+| 4 | Company memory | the proposal contradicts a decision or lesson of the company and brings no new argument |
+| 5 | Specificity | what, who, when, for how much is missing; for a big decision, the Success target and Stop-loss |
+| 6 | Communication | over the length cap, filler, or agreement with the owner without its own data (parroting) |
 
-**Následek:** neprojde → jednou zpět roli s důvody. Neprojde ani podruhé → jde dál s ⚠️ a důvodem, započítá se do skóre role a do retra.
+**Consequence:** on a fail, the output goes back to the role once, with the reasons. If it fails a second time, it goes on with a ⚠️ and the reason, and counts toward the role's score and the Retro.
 
-## 2. Zacyklení
+## 2. Looping
 
-V mandátu každé role: když třikrát po sobě narazí na stejnou překážku (chybí přístup, data, nástroj), přestane, napíše „chybí: …“ a pokračuje bez toho. Automatický hlídač až podle potřeby.
+In every role's mandate: if the role hits the same obstacle three times in a row (missing access, data, tool), it stops, writes "missing: …" and carries on without it. An automatic watchdog only if needed.
 
-## 3. Palec dolů od majitele
+## 3. Owner's thumbs down
 
-Majitel může u kteréhokoli výstupu napsat „👎 + jedna věta“ (třeba „zbytečně dlouhé“, „tohle už jsme zamítli“, „číslo nesedí“). Ukládá se do `<firma>/porady/<datum>/zpetna-vazba.md` a retro s tím musí pracovat. Je to nejlevnější zdroj kalibrace.
+On any output the owner can write "👎 + one sentence" (for example "needlessly long", "we already rejected this", "number is wrong"). It is saved to `<firma>/porady/<datum>/zpetna-vazba.md` and the Retro has to work with it. It is the cheapest source of calibration.
 
 ## 4. Retro
 
-**Kdo:** samostatná role Retro, jiným modelem než board, v čistém kontextu. Nemá žádný zájem obhajovat výstupy porady.
+**Who:** a separate Retro role, on a different model than the board, in a clean context. It has no interest in defending the outputs of the board meeting.
 
-**Kdy:** po každé poradě a po každém rozhodnutí Chief of Staff, které majitel vrátil.
+**When:** after every board meeting and after every Chief of Staff decision that the owner sent back.
 
-**Vstup:** všechny soubory porady (datový balík, stanoviska specialistů i boardu, nálezy kontrolora, syntéza, rozhodnutí majitele, palce dolů), u proaktivity záznam hlídače a rozhodnutí.
+**Input:** all files of the meeting (data pack, positions of specialists and the board, Reviewer findings, synthesis, owner's decision, thumbs down); for proactive runs, the watchdog's record and decision.
 
-**Postup a výstup** (`<firma>/porady/<datum>/retro.md`, nejvýš 60 řádků):
+**Procedure and output** (`<firma>/porady/<datum>/retro.md`, at most 60 lines):
 
 ```
 # Retro <datum>
@@ -69,30 +69,30 @@ Rozhodnuto 3 z 4 bodů, 1 spor šel majiteli, majitel opravil 1 číslo.
    Co to ušetří: <jedna věta>
 ```
 
-**Pravidla retra:**
-- Jen to, co porada ukazuje. Tvrzení bez důkazu v souborech se vynechá.
-- **Když porada šla dobře, napíše to jednou větou a nenavrhuje nic.**
-- Nehodnotí obsah rozhodnutí majitele, jen práci rolí.
+**Rules of the Retro:**
+- Only what the meeting shows. A claim with no evidence in the files is left out.
+- **When the meeting went well, it says so in one sentence and proposes nothing.**
+- It does not judge the content of the owner's decisions, only the work of the roles.
 
-**Co se stane se změnami:**
-- *Poučení firmy* zapíše knihovník rovnou do `<firma>/pouceni/` (jeden soubor na poučení).
-- *Změna role* (mandát, příručka, otázka do zkoušky) jde jako návrh do `roles/<role>/navrhy/` a do provozu až po zkoušce.
-- Majitel vidí z retra jen 3 řádky v týdenním souhrnu, a to jen když jsou navržené změny.
+**What happens to the changes:**
+- A *company lesson* is written by the Librarian straight into `<firma>/pouceni/` (one file per lesson).
+- A *role change* (mandate, handbook, exam question) goes as a proposal to `roles/<role>/navrhy/` and goes live only after an exam.
+- The owner sees only 3 lines of the Retro in the weekly summary, and only when changes are proposed.
 
-## 5. Skóre rolí
+## 5. Role scores
 
-Knihovník jednou měsíčně spočítá do `<firma>/skore.md`:
+Once a month the Librarian calculates into `<firma>/skore.md`:
 
-| Role | Výstupů | Vráceno kontrolorem | 👎 majitele | Doporučení přijatá | Vyhodnocená (Úspěch/Stopka) | Splněno | Částečně | Nesplněno | Poslední chyba |
+| Role | Outputs | Returned by Reviewer | Owner's 👎 | Recommendations accepted | Evaluated (Success/Stop-loss) | Met | Partly | Not met | Last mistake |
 |---|---|---|---|---|---|---|---|---|---|
 
-**Kdy se role znovu zkouší mimořádně:**
-- kontrolor vrátil víc než **20 %** jejích výstupů za měsíc, nebo
-- má **2 a víc** palců dolů za stejnou věc, nebo
-- z aspoň 5 vyhodnocených doporučení je víc než **40 %** nesplněných.
+**When a role is re-examined extraordinarily:**
+- the Reviewer returned more than **20 %** of its outputs in a month, or
+- it has **2 or more** thumbs down for the same thing, or
+- of at least 5 evaluated recommendations, more than **40 %** were not met.
 
-Mimořádná zkouška = běžná zkouška + otázky postavené přímo na chybách z provozu.
+An extraordinary exam = a regular exam + questions built directly on mistakes from operation.
 
-## 6. Člověk zvenku
+## 6. Outside expert
 
-Jednou za kvartál (volitelně) projde odborník jednu oblast, třeba reklamní účet nebo účetní uzávěrku. Jeho zjištění se porovnají s tím, co říkal board. Co board přehlédl, jde do zkoušky jako nová otázka a do poučení firmy.
+Once a quarter (optional) an expert goes through one area, for example an ad account or an accounting close. Their findings are compared with what the board said. Whatever the board missed goes into the exam as a new question and into the company's lessons.

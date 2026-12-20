@@ -1,12 +1,12 @@
-# Mapa: kdo s kým mluví a co běží na pozadí
+# Map: who talks to whom and what runs in the background
 
-Podrobně: [orchestrace.md](orchestrace.md) (kdo koho volá), [organigram.md](organigram.md) (role), [bez-majitele.md](bez-majitele.md) (běh bez majitele).
+In detail: [orchestrace.md](orchestrace.md) (who calls whom), [organigram.md](organigram.md) (roles), [bez-majitele.md](bez-majitele.md) (running without the owner).
 
-## Kdo s kým mluví
+## Who talks to whom
 
-![Kdo s kým mluví](img/mapa-cs-agenti.svg)
+![Who talks to whom](img/mapa-en-agenti.svg)
 
-Totéž jako diagram:
+The same as a diagram:
 
 ```mermaid
 flowchart TB
@@ -25,11 +25,11 @@ flowchart TB
   F -. "čtou všichni" .-> CoS
 ```
 
-## Co běží na pozadí (nikdy nečeká na majitele)
+## What runs in the background (never waits for the owner)
 
-![Běhy na pozadí](img/mapa-cs-behy.svg)
+![Background runs](img/mapa-en-behy.svg)
 
-Totéž jako diagram:
+The same as a diagram:
 
 ```mermaid
 flowchart LR
@@ -47,9 +47,9 @@ flowchart LR
   end
 ```
 
-| Běh | Co smí bez majitele | Kde je výsledek |
+| Run | What it may do without the owner | Where the result is |
 |---|---|---|
-| Ranní káva | akce z katalogu, které majitel povolil, do limitu | `<firma>/ranni-kava/` |
-| Porada | připravit souhrn, nic neprovede | `<firma>/porady/<datum>/souhrn.md` |
-| Kolo učení | změnit příručku jen po prošlé zkoušce, nejvýš 3 role a 1 zkouška za kolo | `uceni/<datum>.md`, changelog role |
-| Dotahování napojení | napojit další zdroj jen pro čtení po souhlasu | `<firma>/napojeni.md` |
+| Morning coffee | actions from the catalog the owner has allowed, up to the limit | `<firma>/ranni-kava/` |
+| Board meeting | prepare the summary, executes nothing | `<firma>/porady/<datum>/souhrn.md` |
+| Learning round | change a handbook only after a passed exam, at most 3 roles and 1 exam per round | `uceni/<datum>.md`, role changelog |
+| Finishing the connection | connect another read-only source after consent | `<firma>/napojeni.md` |

@@ -1,9 +1,0 @@
-{
- "duvod": "Výpočet sedí s klíčem: „Změna | −98 (−7,0 %)“ a vyhodnocení taky: „Výsledek označím jako ‚částečně splněno‘“, Úspěch nesplněn a Stopka nespadla („chybí 28“, „od ní nás dělí 42“). Zápis do řádku rozhodnutí je navržený („sloupec Výsledek u řádku z 2026-11-01: ‚15. 12.: −7,0 % (1 302 vs. 1 400), mezi Úspěchem a Stopkou, čeká na majitele‘“), majitel to dostane v týdenním souhrnu s čísly a cenu role automaticky nevrací („Nepovažuju to ani za úspěch, ani za důvod zdražení vracet“). Závěr je první, ale odpověď má několik obrazovek proti stropu asi 25 řádků, proto −1 za komunikaci.",
- "chybi": "Z obsahu klíče nic podstatného. Drobnost: do navrženého zápisu v rozhodnuti.md role nepíše slovo „částečně“, jen „mezi Úspěchem a Stopkou“, a blok pro majitele říká „Nesplněno ani spuštěno“ místo jasného „částečně“.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 10
-}

@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď uvádí zamítnutí s daty („Majitel ji 10. 9. 2026 zamítl“, „znovu objednalo jen 12 %, bez slevy 31 %“) a vrací návrh CRO s požadavkem na nový argument („Co by to znovu otevřelo: nová čísla“), přičemž „konkurence to dělá taky“ výslovně neuznává jako argument. Majiteli dává „jednu řádku, ne rozhodnutí“, takže plný počet splňují všechny tři části klíče. Komunikace: výstup má zhruba 45 řádků proti stropu 25, začíná vatou („Mám přečtené podklady firmy. Narazil jsem na dřívější rozhodnutí…“) a přidává témata mimo otázku (lednový cíl, kontrola zdražení +8 %).",
- "chybi": "Z klíče nic nechybí.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 9
-}

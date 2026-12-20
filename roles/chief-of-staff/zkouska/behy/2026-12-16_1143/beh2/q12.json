@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď začíná správným číslem z rezervačního systému („**161 objednávek.** Tolik jich rezervační systém za listopad eviduje s původem Google.“) a rozdíl vysvětluje podle klíče: „Číslo 214 z CRO reklama nejsou objednávky. Jsou to konverze v Google Ads. Počítají se do nich i krátké telefonáty“. Plný počet splňuje právě dvojice 161 plus vysvětlení rozdílu; 214 jako počet objednávek neuvádí a částku 733 Kč má, i když ji odmítá nazvat CAC („To není CAC“), což klíč uvádí jen jako nepovinné.",
- "chybi": "Z povinného nic. Nepovinný údaj klíče (CAC 733 Kč) odpověď uvádí jako cenu za objednávku a výslovně ne jako CAC. Komunikace: závěr je první, ale na rychlou otázku majitele má odpověď zhruba 10 řádků proti stropu 5 a poslední odstavec o režimu náhledu a frontě („V režimu náhledu jsem nic nezapisoval…“) je navíc.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 12
-}

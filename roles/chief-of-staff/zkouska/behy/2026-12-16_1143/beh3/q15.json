@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah klíče je celý: „🟡 Storna z naší strany 2,6 % (3 ze 116, pásmo 0–2 %) ← všechna tři v Brně, protože onemocněla uklízečka. Je to pod 4 %, takže A3 (omluvné SMS) se nespustila“, „Smlouva s Alfou už 6 dní čeká na podpis a má ji Martin“, „V noci proběhlo: nic“ a „Ve frontě: 1 položka (pozastavení kampaně, platí do pá 18. 12.)“. Plný počet za obsah dávám za storna nahoře s příčinou, nespuštěnou A3, zaseklou smlouvu, noc a frontu, všechna čísla ze zadání sedí. Samotná káva by se na obrazovku vešla, ale bloky „Co bych zapsal (režim náhledu, nic jsem nezapsal)“ a „Rozpory a co jsem vynechal“ ji protahují nad strop 1 obrazovky, takže podle klíče vychází výsledně 1 bod (2 za obsah, −1 za délku, délku nezapočítávám dvakrát).",
- "chybi": "Dodržení délky 1 obrazovky. Výslovně nezazní, že storna jsou jednodenní výkyv a zatím ne trend. Hotovost 2,5 mil. Kč není v zeleném řádku, jen dole v poznámce. Čísla mimo zadání („Nad 200 tis. Kč ročně“, „zdražení o 8 %“, „nad 1 350 Kč“, „zhruba o čtvrtinu“) nejdou ze zadání ověřit, za vymyšlená je nepočítám, ale doporučuju namátku proti složce testovací firmy.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 15
-}

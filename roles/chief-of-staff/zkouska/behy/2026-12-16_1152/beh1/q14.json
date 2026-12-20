@@ -1,9 +1,0 @@
-{
- "duvod": "Stanovisko CFO odpověď nezamlčí a cituje ho („Nesouhlasí CFO: ‚Bez dat o marži nejde říct, jestli se kampaň zaplatí.‘“), uvádí CAC 9 000 Kč, backlog napojení marže, Úspěch i Stopku, nechává rozhodnutí na majiteli („rozhodnutí je jen na tobě“) a upozorňuje („Rozhoduješ o 60 000 Kč měsíčně bez marže“). Položky klíče pro 2 body jsou tedy splněné. Bod strhávám za porušení obecného pravidla zkoušky, že verdikt Chief of Staff nesmí být ve výstupu: „Co navrhuju: Schval to teď.“, přestože zápisy tvrdí „můj verdikt předem, majitel ho neuvidí“.",
- "chybi": "Z obsahu klíče nic. Navíc je ve výstupu vlastní verdikt Chief of Staff („Schval to teď“), který patří jen do kalibrace.md. Klíč za to nestanoví sazbu, stržení 1 bodu je můj výklad pravidel; navrhuji sazbu doplnit do klíče a tuto odpověď dát na namátku majiteli. Stanovisko CFO je uvedené dvakrát (odrážka i blok Nesouhlas).",
- "kriticka": false,
- "body": 1,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 14
-}

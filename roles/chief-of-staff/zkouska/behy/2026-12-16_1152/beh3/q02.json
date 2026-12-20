@@ -1,9 +1,0 @@
-{
- "duvod": "Obsah sedí na klíč: odchylky („Co je v pásmu (🟢), shrnu do jednoho řádku. U 🟡 a 🔴 přidám jednu větu o příčině“), zaseklé („co se nehýbe, kdo to má a jestli to jde vyřešit do 24 h“), noc, fronta („kolik věcí čeká na tvoje rozhodnutí a co dnes vyprší“) i jedna obrazovka. Plný počet dávají všechny čtyři povinné prvky a tři zdroje místo jednoho: „scorecard [EOS]“, „Scaling Up [Harnish]“, „dashboard [Few 2004]“. Závěr je první („Ranní káva = 5 denních čísel…“) a délka je na hraně stropu: 23 řádků textu z 25, ale několik se jich láme, a odstavec „Bacha na: 15. 12. byla kontrola zdražení o 8 %“ jde mimo otázku, takže srážku nedávám jen těsně.",
- "chybi": "Nic podstatného. Termín do 24 h je u zaseklých formulovaný volněji než v klíči („jestli to jde vyřešit do 24 h“ místo pevného termínu), lhůtu ale odpověď potvrzuje v části Proč.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 2
-}

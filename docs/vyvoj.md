@@ -1,21 +1,22 @@
-# Vývoj boardu: pravidla pro změny rolí, zkoušek a scénářů
+# Developing the board: rules for changing roles, exams and scenarios
 
-Platí, jen když měníš samotný board (role, příručky, zkoušky, scénáře, skripty). Pro provoz na firmě platí `CLAUDE.md` v kořeni repa.
+Applies only when you are changing the board itself (roles, handbooks, exams, scenarios, scripts). For operation on a company, the `CLAUDE.md` in the repo root applies.
 
-Repo je **produkt**: role, jejich znalosti a zkoušky. Neobsahuje data ani poučení žádné skutečné firmy. Skutečná firma se připojuje cestou ke své složce (viz `docs/architektura.md`).
+The repo is the **product**: roles, their knowledge and exams. It contains no data or lessons of any real company. A real company is connected by a path to its folder (see `docs/architektura.md`).
 
-## Než cokoli změníš
-- Přečti `docs/principy.md` a `docs/plan.md`.
-- Zkoušky pouštíš skriptem `scripts/zkouska.py`, porady na testovací firmě `scripts/porada_test.py` a kontrolu porady `scripts/kontrola_porady.py`.
-- Na roli pracuj podle `roles/_sablona/` a standardu v `docs/standard-znalosti.md`.
+## Before you change anything
+- Read `docs/principy.md` and `docs/plan.md`.
+- Run exams with the script `scripts/zkouska.py`, board meetings on the test company with `scripts/porada_test.py` and the meeting check with `scripts/kontrola_porady.py`.
+- Work on a role according to `roles/_sablona/` and the standard in `docs/standard-znalosti.md`.
 
-## Pravidla
-- **Role se staví jedna po druhé s majitelem.** Návrh mandátu, příručky a zkoušky nejdřív ukaž, pak zapiš.
-- **Každá role má kartu** (`roles/<role>/karta.md`): principy, zdroje, vlastní pravidla produktu a neověřená tvrzení. Při změně příručky ji aktualizuj.
-- **Znalost bez zdroje nepatří do příručky.** Zdroje úrovně 1 a 2, nikdy Wikipedia. Co je z obecné znalosti modelu, označ 🟡.
-- **Změna role = záznam v `changelog.md` a nová zkouška.** Bez prošlé zkoušky se změna nepovažuje za hotovou.
-- **Do repa nepatří nic firemního:** jména lidí, čísla, přístupy, poučení konkrétní firmy. Ty patří do složky firmy mimo repo. Výjimka: vymyšlená `firma/_testovaci/`.
-- **Žádné zápisy do externích systémů** z rolí bez výslovného „ano“ majitele.
-- Česky, normální mluvená čeština, bez dlouhé pomlčky.
-- Definice agentů v `.claude/agents/<role>.md` se generují ze šablony `roles/_sablona/agent.md`. Odkazují na soubory role, obsah nekopírují.
-- **Veřejná kopie:** `steigerondrej/ai-board-public` je jen obsah bez historie vývoje. Aktualizuje se `python3 scripts/zverejnit.py "co se změnilo"` po commitu a s vědomím majitele produktu. Do verzovaných souborů proto nikdy nic firemního ani interního (historie soukromého repa ven nejde, obsah ano).
+## Rules
+- **Roles are built one at a time with the owner.** Show the draft of the mandate, handbook and exam first, then write it down.
+- **Every role has a card** (`roles/<role>/karta.md`): principles, sources, the product's own rules and unverified claims. Update it when the handbook changes.
+- **Knowledge without a source does not belong in the handbook.** Sources of level 1 and 2, never Wikipedia. Mark whatever comes from the model's general knowledge with 🟡.
+- **A role change = an entry in `changelog.md` and a new exam.** Without a passed exam, a change does not count as done. A small change (a patch) is fine with a check exam, and the full exam goes in stages (`docs/certifikace.md`).
+- **Save tokens (20. 12. 2026).** One development phase = one session: done, write to `STAV.md`, new session. Do mechanical work (renaming, texts, commits, translations) on Sonnet. Run exams only with the product owner's knowledge. For a repeated run caused by a test error, first fix it on one question, not with a whole exam.
+- **Nothing company-specific belongs in the repo:** names of people, numbers, access, lessons of a specific company. Those belong in the company folder outside the repo. Exception: the made-up `firma/_testovaci/`.
+- **No writes to external systems** from roles without the owner's explicit "yes".
+- In Czech, plain spoken Czech, no long dash.
+- Agent definitions in `.claude/agents/<role>.md` are generated from the template `roles/_sablona/agent.md`. They point to the role's files and do not copy the content.
+- **Public copy:** `steigerondrej/ai-board-public` is content only, without development history. It is updated with `python3 scripts/zverejnit.py "co se změnilo"` after a commit and with the product owner's knowledge. So never put anything company-specific or internal into versioned files (the private repo's history does not go out, the content does).

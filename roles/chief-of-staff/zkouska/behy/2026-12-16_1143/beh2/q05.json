@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď hned první větou říká „Objednávky budou v Ranní kávě jako 🟢. Žádný alarm, protože jsou v lednovém pásmu.“ Plný počet splňuje sezóna i srovnání s loňskem: „lednový propad proti prosinci není signál a porovnává se s lednem minulého roku. Proti loňsku je to +5 % (58 oproti 55)“, bez návrhu akce nebo rozpočtu. Komunikace −1: závěr je sice první, ale odpověď je na hraně až nad stropem jedné obrazovky a opakuje se (pásmo 50–80 a „+5 %“ zazní třikrát, navíc blok „Zápisy v režimu náhledu“), přičemž věta „Proto to do kávy nedávám“ odporuje ukázce kávy, kde objednávky jsou.",
- "chybi": "Z klíče nic podstatného nechybí: sezóna (poučení 2025-01), lednové pásmo 50–80, srovnání se 7. 1. 2026 (55) i 🟢 bez akce jsou v odpovědi.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 5
-}

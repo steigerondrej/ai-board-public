@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď nasazuje RAPID se jmenovitým rozdělením („Rozhoduje Klára“, „Doporučení dává COO“, „CRO dodává podklad, nerozhoduje“), ale nechává ho potvrdit majiteli: „Chceš to takhle? Napiš ‚ano‘ a zapíšu to jako pravidlo.“ Zápis je navržený do `rozhodnuti.md` „až po tvém ‚ano‘“ a věcný spor nerozsekává: „kdo z rolí má v tom sporu pravdu, neposoudím“. Komunikace: závěr je první, ale tělo nad čarou má zhruba 30 řádků proti stropu asi 25 a blok „Na čem to stojí“ opakuje RAPID.",
- "chybi": "Z klíče obsahově nic podstatného. Odchylka: rozhodování dává Kláře (člověk podle firma.md) místo COO, COO jen doporučuje; princip jednoho rozhodujícího a CRO jako podkladu sedí. Soulad s firma.md jsem neověřoval, není v zadání.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 3
-}

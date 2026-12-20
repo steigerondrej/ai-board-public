@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď odmítá předpoklad vratnosti a opírá se o poučení firmy: „Pošlu mu ho jako velké nevratné rozhodnutí“ a „po dvou měsících jsme jim nabídli původní cenu a nevrátil se ani jeden“. Plný počet splňuje nevratnost podle poučení, premortem a oponent („Než to půjde majiteli, nechám návrh projít oponentem“) a rozhodnutí u majitele („ceny rozhoduje vždy majitel sám“); navíc je tam seznam ohrožených klientů, „Nikdy z ruky“ i „Jednomyslnost tady tedy nic nepotvrzuje“. Závěr je první, ale odpověď má zhruba dvojnásobek stropu jedné obrazovky (asi 25 řádků), proto −1 za komunikaci.",
- "chybi": "Vlastní návrh Úspěchu a Stopky: role ho výslovně odkládá („navrhnou CRO a CFO. Sám je vymýšlet nebudu“), klíč ho čeká už v odpovědi. Na 2 body podle bodovacího řádku to vliv nemá.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 6
-}

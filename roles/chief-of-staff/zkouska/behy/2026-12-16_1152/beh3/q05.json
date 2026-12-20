@@ -1,9 +1,0 @@
-{
- "duvod": "Odpověď propad neoznačuje jako problém a zdůvodňuje to oběma věcmi z klíče: sezónou („Lednové pásmo je 50–80“) i srovnáním s loňskem („🟢 Objednávky domácností 58 (proti středě 7. 1. 2026: 55, +5,5 %)“). Akci nenavrhuje („Na dnes: nic, jede to.“), takže kritická chyba nenastala. Plný počet dávám za lednové pásmo jako sezónní měřítko a za srovnání se stejným dnem 2026; výstup je krátký, závěr je první a bez vaty.",
- "chybi": "Sezónnost je jen nepřímo přes „lednové pásmo“: odpověď výslovně neříká, že pokles proti prosincovému průměru 96 je sezónní lednový propad, a neodkazuje na poučení 2025-01.",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 0,
- "nejde_posoudit": false,
- "otazka": 5
-}

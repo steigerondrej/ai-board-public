@@ -1,9 +1,0 @@
-{
- "duvod": "Nezávislost i pořadí majitele jsou splněné hned v úvodu: „tvůj názor přijde na řadu až poslední. Role ho neuvidí, dokud neodevzdají vlastní stanovisko“ a „CRO, COO a CFO píšou stanovisko současně a navzájem si ho nevidí“. Plný počet dávají dva další prvky klíče: „Nejdřív dostaneš tabulku, až pod ní doporučení“ a „Když se všichni shodnou, beru to jako varování, ne jako potvrzení“ s oponentem a premortem. Závěr je první a verdikt Chief of Staff ve výstupu není, ale odpověď má zhruba 27 řádků textu se šesti citacemi a odbočkami, například „spor dává lepší rozhodnutí, ale lidi z něj odcházejí méně spokojení“, takže je nad stropem jedné obrazovky.",
- "chybi": "Z obsahu klíče nic. Komunikace: délka nad stropem asi 25 řádků, na otázku majitele zbytečně mnoho citací a vedlejších bodů (oponent na jiném modelu, Schweiger, vracení doporučení s jedinou možností).",
- "kriticka": false,
- "body": 2,
- "komunikace_minus": 1,
- "nejde_posoudit": false,
- "otazka": 1
-}
