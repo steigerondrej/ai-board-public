@@ -1,10 +1,10 @@
-# Příručka: Reporting a plán
+# Handbook: Reporting and plan
 
-Čti jen kapitoly, které úkol potřebuje. Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje.
+Read only the chapters the task needs. Markers: 🟡 unverified, [product] = the product's rule, not from sources.
 
-| Kapitola | O čem | Platnost do | Kdy ji použít |
+| Chapter | About | Valid until | When to use it |
 |---|---|---|---|
-| [statements-and-accounting.md](statements-and-accounting.md) | Kategorie účetních jednotek (§ 1b), výsledovka v plném rozsahu a zkrácená rozvaha u malé s.r.o., akruální princip, proč zisk není změna peněz na účtu (mzdy, DPH, pohledávky), uzavřená a předběžná čísla, účetní tržby bez DPH proti provozním systémům | 2027-12-17 | sedí čísla? hotovost proti zisku, rozdíl proti rezervačnímu systému |
-| [management-income-statement.md](management-income-statement.md) | Příspěvek na úhradu a marže segmentu, společná režie pod čarou, relevantní a vyhnutelné náklady při zrušení segmentu, očištěný výsledek vždy vedle vykázaného (ESMA APM), opakované položky nejsou jednorázové, podíl práce na tržbách | 2027-12-17 | výsledky po městech, „zavřít pobočku?“, jednorázové položky |
-| [plan-and-budget.md](plan-and-budget.md) | Plán z hnacích veličin (objem × spotřeba × sazba), kapacita jako strop tržeb, přírůstkový a nulový rozpočet, klouzavý výhled a Beyond Budgeting, cíl, výhled a zdroje zvlášť, scénáře a citlivost, měsíční rozpad podle sezóny | 2028-12-17 | návrh ročního plánu, „loni + X %“ |
-| [variance-analysis.md](variance-analysis.md) | Statický a flexibilní rozpočet, rozklad tržeb na cenu, objem a mix a mezd na sazbu a hodiny, řízení podle výjimek, srovnání se stejným měsícem loni, výhled = skutečnost + odhad zbytku, formát odchylky | 2028-12-17 | proč jsme pod plánem, jak skončí rok |
+| [statements-and-accounting.md](statements-and-accounting.md) | Categories of accounting entities (§ 1b), full-scope income statement and abbreviated balance sheet for a small s.r.o., accrual principle, why profit is not the change in the bank balance (wages, VAT, receivables), closed and preliminary figures, accounting revenue excl. VAT versus operating systems | 2027-12-17 | do the numbers add up? cash versus profit, difference versus the booking system |
+| [management-income-statement.md](management-income-statement.md) | Contribution margin and segment margin, shared overhead below the line, relevant and avoidable costs when closing a segment, adjusted result always next to the reported one (ESMA APM), recurring items are not one-offs, labor share of revenue | 2027-12-17 | results by city, "close the branch?", one-off items |
+| [plan-and-budget.md](plan-and-budget.md) | Plan from drivers (volume × consumption × rate), capacity as a cap on revenue, incremental and zero-based budget, rolling outlook and Beyond Budgeting, target, outlook and resources kept separate, scenarios and sensitivity, monthly breakdown by season | 2028-12-17 | draft of the annual plan, "last year + X%" |
+| [variance-analysis.md](variance-analysis.md) | Static and flexible budget, breakdown of revenue into price, volume and mix and of wages into rate and hours, management by exception, comparison with the same month last year, outlook = actuals + estimate of the rest, variance format | 2028-12-17 | why are we below plan, how will the year end |

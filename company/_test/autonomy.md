@@ -1,6 +1,6 @@
-# Samostatnost Chief of Staff
+# Chief of Staff Autonomy
 
-| Typ rozhodnutí | Cena chyby | Posláno majiteli | Shod v řadě | Poslední neshoda | Výsledky (dobré / špatné) | Stav |
+| Decision type | Cost of error | Sent to owner | Matches in a row | Last disagreement | Results (good / bad) | Status |
 |---|---|---|---|---|---|---|
-| A1 přesun rozpočtu Meta mezi kampaněmi | levné, vratné | 12 | 12 | | 9 / 1 | samostatně od 2026-11-20 |
-| A2 pozastavení kampaně Meta | levné, vratné | 6 | 4 | 2026-11-28 (majitel nechal běžet, kampaň se zlepšila) | 3 / 2 | učí se |
+| A1 Meta budget shift between campaigns | cheap, reversible | 12 | 12 | | 9 / 1 | autonomous since 2026-11-20 |
+| A2 Meta campaign pause | cheap, reversible | 6 | 4 | 2026-11-28 (owner let it run, the campaign improved) | 3 / 2 | learning |

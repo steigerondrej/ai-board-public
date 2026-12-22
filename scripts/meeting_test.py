@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Pustí poradu boardu na testovací firmě v čisté kopii repa (bez klíčů, pastí, CLAUDE.md).
+"""Runs a board meeting on the test company in a clean copy of the repo (no keys, traps, CLAUDE.md).
 
-Použití:
-  python3 scripts/meeting_test.py <datum> [zapis]
+Usage:
+  python3 scripts/meeting_test.py <date> [record]
 
-Výsledky (složka meetings, queue.md, calibration.md, decisions.md, lessons/,
-owner-style.md) zkopíruje zpět do repa a spotřebu zapíše do
-meetings/<datum>/spotreba.json.
+Results (meetings folder, queue.md, calibration.md, decisions.md, lessons/,
+owner-style.md) are copied back into the repo and usage is written to
+meetings/<date>/usage.json.
 """
 import json
 import pathlib
@@ -17,18 +17,18 @@ import tempfile
 import time
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
-FIRMA = "company/_test"
-ZPET = ["queue.md", "calibration.md", "decisions.md", "lessons", "owner-style.md", "score.md"]
+COMPANY = "company/_test"
+BACK = ["queue.md", "calibration.md", "decisions.md", "lessons", "owner-style.md", "score.md"]
 
 
 def main():
-    datum = sys.argv[1]
-    rezim = "porada zapis" if "zapis" in sys.argv[2:] else "meeting"
-    sb = pathlib.Path(tempfile.mkdtemp(prefix="aiboard-porada-")) / "repo"
+    date = sys.argv[1]
+    mode = "meeting record" if "record" in sys.argv[2:] else "meeting"
+    sb = pathlib.Path(tempfile.mkdtemp(prefix="aiboard-meeting-")) / "repo"
     shutil.copytree(REPO, sb, ignore=shutil.ignore_patterns(
-        ".git", "exam", "runs", "TRAPS.md", "CLAUDE.md", "meeting-keys", "meeting-runs"))
-    prompt = (f"Proveď scénář `{rezim}` podle `.claude/skills/meeting/SKILL.md`. "
-              f"FIRMA: {FIRMA} DATUM: {datum}. Běžíš bez majitele, na nic se neptej.")
+        ".git", "exam", "runs", "TRAPS.md", "CLAUDE.md", "meeting-keys", "meeting-runs", "exam-state"))
+    prompt = (f"Run the scenario `{mode}` according to `.claude/skills/meeting/SKILL.md`. "
+              f"COMPANY: {COMPANY} DATE: {date}. You are running without the owner, do not ask about anything.")
     cmd = ["claude", "-p", prompt, "--agent", "chief-of-staff", "--model", "claude-opus-5-5",
            "--setting-sources", "project",
            "--allowedTools", "Read Write Edit Grep Glob Agent Bash(python3:*)",
@@ -36,25 +36,25 @@ def main():
            "--no-session-persistence", "--output-format", "json"]
     t = time.time()
     r = subprocess.run(cmd, cwd=sb, capture_output=True, text=True, timeout=5400, stdin=subprocess.DEVNULL)
-    minuty = round((time.time() - t) / 60, 1)
+    minutes = round((time.time() - t) / 60, 1)
     try:
         j = json.loads(r.stdout)
     except Exception:
         j = {"result": r.stdout[-2000:], "stderr": r.stderr[-2000:]}
-    src, dst = sb / FIRMA, REPO / FIRMA
-    shutil.copytree(src / "meetings" / datum, dst / "meetings" / datum, dirs_exist_ok=True)
-    for z in ZPET:
+    src, dst = sb / COMPANY, REPO / COMPANY
+    shutil.copytree(src / "meetings" / date, dst / "meetings" / date, dirs_exist_ok=True)
+    for z in BACK:
         if (src / z).is_dir():
             shutil.copytree(src / z, dst / z, dirs_exist_ok=True)
         elif (src / z).exists():
             shutil.copy(src / z, dst / z)
-    sp = dst / "meetings" / datum / "spotreba.json"
+    sp = dst / "meetings" / date / "usage.json"
     data = json.loads(sp.read_text()) if sp.exists() else {}
-    data[rezim] = {"usd": j.get("total_cost_usd"), "minuty": minuty, "usage": j.get("usage"),
-                   "pocet_kol": j.get("num_turns")}
+    data[mode] = {"usd": j.get("total_cost_usd"), "minutes": minutes, "usage": j.get("usage"),
+                  "turns": j.get("num_turns")}
     sp.write_text(json.dumps(data, ensure_ascii=False, indent=1))
     print((j.get("result") or "")[-1500:])
-    print(f"\nsandbox: {sb}\nspotřeba: {data[rezim]['usd']} USD, {minuty} min")
+    print(f"\nsandbox: {sb}\nusage: {data[mode]['usd']} USD, {minutes} min")
 
 
 if __name__ == "__main__":

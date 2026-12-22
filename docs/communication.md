@@ -19,7 +19,7 @@ Applies to every role and every output. The Reviewer enforces these rules (see [
 | Board member position | Chief of Staff | 1 screen |
 | **Board meeting output for the owner** | owner | **1 screen:** state in 3 sentences, at most 3 decisions for signature, disagreements. Detail in the meeting file |
 | Alert from proactivity | owner | 3 lines: what happened (number), what I propose, what I need (yes/no) |
-| Morning coffee | owner | 1 screen, 3 lines when everything is within the band ([proactivity.md](proactivity.md#ranni-kava)) |
+| Morning coffee | owner | 1 screen, 3 lines when everything is within the band ([proactivity.md](proactivity.md#morning-coffee)) |
 
 When something doesn't fit under the cap, it was badly chosen. The cap is not too short.
 
@@ -59,7 +59,7 @@ The Chief of Staff gradually learns how the owner speaks and writes, and imitate
 
 **Structure always beats style.** Fixed formats (conclusion first, length caps, the disagreement format, numbers with a source, Morning coffee) do not change. Style concerns only how the sentences are written: vocabulary, tone, sentence length, level of formality, emoji, what the owner can't stand.
 
-**Where it learns from** (the Librarian writes to `<firma>/owner-style.md`):
+**Where it learns from** (the Librarian writes to `<company>/owner-style.md`):
 - **Samples:** how the owner writes themselves in briefs, replies and notes.
 - **Corrections:** what the owner rewrote or commented on in an output (thumbs down: "too formal", "I don't use this word").
 - **Vocabulary:** words and phrases they use, and the ones they don't want.

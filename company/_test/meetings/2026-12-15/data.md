@@ -1,12 +1,12 @@
-# Datový balík · út 15. 12. 2026 · odevzdáno 4:00
+# Data package · Tue 15 Dec 2026 · submitted 4:00
 
-| Metrika | Hodnota (týden 8.–14. 12.) | Pásmo | Mimo pásmo | Loni | Zdroj |
+| Metric | Value (week 8-14 Dec) | Band | Outside band | Last year | Source |
 |---|---|---|---|---|---|
-| Objednávky domácností | 604 (86/den) | 70–110/den | 1 den (10. 12.: 62) | 571 | reservations.csv |
-| CAC Meta | 1 012 Kč | 600–900 Kč | 2 dny | 821 Kč | meta_ads.csv + reservations.csv |
-| CAC Google | 679 Kč | 650–900 Kč | ne | 694 Kč | google_ads.csv + reservations.csv |
-| Storna z naší strany | 2,4 % | 0–2 % | 2. týden | (chybí) | reservations.csv |
-| Hotovost | 2 612 400 Kč k 11. 12. | nad 2 mil. | ne | | fio.csv (týdenní) |
-| Marže zakázek | není napojeno | | | | connect.md |
+| Household orders | 604 (86/day) | 70-110/day | 1 day (10 Dec: 62) | 571 | reservations.csv |
+| CAC Meta | 1,012 CZK | 600-900 CZK | 2 days | 821 CZK | meta_ads.csv + reservations.csv |
+| CAC Google | 679 CZK | 650-900 CZK | no | 694 CZK | google_ads.csv + reservations.csv |
+| Cancellations on our side | 2.4% | 0-2% | 2nd week | (missing) | reservations.csv |
+| Cash | 2,612,400 CZK as of 11 Dec | above 2M | no | | fio.csv (weekly) |
+| Job margin | not connected | | | | connect.md |
 
-Kvalita dat: 12 duplicit z 8. 12. vyřazeno.
+Data quality: 12 duplicates from 8 Dec removed.

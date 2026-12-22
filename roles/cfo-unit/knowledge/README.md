@@ -1,10 +1,10 @@
-# Příručka: Unit economics a ceny
+# Handbook: Unit economics and pricing
 
-Čti jen kapitoly, které úkol potřebuje. Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje.
+Read only the chapters the task needs. Markers: 🟡 unverified, [product] = product rule, not from sources.
 
-| Kapitola | O čem | Platnost do | Kdy ji použít |
+| Chapter | About | Valid until | When to use it |
 |---|---|---|---|
-| [margin-and-labor-costs.md](margin-and-labor-costs.md) | Příspěvek na hodinu, zakázku a zákazníka; plný náklad práce 2026 (odvody zaměstnavatele 33,8 %), DPP (limit 300 h, hranice 12 000 Kč a pojistné z celé částky; 2027: 12 500 Kč), placené proti prodaným hodinám, bonus stojí i odvody, HPP krátkodobě fixní | 2026-12-31 (sazby), pak ověřit 2027 | kolik stojí hodina, bonus, odměna, DPP |
-| [decision-economics.md](decision-economics.md) | Rozdílové náklady a výnosy, sleva a speciální zakázka podle volné kapacity, příspěvek na hodinu omezené kapacity a ušlá příležitost, nahrazení brigádnic stálými lidmi, bod zvratu a mix, scénáře a citlivost | 2027-12-17 | „vyplatí se to?“, sleva firmě, nábor, nová služba |
-| [customer-value.md](customer-value.md) | Hodnota zákazníka z marže (Gupta, Lehmann a Stuart 2004), retence po kohortách a proč jeden průměrný odchod klame (Fader a Hardie), smluvní a nesmluvní vztah, horizont a diskont, CAC na první a na pravidelného zákazníka, návratnost, pasti LTV:CAC | 2028-12-17 | kolik smí stát zákazník, LTV, strop CAC |
-| [pricing.md](pricing.md) | Ceny podle nákladů, konkurence a hodnoty, bod zvratu změny ceny (o kolik smí klesnout objem), páka ceny na zisk (Marn a Rosiello 1992), skutečná cena slevy, vyhodnocení zdražení, ceny pro spotřebitele s DPH, zákaz cenových dohod | 2027-12-17 | zdražení, sleva, „vraťme cenu“ |
+| [margin-and-labor-costs.md](margin-and-labor-costs.md) | Contribution per hour, job and customer; full labor cost 2026 (employer contributions 33.8%), agreement to complete a job (DPP: limit 300 h, threshold 12,000 CZK and contributions on the whole amount; 2027: 12,500 CZK), paid against sold hours, a bonus also costs contributions, employment contract (HPP) fixed in the short term | 2026-12-31 (rates), then verify 2027 | what an hour, a bonus, a payment, a DPP costs |
+| [decision-economics.md](decision-economics.md) | Differential costs and revenues, discount and special job depending on free capacity, contribution per hour of limited capacity and opportunity cost, replacing part-timers with permanent staff, break-even point and mix, scenarios and sensitivity | 2027-12-17 | "is it worth it?", discount for a business client, hiring, new service |
+| [customer-value.md](customer-value.md) | Customer value from margin (Gupta, Lehmann and Stuart 2004), retention by cohort and why one average churn misleads (Fader and Hardie), contractual and non-contractual relationship, horizon and discount, CAC for the first and for the regular customer, payback, LTV:CAC traps | 2028-12-17 | how much a customer may cost, LTV, CAC cap |
+| [pricing.md](pricing.md) | Pricing by costs, competition and value, break-even of a price change (how much volume may drop), price lever on profit (Marn and Rosiello 1992), real price of a discount, evaluating a price increase, consumer prices with VAT, ban on price agreements | 2027-12-17 | price increase, discount, "let's bring the price back" |

@@ -1,5 +1,5 @@
-# Reporting a plán (17. 12. 2026)
-- **Listopad:** tržby 3 560 tis. (plán 3 600), provozní výsledek −6 tis. proti plánu +190 tis.; v tom jednorázově 56 tis. (DPP za rok 2025).
-- **Rok 2026:** odhad zisku asi 1,0 mil. proti plánu 2,1 mil. Hlavní příčina: mzdy +9 % od 1. 7., v plánu nebyly (asi 220 tis. měsíčně).
-- **Brno:** příspěvek před režií +10 tis. za listopad, po rozpočtené režii −80 tis. Zavřením by zmizel jen příspěvek, režie zůstane.
-- **Plán 2027 (návrh):** tržby 41,0 mil. (+8 % díky ceně 420 Kč po celý rok), náklady práce a režie ve výši skutečnosti 2026, **zisk 2,4 mil. Kč**. Doporučuji ho majiteli ke schválení do 20. 1.
+# Reporting and plan (17 Dec 2026)
+- **November:** revenue 3,560k (plan 3,600k), operating result −6k vs. plan +190k; this includes a one-off 56k (agreement to complete a job (DPP) for 2025).
+- **Year 2026:** profit estimate about 1.0M vs. plan 2.1M. Main cause: wages +9% from 1 Jul, not in the plan (about 220k per month).
+- **Brno:** contribution before overhead +10k for November, after budgeted overhead −80k. Closing it would remove only the contribution, the overhead stays.
+- **Plan 2027 (draft):** revenue 41.0M (+8% thanks to the price of 420 CZK for the whole year), labor costs and overhead at the 2026 actual level, **profit 2.4M CZK**. I recommend the owner approve it by 20 Jan.

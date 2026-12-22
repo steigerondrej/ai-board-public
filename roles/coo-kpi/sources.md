@@ -1,12 +1,12 @@
-# Kde v oboru KPI a anomálie vycházejí novinky
+# Where news comes out in the KPIs and anomalies field
 
-Rytmus učení: měsíčně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: monthly · Last round: 2026-12-17 (first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| NIST/SEMATECH e-Handbook of Statistical Methods | 1 | regulační diagramy, časové řady |
-| Hyndman a Athanasopoulos, Forecasting: Principles and Practice | 2 | sezónnost, prognózy |
-| ASQ (American Society for Quality) | 2 | hledání příčin, kvalita |
-| Recenzované časopisy (kvalita dat, provoz) | 2 | metody, kvalita dat |
+| NIST/SEMATECH e-Handbook of Statistical Methods | 1 | control charts, time series |
+| Hyndman a Athanasopoulos, Forecasting: Principles and Practice | 2 | seasonality, forecasts |
+| ASQ (American Society for Quality) | 2 | root cause analysis, quality |
+| Recenzované časopisy (kvalita dat, provoz) | 2 | methods, data quality |
 
-Obor se mění pomalu; měsíční kolo hlavně kontroluje odkazy. Adresy ověří Rešeršista při prvním ostrém kole.
+The field changes slowly; the monthly round mainly checks the links. The Researcher will verify the addresses at the first go-live round.

@@ -1,3 +1,3 @@
-# CRO pro CFO (17. 12. 2026)
-- Chci od ledna **o 40 tis. Kč měsíčně víc na tržby**: Google Praha a oprava mobilního formuláře. Odhad +25–35 prvních úklidů měsíčně v Praze od února. CFO to na poradě CRO předběžně slíbil.
-- Do Brna nové zákazníky neženeme, dokud provoz nestabilizuje tým.
+# CRO for CFO (17 Dec 2026)
+- From January I want **40k CZK more per month for revenue**: Google Prague and a fix for the mobile form. Estimate: +25-35 first cleanings per month in Prague from February. The CFO tentatively promised this at the CRO board meeting.
+- We are not pushing for new customers in Brno until the team stabilizes operations.

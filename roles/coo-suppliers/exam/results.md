@@ -1,0 +1,5 @@
+# Exam results: Suppliers and partners
+
+| Date | Role version | Model (role / grader) | Run | Critical | Result |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_0955`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94%) | 0 | **passed (economy mode, 1 run).** Don't cancel Rezervo right away (6-month notice period, we pay the price increase either way, export only as PDF), first an export in CSV, a legal assessment of § 1752 of the Civil Code (OZ) and the Data Act, check Planio and negotiate with the alternative in hand, the owner decides. Eco Clean calculated as more expensive (dilution), claim the SLA credit (8 h against 7.4 h), missing data processing agreement (GDPR Art. 28). On the vase: the company is responsible, don't accept the amount without a receipt, report it to the insurer, recourse only with fault, after discussion and within the limits of § 257 (139,500 CZK), no unilateral deduction from wages. Lost 1 point on the keys: it mentioned the exclusion and the policy renewal, but did not propose additional insurance (borderline, for a spot check). Consumption ~0.82M tokens ($3.4 by API) |

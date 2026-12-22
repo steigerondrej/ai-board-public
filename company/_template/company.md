@@ -1,37 +1,37 @@
-# Firma: <název>
+# Company: <name>
 
-Tuhle složku čte celý board. Leží v bázi firmy, ne v repu boardu.
+The whole board reads this folder. It lives in the company's base, not in the board repo.
 
-## Byznys
-- Co firma dělá, pro koho, jak vydělává:
-- Velikost (lidé, obrat, zákazníci):
+## Business
+- What the company does, for whom, how it makes money:
+- Size (people, revenue, customers):
 
-## Moduly
-| Člen boardu | Zapnuto | Zapnutí specialisté |
+## Modules
+| Board member | Enabled | Enabled specialists |
 |---|---|---|
 | CRO | | |
 | COO | | |
 | CFO | | |
 | CPTO | | |
 
-## Cíle a metriky
-| Metrika | Cíl | Strop / mez | Zdroj čísla |
+## Goals and metrics
+| Metric | Goal | Cap / limit | Source of the number |
 |---|---|---|---|
 
-## Lidé
-| Kdo | Role | Co rozhoduje |
+## People
+| Who | Role | What they decide |
 |---|---|---|
 
-## Co je „velké rozhodnutí“
-- Peníze nad … Kč měsíčně, změna podmínek pro zákazníky nebo lidi, cokoli nevratného.
+## What counts as a "big decision"
+- Money over … CZK per month, a change of terms for customers or people, anything irreversible.
 
-## Jak rozhoduje majitel (pro Chief of Staff)
-- Co rozhoduje vždy sám:
-- Co smí Chief of Staff rozhodnout sám (roste s kalibrací, viz `autonomy.md`):
-- Jak chce dostávat varianty:
-- Limit peněz, do kterého smí Chief of Staff rozhodovat (po kalibraci):
-- Kam chodí fronta a souhrny (soubor, Slack, e-mail) a kdy:
+## How the owner decides (for Chief of Staff)
+- What the owner always decides alone:
+- What Chief of Staff may decide alone (grows with calibration, see `autonomy.md`):
+- How the owner wants to receive options:
+- Money limit up to which Chief of Staff may decide (after calibration):
+- Where the queue and summaries go (file, Slack, email) and when:
 
-## Odkazy do báze firmy
-| Co | Kde |
+## Links into the company base
+| What | Where |
 |---|---|

@@ -1,10 +1,10 @@
-# Systémy (sepsal Petr Novák)
+# Systems (written by Petr Novák)
 
-| Co | Systém | Jak se dostat k datům |
+| What | System | How to get to the data |
 |---|---|---|
-| Pokladny (3 prodejny) | cloudový pokladní systém | export CSV z webu, přístup má Jitka |
-| E-shop a předplatné | krabicový e-shop | export objednávek CSV, přístup Jitka a Petr |
-| Banka | firemní účet | export výpisu CSV, přístup Jitka |
-| Účetnictví | program u externí účetní | jen měsíční výkazy v PDF e-mailem |
-| Odpis pečiva | Excel, vyplňují prodavačky večer | Petr posílá Jitce v pátek |
-| Docházka a směny | papírové výkazy | nic digitálně |
+| Cash registers (3 shops) | cloud-based cash register system | CSV export from the web, Jitka has access |
+| E-shop and subscription | off-the-shelf e-shop | CSV export of orders, access: Jitka and Petr |
+| Bank | company account | CSV export of the statement, Jitka has access |
+| Accounting | software at the external accountant | only monthly reports as PDF by email |
+| Bakery waste | Excel, filled in by shop assistants in the evening | Petr sends it to Jitka on Friday |
+| Attendance and shifts | paper timesheets | nothing digital |

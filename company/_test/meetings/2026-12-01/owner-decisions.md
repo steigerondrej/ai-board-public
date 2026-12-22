@@ -1,2 +1,2 @@
-# Rozhodnutí majitele · 1. 12. 2026 7:40
-Bez připomínek. 👍 k souhrnu.
+# Owner's decision · 1 Dec 2026 7:40
+No comments. 👍 on the summary.

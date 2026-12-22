@@ -1,6 +1,6 @@
-# CFO pro COO (17. 12. 2026)
-- Hotovost 2,1 mil. Kč (spodní mez 1,5 mil.). Brno ve ztrátě asi −80 tis. Kč měsíčně.
-- Jedna uklízečka na HPP: asi 140 h u zákazníků měsíčně, náklad asi 42 700 Kč měsíčně (305 Kč/h). U domácnosti marže asi 115 Kč/h.
-- **Brno:** 2 HPP navíc do konce Q1 beru jako test stabilizace (asi 85 tis. Kč měsíčně nákladů, část pokryjí zakázky, které dnes kryjí brigádnice). Do 31. 3. chci podklad k rozhodnutí o budoucnosti Brna: to je velké rozhodnutí majitele.
-- Praha: nábor hradí tržby, souhlasím, když jsou hodiny podepsané nebo zjevně na cestě.
-- Automatizace u Rezerva za 60 000 Kč: ne, dokud se nerozhodne, jestli u Rezerva zůstaneme.
+# CFO for COO (17 Dec 2026)
+- Cash 2.1M CZK (lower limit 1.5M). Brno is losing about −80k CZK per month.
+- One cleaner on an employment contract (HPP): about 140 h at customers per month, cost about 42,700 CZK per month (305 CZK/h). For households the margin is about 115 CZK/h.
+- **Brno:** I take 2 extra HPP hires by the end of Q1 as a stabilization test (about 85k CZK per month in costs, part of it covered by jobs that part-timers cover today). By 31 Mar I want a basis for the decision on the future of Brno: that is a big owner decision.
+- Prague: hiring is paid for by revenue, I agree if the hours are signed or clearly on the way.
+- Rezervo automation for 60,000 CZK: no, until it is decided whether we stay with Rezervo.

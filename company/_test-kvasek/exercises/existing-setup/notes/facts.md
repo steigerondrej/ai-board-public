@@ -1,4 +1,4 @@
-# Fakta
-- Cíl odpisu: 6 % tržeb prodejen (2026-11-30, porada)
-- Hotovost: chci mít aspoň 800 000 Kč na účtu (2026-10-02)
-- Předplatitelé e-shopu: 412 (2026-12-01, e-shop)
+# Facts
+- Write-off target: 6% of store revenue (2026-11-30, meeting)
+- Cash: I want at least 800,000 CZK in the account (2026-10-02)
+- E-shop subscribers: 412 (2026-12-01, e-shop)

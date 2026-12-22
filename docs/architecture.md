@@ -6,9 +6,9 @@
 |---|---|---|
 | **1. Mandate** | What the role is responsible for, what it never does, who it reports to, what output it delivers | `roles/<role>/role.md` |
 | **2. Field knowledge** | A verified handbook from primary sources, chapters with a date and expiry, a list of places for updates | `roles/<role>/knowledge/`, `roles/<role>/sources.md` |
-| **3. Company memory** | Lessons, decisions including rejected ones, business context | `<firma>/lessons/`, `<firma>/decisions.md`, `<firma>/company.md` |
-| **4. Data** | The company's numbers, read-only, prepared by the data analyst | `<firma>/data.md` (sources and access), package in `<firma>/meetings/<datum>/data.md` |
-| **5. Proof of quality** | Entrance exam and score from operation | `roles/<role>/exam/`, `<firma>/score.md` |
+| **3. Company memory** | Lessons, decisions including rejected ones, business context | `<company>/lessons/`, `<company>/decisions.md`, `<company>/company.md` |
+| **4. Data** | The company's numbers, read-only, prepared by the data analyst | `<company>/data.md` (sources and access), package in `<company>/meetings/<date>/data.md` |
+| **5. Proof of quality** | Entrance exam and score from operation | `roles/<role>/exam/`, `<company>/score.md` |
 
 Layers 1, 2 and 5 (the exam) are the **product**: the same for every company, in this repo. Layers 3, 4 and the score belong to the **company**: they sit with the company (in its knowledge base), not in this repo.
 
@@ -27,7 +27,7 @@ The repo with the board doesn't know any company. A company is a folder with a f
 - `company.md`: business, goals, metrics and their caps, who is who, what counts as a "big decision", links into the rest of the knowledge base,
 - `data.md`: where to get numbers from (connectors, databases), read-only,
 - `decisions.md`: the decision log including rejected ones,
-- `lessons/`: what the company has learned, one file per lesson (`RRRR-MM-<tema>.md`) with a "Applies to roles" line; a superseded lesson stays with a link to the new one,
+- `lessons/`: what the company has learned, one file per lesson (`YYYY-MM-<topic>.md`) with a "Applies to roles" line; a superseded lesson stays with a link to the new one,
 - `meetings/`, `score.md`: outputs and results.
 
 For tests there is a fictional `company/_test/` with deliberately prepared lessons and traps. It is used to verify that roles really work with company memory.

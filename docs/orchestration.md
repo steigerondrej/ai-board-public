@@ -5,7 +5,7 @@
 | Block | What it is | Has its own judgment? | In Claude Code | Examples |
 |---|---|---|---|---|
 | **Agent** | A role with a mandate, knowledge and its own context | yes | `.claude/agents/<id>.md` (points to `roles/<id>/`) | Chief of Staff, CRO, Reviewer |
-| **Scenario** | A procedure: who, in what order, what gets handed to whom, what gets saved | no, the agent that started it carries it out | skill `.claude/skills/<nazev>/` | board meeting, morning standup, exam |
+| **Scenario** | A procedure: who, in what order, what gets handed to whom, what gets saved | no, the agent that started it carries it out | skill `.claude/skills/<name>/` | board meeting, morning standup, exam |
 | **Script** | A mechanical step that always gives the same result | no | `scripts/` | output length check, chapter validity check, score calculation |
 | **File** | Memory and state | no | company folder, `roles/` | `decisions.md`, `queue.md` |
 | **Trigger** | When a scenario starts | no | scheduled task or the owner | weekdays 6:00, "call a board meeting" |
@@ -66,7 +66,7 @@ The model is one line in the agent definition and can be changed without touchin
 ```
 Trigger (Tuesday, done by 6:00)
  │
- ├─ 1. Data analyst ─────────────► meetings/<datum>/data.md
+ ├─ 1. Data analyst ─────────────► meetings/<date>/data.md
  │
  ├─ 2. All at once, they don't see each other:
  │     CRO ──► their specialists ──► position-cro.md
@@ -79,7 +79,7 @@ Trigger (Tuesday, done by 6:00)
  ├─ 5. Devil's advocate on every big decision
  ├─ 6. Triage: what the Chief of Staff may do alone, what goes to the owner's queue
  ├─ 7. Librarian: writes to decisions.md, lessons/
- └─ 8. Retro ──► meetings/<datum>/retro.md
+ └─ 8. Retro ──► meetings/<date>/retro.md
                          │
                          ▼
                queue.md + weekly summary for the owner (1 screen)

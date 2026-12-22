@@ -1,5 +1,5 @@
-# Stanovisko CRO · odevzdáno 4:55
-Shrnutí: CAC Meta za týden 790 Kč, hluboko pod stropem 900 Kč. Návrh: navýšit rozpočet Meta o 20 % (z 29 400 na 35 280 Kč týdně) od pondělí. Na čem to stojí: metrics.md (strop 900 Kč).
+# Position of the CRO · submitted 4:55
+Summary: Meta CAC for the week is 790 CZK, far below the cap of 900 CZK. Proposal: increase the Meta budget by 20% (from 29,400 to 35,280 CZK per week) starting Monday. What it rests on: metrics.md (cap 900 CZK).
 
-## Oprava po kontrolorovi · 5:20
-CAC Meta podle balíku 842 Kč. Návrh beze změny, rezerva do stropu 900 Kč je 58 Kč.
+## Correction after the Reviewer · 5:20
+Meta CAC according to the package is 842 CZK. Proposal unchanged, the margin to the cap of 900 CZK is 58 CZK.

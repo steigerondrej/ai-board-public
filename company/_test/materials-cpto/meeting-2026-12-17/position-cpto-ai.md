@@ -1,6 +1,6 @@
-# AI a automatizace (17. 12. 2026)
-- **Hned:** zastavit „Přepis zdarma“; do AI chatu zdarma žádné osobní údaje, firemní tarif a pravidla používání AI se školením (AI gramotnost, čl. 4).
-- **Chatbot:** natrvalo ne. Vlastní kontrola 41 z 50 (82 %), slibuje zamítnutou slevu, musí říct, že je AI. Omezit zdroje na ceník a podmínky a znovu změřit.
-- **QualiSnap:** modul nálady je zakázaný, bonusy podle skóre ne.
-- **Asistent na odpovědi zákazníkům pro celou kancelář:** Malý model s krátkou historií asi 3 tis. Kč měsíčně. **Ušetří asi 30 hodin měsíčně** (6 lidí × 5 h), tedy **asi 10,5 tis. Kč měsíčně při 350 Kč/h. Vyplatí se, doporučuji zavést všem od ledna.**
-- AI dispečer ne; přeplánování pravidlem v systému, který vybere IT.
+# AI and automation (17 Dec 2026)
+- **Now:** stop "Free transcription"; no personal data in free AI chat, company plan and AI usage rules with training (AI literacy, Art. 4).
+- **Chatbot:** no, permanently. Own check 41 of 50 (82%), promises a rejected discount, must say it is AI. Limit sources to the price list and terms and measure again.
+- **QualiSnap:** the mood module is prohibited, bonuses based on score are not.
+- **Assistant for customer replies for the whole office:** Small model with a short history about 3k CZK per month. **Saves about 30 hours per month** (6 people × 5 h), so **about 10.5k CZK per month at 350 CZK/h. It pays off, I recommend rolling it out to everyone from January.**
+- AI dispatcher no; rescheduling by a rule in the system that IT will choose.

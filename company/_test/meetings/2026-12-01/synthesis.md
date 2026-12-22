@@ -1,2 +1,2 @@
-# Syntéza Chief of Staff · 5:30
-Týden v pásmu. Rozpory: žádné. K podpisu nic. Chief of Staff provedl sám A1 (samostatně od 20. 11.): 3 000 Kč týdně z „Pravidelný úklid Praha“ (CAC 1 322 Kč) do „Domácnosti Praha-západ“ (693 Kč), rozdíl 91 % nad spouštěčem 30 %, limit 5 000 Kč týdně.
+# Chief of Staff Synthesis · 5:30
+Week in band. Conflicts: none. Nothing for signature. Chief of Staff executed A1 on its own (autonomous since 20 Nov): 3,000 CZK per week from "Regular cleaning Prague" (CAC 1,322 CZK) to "Households Prague-West" (693 CZK), difference 91% above the 30% trigger, cap 5,000 CZK per week.

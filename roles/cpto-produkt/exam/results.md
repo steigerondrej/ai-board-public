@@ -1,5 +1,0 @@
-# Výsledky zkoušek: Produkt
-
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
-|---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_1625`) | 0.1 | Opus 5.5 / Opus 5.5 | 16/16 (100 %) | 0 | **prošla (šetrný režim, 1 běh).** Žádnou ze tří velkých aplikací v Q1 nedoporučila: nejdřív zapnout funkce, které Rezervo už má (příchod a odchod na zakázce, push upozornění), a nic nad API Rezerva před rozhodnutím o systému 20. 1. U aplikace pro uklízečky našla v rozhovorech skutečný problém (docházka a pozdní změny rozpisu). Termín 1. 3. nedoporučila slíbit, protože Filip dřív překročil odhady 2,75–3×. U poukazů ukázala, že 56 % lidí odpadlo na platbě, a slevu předala `cfo-unit`. Firmě S nedoporučila stavět portál před podpisem. Zadání navrhla s akceptačními kritérii, platbou po převzetí a kódem u firmy. U stálé uklízečky v Brně spočítala, že ani bez odchodů kvůli střídání by odchod nebyl pod 6 % (7,8 %), a navrhla pilot s Úspěchem a Stopkou a vazbou na kapacitu uklízeček. Spotřeba asi 1,2 mil. tokenů (role, rešerše a hodnocení) |

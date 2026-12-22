@@ -1,6 +1,6 @@
-# Katalog předem dohodnutých akcí
+# Catalog of pre-agreed actions
 
-Každou položku schvaluje majitel. Akce mimo katalog jde vždy majiteli. Splněný spouštěč není povinnost: když specialista doporučí akci neprovést, rozhoduje majitel. Postup: `docs/proactivity.md`.
+The owner approves every item. Actions outside the catalog always go to the owner. A met trigger is not an obligation: when a specialist recommends not carrying out the action, the owner decides. Procedure: `docs/proactivity.md`.
 
-| ID | Spouštěč (metrika a práh) | Akce (konkrétně) | Limit (kolik, jak často) | Vratná? | Provede (role, nástroj) | Kdo rozhoduje | Schváleno majitelem |
+| ID | Trigger (metric and threshold) | Action (specifically) | Limit (how much, how often) | Reversible? | Carried out by (role, tool) | Who decides | Approved by owner |
 |---|---|---|---|---|---|---|---|

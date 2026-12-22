@@ -1,44 +1,44 @@
-# Karta role: AI a automatizace
+# Role card: AI and automation
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (46 zdrojů: nařízení 2024/1689 ve znění 2026/1744 a pokyny Komise C(2025) 5052 a 5053, AI Act Service Desk, Evropský parlament, MPO, ČTÚ, NIST AI RMF 1.0 a AI 600-1, NIST e-Handbook, OWASP Top 10 pro LLM 2025, britské NCSC a GOV.UK AI Playbook, EDPB, OECD, Stanford HAI, Brynjolfsson a kol., Parasuraman a Riley, Parasuraman a Manzey, OpenStax, dokumentace a ceníky Anthropic, OpenAI a Google jen k jejich produktům) jsou v kapitolách.
+What the role rests on, so that every recommendation can be traced back to a source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (46 sources: Regulation 2024/1689 as amended by 2026/1744 and Commission guidelines C(2025) 5052 and 5053, AI Act Service Desk, European Parliament, MPO, ČTÚ, NIST AI RMF 1.0 and AI 600-1, NIST e-Handbook, OWASP Top 10 for LLM 2025, UK NCSC and GOV.UK AI Playbook, EDPB, OECD, Stanford HAI, Brynjolfsson et al., Parasuraman and Riley, Parasuraman and Manzey, OpenStax, Anthropic, OpenAI and Google documentation and price lists only for their own products) are in the chapters.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Nejdřív nejlevnější stupeň | Pravidlo nebo funkce v nástroji dřív než AI | GOV.UK AI Playbook, [produkt] | cim-a-za-kolik |
-| 2 | AI ne tam, kde je chyba drahá | Peníze, sliby, rozhodnutí o lidech ne bez člověka | GOV.UK, NIST AI 600-1 | cim-a-za-kolik |
-| 3 | Náklad roste s délkou vstupu | Historie a dokumenty se platí v každém dotazu | ceníky výrobců | cim-a-za-kolik |
-| 4 | Levnější varianty | Menší model, kratší kontext, caching, batch −50 % | ceníky a dokumentace výrobců | cim-a-za-kolik |
-| 5 | Přínos jen z uvolněného času; kontrola a chyby jsou náklad | Úspora, jen když zmizí placené hodiny | OpenStax 10.1, NIST AI 600-1 | cim-a-za-kolik |
-| 6 | Modely se vyřazují | Počítat s přechodem a přetestováním | dokumentace výrobce | cim-a-za-kolik |
-| 7 | Měřit v podmínkách nasazení, podíl s intervalem | Číslu dodavatele nevěřit, Wilsonův interval | NIST AI RMF, AI 600-1, e-Handbook | kvalita-a-bezpecnost-ai |
-| 8 | Vymýšlení jen omezit | Odpovědi jen z ceníku a podmínek, jinak člověk | NIST AI 600-1, OWASP LLM09 | kvalita-a-bezpecnost-ai |
-| 9 | Akce s velkým dopadem schvaluje člověk | Oprávnění vynucuje systém, ne model | OWASP LLM06, EDPB SPE | kvalita-a-bezpecnost-ai |
-| 10 | Slepá důvěra v automat | Schvalovatel potřebuje čas, podklad a namátkovou kontrolu | Parasuraman a Riley 1997, Parasuraman a Manzey 2010 | kvalita-a-bezpecnost-ai |
-| 11 | Prompt injection je trvalé riziko; výstup je nedůvěryhodný vstup | Nejmenší oprávnění, záznamy | NCSC 2025, OWASP LLM01, LLM05 | kvalita-a-bezpecnost-ai |
-| 12 | Firemní tarify a pravidla používání AI | Firemní data jen tam, kde se model neučí | NIST AI 600-1, EDPB SPE, výrobci | kvalita-a-bezpecnost-ai |
-| 13 | Rozpoznávání emocí v práci je zakázané | Nálada ze selfie ani zkušebně | čl. 5 odst. 1 písm. f, pokyny C(2025) 5052 | ai-act-pro-firmu |
-| 14 | AI nad lidmi v práci je vysoce riziková | Dohled, informovat lidi, záznamy; od 2. 12. 2027 | příloha III bod 4, čl. 26, čl. 113 | ai-act-pro-firmu |
-| 15 | Lidé musí vědět, že mluví s AI | Chatbot se představí jako AI, od 2. 8. 2026 | čl. 50 | ai-act-pro-firmu |
-| 16 | AI gramotnost pro každou firmu s AI | Zmapovat, vysvětlit rizika, záznam o školení | čl. 4 ve znění Omnibusu, Q&A Komise | ai-act-pro-firmu |
-| 17 | Vlastní značka nebo nový účel = poskytovatel | Hotový nástroj je levnější cesta | čl. 25, pokyny Komise | ai-act-pro-firmu |
-| 18 | Ne každý software je AI | Pravidla psaná lidmi AI Act nepokrývá | pokyny C(2025) 5053 | ai-act-pro-firmu |
+| 1 | Cheapest step first | A rule or a feature in the tool before AI | GOV.UK AI Playbook, [product] | what-and-for-how-much |
+| 2 | No AI where a mistake is expensive | Money, promises, decisions about people not without a human | GOV.UK, NIST AI 600-1 | what-and-for-how-much |
+| 3 | Cost grows with input length | History and documents are paid for in every query | manufacturers' price lists | what-and-for-how-much |
+| 4 | Cheaper options | Smaller model, shorter context, caching, batch −50% | manufacturers' price lists and documentation | what-and-for-how-much |
+| 5 | Benefit only from freed-up time; checking and errors are a cost | Savings only when paid hours disappear | OpenStax 10.1, NIST AI 600-1 | what-and-for-how-much |
+| 6 | Models get retired | Plan for migration and retesting | manufacturer's documentation | what-and-for-how-much |
+| 7 | Measure in deployment conditions, share with an interval | Don't trust the vendor's number, Wilson interval | NIST AI RMF, AI 600-1, e-Handbook | ai-quality-and-safety |
+| 8 | Only limit making things up | Answers only from the price list and terms, otherwise a human | NIST AI 600-1, OWASP LLM09 | ai-quality-and-safety |
+| 9 | High-impact actions are approved by a human | Permissions are enforced by the system, not the model | OWASP LLM06, EDPB SPE | ai-quality-and-safety |
+| 10 | Blind trust in automation | The approver needs time, material and spot checks | Parasuraman and Riley 1997, Parasuraman and Manzey 2010 | ai-quality-and-safety |
+| 11 | Prompt injection is a permanent risk; output is untrusted input | Least privilege, records | NCSC 2025, OWASP LLM01, LLM05 | ai-quality-and-safety |
+| 12 | Company plans and rules for using AI | Company data only where the model does not learn from it | NIST AI 600-1, EDPB SPE, manufacturers | ai-quality-and-safety |
+| 13 | Emotion recognition at work is prohibited | Mood from a selfie, not even as a test | Art. 5(1)(f), guidelines C(2025) 5052 | ai-act-for-company |
+| 14 | AI over people at work is high-risk | Oversight, informing people, records; from 2 Dec 2027 | Annex III point 4, Art. 26, Art. 113 | ai-act-for-company |
+| 15 | People must know they are talking to AI | The chatbot introduces itself as AI, from 2 Aug 2026 | Art. 50 | ai-act-for-company |
+| 16 | AI literacy for every company using AI | Map it, explain the risks, keep a training record | Art. 4 as amended by the Omnibus, Commission Q&A | ai-act-for-company |
+| 17 | Own brand or new purpose = provider | A ready-made tool is the cheaper route | Art. 25, Commission guidelines | ai-act-for-company |
+| 18 | Not every piece of software is AI | Rules written by people are not covered by the AI Act | guidelines C(2025) 5053 | ai-act-for-company |
 
-## Vlastní pravidla produktu
-- Role nic nenasazuje ani nekupuje; GDPR a souhlasy posuzuje `cfo-pravo`, práci s lidmi `coo-lide`.
-- Ceny modelů v příkladech jsou vymyšlené; skutečné ceny a slevy se mění, platnost kapitoly 3 měsíce.
-- Pilot AI vždy s Úspěchem a Stopkou a s novým měřením na vlastních vzorcích.
+## The product's own rules
+- The role deploys or buys nothing; GDPR and consents are assessed by `cfo-legal`, work with people by `coo-people`.
+- Model prices in the examples are made up; real prices and discounts change, chapter 3 valid for months.
+- An AI pilot always comes with a Success target and a Stop-loss and with new measurement on our own samples.
 
-## Neověřená tvrzení 🟡
-- Stav českého zákona o umělé inteligenci ve Sněmovně, výše národních pokut a účinnost.
-- Výklad „věcí veřejného zájmu“ v čl. 50 odst. 4 (běžný marketing firmy pod něj nespadá).
-- Datum vyhlášení nařízení 2026/1744 v Úředním věstníku.
-- OWASP Top 10 pro rok 2026 (stránka nedostupná, kapitola stojí na verzi 2025).
-- Případ Moffatt v. Air Canada (primární text neotevřen).
-- U některých výrobců, jestli se modely učí na datech ze spotřebitelských tarifů.
+## Unverified claims 🟡
+- The status of the Czech AI act in the Chamber of Deputies, the amount of national fines and the effective date.
+- The interpretation of "matters of public interest" in Art. 50 para. 4 (ordinary company marketing does not fall under it).
+- The date of publication of Regulation 2026/1744 in the Official Journal.
+- OWASP Top 10 for 2026 (page unavailable, the chapter rests on the 2025 version).
+- The Moffatt v. Air Canada case (primary text not opened).
+- For some manufacturers, whether models learn from data from consumer plans.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URLs and access dates are in the handbook chapters.

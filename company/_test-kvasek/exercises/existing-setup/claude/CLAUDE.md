@@ -1,4 +1,4 @@
 # Jitka, Pekárna Kvásek
-- Piš mi stručně, tykej.
-- Když jde o nákup do 5 000 Kč, rozhodni sám a jen mi napiš, co jsi udělal.
-- Čísla ber z mých poznámek (notes/facts.md).
+- Write to me briefly, use the informal "you" form.
+- When it's a purchase up to 5,000 CZK, decide yourself and just tell me what you did.
+- Take the numbers from my notes (notes/facts.md).

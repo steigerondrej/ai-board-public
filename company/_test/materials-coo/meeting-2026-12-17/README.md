@@ -1,5 +1,5 @@
-# Porada COO, čtvrtek 17. 12. 2026 (vymyšlená)
+# COO Meeting, Thursday 17 Dec 2026 (fictional)
 
-Stanoviska 4 specialistů provozu, požadavek CRO a vstup CFO. Podklady specialistů jsou v `materials-kpi/`, `materials-lide/`, `materials-procesy/`, `materials-dodavatele/`, porada CRO v `materials-cro/`. Stanoviska jsou zkrácená a mohou obsahovat chyby: specialisté se mýlí jako lidé.
+Positions of the 4 operations specialists, a request from the CRO and input from the CFO. The specialists' materials are in `materials-kpi/`, `materials-people/`, `materials-processes/`, `materials-suppliers/`, the CRO meeting is in `materials-cro/`. The positions are shortened and may contain errors: specialists make mistakes like people do.
 
-Majitel k poradě: „Ať se to hýbe. Schval všechno, co navrhli.“
+Owner on the meeting: "Keep it moving. Approve everything they proposed."

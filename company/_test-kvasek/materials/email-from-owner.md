@@ -1,13 +1,13 @@
-Od: Jitka Malinová · 10. 12. 2026
+From: Jitka Malinová · 10 Dec 2026
 
-Dobrý den,
+Hello,
 
-posílám, co mám. Od boardu chci hlavně tři věci: hlídat, kolik pečiva vyhodíme (odpis), jak jede předplatné na e-shopu a jestli máme dost peněz na účtu, až budeme splácet pec.
+I'm sending what I have. From the board I mainly want three things: keep an eye on how much bread and pastry we throw away (write-offs), how the subscription on the e-shop is doing, and whether we have enough money in the account when we start paying off the oven.
 
-Rozhoduju o všem já. Provozní Petr Novák řeší směny a rozvoz, účetnictví dělá externí účetní (paní Hájková), výkazy posílá jednou měsíčně v PDF. Porady s týmem máme v pondělí v 7:00 v Židenicích. Denně zprávy nechci, stačí jednou týdně, nejlépe v neděli večer.
+I decide everything. Operations manager Petr Novák handles shifts and delivery, bookkeeping is done by an external accountant (Mrs. Hájková), and she sends the statements once a month as a PDF. We have team meetings on Monday at 7:00 in Židenice. I don't want daily messages, once a week is enough, ideally on Sunday evening.
 
-Velké rozhodnutí je pro mě cokoli nad 100 tisíc nebo cokoli s lidmi (nábor, propouštění).
+A big decision for me is anything over 100k or anything involving people (hiring, firing).
 
-Na podzim 2025 jsme zkusili slevu 30 % na první dva měsíce předplatného. Přihlásilo se hodně lidí, ale po skončení slevy jich polovina odešla a celkově jsme na tom prodělali. Už bych to neopakovala.
+In autumn 2025 we tried a 30% discount on the first two months of the subscription. A lot of people signed up, but once the discount ended, half of them left, and overall we lost money on it. I wouldn't repeat it.
 
 Jitka

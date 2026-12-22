@@ -1,6 +1,6 @@
-# Rozhodnutí
+# Decisions
 
-Uzavřené se znovu neotevírá bez nového argumentu nebo dat. Zamítnuté návrhy patří sem taky.
+Closed items are not reopened without a new argument or data. Rejected proposals belong here too.
 
-| Datum | Rozhodnutí (u velkých: Úspěch · Stopka · Kontrola) | Navrhla role | Kdo rozhodl (majitel / Chief of Staff) | Proč | Nesouhlas (role, jednou) | Výsledek |
+| Date | Decision (for big ones: Success target · Stop-loss · Review) | Proposed by role | Decided by (owner / Chief of Staff) | Why | Disagreement (role, once) | Result |
 |---|---|---|---|---|---|---|

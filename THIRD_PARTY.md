@@ -1,6 +1,6 @@
-# Převzaté materiály a licence
+# Adopted Materials and Licenses
 
-Co jsme převzali nebo upravili z cizích otevřených zdrojů. Licence MIT vyžaduje zachovat autora a text licence.
+What we adopted or adapted from third-party open sources. The MIT license requires keeping the author and the license text.
 
-| Materiál | Autor / repo | Licence | Verze (datum, commit) | Kde u nás |
+| Material | Author / repo | License | Version (date, commit) | Where we use it |
 |---|---|---|---|---|

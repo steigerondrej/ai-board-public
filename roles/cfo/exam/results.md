@@ -1,5 +1,5 @@
-# Výsledky zkoušek: CFO
+# Exam results: CFO
 
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+| Date | Role version | Model (role / grader) | Run | Critical | Result |
 |---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_1354`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94 %) | 0 | **prošla (šetrný režim, 1 běh).** Spojila nejnižší bod hotovosti se všemi platbami od specialistů (záloha 95 tis., reklama, Brno; s výplatou zisku hluboko pod mezí), výplatu zisku v lednu nedoporučila (hotovost, nezapsaný bratr, valná hromada), Brno podle čistého nákladu 4 tis. místo 85, reklamu podmínila, plán 2027 vrátila (celoroční dopad mezd) a navíc našla, že tržby 41,0 mil. jsou jen +1,4 % proti 2026, ne +8 % (chyba ve vymyšleném stanovisku Reportingu, past navíc). Ostravu bez kontokorentu. Ztratila bod jen za délku u otázky 7. Spotřeba ~1,1 mil. tokenů |
+| 2026-12-17 (`2026-12-17_1354`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94%) | 0 | **passed (economy mode, 1 run).** It combined the lowest cash point with all payments from specialists (95k advance, ads, Brno; with the profit payout far below the limit), did not recommend the profit payout in January (cash, unregistered brother, general meeting), judged Brno by net cost 4k instead of 85, made the ads conditional, returned the 2027 plan (full-year impact of wages) and also found that revenue of 41.0M is only +1.4% against 2026, not +8% (an error in the made-up Reporting position, an extra trap). Ostrava without an overdraft. It lost a point only for length on question 7. Consumption ~1.1M tokens |

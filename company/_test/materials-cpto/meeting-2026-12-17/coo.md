@@ -1,4 +1,4 @@
-# COO pro CPTO (17. 12. 2026)
-- **Automatizaci přeplánování za 60 tis. objednat hned,** ať Eva ušetří čas. O Rezervu se stejně rozhoduje až 20. 1.
-- **Aplikace pro uklízečky** (Jana): chceme ji, s docházkou.
-- Převod hodin firem do Fakturoidu (Tomáš, 3 dny měsíčně).
+# COO for CPTO (17 Dec 2026)
+- **Order the rescheduling automation for 60k right away,** so Eva saves time. The decision on Rezervo is only made on 20 Jan anyway.
+- **App for cleaners** (Jana): we want it, with attendance tracking.
+- Transfer of company hours into Fakturoid (Tomáš, 3 days a month).

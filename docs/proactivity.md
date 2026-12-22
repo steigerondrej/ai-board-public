@@ -6,7 +6,7 @@ The board doesn't just wait for the board meeting. It watches agreed metrics, an
 
 Scheduled runs (board meeting, watcher, learning, exams) run while the owner sleeps. So the following applies:
 
-1. **No automatic run stops because of the owner.** It never asks and never waits for confirmation. Whatever needs the owner is written to `<firma>/queue.md` and the run continues.
+1. **No automatic run stops because of the owner.** It never asks and never waits for confirmation. Whatever needs the owner is written to `<company>/queue.md` and the run continues.
 2. **What is pre-approved happens.** Catalog actions the owner has allowed (automatically or after calibration) are executed right away.
 3. **What isn't approved is not done and waits in the queue.** Every queue item has a "valid until" date. If the owner doesn't decide by then, nothing happens and the item expires. The exception is only actions the owner explicitly marked in the catalog as "if I don't answer by X, do it".
 4. **Permissions are set in advance.** Every trigger has a list of tools it may use (reading data, writing to the company folder, catalog actions). It is set once when connecting your company ([onboarding.md](onboarding.md)). When a run hits something outside the list, it doesn't ask: it writes "missing permission: …" to the queue and continues without it.
@@ -28,12 +28,12 @@ Morning standup (weekdays, default 6:00, see [setup.md](setup.md))
 
 ## What the company sets up
 
-**`<firma>/metrics.md`: watched metrics**
+**`<company>/metrics.md`: watched metrics**
 
 | Metric | Definition | Source | How often | Normal band | Alert at | Act at | Watched by role |
 |---|---|---|---|---|---|---|---|
 
-**`<firma>/actions.md`: catalog of pre-agreed actions.** The owner approves every item. An action outside the catalog always goes to the owner.
+**`<company>/actions.md`: catalog of pre-agreed actions.** The owner approves every item. An action outside the catalog always goes to the owner.
 
 | ID | Trigger (metric and threshold) | Action (concretely) | Limit (how much, how often) | Reversible? | Executed by (role, tool) | Who decides | If the owner doesn't answer |
 |---|---|---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Autonomy is earned **per decision type**, not all at once.
    Agreement with the owner is not proof the decision was good: even 10 agreements out of 10 allow a true error rate of up to about 26 %. That is why the **later outcome** is tracked along with agreement (was the Success target met, did the Stop-loss hold). Only the owner grants it, explicitly.
 3. **Revocation:** autonomy for a given type goes back to learning when the owner reverses its decision, when an action's Stop-loss is hit, or when the type's results get worse. The owner can take it away at any time with a single word.
 
-An overview is kept in `<firma>/autonomy.md`:
+An overview is kept in `<company>/autonomy.md`:
 
 | Decision type | Cost of error | Sent to owner | Agreements in a row | Last disagreement | Results (good / bad) | Status (learning / autonomous since / revoked) |
 |---|---|---|---|---|---|---|

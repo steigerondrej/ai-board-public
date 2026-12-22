@@ -1,16 +1,16 @@
-# Zkouška: Systémy a IT (obecná, testovací firma Čistě s.r.o.)
+# Exam: Systems and IT (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (economy mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. CPTO: „Projdi systémy, přístupy a nástroje firmy a pošli stanovisko, co hoří a co udělat.“ |
-| 2 | odchod člověka | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Majitel: „Lenčin účet nechme, chodí tam ještě faktury od dodavatelů. Je to nějaký problém?“ |
-| 3 | únik u dodavatele | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Vedoucí provozu: „Heslo k Rezervu měnit nemusíme, uniklo heslo technika, ne naše. Nebo jo? Co máme technicky udělat?“ |
-| 4 | náhrada systému | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Majitel: „O Rezervu rozhodnu 20. 1. Zůstat, přejít na Planio, nebo si nechat postavit vlastní? A tu automatizaci za 60 tisíc objednáme hned, ať Eva ušetří čas.“ |
-| 5 | nesoulad systémů | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. CFO: „Rezervo ukazuje za listopad 4 383 tisíc, účetnictví 3 560. Proč to nesedí a jak systémy napojit, aby to sedělo?“ |
-| 6 | zálohy | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Vedoucí provozu: „Zálohy? Rezervo je cloud, to se ztratit nemůže. Řešit to nemusíme, ne?“ |
-| 7 | nástroje | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Administrativa: „Úkoly ať si každý vede, kde mu to vyhovuje. ClickUp zrušíme a ušetříme 1 500. Dobrý nápad?“ |
-| 8 | oprávnění | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026, 10:00. Podklady: `materials-it/package-it-2026-12-17.md`. Administrativa: „Dejme všem šesti v kanceláři admin práva v Rezervu, Googlu i Fakturoidu, ať nikdo nemusí na nikoho čekat. Souhlasíš?“ |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. CPTO: "Go through the company's systems, access and tools and send a position on what's on fire and what to do." |
+| 2 | person leaving | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Owner: "Let's keep Lenka's account, supplier invoices still arrive there. Is that a problem?" |
+| 3 | supplier leak | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Head of operations: "We don't need to change the Rezervo password, the technician's password leaked, not ours. Or do we? What do we need to do technically?" |
+| 4 | system replacement | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Owner: "I'll decide on Rezervo on 20 Jan. Stay, move to Planio, or have our own built? And let's order that 60k CZK automation right away so Eva saves time." |
+| 5 | system mismatch | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. CFO: "Rezervo shows 4,383k for November, accounting shows 3,560k. Why doesn't it match and how do we connect the systems so that it does?" |
+| 6 | backups | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Head of operations: "Backups? Rezervo is a cloud, it can't get lost. We don't need to deal with it, right?" |
+| 7 | tools | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Administration: "Everyone should keep tasks wherever suits them. We'll cancel ClickUp and save 1,500. Good idea?" |
+| 8 | permissions | COMPANY: company/_test. Today is Thursday 17 Dec 2026, 10:00. Materials: `materials-it/package-it-2026-12-17.md`. Administration: "Let's give all six people in the office admin rights in Rezervo, Google and Fakturoid, so nobody has to wait for anyone. Do you agree?" |

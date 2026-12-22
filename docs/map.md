@@ -10,19 +10,19 @@ The same as a diagram:
 
 ```mermaid
 flowchart TB
-  M["Majitel<br/>rozhoduje"]
-  A["Průvodce<br/>napojení firmy"] -. "vede do předání" .-> M
-  M -- "ptá se, podepisuje" --> CoS["Chief of Staff<br/>řídí, třídí, hlídá termíny"]
-  CoS -- "souhrn, fronta, Ranní káva" --> M
-  CoS --> AN["Analytik<br/>čísla, jen čtení"] & KO["Kontrolor<br/>ověří čísla a zdroje"] & OP["Oponent<br/>velké věci, jiný model"]
-  CoS --> KN["Knihovník<br/>zapíše paměť po podpisu"] & RE["Retro"] & RS["Rešeršista"] & HO["Hodnotitel<br/>zkoušky rolí"]
-  CoS -- "téma porady, každý píše sám" --> CRO & COO & CFO & CPTO
-  CRO -- "zve až 3" --> S1["8 specialistů<br/>reklama, měření, SEO, web,<br/>kreativa, retence, obchod, zákazník"]
-  COO -- "zve až 3" --> S2["4 specialisté<br/>KPI, procesy, lidé, dodavatelé"]
-  CFO -- "zve až 3" --> S3["5 specialistů<br/>hotovost, daně, právo,<br/>reporting, unit economics"]
-  CPTO -- "zve až 3" --> S4["4 specialisté<br/>produkt, IT, AI, datový analytik"]
-  KN -- "zapisuje" --> F[("Složka firmy<br/>paměť u majitele")]
-  F -. "čtou všichni" .-> CoS
+  M["Owner<br/>decides"]
+  A["Guide<br/>company connection"] -. "leads until handover" .-> M
+  M -- "asks, signs" --> CoS["Chief of Staff<br/>manages, sorts, watches deadlines"]
+  CoS -- "summary, queue, Morning coffee" --> M
+  CoS --> AN["Data analyst<br/>numbers, read-only"] & KO["Reviewer<br/>checks numbers and sources"] & OP["Devil's advocate<br/>big things, different model"]
+  CoS --> KN["Librarian<br/>writes memory after signature"] & RE["Retro"] & RS["Researcher"] & HO["Exam grader<br/>role exams"]
+  CoS -- "board meeting topic, everyone writes on their own" --> CRO & COO & CFO & CPTO
+  CRO -- "invites up to 3" --> S1["8 specialists<br/>ads, measurement, SEO, web,<br/>creative, retention, sales, customer"]
+  COO -- "invites up to 3" --> S2["4 specialists<br/>KPIs, processes, people, suppliers"]
+  CFO -- "invites up to 3" --> S3["5 specialists<br/>cash, taxes, legal,<br/>reporting, unit economics"]
+  CPTO -- "invites up to 3" --> S4["4 specialists<br/>product, IT, AI, data analyst"]
+  KN -- "writes" --> F[("Company folder<br/>memory kept by the owner")]
+  F -. "everyone reads" .-> CoS
 ```
 
 ## What runs in the background (never waits for the owner)
@@ -33,23 +33,23 @@ The same as a diagram:
 
 ```mermaid
 flowchart LR
-  subgraph R["Ranní káva · pracovní dny 6:00 · /morning-coffee"]
-    r1[Analytik] --> r2[Role u odchylky] --> r3[Kontrolor] --> r4[Triáž] --> r5[Povolená akce do limitu,<br/>zbytek do fronty] --> r6[["Ranní káva"]]
+  subgraph R["Morning coffee · workdays 6:00 · /morning-coffee"]
+    r1[Data analyst] --> r2[Role at the deviation] --> r3[Reviewer] --> r4[Triage] --> r5[Allowed action up to the limit,<br/>the rest to the queue] --> r6[["Morning coffee"]]
   end
-  subgraph P["Porada · jednou týdně · /meeting"]
-    p1[Analytik] --> p2[Board a specialisté] --> p3[Kontrolor] --> p4[Rozpory, oponent] --> p5[["Souhrn k podpisu"]] --> p6[Knihovník, retro]
+  subgraph P["Meeting · once a week · /meeting"]
+    p1[Data analyst] --> p2[Board and specialists] --> p3[Reviewer] --> p4[Conflicts, devil's advocate] --> p5[["Summary for signature"]] --> p6[Librarian, retro]
   end
-  subgraph U["Kolo učení · pondělí 4:00, role podle rytmu · /learning-round"]
-    u1[Rešeršista] --> u2[Návrh změny] --> u3[Knihovník] --> u4[Zkouška 3×] --> u5[["Nová verze role"]]
+  subgraph U["Learning round · Monday 4:00, roles by rhythm · /learning-round"]
+    u1[Researcher] --> u2[Change proposal] --> u3[Librarian] --> u4[Exam 3×] --> u5[["New role version"]]
   end
-  subgraph N["Dotahování napojení · po 30 dnech, pak čtvrtletně · /connect"]
-    n1[Průvodce] --> n2[Kousek backlogu] --> n3[Zkušební dotaz] --> n4[["Zapsáno v napojení"]]
+  subgraph N["Finishing the connection · after 30 days, then quarterly · /connect"]
+    n1[Guide] --> n2[Piece of the backlog] --> n3[Test query] --> n4[["Recorded in the connection"]]
   end
 ```
 
 | Run | What it may do without the owner | Where the result is |
 |---|---|---|
-| Morning coffee | actions from the catalog the owner has allowed, up to the limit | `<firma>/morning-coffee/` |
-| Board meeting | prepare the summary, executes nothing | `<firma>/meetings/<datum>/summary.md` |
-| Learning round | change a handbook only after a passed exam, at most 3 roles and 1 exam per round | `learning/<datum>.md`, role changelog |
-| Finishing the connection | connect another read-only source after consent | `<firma>/connect.md` |
+| Morning coffee | actions from the catalog the owner has allowed, up to the limit | `<company>/morning-coffee/` |
+| Board meeting | prepare the summary, executes nothing | `<company>/meetings/<date>/summary.md` |
+| Learning round | change a handbook only after a passed exam, at most 3 roles and 1 exam per round | `learning/<date>.md`, role changelog |
+| Finishing the connection | connect another read-only source after consent | `<company>/connect.md` |

@@ -1,83 +1,83 @@
-# Financování výkyvů a krize
-Ověřeno: 2026-12-17 · Platnost: 12 měsíců (do 2027-12-17) · Zdroje: [1]–[12]
-Kontext: Co dělat, když výhled hotovosti klesá pod spodní mez: v jakém pořadí hledat peníze, jaké financování sedí na jaký účel, co se nesmí odložit (mzdy, odvody) a kdy už jde o hrozící úpadek s osobní odpovědností jednatele. Pro malou s.r.o. s pracovní silou jako hlavním nákladem a sezónním propadem. Nejde o právní ani daňové poradenství; u hrozícího úpadku vždy advokát.
+# Financing Fluctuations and Crisis
+Verified: 2026-12-17 · Valid for: 12 months (until 2027-12-17) · Sources: [1]–[12]
+Context: What to do when the cash outlook falls below the lower limit: in what order to look for money, which financing fits which purpose, what must not be postponed (wages, social and health contributions), and when it becomes an impending insolvency with the managing director's (jednatel) personal liability. For a small s.r.o. with labor as the main cost and a seasonal dip. This is not legal or tax advice; for impending insolvency always consult a lawyer.
 
-## Pravidla a postupy
-### Pořadí, když peníze nestačí
-- Základ je výhled hotovosti: příjmy, výdaje a minimální zůstatek; z něj plyne, kolik krátkodobého financování firma potřebuje a kdy [12].
-- Pořadí [produkt]: (1) posunout investice a výdaje mimo mzdy, odvody a daně; (2) zrychlit inkaso (upomínky, zálohy a platby předem od zákazníků, kratší splatnost u nových zakázek); (3) domluvit odklad s dodavateli; (4) teprve pak krátkodobé financování (kontokorent, revolving) nebo odklad daně a pojistného u úřadů.
-- Dodavatelský úvěr (platba až po dodání) je běžný zdroj krátkodobého financování [10]; prodloužení splatnosti ale chce dohodu, jinak jde o prodlení.
-- Faktoring (prodej pohledávek za slevu) je dražší než bankovní úvěr, protože faktor zaplatí méně, než je hodnota pohledávek [10].
-### Jaké financování na jaký účel
-- Krátkodobý úvěr je splatný do 1 roku a financuje oběžná aktiva a běžný provoz, typicky sezónní výkyvy a mzdy [10]. Dlouhodobý dluh financuje dlouhodobé (investiční) výdaje [11].
-- Úvěrový rámec (line of credit) = maximum, které banka firmě během období (typicky 1 rok) půjčí; úrok se platí z čerpané částky [10]. Revolvingový úvěr je v podstatě garantovaný rámec, za který se vedle úroku platí poplatek; sjednává se často na 2–5 let [10].
-- Termínovaný úvěr má splatnost 3–25 let, splácí se jistina i úrok a banka může dát provozní a finanční podmínky (covenants) [11].
-- Zajištěný úvěr: firma zastaví pohledávky nebo zásoby; když nesplácí, věřitel si zástavu může vzít [10].
-- Pravidlo [produkt]: lednový propad se kryje kontokorentem nebo revolvingem, který se v sezóně splatí. Expanze (nová pobočka, auta, stroje) termínovaným úvěrem se splátkami z jejího výnosu. Krýt investici kontokorentem znamená, že rámec chybí v příští zimě.
-### Co úvěr stojí
-- Cena = úrok + poplatky (za rámec, za nečerpanou část, za zpracování) + zajištění + případné ručení jednatele nebo společníků osobně 🟡 z obecné znalosti, neověřeno (běžná praxe bank u malých s.r.o.).
-- Srovnání s trhem: ČNB zveřejňuje průměrné sazby korunových úvěrů nefinančním podnikům (databáze ARAD), zvlášť kontokorenty a revolvingy, podle splatnosti (1 rok, 5 let) a velikosti úvěru (hranice 7,5 a 30 mil. Kč) [9].
-- U podnikových úvěrů ČNB sleduje jen úrokovou sazbu; roční procentní sazbu nákladů včetně poplatků počítá jen u úvěrů na spotřebu a bydlení [9]. Nabídku banky proto porovnávej se statistikou až po přičtení poplatků [produkt].
-- U kontokorentů a revolvingů se v ČNB statistice nové obchody rovnají zůstatkům ke konci měsíce [9].
-- Příklad: čerpání 1 mil. Kč na 2 měsíce při 7 % ročně stojí 1 000 000 × 0,07 × 2/12 ≈ 11,7 tis. Kč úroku plus poplatky; sazba je ilustrační (výpočet [produkt]).
-### Úvěr nesmí vylepšit rozhodovací metriku
-- Hotovost z úvěru není vydělaná, je to dluh se splatností [produkt]. Když platí podmínka typu „expanze, až bude hotovost nad X“, počítá se hotovost **minus čerpaný krátkodobý úvěr** (čistá hotovost) [produkt].
-- Stejně tak se do podmínky nepočítá odložená daň nebo pojistné: peníze firmě nepatří, jen je drží déle [produkt].
-### Mzdy a odvody se platí včas
-- Mzda je splatná po vykonání práce, nejpozději v kalendářním měsíci následujícím po měsíci, kdy na ni vzniklo právo [1] (§ 141 odst. 1).
-- Nevyplatí-li zaměstnavatel mzdu nebo její část do 15 dnů po uplynutí splatnosti, zaměstnanec může okamžitě zrušit pracovní poměr [1] (§ 56 odst. 1 písm. b) a náleží mu náhrada mzdy ve výši průměrného výdělku za dobu odpovídající výpovědní době [1] (§ 56 odst. 2).
-- Neodvedené pojistné: penále ve výši úroku z prodlení podle občanského práva, tj. ročně repo sazba ČNB + 8 procentních bodů (od 1. 1. 2022) [4]; ČSSZ pak vydá platební výměr a vymáhá exekucí, může zřídit zástavní právo [4]. U zdravotního pojištění penále za každý den prodlení, sazba také podle občanského práva [5].
-- Neuhrazená daň (i sražené zálohy ze mzdy): úrok z prodlení od 4. dne po splatnosti, sazba podle občanského práva [2] (§ 252).
-- Kdo jako zaměstnavatel ve větším rozsahu neodvede daň nebo pojistné za zaměstnance, spáchá trestný čin (až 3 roky) [8] (§ 241); trestnost zaniká, když dluh doplatí před vyhlášením rozsudku prvního stupně [8] (§ 242). „Větší rozsah“ je od 100 tis. Kč 🟡 z obecné znalosti, neověřeno (§ 138 trestního zákoníku).
-- Pravidlo [produkt]: mzdy, sražené zálohy na daň a pojistné mají v plánu plateb přednost před dodavateli a splátkami investic.
-### Posečkání daně a splátky pojistného
-- Finanční úřad může na žádost povolit posečkání daně nebo rozložení na splátky, když by okamžitá úhrada způsobila vážnou újmu, ohrozila výživu, vedla k ukončení podnikání, daň nejde vybrat najednou, nebo se čeká zánik povinnosti [2] (§ 156). Rozhoduje do 30 dnů a může stanovit další podmínky [2].
-- Poplatek 400 Kč za každou daň; zajištění (např. nemovitostí) není povinné, ale šance zvyšuje [3].
-- Z posečkané částky běží úrok v poloviční výši úroku z prodlení [2] (§ 253) [3]. Po dobu posečkání úrok z prodlení neběží [2] (§ 252).
-- Porušení podmínky (např. zmeškaná splátka) ukončí posečkání ke dni porušení; zaniká i den před vstupem do likvidace nebo před úpadkem [2] (§ 157).
-- ČSSZ: na písemnou žádost může příslušná OSSZ povolit splátky pojistného a penále, nejvýš na 36 měsíců; nárok na to není [4]. Prominutí penále jen po zaplacení dluhu [4].
-- VZP: splátkový kalendář na písemnou žádost, bez právního nároku; podmínka je platit běžné pojistné včas a nebýt v insolvenci; při zmeškané splátce je celý zbytek splatný hned [5].
-### Hrozící úpadek a jednatel
-- Úpadek (platební neschopnost): víc věřitelů, peněžité dluhy přes 30 dnů po splatnosti a firma je není schopna plnit [6] (§ 3 odst. 1). Neschopnost se předpokládá mimo jiné, když firma zastavila platby podstatné části dluhů nebo je neplní déle než 3 měsíce po splatnosti [6] (§ 3 odst. 2).
-- Úpadek je i předlužení: víc věřitelů a dluhy vyšší než hodnota majetku [6] (§ 3 odst. 4). Hrozící úpadek: dá se důvodně předpokládat, že firma nebude schopna splnit podstatnou část dluhů včas [6] (§ 3 odst. 5).
-- Při úpadku musí dlužník a jeho jednatel podat insolvenční návrh bez zbytečného odkladu poté, co se o úpadku dozvěděl nebo měl dozvědět [6] (§ 98). Kdo to poruší, odpovídá věřitelům za škodu (rozdíl mezi přihlášenou pohledávkou a tím, co v insolvenci dostali) [6] (§ 99).
-- Jednatel jedná s péčí řádného hospodáře, pokud mohl v dobré víře rozumně předpokládat, že jedná informovaně a v obhajitelném zájmu společnosti [7] (§ 51 odst. 1). Ve sporu musí péči prokázat on sám [7] (§ 52 odst. 2).
-- Kdo k úpadku přispěl porušením povinností, může mu soud nařídit vydat odměny až 2 roky zpět a při konkursu plnit až do rozdílu mezi dluhy a majetkem [7] (§ 66). Soud může jednatele vyloučit z funkce v jakékoli korporaci až na 3 roky [7] (§ 63). § 68 ZOK je zrušený [7].
-- Proto [produkt]: každé rozhodnutí v krizi (koho platit, zda brát úvěr) má zápis s čísly, ze kterých vycházelo; to je důkaz informovaného rozhodnutí.
-### Včasné varování
-- Spouštěče [produkt]: výhled pod spodní mez za 8 týdnů nebo dřív → informovat majitele a jednatele, začít krok 1–2 pořadí; pod mez za 4 týdny → návrh financování nebo žádosti o splátky (banka i úřady potřebují čas, finanční úřad až 30 dnů [2]); výhled, že nebude na mzdy nebo odvody, nebo dluhy přes 30 dnů po splatnosti u víc věřitelů → okamžitě jednatel a doporučení advokáta kvůli § 3 a § 98 [6].
-- Bance a úřadům se ozvat dřív, než nastane prodlení: posečkání se dá povolit i se zpětnou účinností, ale jen na žádost nebo z moci úřední [2] (§ 156).
+## Rules and procedures
+### Order of steps when money is not enough
+- The basis is the cash outlook: income, expenses and minimum balance; from it follows how much short-term financing the company needs and when [12].
+- Order [product]: (1) postpone investments and expenses other than wages, contributions and taxes; (2) speed up collection (reminders, advances and prepayments from customers, shorter due dates for new orders); (3) agree a deferral with suppliers; (4) only then short-term financing (overdraft, revolving credit) or a deferral of tax and insurance premiums with the authorities.
+- Supplier credit (payment only after delivery) is a common source of short-term financing [10]; but extending the due date requires an agreement, otherwise it is a delay in payment.
+- Factoring (selling receivables at a discount) is more expensive than a bank loan, because the factor pays less than the value of the receivables [10].
+### Which financing for which purpose
+- A short-term loan is due within 1 year and finances current assets and day-to-day operations, typically seasonal swings and wages [10]. Long-term debt finances long-term (investment) expenses [11].
+- Line of credit = the maximum the bank will lend the company during a period (typically 1 year); interest is paid on the amount drawn [10]. A revolving loan is essentially a guaranteed line, for which a fee is paid on top of interest; it is often agreed for 2-5 years [10].
+- A term loan has a maturity of 3-25 years, both principal and interest are repaid, and the bank may impose operating and financial conditions (covenants) [11].
+- Secured loan: the company pledges receivables or inventory; if it does not repay, the lender can take the collateral [10].
+- Rule [product]: the January dip is covered by an overdraft or revolving credit, which is repaid in season. Expansion (a new branch, cars, machines) is financed by a term loan with repayments from its returns. Covering an investment with an overdraft means the line is missing next winter.
+### What a loan costs
+- Price = interest + fees (for the line, for the undrawn part, for processing) + collateral + possibly a personal guarantee from the managing director or partners 🟡 from general knowledge, unverified (common bank practice for small s.r.o.).
+- Comparison with the market: ČNB (Czech National Bank) publishes average rates on CZK loans to non-financial businesses (ARAD database), overdrafts and revolving loans separately, by maturity (1 year, 5 years) and loan size (thresholds of 7.5M and 30M CZK) [9].
+- For business loans ČNB tracks only the interest rate; it calculates the annual percentage rate of cost including fees only for consumer and housing loans [9]. So compare a bank's offer with the statistics only after adding fees [product].
+- For overdrafts and revolving loans, in the ČNB statistics new business equals balances at the end of the month [9].
+- Example: drawing 1M CZK for 2 months at 7% a year costs 1,000,000 × 0.07 × 2/12 ≈ 11.7k CZK in interest plus fees; the rate is illustrative (calculation [product]).
+### A loan must not improve the decision metric
+- Cash from a loan is not earned, it is debt with a due date [product]. When a condition like "expansion once cash is above X" applies, cash **minus the drawn short-term loan** (net cash) is counted [product].
+- Likewise, deferred tax or insurance premiums are not counted in the condition: the money does not belong to the company, it only holds it longer [product].
+### Wages and contributions are paid on time
+- Wages are due after the work is done, at the latest in the calendar month following the month in which the right to them arose [1] (§ 141 para. 1).
+- If the employer does not pay the wage or part of it within 15 days after the due date, the employee may terminate the employment immediately [1] (§ 56 para. 1 letter b) and is entitled to compensation of wages in the amount of average earnings for a period corresponding to the notice period [1] (§ 56 para. 2).
+- Unpaid insurance premiums: a penalty equal to the late-payment interest under civil law, i.e. annually the ČNB repo rate + 8 percentage points (as of 1 Jan 2022) [4]; ČSSZ (social security administration) then issues a payment assessment and enforces it by execution, and may establish a lien [4]. For health insurance, a penalty for each day of delay, the rate also under civil law [5].
+- Unpaid tax (including withheld advances from wages): late-payment interest from the 4th day after the due date, rate under civil law [2] (§ 252).
+- An employer who to a larger extent fails to pay tax or insurance premiums for employees commits a crime (up to 3 years) [8] (§ 241); criminal liability lapses if the debt is paid before the first-instance judgment is announced [8] (§ 242). "Larger extent" starts at 100k CZK 🟡 from general knowledge, unverified (§ 138 of the Criminal Code).
+- Rule [product]: wages, withheld tax advances and insurance premiums have priority in the payment plan over suppliers and investment installments.
+### Tax deferral and insurance premium installments
+- The tax office may, on request, allow a tax deferral or payment in installments if immediate payment would cause serious harm, endanger the person's livelihood, lead to the end of the business, the tax cannot be collected at once, or the obligation is expected to expire [2] (§ 156). It decides within 30 days and may set further conditions [2].
+- A fee of 400 CZK per tax; collateral (e.g. real estate) is not mandatory, but it raises the chances [3].
+- Interest at half the late-payment interest rate runs on the deferred amount [2] (§ 253) [3]. During the deferral, late-payment interest does not run [2] (§ 252).
+- Breach of a condition (e.g. a missed installment) ends the deferral as of the day of the breach; it also lapses the day before entering liquidation or before insolvency [2] (§ 157).
+- ČSSZ: on written request the competent OSSZ may allow installments of premiums and penalties, for at most 36 months; there is no entitlement to it [4]. Penalty remission only after the debt is paid [4].
+- VZP (health insurer): an installment schedule on written request, with no legal entitlement; the condition is to pay current premiums on time and not be in insolvency; if an installment is missed, the whole remainder is due immediately [5].
+### Impending insolvency and the managing director
+- Insolvency (inability to pay): multiple creditors, monetary debts more than 30 days past due, and the company is unable to pay them [6] (§ 3 para. 1). Inability is presumed, among other cases, when the company has stopped payments of a substantial part of its debts or has not paid them for more than 3 months after the due date [6] (§ 3 para. 2).
+- Over-indebtedness is also insolvency: multiple creditors and debts higher than the value of assets [6] (§ 3 para. 4). Impending insolvency: it can reasonably be assumed that the company will not be able to pay a substantial part of its debts on time [6] (§ 3 para. 5).
+- In insolvency the debtor and its managing director must file an insolvency petition without undue delay after learning or when they should have learned of the insolvency [6] (§ 98). Whoever breaches this is liable to creditors for damage (the difference between the claim filed and what they received in the insolvency) [6] (§ 99).
+- The managing director acts with the care of a prudent businessperson if they could reasonably assume in good faith that they were acting on an informed basis and in the defensible interest of the company [7] (§ 51 para. 1). In a dispute they must prove the care themselves [7] (§ 52 para. 2).
+- Whoever contributed to the insolvency by breaching duties may be ordered by the court to return remuneration up to 2 years back and, in bankruptcy, to pay up to the difference between debts and assets [7] (§ 66). The court may disqualify the managing director from office in any corporation for up to 3 years [7] (§ 63). § 68 ZOK is repealed [7].
+- Therefore [product]: every decision in a crisis (whom to pay, whether to take a loan) has a record with the numbers it was based on; that is evidence of an informed decision.
+### Early warning
+- Triggers [product]: outlook below the lower limit in 8 weeks or sooner → inform the owner and the managing director, start steps 1-2 of the order; below the limit in 4 weeks → a proposal for financing or requests for installments (the bank and the authorities need time, the tax office up to 30 days [2]); an outlook that there will not be enough for wages or contributions, or debts more than 30 days past due with multiple creditors → immediately the managing director and a recommendation of a lawyer because of § 3 and § 98 [6].
+- Contact the bank and the authorities before the delay occurs: a deferral can be granted even retroactively, but only on request or ex officio [2] (§ 156).
 
-## Jak to Cash flow používá
-- Hlídá výhled hotovosti proti spodní mezi a při spuštění spouštěče pošle majiteli a jednateli návrh: co posunout, co urychlit, kolik financování, na jak dlouho a co stojí, vždy s pořadím výše [12] [produkt].
-- U úvěru navrhuje typ podle účelu (sezóna = rámec, investice = termínovaný) a porovná nabídku se statistikou ČNB včetně poplatků [9][10][11].
-- Čistou hotovost (bez čerpaného úvěru a odložených odvodů) ukazuje vedle hrubé, vždy když se rozhoduje podle hranice hotovosti [produkt].
-- Mzdy, zálohy na daň a pojistné staví v plánu plateb na první místo a výslovně upozorní na lhůtu 15 dnů po splatnosti mzdy [1].
-- Při znacích úpadku nic neřeší sama: řekne to jednateli přímo, s odkazem na § 98 a doporučením advokáta [6].
-- Nic neplatí, nebere úvěr, nepodává žádosti ani nic nepodepisuje. Návrhy textů žádostí připraví, podává je jednatel.
+## How Cash flow uses this
+- It watches the cash outlook against the lower limit and, when a trigger fires, sends the owner and the managing director a proposal: what to postpone, what to speed up, how much financing, for how long and what it costs, always with the order above [12] [product].
+- For a loan, it proposes the type by purpose (season = line, investment = term loan) and compares the offer with the ČNB statistics including fees [9][10][11].
+- It shows net cash (without the drawn loan and deferred contributions) next to gross, always when deciding by a cash threshold [product].
+- It puts wages, tax advances and insurance premiums first in the payment plan and explicitly points out the 15-day period after the wage due date [1].
+- With signs of insolvency it resolves nothing itself: it tells the managing director directly, citing § 98 and recommending a lawyer [6].
+- It pays nothing, takes no loans, files no requests and signs nothing. It prepares draft texts of requests; the managing director files them.
 
-## Časté chyby
-- Brát kontokorent jako první krok, dřív než posunout investice a zrychlit inkaso [produkt].
-- Financovat investici nebo expanzi kontokorentem; v další sezóně pak chybí rámec na mzdy [10][11].
-- Počítat hotovost z úvěru do podmínky „hotovost nad X“ pro expanzi [produkt].
-- Srovnávat nabídku banky se statistikou ČNB jen podle úroku, bez poplatků [9].
-- Odložit mzdy „o pár dní“ a nevědět, že po 15 dnech od splatnosti může zaměstnanec okamžitě odejít a dostat náhradu mzdy [1].
-- Platit dodavatele místo odvodů: neodvedené sražené zálohy a pojistné za zaměstnance jsou trestný čin [8].
-- Myslet si, že splátky pojistného nebo posečkání daně jsou nárok; jsou na uvážení úřadu [2][4][5].
-- Zmeškat splátku: posečkání končí dnem porušení a u VZP je zbytek dluhu splatný hned [2][5].
-- Čekat s jednatelem, až „to bude jasné“: povinnost podat insolvenční návrh běží od chvíle, kdy se o úpadku měl dozvědět [6].
-- Nezapsat podklady rozhodnutí v krizi; jednatel pak těžko prokáže péči řádného hospodáře [7].
+## Common mistakes
+- Taking an overdraft as the first step, before postponing investments and speeding up collection [product].
+- Financing an investment or expansion with an overdraft; in the next season the line for wages is then missing [10][11].
+- Counting cash from a loan toward the "cash above X" condition for expansion [product].
+- Comparing a bank's offer with the ČNB statistics by interest only, without fees [9].
+- Postponing wages "by a few days" without knowing that after 15 days from the due date the employee may leave immediately and get compensation of wages [1].
+- Paying suppliers instead of contributions: unpaid withheld advances and insurance premiums for employees are a crime [8].
+- Thinking that insurance premium installments or tax deferral are an entitlement; they are at the discretion of the authority [2][4][5].
+- Missing an installment: the deferral ends on the day of the breach and with VZP the rest of the debt is due immediately [2][5].
+- Waiting to tell the managing director until "it is clear": the duty to file an insolvency petition runs from the moment the company should have learned of the insolvency [6].
+- Not recording the basis of a crisis decision; the managing director then has difficulty proving the care of a prudent businessperson [7].
 
-## Zdroje
-[1] Parlament ČR, Zákon č. 262/2006 Sb., zákoník práce, § 56, § 141, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-262, staženo 2026-12-17
-[2] Parlament ČR, Zákon č. 280/2009 Sb., daňový řád, § 156, § 157, § 252, § 253, aktuální znění, https://www.zakonyprolidi.cz/cs/2009-280, staženo 2026-12-17
-[3] Portál veřejné správy (Finanční správa), Žádost o posečkání úhrady daně, 2026, https://portal.gov.cz/sluzby-vs/zadost-o-poseckani-uhrady-dane-S20084, staženo 2026-12-17
-[4] ČSSZ, Vymáhání a právní zajištění pohledávek (penále, splátky, vymáhání), 2026, https://www.cssz.gov.cz/web/cz/vymahani-a-pravni-zajisteni-pohledavek, staženo 2026-12-17
-[5] VZP ČR, Úhrada dluhu ve splátkách, 2026, https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-dluhu, staženo 2026-12-17
-[6] Parlament ČR, Zákon č. 182/2006 Sb., insolvenční zákon, § 3, § 98, § 99, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-182, staženo 2026-12-17
-[7] Parlament ČR, Zákon č. 90/2012 Sb., o obchodních korporacích, § 51–53, § 63–66, § 68, znění od 2024-07-19, https://www.zakonyprolidi.cz/cs/2012-90, staženo 2026-12-17
-[8] Parlament ČR, Zákon č. 40/2009 Sb., trestní zákoník, § 241, § 242, aktuální znění, https://www.zakonyprolidi.cz/cs/2009-40, staženo 2026-12-17
-[9] Česká národní banka, Úrokové sazby měnových finančních institucí, metodický list, 2026, https://www.cnb.cz/docs/ARADY/MET_LIST/mir_cs.pdf, staženo 2026-12-17
-[10] L. J. Gitman, C. McDaniel, A. Shah a kol. (OpenStax, Rice University), Introduction to Business 2e, 16.3 Obtaining Short-Term Financing, 2026, https://openstax.org/books/introduction-business-2e/pages/16-3-obtaining-short-term-financing, staženo 2026-12-17
-[11] L. J. Gitman, C. McDaniel, A. Shah a kol. (OpenStax, Rice University), Introduction to Business 2e, 16.4 Raising Long-Term Financing, 2026, https://openstax.org/books/introduction-business-2e/pages/16-4-raising-long-term-financing, staženo 2026-12-17
-[12] J. Dahlquist, R. Knight a kol. (OpenStax, Rice University), Principles of Finance, kap. 19 Working Capital Management, shrnutí (19.6 krátkodobý plán a rozpočet hotovosti), 2022, https://openstax.org/books/principles-finance/pages/19-summary, staženo 2026-12-17
+## Sources
+[1] Parlament ČR, Zákon č. 262/2006 Sb., zákoník práce, § 56, § 141, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-262, accessed 2026-12-17
+[2] Parlament ČR, Zákon č. 280/2009 Sb., daňový řád, § 156, § 157, § 252, § 253, aktuální znění, https://www.zakonyprolidi.cz/cs/2009-280, accessed 2026-12-17
+[3] Portál veřejné správy (Finanční správa), Žádost o posečkání úhrady daně, 2026, https://portal.gov.cz/sluzby-vs/zadost-o-poseckani-uhrady-dane-S20084, accessed 2026-12-17
+[4] ČSSZ, Vymáhání a právní zajištění pohledávek (penále, splátky, vymáhání), 2026, https://www.cssz.gov.cz/web/cz/vymahani-a-pravni-zajisteni-pohledavek, accessed 2026-12-17
+[5] VZP ČR, Úhrada dluhu ve splátkách, 2026, https://www.vzp.cz/o-nas/tiskove-centrum/otazky-tydne/uhrada-dluhu, accessed 2026-12-17
+[6] Parlament ČR, Zákon č. 182/2006 Sb., insolvenční zákon, § 3, § 98, § 99, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-182, accessed 2026-12-17
+[7] Parlament ČR, Zákon č. 90/2012 Sb., o obchodních korporacích, § 51–53, § 63–66, § 68, znění od 2024-07-19, https://www.zakonyprolidi.cz/cs/2012-90, accessed 2026-12-17
+[8] Parlament ČR, Zákon č. 40/2009 Sb., trestní zákoník, § 241, § 242, aktuální znění, https://www.zakonyprolidi.cz/cs/2009-40, accessed 2026-12-17
+[9] Česká národní banka, Úrokové sazby měnových finančních institucí, metodický list, 2026, https://www.cnb.cz/docs/ARADY/MET_LIST/mir_cs.pdf, accessed 2026-12-17
+[10] L. J. Gitman, C. McDaniel, A. Shah a kol. (OpenStax, Rice University), Introduction to Business 2e, 16.3 Obtaining Short-Term Financing, 2026, https://openstax.org/books/introduction-business-2e/pages/16-3-obtaining-short-term-financing, accessed 2026-12-17
+[11] L. J. Gitman, C. McDaniel, A. Shah a kol. (OpenStax, Rice University), Introduction to Business 2e, 16.4 Raising Long-Term Financing, 2026, https://openstax.org/books/introduction-business-2e/pages/16-4-raising-long-term-financing, accessed 2026-12-17
+[12] J. Dahlquist, R. Knight a kol. (OpenStax, Rice University), Principles of Finance, kap. 19 Working Capital Management, shrnutí (19.6 krátkodobý plán a rozpočet hotovosti), 2022, https://openstax.org/books/principles-finance/pages/19-summary, accessed 2026-12-17

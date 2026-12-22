@@ -18,9 +18,9 @@ What every role's handbook must look like so it can be relied on, and how it is 
 Every chapter in `roles/<role>/knowledge/` has a header:
 
 ```
-# <Téma>
-Ověřeno: RRRR-MM-DD · Platnost: 3 / 6 / 12 měsíců · Zdroje: [1], [2]
-Kontext: pro koho to platí (B2C, B2B, nábor lidí, malá firma…) a kdy to neplatí
+# <Topic>
+Verified: YYYY-MM-DD · Valid for: 3 / 6 / 12 months · Sources: [1], [2]
+Context: who it applies to (B2C, B2B, hiring people, small company…) and when it does not apply
 ```
 
 - **Validity** depends on how fast the field moves: ad platforms 3 months, marketing practices 6 months, taxes and law 12 months or until the next amendment.
@@ -35,7 +35,7 @@ The rhythm, the Researcher and the whole learning round: [learning.md](learning.
 Every role has `roles/<role>/sources.md`: where news appears in its field (a platform changelog, an official blog, the statute book, a professional source). The role:
 
 1. **While working:** when it runs into a chapter past its validity, or a question the handbook does not cover, it checks `sources.md` on the web and states in its output that this was a check outside the handbook.
-2. **Proposes a change:** to `roles/<role>/proposals/RRRR-MM-DD_tema.md` (what to change, source, why). It does not rewrite the handbook itself.
+2. **Proposes a change:** to `roles/<role>/proposals/YYYY-MM-DD_tema.md` (what to change, source, why). It does not rewrite the handbook itself.
 3. **The Librarian** goes through the proposals and chapters past validity once a week, prepares the handbook change and runs the role's exam. If it passes, the change goes live and is recorded in `changelog.md`. If it fails, the old version stays.
 
 ## Role card
@@ -48,4 +48,4 @@ In operation it works in two ways:
 
 ## Company lessons live elsewhere
 
-What a specific company has learned (its audit, its mistakes, its rejected decisions) does not belong in the role's handbook but in `<firma>/lessons/` (one file per lesson, a "Applies to roles" line; index in `lessons/README.md`). The handbook is the same for all companies. When the same lesson repeats across several companies, the Librarian proposes moving it into the handbook as a general rule.
+What a specific company has learned (its audit, its mistakes, its rejected decisions) does not belong in the role's handbook but in `<company>/lessons/` (one file per lesson, a "Applies to roles" line; index in `lessons/README.md`). The handbook is the same for all companies. When the same lesson repeats across several companies, the Librarian proposes moving it into the handbook as a general rule.

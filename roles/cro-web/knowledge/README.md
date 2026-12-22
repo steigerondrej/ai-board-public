@@ -1,10 +1,10 @@
-# Příručka: Web a konverze
+# Handbook: Web and conversion
 
-Čti jen kapitoly, které úkol potřebuje. Všechny platí 12 měsíců (do 2027-12-16). Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje. Měření (GA4, UTM, tagy, cookie lišta) je v příručce Měření a atribuce (`roles/cro-mereni/knowledge/`).
+Read only the chapters the task needs. All are valid for 12 months (until 2027-12-16). Marks: 🟡 unverified, [product] = the product's rule, not from sources. Measurement (GA4, UTM, tags, cookie banner) is in the Measurement and attribution handbook (`roles/cro-measurement/knowledge/`).
 
-| Kapitola | O čem | Kdy ji použít |
+| Chapter | About | When to use it |
 |---|---|---|
-| [forms-and-checkout.md](forms-and-checkout.md) | Pole a popisky, chybové hlášky, vícekrokový formulář, rezervace termínu, cena předem, povinná registrace, důvěra, mobil, landing page pro kampaň (Baymard, NN/g, GOV.UK) | kde lidé odpadají, návrh formuláře nebo landing page |
-| [ab-tests.md](ab-tests.md) | Kdy test dává smysl, velikost vzorku a doba, průběžné koukání, SRM, celé týdny, novelty, Twymanův zákon, alternativy při malém provozu (Kohavi a kol., NN/g) | návrh nebo vyhodnocení testu |
-| [speed-and-core-web-vitals.md](speed-and-core-web-vitals.md) | LCP, INP, CLS a jejich prahy, polní proti laboratorním datům, váha ve vyhledávání, příčiny pomalosti, skripty třetích stran, případové studie (web.dev) | pomalý mobil, chat a jiné skripty |
-| [accessibility.md](accessibility.md) | WCAG 2.2 (velikost cíle 24 × 24 px, kontrast, formuláře), zákon 424/2023 Sb. a Akt o přístupnosti (účinnost, výjimka mikropodniku, dozor ČOI, sankce) | přístupnost formuláře, „týká se nás zákon?“ |
+| [forms-and-checkout.md](forms-and-checkout.md) | Fields and labels, error messages, multi-step form, booking a time slot, upfront price, mandatory registration, trust, mobile, landing page for a campaign (Baymard, NN/g, GOV.UK) | where people drop off, designing a form or landing page |
+| [ab-tests.md](ab-tests.md) | When a test makes sense, sample size and duration, peeking, SRM, full weeks, novelty, Twyman's law, alternatives at low traffic (Kohavi et al., NN/g) | designing or evaluating a test |
+| [speed-and-core-web-vitals.md](speed-and-core-web-vitals.md) | LCP, INP, CLS and their thresholds, field vs. lab data, weight in search, causes of slowness, third-party scripts, case studies (web.dev) | slow mobile, chat and other scripts |
+| [accessibility.md](accessibility.md) | WCAG 2.2 (target size 24 × 24 px, contrast, forms), Act No. 424/2023 Coll. and the Accessibility Act (effective date, microenterprise exemption, supervision by ČOI (trade inspection), sanctions) | form accessibility, "does the law apply to us?" |

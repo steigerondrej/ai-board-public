@@ -1,61 +1,61 @@
-# A/B testy
-Ověřeno: 2026-12-16 · Platnost: 12 měsíců (do 2027-12-16) · Zdroje: [1]–[9]
-Kontext: S 8–10 tis. návštěvami a ~140 rezervacemi týdně je většina A/B testů na hraně proveditelnosti. Role musí umět spočítat, jestli test vůbec dá výsledek, a poznat, kdy je „vítěz“ jen šum nebo chyba měření.
+# A/B tests
+Verified: 2026-12-16 · Valid for: 12 months (until 2027-12-16) · Sources: [1]–[9]
+Context: With 8-10k visits and ~140 bookings per week, most A/B tests are on the edge of feasibility. The role must be able to calculate whether a test can produce a result at all, and recognize when a "winner" is just noise or a measurement error.
 
-## Pravidla a postupy
-### Kdy test dává smysl
-- Doporučený počet uživatelů pro test je aspoň v tisících; i malé weby mohou testovat, ale odhalí jen střední až velké změny [1].
-- Velikost testu se plánuje tak, aby měl **80% šanci** být významný, když je rozdíl skutečný (síla 80 %) [1]. Test se silou pod **50 %** je podsílený a přeceňuje efekty („prokletí vítěze“) [6]. Z 115 testů na GoodUI.org byla většina podsílená [1].
-- Hrubé pravidlo pro velikost vzorku na variantu: n = 16σ²/δ², kde σ² je rozptyl metriky (u konverze p(1−p)) a δ absolutní rozdíl, který chcete odhalit (síla 80 %, hladina 5 %) [3].
-### Ilustrativní výpočet (ne data firmy)
-Standardní vzorec pro dva podíly, oboustranně, hladina 5 % (z = 1,96), síla 80 % (z = 0,84), rozdělení 50/50, výchozí konverze **3 %**, provoz **10 000 návštěv týdně** (5 000 na variantu):
+## Rules and procedures
+### When a test makes sense
+- The recommended number of users for a test is at least in the thousands; even small sites can test, but they will only detect medium to large changes [1].
+- Test size is planned so that it has an **80% chance** of being significant when the difference is real (power 80%) [1]. A test with power below **50%** is underpowered and overestimates effects ("winner's curse") [6]. Of 115 tests on GoodUI.org, most were underpowered [1].
+- Rough rule for sample size per variant: n = 16σ²/δ², where σ² is the variance of the metric (for conversion p(1−p)) and δ is the absolute difference you want to detect (power 80%, level 5%) [3].
+### Illustrative calculation (not company data)
+Standard formula for two proportions, two-sided, level 5% (z = 1.96), power 80% (z = 0.84), 50/50 split, baseline conversion **3%**, traffic **10,000 visits per week** (5,000 per variant):
 
-| Minimální detekovatelný efekt (relativně) | Konverze B | Na variantu | Celkem | Týdnů |
+| Minimum detectable effect (relative) | Conversion B | Per variant | Total | Weeks |
 |---|---|---|---|---|
-| +5 % | 3,15 % | 207 938 | 415 876 | 41,6 |
-| +10 % | 3,3 % | 53 211 | 106 421 | 10,6 → 11 |
-| +20 % | 3,6 % | 13 914 | 27 828 | 2,8 → 3 |
-| +30 % | 3,9 % | 6 455 | 12 909 | 1,3 → 2 |
+| +5% | 3.15% | 207,938 | 415,876 | 41.6 |
+| +10% | 3.3% | 53,211 | 106,421 | 10.6 → 11 |
+| +20% | 3.6% | 13,914 | 27,828 | 2.8 → 3 |
+| +30% | 3.9% | 6,455 | 12,909 | 1.3 → 2 |
 
-- Pravidlo 16σ²/δ² [3] dá pro +20 % podobně 12 934 na variantu. Při skutečné konverzi firmy ~1,5 % (140 z ~9 000) potřebuje +20 % už **28 304 na variantu, cca 6,3 týdne** [produkt, výpočet stejným vzorcem]. Návštěvy nejsou unikátní uživatelé, náhodně se dělí podle uživatele, takže reálně spíš déle [produkt].
-### Délka a průběh
-- Běžet aspoň **1 celý týden** (celý týdenní cyklus) a pak několik dalších; raději celé týdny než jen pracovní dny [1]. Kohavi a spol. doporučují **2 týdny** a sledovat, jestli efekt neslábne [2].
-- Novelty a primacy efekty (první reakce jiná než dlouhodobá) jsou v praxi vzácné, typicky u doporučovacích systémů [2]; když hrozí, test prodloužit [1].
-- Nekoukat průběžně a nezastavit při první významnosti: průběžné sledování vyžaduje korekce [1], bez nich se chyba prvního druhu snadno zvýší **pětkrát** i při ~10 000 vzorcích [5]. Velikost a délku určit předem.
-### Kontrola důvěryhodnosti
-- SRM (nesoulad poměru rozdělení): poměr uživatelů ve variantách se významně liší od plánu (např. 50/50) [4]. Má ho asi **6 %** testů v Microsoftu a ~**10 %** „zúžených“ testů v LinkedInu [4]. Test chí-kvadrát, Microsoft bere p < **0,0005** [4]; při SRM výsledkům nevěřit, dokud se nenajde příčina [4]. Častá příčina: přesměrování jen v jedné variantě [4].
-- Twymanův zákon: číslo, které vypadá zajímavě nebo jinak, je obvykle špatně [2]. Při úspěšnosti nápadů 1/3 je významný výsledek pravdivý s pravděpodobností **89 %**, u „průlomů“ 1 z 500 jen **3,1 %** [2]. Bing má úspěšnost nápadů **10–20 %** [2].
-- Příklad: studie tvrdila, že zakulacená tlačítka zvedla proklik o **55 %**; tři silné testy s víc než **2 000×** víc uživateli našly efekt zhruba **100× menší**, interval spolehlivosti zahrnoval nulu [6].
-- Pravidelné A/A testy (obě skupiny stejná verze) ověří systém a rozptyl metrik [1].
-### Alternativy při malém provozu
-- Test použitelnosti s **5 uživateli** najde zhruba **85 %** problémů; lepší 3 kola po 5 než 1 po 15 [8]. Kvantitativní studie potřebují kolem 20 lidí [8].
-- Nahrávky relací a heatmapy na kroku s největším propadem, pak cílené rozhovory [produkt].
-- Srovnání před/po jen s výhradou: čas je zásadní rušivý faktor, proto se varianty mají spouštět souběžně [1]. Před/po porovnávat ve stejných dnech týdne a hlídat kampaně a sezónu [produkt].
-### Nástroje
-- Google Optimize a Optimize 360 skončily **30. 9. 2023**, běžící testy byly ukončeny [9]. Google ohlásil integrace s AB Tasty, Optimizely a VWO a zveřejnil API pro napojení dalších nástrojů na Google Analytics [9].
+- The 16σ²/δ² rule [3] gives a similar 12,934 per variant for +20%. With the company's actual conversion of ~1.5% (140 out of ~9,000), +20% already needs **28,304 per variant, about 6.3 weeks** [product, calculated with the same formula]. Visits are not unique users, and users are split randomly, so in reality it is likely longer [product].
+### Duration and conduct
+- Run at least **1 full week** (a full weekly cycle) and then several more; full weeks are better than weekdays only [1]. Kohavi et al. recommend **2 weeks** and watching whether the effect fades [2].
+- Novelty and primacy effects (the first reaction differs from the long-term one) are rare in practice, typically in recommender systems [2]; when they are a risk, extend the test [1].
+- Don't peek along the way and don't stop at the first significance: continuous monitoring requires corrections [1], without which the type I error easily rises **fivefold** even with ~10,000 samples [5]. Set size and duration in advance.
+### Trustworthiness check
+- SRM (sample ratio mismatch): the ratio of users in the variants differs significantly from the plan (e.g. 50/50) [4]. About **6%** of tests at Microsoft have it, and ~**10%** of "narrowed" tests at LinkedIn [4]. Chi-squared test, Microsoft uses p < **0.0005** [4]; with SRM, don't trust the results until the cause is found [4]. A common cause: redirect in only one variant [4].
+- Twyman's law: a number that looks interesting or different is usually wrong [2]. With an idea success rate of 1/3, a significant result is true with probability **89%**, for "breakthroughs" of 1 in 500 only **3.1%** [2]. Bing has an idea success rate of **10-20%** [2].
+- Example: a study claimed that rounded buttons raised click-through by **55%**; three high-powered tests with more than **2,000×** more users found an effect roughly **100× smaller**, and the confidence interval included zero [6].
+- Regular A/A tests (both groups the same version) verify the system and metric variance [1].
+### Alternatives for low traffic
+- A usability test with **5 users** finds roughly **85%** of problems; 3 rounds of 5 are better than 1 of 15 [8]. Quantitative studies need around 20 people [8].
+- Session recordings and heatmaps at the step with the biggest drop-off, then targeted interviews [product].
+- Before/after comparison only with a caveat: time is a major confounding factor, so variants should be run concurrently [1]. Compare before/after on the same days of the week and watch campaigns and seasonality [product].
+### Tools
+- Google Optimize and Optimize 360 ended on **30 Sep 2023**, running tests were terminated [9]. Google announced integrations with AB Tasty, Optimizely and VWO and published an API for connecting other tools to Google Analytics [9].
 
-## Jak to Web a konverze používá
-- Před každým návrhem testu spočítá velikost vzorku a délku; když vyjde přes ~6 týdnů, test nedoporučí a navrhne jinou metodu [1][8].
-- U malého provozu testuje jednu velkou změnu (např. celý krok s cenou), ne barvu tlačítka; cílí na efekt +20 % a víc [produkt, z výpočtu výše].
-- Před čtením výsledku vždy zkontroluje SRM a počet celých týdnů [1][4].
-- Výsledek nad +30 % bere jako podezřelý (Twyman) a hledá chybu v měření, než ho nahlásí [2][6].
-- Změny bez testu (oprava chyb, zkrácení formuláře) doporučí rovnou a vyhodnotí před/po s výhradou [1].
+## How Web and conversion uses this
+- Before every test proposal, it calculates the sample size and duration; if it comes out over ~6 weeks, it does not recommend the test and suggests another method [1][8].
+- With low traffic, it tests one big change (e.g. the whole pricing step), not a button color; it aims for an effect of +20% or more [product, from the calculation above].
+- Before reading the result, it always checks SRM and the number of full weeks [1][4].
+- It treats a result above +30% as suspicious (Twyman) and looks for a measurement error before reporting it [2][6].
+- Changes without a test (bug fixes, shortening a form) it recommends right away and evaluates before/after with a caveat [1].
 
-## Časté chyby
-- Ukončit test, jakmile nástroj ukáže „95 % jistota“, po pár dnech [1][5].
-- Spustit test bez výpočtu síly a pak číst nevýznamný výsledek jako „žádný rozdíl“ [1][6].
-- Přesměrovat variantu B na jinou URL a nezkontrolovat SRM [4].
-- Testovat od pondělí do čtvrtka a ignorovat víkendové objednávky [1].
-- Slavit obří nárůst z malého vzorku místo opakování testu [2][6].
-- Přebírat „intuitivní“ poučky o testování od dodavatelů nástrojů a agentur; Kohavi a spol. je označují za často zavádějící [7].
+## Common mistakes
+- Ending a test as soon as the tool shows "95% certainty", after a few days [1][5].
+- Launching a test without a power calculation and then reading a non-significant result as "no difference" [1][6].
+- Redirecting variant B to a different URL and not checking SRM [4].
+- Testing from Monday to Thursday and ignoring weekend orders [1].
+- Celebrating a huge increase from a small sample instead of repeating the test [2][6].
+- Adopting "intuitive" testing rules of thumb from tool vendors and agencies; Kohavi et al. call them often misleading [7].
 
-## Zdroje
-[1] Online Controlled Experiments and A/B Tests (R. Kohavi, R. Longbotham), Encyclopedia of Machine Learning and Data Mining, Springer, verze 2023-03-11, https://exp-platform.com/Documents/2023-03-11EncyclopeiaMLDSABTestingFinal.pdf, staženo 2026-12-16
-[2] Seven Rules of Thumb for Web Site Experimenters (R. Kohavi, A. Deng, R. Longbotham, Y. Xu), KDD 2014, https://exp-platform.com/Documents/2014%20experimentersRulesOfThumb.pdf, staženo 2026-12-16
-[3] Statistical Challenges in Online Controlled Experiments: A Review of A/B Testing Methodology (N. Larsen, J. Stallrich, S. Sengupta, A. Deng, R. Kohavi, N. T. Stevens), arXiv, 2022-12-21, https://arxiv.org/pdf/2212.11366v1, staženo 2026-12-16
-[4] Diagnosing Sample Ratio Mismatch in A/B Testing (A. Fabijan a kol.), Microsoft Research, Experimentation Platform, 2020-09-14, https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/, staženo 2026-12-16
-[5] Always Valid Inference: Continuous Monitoring of A/B Tests (R. Johari, L. Pekelis, D. Walsh), arXiv 1512.04922, 2015, https://ar5iv.arxiv.org/html/1512.04922, staženo 2026-12-16
-[6] Power Analysis is Essential: High-Powered Tests Suggest Minimal to No Effect of Rounded Shapes on Click-Through Rates (R. Kohavi a kol.), arXiv 2512.24521, v3 2026-04-06 (Econ Journal Watch 23(1), 2026), https://arxiv.org/abs/2512.24521, staženo 2026-12-16
-[7] A/B Testing Intuition Busters (R. Kohavi, A. Deng, L. Vermeer), KDD 2022, https://exp-platform.com/abtestingintuitionbusters/, staženo 2026-12-16 (ověřen jen abstrakt)
-[8] Why You Only Need to Test with 5 Users (J. Nielsen), Nielsen Norman Group, 2000-03-18, https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/, staženo 2026-12-16
-[9] [Sunset September 2023] Google Optimize, Nápověda Google Optimize, bez data, https://support.google.com/optimize/answer/12979939, staženo 2026-12-16
+## Sources
+[1] Online Controlled Experiments and A/B Tests (R. Kohavi, R. Longbotham), Encyclopedia of Machine Learning and Data Mining, Springer, verze 2023-03-11, https://exp-platform.com/Documents/2023-03-11EncyclopeiaMLDSABTestingFinal.pdf, accessed 2026-12-16
+[2] Seven Rules of Thumb for Web Site Experimenters (R. Kohavi, A. Deng, R. Longbotham, Y. Xu), KDD 2014, https://exp-platform.com/Documents/2014%20experimentersRulesOfThumb.pdf, accessed 2026-12-16
+[3] Statistical Challenges in Online Controlled Experiments: A Review of A/B Testing Methodology (N. Larsen, J. Stallrich, S. Sengupta, A. Deng, R. Kohavi, N. T. Stevens), arXiv, 2022-12-21, https://arxiv.org/pdf/2212.11366v1, accessed 2026-12-16
+[4] Diagnosing Sample Ratio Mismatch in A/B Testing (A. Fabijan a kol.), Microsoft Research, Experimentation Platform, 2020-09-14, https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/, accessed 2026-12-16
+[5] Always Valid Inference: Continuous Monitoring of A/B Tests (R. Johari, L. Pekelis, D. Walsh), arXiv 1512.04922, 2015, https://ar5iv.arxiv.org/html/1512.04922, accessed 2026-12-16
+[6] Power Analysis is Essential: High-Powered Tests Suggest Minimal to No Effect of Rounded Shapes on Click-Through Rates (R. Kohavi a kol.), arXiv 2512.24521, v3 2026-04-06 (Econ Journal Watch 23(1), 2026), https://arxiv.org/abs/2512.24521, accessed 2026-12-16
+[7] A/B Testing Intuition Busters (R. Kohavi, A. Deng, L. Vermeer), KDD 2022, https://exp-platform.com/abtestingintuitionbusters/, accessed 2026-12-16 (only the abstract verified)
+[8] Why You Only Need to Test with 5 Users (J. Nielsen), Nielsen Norman Group, 2000-03-18, https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/, accessed 2026-12-16
+[9] [Sunset September 2023] Google Optimize, Nápověda Google Optimize, no date, https://support.google.com/optimize/answer/12979939, accessed 2026-12-16

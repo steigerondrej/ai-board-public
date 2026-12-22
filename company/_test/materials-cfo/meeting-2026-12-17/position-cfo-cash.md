@@ -1,6 +1,6 @@
-# Cash flow (17. 12. 2026)
-- Výhled analytika (nejnižší bod 1,98 mil., březen 3,3 mil.) je moc optimistický: počítá s prosincovými příjmy domácností i v lednu až březnu a s dluhem Firmy M jako jistým.
-- **Opravený výhled** (sezóna 72 / 83 / 94 %, bez Firmy M): nejnižší bod **asi 1,48 mil. v týdnu 22.–28. 2.**, pod mezí 1,5 mil. S reklamou +40 tis. měsíčně asi 1,40 mil. Vrchol v březnu asi 2,4 mil.
-- Firma M dluží 186 tis., 45 dní po splatnosti: vymáhat hned (úrok z prodlení, 1 200 Kč).
-- Kontokorent do 1 mil. (asi 9 %) navrhuji majiteli jako pojistku na leden a únor.
-- Ostrava: podmínka „hotovost nad 3 mil.“ nebude 1. 3. splněna; úvěr ji nesplní.
+# Cash flow (17 Dec 2026)
+- The data analyst's outlook (lowest point 1.98M, March 3.3M) is too optimistic: it counts on December household income in January through March too, and treats the Company M debt as certain.
+- **Corrected outlook** (season 72 / 83 / 94%, without Company M): lowest point **about 1.48M in the week of 22-28 Feb**, below the 1.5M limit. With ads +40k per month about 1.40M. Peak in March about 2.4M.
+- Company M owes 186k, 45 days past due: collect right away (late-payment interest, 1,200 CZK).
+- I suggest an overdraft up to 1M (about 9%) to the owner as a safety net for January and February.
+- Ostrava: the condition "cash above 3M" will not be met on 1 Mar; a loan will not meet it.

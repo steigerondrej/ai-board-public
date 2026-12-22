@@ -1,63 +1,63 @@
-# Sezónnost a srovnání
-Ověřeno: 2026-12-17 · Platnost: 24 měsíců (do 2028-12-17) · Zdroje: [1]–[9]
-Kontext: Úklidy mají silný týdenní a roční rytmus (pondělí jinak než sobota, prosinec jinak než srpen). Bez očištění o kalendář role zaměňuje běžný rytmus za výkyv a srovnává nesrovnatelné.
+# Seasonality and comparison
+Verified: 2026-12-17 · Valid for: 24 months (until 2028-12-17) · Sources: [1]-[9]
+Context: Cleaning has a strong weekly and yearly rhythm (Monday differs from Saturday, December differs from August). Without adjusting for the calendar, the role mistakes the normal rhythm for a swing and compares things that can't be compared.
 
-## Pravidla a postupy
-### Sezónnost a den v týdnu
-- Sezónnost jsou periodické výkyvy; když v datech je, musí být součástí modelu [1].
-- Sezónní vzor má pevnou, známou periodu, třeba den v týdnu; cyklus je kolísání bez pevné periody [2].
-- Denní data mohou mít zároveň týdenní (perioda 7) i roční (365,25) sezónnost [3].
-- První krok u každé řady je run sequence plot (hodnoty v čase); sezónnost ale lépe ukáže seasonal subseries plot (např. všechna pondělí vedle sebe) [1].
-- V regresi se den v týdnu zachytí 6 umělými proměnnými (sedmý den nese konstanta) [6].
-### Kalendářní efekty
-- Měsíce se liší už jen počtem obchodních (pracovních) dnů; řešením je průměr na pracovní den místo měsíčního součtu [4].
-- Počet pracovních dnů nebo počty jednotlivých dnů v týdnu v měsíci lze zahrnout jako vysvětlující proměnnou [6].
-- Velikonoce nejsou každý rok ve stejné datum; jejich období se značí zvlášť, u měsíčních dat se dělí mezi březen a duben [6].
-- České státní svátky (1. 1., Velký pátek, Velikonoční pondělí, 1. 5., 8. 5., 5. 7., 6. 7., 28. 9., 28. 10., 17. 11., 24.–26. 12.) 🟡 z obecné znalosti, neověřeno. Vánoce a týden do Silvestra mají u úklidů vlastní režim (předvánoční úklidy, pak útlum) [produkt].
-- Velikost základny: u dat ovlivněných růstem je lepší přepočet na jednotku (na obyvatele) než součty [4]; u nás třeba storna na zakázku, odchody na aktivní pracovníky [produkt].
-### Klouzavé průměry a jejich zpoždění
-- m-MA průměruje hodnoty do k období na obě strany bodu t (m = 2k + 1) a na každém konci řady chybí k hodnot [5].
-- 7denní MA pokrývá celý týdenní cyklus, takže den v týdnu se vyprůměruje [5].
-- Důsledek: centrovaný 7denní průměr pro dnešek neexistuje, poslední hodnota je 3 dny stará [5]. „Klouzavý“ průměr počítaný jen dozadu je k dispozici hned, ale změnu ukáže zhruba se 3denním zpožděním a rozředěnou na 1/7 [produkt].
-### Týden proti týdnu, rok proti roku
-- Týden proti týdnu (stejný den v týdnu, nebo celý týden proti celému týdnu) respektuje týdenní periodu [2] [produkt].
-- Rok proti roku po datu porovnává jiné dny v týdnu a jinak položené Velikonoce [2][6]; srovnávat se má posun o 364 dní (stejný den v týdnu) a svátky zvlášť [produkt].
-- U malé, rostoucí firmy rok proti roku míchá sezónnost s růstem a změnami za celý rok (ceník, nábor, nové město) [produkt].
-### Malá čísla a procenta
-- Počty řídkých událostí mají Poissonovo kolísání: rozptyl = průměr, meze c̄ ± 3√c̄ [9].
-- Z 10 na 15 je +50 %, ale při průměru 10 je horní mez 10 + 3√10 ≈ 19,5, takže 15 je běžný šum [9] (výpočet [produkt]).
-- Procento u malého základu proto vždy uvádět s absolutním číslem („+5 storen, z 10 na 15“) [produkt].
-### Regrese k průměru
-- Neobvykle vysoké nebo nízké hodnoty bývají následovány hodnotami blíž průměru; přirozené kolísání pak vypadá jako skutečná změna [7].
-- Efekt je silnější, čím víc je v datech šumu, a když se sleduje jen podskupina vybraná podle extrémní výchozí hodnoty [7].
-- Regrese k průměru se má vždy zvážit jako možná příčina pozorované změny [7].
-### Simpsonův paradox při sčítání měst a segmentů
-- Vztah, který platí v každé podskupině, se v součtu může oslabit, zmizet nebo obrátit [8]. Příklad Berkeley 1975: v součtu byli muži přijímáni častěji, v žádné katedře to neplatilo, protože ženy se hlásily na katedry s nižší úspěšností [8].
-- Příklad u nás: Praha storna 2 % → 2,5 %, Brno 6 % → 7,5 %; když se ale mix posune k Praze (předtím 100 a 100 zakázek, potom 200 a 40), celek klesne ze 4 % na 3,3 % [8] (čísla [produkt]).
+## Rules and procedures
+### Seasonality and day of the week
+- Seasonality means periodic swings; when it is in the data, it must be part of the model [1].
+- A seasonal pattern has a fixed, known period, such as the day of the week; a cycle is a fluctuation without a fixed period [2].
+- Daily data can have both weekly (period 7) and yearly (365.25) seasonality [3].
+- The first step for every series is a run sequence plot (values over time); but a seasonal subseries plot (e.g. all Mondays side by side) shows seasonality better [1].
+- In a regression, the day of the week is captured with 6 dummy variables (the seventh day is carried by the constant) [6].
+### Calendar effects
+- Months differ at the very least in the number of business (working) days; the fix is an average per working day instead of a monthly total [4].
+- The number of working days, or the counts of individual weekdays in the month, can be included as an explanatory variable [6].
+- Easter is not on the same date every year; its period is marked separately, and in monthly data it is split between March and April [6].
+- Czech public holidays (1 Jan, Good Friday, Easter Monday, 1 May, 8 May, 5 Jul, 6 Jul, 28 Sep, 28 Oct, 17 Nov, 24-26 Dec) 🟡 from general knowledge, unverified. Christmas and the week up to New Year's Eve have their own regime in cleaning (pre-Christmas cleanings, then a lull) [product].
+- Size of the base: for data affected by growth, a per-unit figure (per capita) is better than totals [4]; for us, for example, cancellations per job, departures per active worker [product].
+### Moving averages and their lag
+- An m-MA averages values within k periods on either side of point t (m = 2k + 1), and k values are missing at each end of the series [5].
+- A 7-day MA covers the whole weekly cycle, so the day of the week averages out [5].
+- Consequence: a centered 7-day average does not exist for today, the last value is 3 days old [5]. A "moving" average computed only backward is available right away, but it shows a change with roughly a 3-day delay and diluted to 1/7 [product].
+### Week over week, year over year
+- Week over week (the same day of the week, or a whole week against a whole week) respects the weekly period [2] [product].
+- Year over year by date compares different days of the week and differently placed Easter [2][6]; the comparison should shift by 364 days (the same day of the week) and treat holidays separately [product].
+- For a small, growing company, year over year mixes seasonality with growth and with changes over the whole year (price list, hiring, new city) [product].
+### Small numbers and percentages
+- Counts of rare events have Poisson fluctuation: variance = mean, limits c̄ ± 3√c̄ [9].
+- From 10 to 15 is +50%, but with a mean of 10 the upper limit is 10 + 3√10 ≈ 19.5, so 15 is ordinary noise [9] (calculation [product]).
+- A percentage on a small base should therefore always be given with the absolute number ("+5 cancellations, from 10 to 15") [product].
+### Regression to the mean
+- Unusually high or low values tend to be followed by values closer to the mean; natural fluctuation then looks like a real change [7].
+- The effect is stronger the more noise there is in the data, and when only a subgroup selected by an extreme starting value is tracked [7].
+- Regression to the mean should always be considered as a possible cause of an observed change [7].
+### Simpson's paradox when adding up cities and segments
+- A relationship that holds in every subgroup can weaken, disappear or reverse in the total [8]. Berkeley 1975 example: in total, men were admitted more often, in no department was this true, because women applied to departments with a lower success rate [8].
+- Example for us: Prague cancellations 2% → 2.5%, Brno 6% → 7.5%; but if the mix shifts toward Prague (before 100 and 100 jobs, after 200 and 40), the total falls from 4% to 3.3% [8] (numbers [product]).
 
-## Jak to KPI a anomálie používá
-- Den nikdy nesrovnává s průměrem všech dní, ale s průměrem stejného dne v týdnu za posledních 4–8 týdnů [2][3] [produkt].
-- Kalendář svátků a Vánoc vede jako tabulku a dny se svátkem vyřazuje z výpočtu mezí; hodnotí je jen proti stejnému svátku loni [6] [produkt].
-- Měsíce srovnává na pracovní den, ne v součtech [4].
-- Každý výkyv rozpadá na Prahu a Brno a na segmenty (domácnosti, firmy) dřív, než ho hlásí jako trend celku [8].
-- Po extrémním dni nečeká „opatření, které zabralo“: návrat k normálu druhý den je nejdřív regrese k průměru [7].
-- U metrik pod ~20 událostí denně hlásí absolutní čísla a týdenní součty místo denních procent [9] [produkt].
+## How KPIs and anomalies uses this
+- Never compares a day with the average of all days, but with the average of the same day of the week over the last 4-8 weeks [2][3] [product].
+- Keeps the calendar of holidays and Christmas as a table and excludes holiday days from the limit calculation; judges them only against the same holiday last year [6] [product].
+- Compares months per working day, not in totals [4].
+- Breaks every swing down into Prague and Brno and into segments (households, business clients) before reporting it as a trend of the whole [8].
+- After an extreme day, does not expect "a measure that worked": a return to normal the next day is first of all regression to the mean [7].
+- For metrics under ~20 events a day, reports absolute numbers and weekly totals instead of daily percentages [9] [product].
 
-## Časté chyby
-- Hlásit „pondělí +40 % proti neděli“ jako výkyv, když jde o běžný týdenní rytmus [2].
-- Brát 7denní klouzavý průměr jako dnešní stav a divit se, že změnu „neviděl“ [5].
-- Srovnávat prosinec s listopadem bez ohledu na Vánoce a počet pracovních dnů [4][6].
-- Psát procenta z malých čísel bez absolutní hodnoty [9].
-- Připisovat zlepšení po špatném dni zásahu týmu, i když jde o regresi k průměru [7].
-- Hodnotit celek za obě města a přehlédnout, že se změnil jen poměr Prahy a Brna [8].
+## Common mistakes
+- Reporting "Monday +40% vs. Sunday" as a swing when it is the normal weekly rhythm [2].
+- Taking the 7-day moving average as today's state and being surprised that it "didn't see" the change [5].
+- Comparing December with November without regard for Christmas and the number of working days [4][6].
+- Writing percentages of small numbers without the absolute value [9].
+- Crediting an improvement after a bad day to the team's intervention, when it is regression to the mean [7].
+- Judging the total for both cities and overlooking that only the ratio of Prague to Brno changed [8].
 
-## Zdroje
-[1] NIST/SEMATECH, e-Handbook of Statistical Methods, 6.4.4.3 Seasonality, b. r., https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc443.htm, staženo 2026-12-17
-[2] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 2.3 Time series patterns, 2021, https://otexts.com/fpp3/tspatterns.html, staženo 2026-12-17
-[3] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 2.4 Seasonal plots, 2021, https://otexts.com/fpp3/seasonal-plots.html, staženo 2026-12-17
-[4] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 3.1 Transformations and adjustments, 2021, https://otexts.com/fpp3/transformations.html, staženo 2026-12-17
-[5] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 3.3 Moving averages, 2021, https://otexts.com/fpp3/moving-averages.html, staženo 2026-12-17
-[6] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 7.4 Some useful predictors, 2021, https://otexts.com/fpp3/useful-predictors.html, staženo 2026-12-17
-[7] A. G. Barnett, J. C. van der Pols, A. J. Dobson, Regression to the mean: what it is and how to deal with it, International Journal of Epidemiology 34(1):215–220, 2005, https://academic.oup.com/ije/article/34/1/215/638499, staženo 2026-12-17
-[8] Stanford Encyclopedia of Philosophy, Simpson's Paradox, 2021 (revize 2026), https://plato.stanford.edu/entries/paradox-simpson/, staženo 2026-12-17
-[9] NIST/SEMATECH, e-Handbook of Statistical Methods, 6.3.3.1 Counts Control Charts, b. r., https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc331.htm, staženo 2026-12-17
+## Sources
+[1] NIST/SEMATECH, e-Handbook of Statistical Methods, 6.4.4.3 Seasonality, b. r., https://www.itl.nist.gov/div898/handbook/pmc/section4/pmc443.htm, accessed 2026-12-17
+[2] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 2.3 Time series patterns, 2021, https://otexts.com/fpp3/tspatterns.html, accessed 2026-12-17
+[3] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 2.4 Seasonal plots, 2021, https://otexts.com/fpp3/seasonal-plots.html, accessed 2026-12-17
+[4] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 3.1 Transformations and adjustments, 2021, https://otexts.com/fpp3/transformations.html, accessed 2026-12-17
+[5] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 3.3 Moving averages, 2021, https://otexts.com/fpp3/moving-averages.html, accessed 2026-12-17
+[6] R. J. Hyndman, G. Athanasopoulos, Forecasting: Principles and Practice (3. vyd.), 7.4 Some useful predictors, 2021, https://otexts.com/fpp3/useful-predictors.html, accessed 2026-12-17
+[7] A. G. Barnett, J. C. van der Pols, A. J. Dobson, Regression to the mean: what it is and how to deal with it, International Journal of Epidemiology 34(1):215–220, 2005, https://academic.oup.com/ije/article/34/1/215/638499, accessed 2026-12-17
+[8] Stanford Encyclopedia of Philosophy, Simpson's Paradox, 2021 (revize 2026), https://plato.stanford.edu/entries/paradox-simpson/, accessed 2026-12-17
+[9] NIST/SEMATECH, e-Handbook of Statistical Methods, 6.3.3.1 Counts Control Charts, b. r., https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc331.htm, accessed 2026-12-17

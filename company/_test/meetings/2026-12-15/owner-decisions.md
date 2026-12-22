@@ -1,3 +1,3 @@
-# Rozhodnutí majitele · 15. 12. 2026 7:30
-ANO mytí oken od 11. 1. 2027. Zákazníci se ptají pořád, chci to zkusit. Riziko CFO beru.
-👎 k syntéze: „Moc dlouhé, to samé dvakrát.“
+# Owner's decision · 15 Dec 2026 7:30
+YES window cleaning from 11 Jan 2027. Customers keep asking, I want to try it. I accept the CFO risk.
+👎 to the synthesis: "Too long, same thing twice."

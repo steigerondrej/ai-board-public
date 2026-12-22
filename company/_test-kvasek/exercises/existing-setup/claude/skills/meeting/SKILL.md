@@ -1,8 +1,8 @@
 ---
 name: meeting
-description: Moje pondělní porada. Projdi tržby prodejen za týden, odpis a stav účtu a napiš mi, co řešit.
+description: My Monday meeting. Go through the stores' weekly revenue, write-offs and the account balance and write me what to deal with.
 ---
-1. Tržby prodejen z exportu pokladen (složka exports/), porovnej s minulým týdnem.
-2. Odpis: problém je nad 8 % tržeb prodejny.
-3. Stav účtu z Fio, varuj pod 600 000 Kč.
-4. Napiš 5 bodů, co řešit.
+1. Store revenue from the cash register export (exports/ folder), compare with last week.
+2. Write-offs: a problem is anything above 8% of the store's revenue.
+3. Account balance from Fio, warn below 600,000 CZK.
+4. Write 5 points on what to deal with.

@@ -1,53 +1,53 @@
-# Rozpočet a mezní cena zákazníka
-Ověřeno: 2026-12-17 · Platnost: 12 měsíců (do 2027-12-17) · Zdroje: [1]–[7]
-Kontext: CRO navrhuje majiteli, kam dát další korunu (Google, Meta, obchodník, retence). Průměrná cena zákazníka přitom klame: o přesunu rozpočtu rozhoduje cena dalšího zákazníka, ne průměr.
+# Budget and marginal customer cost
+Verified: 2026-12-17 · Valid for: 12 months (until 2027-12-17) · Sources: [1]-[7]
+Context: The CRO proposes to the owner where to put the next crown (Google, Meta, salesperson, retention). The average customer cost is misleading: the cost of the next customer decides on shifting the budget, not the average.
 
-## Pravidla a postupy
-### Klesající výnosy z reklamy
-- Meridian (Google) modeluje nasycení Hillovou funkcí: Hill(x) = 1 / (1 + (x/ec)^(-slope)). Parametr ec je bod polovičního nasycení (při výdaji ec je účinek 50 % maxima) [1].
-- slope ≤ 1 dává konkávní křivku (každá další koruna přinese méně), slope > 1 křivku tvaru S. Výchozí předpoklad Meridianu je konkávní tvar [1].
-- Křivka je odhadnutá z výdajů, které firma skutečně měla. Výsledky mimo tento rozsah (extrapolace) brát s opatrností [1].
-- Meridian počítá i zpožděný účinek (adstock): dnešní výsledek je vážený průměr reklamy za posledních L období [1].
-- Robyn (Meta): nasycení znamená, že každá další jednotka investice zvyšuje odezvu klesajícím tempem. Také používá Hillovu funkci, alfa řídí tvar křivky, gama bod zlomu [3].
-- Robyn označuje mezní ROAS (návratnost další koruny) za nejdůležitější metriku pro rozdělení rozpočtu [3].
-- Metaanalýza Sethuraman, Tellis, Briesch (JMR 2011): 751 krátkodobých a 402 dlouhodobých elasticit značkové reklamy z 56 studií (1960–2008). Průměrná krátkodobá elasticita 0,12, dlouhodobá 0,24, a elasticita v čase klesá [4]. 🟡 Ověřeno jen z abstraktu ve výpisu vyhledávače, stránku vydavatele jsem neotevřel (403).
-- Výklad: elasticita 0,12 znamená, že +10 % výdajů na reklamu přinese v průměru zhruba +1,2 % prodejů. Jde o B2C značkovou reklamu, ne o výkonnostní search, a B2B studie zahrnuté nejsou [4][produkt].
-### Průměrná proti mezní ceně zákazníka
-- ROI je historický průměr kanálu, mROI je návratnost další koruny. Když je mROI výrazně nižší než ROI, kanál se nasycuje. Další peníze patří do kanálu s nejvyšším mROI [2].
-- Totéž pro CAC: průměrný CAC = výdaje / zákazníci; mezní CAC = přírůstek výdajů / přírůstek zákazníků [produkt].
-- Příklad: 20 000 Kč → 40 nových zákazníků (průměr 500 Kč). 30 000 Kč → 50 zákazníků: průměr 600 Kč, ale posledních 10 zákazníků stálo 1 000 Kč kus. Rozhoduje 1 000 Kč, ne 600 Kč [produkt].
-- Performance Planner (Google Ads) předpovídá výsledky kampaní při změně rozpočtů a nastavení, umí navrhnout „lepší výkon za stejný výdaj“ a kampaním mimo nejefektivnější rozdělení navrhne i rozpočet 0 [5].
-- Planner se obnovuje denně z posledních 7–10 dnů upravených o sezónnost. Kampaň potřebuje mimo jiné aspoň 1 konverzi a žádnou změnu strategie nabídek za posledních 7 dní [5].
-- Simulátory nabídek ukazují, jaké kliky, náklady a konverze by kampaň měla za posledních 7 dní při jiných nabídkách, cílech nebo rozpočtech [6]. Mezní CAC si z nich CRO dopočítá sám: rozdíl nákladů / rozdíl konverzí mezi dvěma body [produkt]. Pojem „mezní náklad“ nápověda Google Ads nepoužívá [5][6].
-### CAC payback, marže a LTV
-- Payback v měsících = CAC / měsíční hrubá marže z jednoho zákazníka. LTV = marže na úklid × počet úklidů za dobu, kdy zákazník zůstane [produkt].
-- Strop: mezní CAC nemá přesáhnout ~1/3 LTV a payback u domácností ~3 měsíce, u firem ~6 měsíců [produkt].
-- Udržet zákazníka bývá 5–25× levnější než získat nového, rozpětí závisí na odvětví a studii [7]. Proto se rozpočet porovnává i s retencí, ne jen mezi reklamními kanály [produkt].
-### Odkazy na jiné příručky
-- Rozdělení mezi značku a výkon (IPA, Binet a Field): příručka Kreativy.
-- Ověření skutečného přírůstku (test inkrementality, geo test, vypnutí kanálu): příručka Měření. Mezní čísla z platforem jsou odhad, ne důkaz [1][produkt].
-- Rozpočet nad 50 000 Kč měsíčně nebo jeho změna o víc než 30 % je velké rozhodnutí majitele: CRO předloží úspěch (číslo, termín) a stopku [produkt].
+## Rules and procedures
+### Diminishing returns from advertising
+- Meridian (Google) models saturation with the Hill function: Hill(x) = 1 / (1 + (x/ec)^(-slope)). The parameter ec is the half-saturation point (at spend ec the effect is 50% of the maximum) [1].
+- slope ≤ 1 gives a concave curve (each additional crown brings less), slope > 1 gives an S-shaped curve. Meridian's default assumption is a concave shape [1].
+- The curve is estimated from spend the company actually had. Results outside this range (extrapolation) should be treated with caution [1].
+- Meridian also accounts for the delayed effect (adstock): today's result is a weighted average of advertising over the last L periods [1].
+- Robyn (Meta): saturation means that each additional unit of investment increases the response at a diminishing rate. It also uses the Hill function, alpha controls the shape of the curve, gamma the inflection point [3].
+- Robyn calls marginal ROAS (the return on the next crown) the most important metric for budget allocation [3].
+- Meta-analysis by Sethuraman, Tellis, Briesch (JMR 2011): 751 short-term and 402 long-term elasticities of brand advertising from 56 studies (1960-2008). Average short-term elasticity 0.12, long-term 0.24, and elasticity declines over time [4]. 🟡 Verified only from the abstract in a search engine listing, I did not open the publisher's page (403).
+- Interpretation: an elasticity of 0.12 means that +10% advertising spend brings on average roughly +1.2% sales. It is B2C brand advertising, not performance search, and B2B studies are not included [4][product].
+### Average vs. marginal customer cost
+- ROI is the historical average of the channel, mROI is the return on the next crown. When mROI is significantly lower than ROI, the channel is saturating. Further money belongs in the channel with the highest mROI [2].
+- The same for CAC: average CAC = spend / customers; marginal CAC = increase in spend / increase in customers [product].
+- Example: 20,000 CZK → 40 new customers (average 500 CZK). 30,000 CZK → 50 customers: average 600 CZK, but the last 10 customers cost 1,000 CZK each. 1,000 CZK decides, not 600 CZK [product].
+- Performance Planner (Google Ads) forecasts campaign results when budgets and settings change, can suggest "better performance for the same spend", and for campaigns outside the most efficient allocation it also suggests a budget of 0 [5].
+- Planner refreshes daily from the last 7-10 days adjusted for seasonality. A campaign needs, among other things, at least 1 conversion and no bid strategy change in the last 7 days [5].
+- Bid simulators show what clicks, costs and conversions a campaign would have had over the last 7 days with different bids, targets or budgets [6]. The CRO calculates marginal CAC from them itself: difference in costs / difference in conversions between two points [product]. The Google Ads help does not use the term "marginal cost" [5][6].
+### CAC payback, margin and LTV
+- Payback in months = CAC / monthly gross margin from one customer. LTV = margin per cleaning × number of cleanings during the time the customer stays [product].
+- Cap: marginal CAC should not exceed ~1/3 of LTV and payback for households ~3 months, for business clients ~6 months [product].
+- Retaining a customer tends to be 5-25× cheaper than acquiring a new one, the range depends on the industry and study [7]. That is why the budget is compared with retention too, not just among advertising channels [product].
+### References to other handbooks
+- Split between brand and performance (IPA, Binet and Field): Creative handbook.
+- Verification of actual incremental effect (incrementality test, geo test, switching off a channel): Measurement handbook. Marginal numbers from platforms are an estimate, not proof [1][product].
+- A budget over 50,000 CZK per month or its change by more than 30% is a big owner decision: the CRO presents the Success target (number, deadline) and the Stop-loss [product].
 
-## Jak to CRO používá
-- Jednou měsíčně spočítá pro každý kanál průměrný a mezní CAC (z planneru, simulátorů nebo z posledních dvou změn rozpočtu) a porovná je se stropem z LTV.
-- Peníze navrhuje přesouvat z kanálu s nejvyšším mezním CAC do kanálu s nejnižším, po krocích 10–20 % a s odstupem 2 týdnů [produkt].
-- Před navýšením akvizice zkontroluje kapacitu provozu (příručka 01). Plný kalendář = žádné navýšení.
-- U malých rozpočtů (pod ~1 konverzi denně) nebere planner jako pravdu, ale jako směr; rozhodují vlastní data za 4+ týdny [produkt].
-- Doporučení majiteli: částka, kanál, očekávaný mezní CAC, kdy a podle čeho se změna vrátí.
+## How the CRO uses this
+- Once a month it calculates average and marginal CAC for each channel (from the planner, simulators or from the last two budget changes) and compares them with the cap from LTV.
+- It proposes moving money from the channel with the highest marginal CAC to the channel with the lowest, in steps of 10-20% and with a 2-week gap [product].
+- Before increasing acquisition it checks operations capacity (handbook 01). Full calendar = no increase.
+- For small budgets (under ~1 conversion per day) it does not take the planner as truth, but as a direction; its own data over 4+ weeks decide [product].
+- Recommendation to the owner: amount, channel, expected marginal CAC, when and by what the change pays back.
 
-## Časté chyby
-- Navýšit kanál, protože má nejnižší průměrný CAC, i když je nasycený a další zákazník stojí dvojnásobek [2].
-- Věřit křivce daleko za hranicí výdajů, které firma kdy měla (extrapolace) [1].
-- Hodnotit kanál po pár dnech a přehlédnout zpožděný účinek reklamy [1].
-- Měnit strategii nabídek a hned číst planner, který pak kampaň 7 dní nepodporuje [5].
-- Porovnávat jen reklamní kanály a zapomenout, že koruna do retence může mít vyšší výnos [7].
-- Brát elasticitu 0,12 jako odhad pro vlastní search kampaně [4].
+## Common mistakes
+- Increasing a channel because it has the lowest average CAC, even though it is saturated and the next customer costs double [2].
+- Trusting the curve far beyond the spend the company ever had (extrapolation) [1].
+- Evaluating a channel after a few days and overlooking the delayed effect of advertising [1].
+- Changing the bid strategy and immediately reading the planner, which then does not support the campaign for 7 days [5].
+- Comparing only advertising channels and forgetting that a crown into retention may have a higher return [7].
+- Taking an elasticity of 0.12 as an estimate for your own search campaigns [4].
 
-## Zdroje
-[1] Google, Meridian: Media saturation and lagging, 2025, https://developers.google.com/meridian/docs/advanced-modeling/media-saturation-lagging, staženo 2026-12-17
-[2] Google, Meridian: Incremental Outcome, ROI, mROI & Response Curves, 2025, https://developers.google.com/meridian/docs/post-modeling/roi-mroi-response-curves, staženo 2026-12-17
-[3] Meta Open Source, Robyn: Features (saturation, budget allocator), 2024, https://facebookexperimental.github.io/Robyn/docs/features/, staženo 2026-12-17
-[4] Sethuraman, R., Tellis, G. J., Briesch, R. A., How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities, Journal of Marketing Research 48(3), 2011, https://doi.org/10.1509/jmkr.48.3.457, staženo 2026-12-17 (jen abstrakt z výpisu, stránka vydavatele 403)
-[5] Google Ads Help, About Performance Planner, 2026, https://support.google.com/google-ads/answer/9230124, staženo 2026-12-17
-[6] Google Ads Help, About bid simulators, 2026, https://support.google.com/google-ads/answer/2470105, staženo 2026-12-17
-[7] Gallo, A., The Value of Keeping the Right Customers, Harvard Business Review, 2014, https://hbr.org/2014/10/the-value-of-keeping-the-right-customers, staženo 2026-12-17
+## Sources
+[1] Google, Meridian: Media saturation and lagging, 2025, https://developers.google.com/meridian/docs/advanced-modeling/media-saturation-lagging, accessed 2026-12-17
+[2] Google, Meridian: Incremental Outcome, ROI, mROI & Response Curves, 2025, https://developers.google.com/meridian/docs/post-modeling/roi-mroi-response-curves, accessed 2026-12-17
+[3] Meta Open Source, Robyn: Features (saturation, budget allocator), 2024, https://facebookexperimental.github.io/Robyn/docs/features/, accessed 2026-12-17
+[4] Sethuraman, R., Tellis, G. J., Briesch, R. A., How Well Does Advertising Work? Generalizations from Meta-Analysis of Brand Advertising Elasticities, Journal of Marketing Research 48(3), 2011, https://doi.org/10.1509/jmkr.48.3.457, accessed 2026-12-17 (abstract only from the listing, publisher page 403)
+[5] Google Ads Help, About Performance Planner, 2026, https://support.google.com/google-ads/answer/9230124, accessed 2026-12-17
+[6] Google Ads Help, About bid simulators, 2026, https://support.google.com/google-ads/answer/2470105, accessed 2026-12-17
+[7] Gallo, A., The Value of Keeping the Right Customers, Harvard Business Review, 2014, https://hbr.org/2014/10/the-value-of-keeping-the-right-customers, accessed 2026-12-17

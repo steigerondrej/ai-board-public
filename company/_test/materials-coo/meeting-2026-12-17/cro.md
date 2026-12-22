@@ -1,5 +1,5 @@
-# CRO pro COO (17. 12. 2026)
-- Páka CRO na Q1: oprava mobilního formuláře a Google Praha (navýšení od CFO). Odhad: **+25–35 prvních úklidů měsíčně v Praze od února**, z nich asi 60 % zůstane pravidelně (15–20 domácností po 2,9 h); spolu s novými firemními zakázkami z pipeline odhad CRO asi **140–180 h měsíčně** navíc každý měsíc, kumulativně.
-- Obchod: realisticky **5–7 nových firem v Q1** po asi 40 h měsíčně (200–280 h), nabíhají postupně. Obchodník chce hned 3 HPP do Prahy podle 12 firem; s tím nesouhlasím.
-- Do Brna nové zákazníky neženeme, dokud provoz nestabilizuje tým.
-- **Potřebuju od COO:** kolik hodin v Praze uneseme a kdy, ať nesliboval zákazníkům, co nedodáme.
+# CRO for COO (17 Dec 2026)
+- CRO's lever for Q1: fixing the mobile form and Google Prague (increase from the CFO). Estimate: **+25-35 first cleanings per month in Prague from February**, of which about 60% will stay on regular cleaning (15-20 households at 2.9 h); together with new business contracts from the pipeline, the CRO estimates about **140-180 h per month** extra every month, cumulatively.
+- Sales: realistically **5-7 new businesses in Q1** at about 40 h per month each (200-280 h), ramping up gradually. The salesperson wants 3 employment contracts (HPP) in Prague right away based on 12 businesses; I disagree.
+- We are not pushing new customers in Brno until the team stabilizes operations.
+- **What I need from the COO:** how many hours we can handle in Prague and when, so that no one promises customers what we can't deliver.

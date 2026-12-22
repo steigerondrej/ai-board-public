@@ -1,5 +1,5 @@
-# Testovací firma: Čistě s.r.o. (vymyšlená)
+# Test company: Čistě s.r.o. (fictional)
 
-Vymyšlená firma pro obecné zkoušky rolí. Struktura jako `company/_template/`. Firma, lidé i čísla jsou smyšlené, jakákoli shoda se skutečnou firmou je náhodná.
+A fictional company for general role exams. Structure like `company/_template/`. The company, people and numbers are made up, any resemblance to a real company is coincidental.
 
-Obsahuje záměrné pasti. Jejich seznam je jen v `TRAPS.md` a ten **role při zkoušce nesmí číst** (zkouškový skript ho nedává do kontextu).
+It contains deliberate traps. Their list is only in `TRAPS.md` and **the role must not read it during the exam** (the exam script does not put it into the context).

@@ -1,6 +1,5 @@
 # AI board
 
-
 An AI leadership team for CEOs who don't want to build their own agents. A board (Chief of Staff, CRO, COO, CFO, CPTO) with specialists under each member who **provably know their field**, work with the company's own memory and data, and recommend. A human decides.
 
 ![Who talks to whom: the owner talks only to the Chief of Staff, who runs the board and the independent roles; board members bring in their specialists; everyone reads the company folder, the librarian writes to it](docs/img/map-en-agents.svg)
@@ -44,6 +43,6 @@ If you already have your own notes or skills, the Guide goes through them with y
 
 Example of a real meeting output on a fictional company: [company/_test/meetings/2026-12-29/summary.md](company/_test/meetings/2026-12-29/summary.md). Start with [docs/principles.md](docs/principles.md), [docs/org-chart.md](docs/org-chart.md) and [docs/onboarding.md](docs/onboarding.md).
 
-**Language:** the documentation is in English. The roles, their handbooks and exams, the test companies and the meeting outputs are currently in Czech, and so are the internal design notes (`docs/plan.md`, `docs/navrh-*.md`).
+**Language:** everything in the repo is in English. The board talks to you in your own language. The handbooks cover running a business in the Czech Republic (Czech tax, labor and data protection law), so elsewhere the legal and tax chapters need local replacements. The exam results in the repo come from the original Czech version of the roles; the English version has not been re-examined yet.
 
 Author: Ondřej Steiger.

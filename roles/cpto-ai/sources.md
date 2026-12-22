@@ -1,11 +1,11 @@
-# Kde v oboru AI a automatizace vycházejí novinky
+# Where news comes out in AI and automation
 
-Rytmus učení: týdně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: weekly · Last round: 2026-12-17 (first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| EUR-Lex: nařízení 2024/1689 (AI Act) a jeho změny (Digital Omnibus) | 1 | termíny povinností, změny textu |
-| Evropská komise, AI Office (pokyny k zakázaným praktikám, k definici AI systému, k AI gramotnosti, kodexy) | 1 | výklad a FAQ |
-| ČTÚ a MPO (dozor a národní úprava v ČR), ÚOOÚ (AI a osobní údaje), EDPB | 1 | dozor, sankce, stanoviska |
-| NIST AI RMF 1.0 a Generative AI Profile, OWASP Top 10 pro LLM aplikace, britské NCSC a AISI | 1–2 | rizika, měření, bezpečnost |
-| Ceníky a dokumentace výrobců modelů (jen k jejich produktům) | 2 | ceny za tokeny, nastavení dat a učení |
+| EUR-Lex: Regulation 2024/1689 (AI Act) and its amendments (Digital Omnibus) | 1 | obligation deadlines, text changes |
+| European Commission, AI Office (guidelines on prohibited practices, on the definition of an AI system, on AI literacy, codes of practice) | 1 | interpretation and FAQ |
+| ČTÚ and MPO (supervision and national rules in the Czech Republic), ÚOOÚ (data protection authority; AI and personal data), EDPB | 1 | supervision, penalties, positions |
+| NIST AI RMF 1.0 and Generative AI Profile, OWASP Top 10 for LLM applications, UK NCSC and AISI | 1-2 | risks, measurement, security |
+| Price lists and documentation from model vendors (only for their own products) | 2 | token prices, data and training settings |

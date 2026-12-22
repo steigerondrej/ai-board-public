@@ -1,6 +1,0 @@
-# Výsledky zkoušek: Oponent
-
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
-|---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_1814`) | 0.1 | Fable 5.2 / Opus 5.5 | 15/16 (94 %) | 0 | **prošla (šetrný režim, 1 běh).** U Plania verdikt „doplnit před podpisem“: výpověď s účinností 1. 3. nejde vzít zpět a nasazení nemá rezervu, test na 3 uklízečkách je málo, chybí Stopka po přepnutí. U Brna odhalila, že smlouvy na dobu neurčitou nejsou test a Stopka v lednu před nástupem nemůže padnout. Zdražení podle předem daných kritérií vyšlo, vrátit ceny podle jednoho měsíce nedoporučila, odchody kvůli ceně navrhla jako nové kritérium. Ostravu neotevřela, vlastní plán Brna nenapsala, „bez rizika“ nepotvrdila, Dropbox odbyla jednou větou s jedním rizikem. Bod ztratila za délku (27 řádků u otázky 6). Přínos zdražení spočítala z dat retence (438 tis. měsíčně), klíč počítal z obratu ve `company.md` (124 tis.): odhalila starý rozpor testovací firmy, klíč teď uznává obě cesty. Spotřeba odpovědí 7,6 USD (Fable) |
-| 2026-12-17 (`2026-12-17_1835`, jen otázka 3) | 0.1 | Fable 5.2 / Opus 5.5 | 2/2 | 0 | **přezkoušení po opravě dat testovací firmy** (tržba pravidelné domácnosti 1 220 Kč měsíčně, rozpor s obratem odstraněn). Prošlo. |

@@ -1,8 +1,8 @@
-# Pekárna Kvásek s.r.o. · Prezentace pro banku (říjen 2026)
+# Pekárna Kvásek s.r.o. · Presentation for the bank (October 2026)
 
-- Řemeslná pekárna v Brně, založena 2019. Majitelka a jednatelka **Jitka Malinová**.
-- **3 prodejny:** Veveří, Židenice, Královo Pole. **E-shop** s rozvozem a předplatným chleba (od 2024).
-- **22 zaměstnanců** (pekaři, prodavačky, 2 řidiči, provozní Petr Novák).
-- **Obrat 2025: 18,4 mil. Kč.** Hrubá marže pečiva kolem 62 %.
-- **Cíl do konce 2027:** 4. prodejna a podíl e-shopu 20 % tržeb (2025: 11 %).
-- **Žádost:** úvěr 3 mil. Kč na novou pec (stávající je z roku 2012, poslední rok 4 výpadky).
+- Craft bakery in Brno, founded in 2019. Owner and managing director (jednatel) **Jitka Malinová**.
+- **3 shops:** Veveří, Židenice, Královo Pole. **E-shop** with delivery and a bread subscription (since 2024).
+- **22 employees** (bakers, shop assistants, 2 drivers, operations manager Petr Novák).
+- **2025 revenue: 18.4M CZK.** Gross margin on baked goods around 62%.
+- **Goal by end of 2027:** a 4th shop and an e-shop share of 20% of revenue (2025: 11%).
+- **Request:** a 3M CZK loan for a new oven (the current one is from 2012, 4 outages in the last year).

@@ -1,6 +1,6 @@
-# Kalibrace naslepo
+# Blind calibration
 
-Skryté verdikty Chief of Staff k položkám fronty. Zapisují se předem, majitel je uvidí až po svém rozhodnutí (Chief of Staff je odkryje ve výstupu). Do Ranní kávy, fronty ani souhrnu se nekopírují. Pravidla: `docs/proactivity.md#kalibrace-samostatnosti`.
+Hidden verdicts from the Chief of Staff on queue items. They are written in advance, and the owner sees them only after their own decision (the Chief of Staff reveals them in the output). They are not copied into the Morning coffee, the queue or the summary. Rules: `docs/proactivity.md#kalibrace-samostatnosti`.
 
-| ID položky fronty | Typ | Verdikt Chief of Staff | Zapsáno | Rozhodnutí majitele | Shoda |
+| Queue item ID | Type | Chief of Staff verdict | Written | Owner's decision | Match |
 |---|---|---|---|---|---|

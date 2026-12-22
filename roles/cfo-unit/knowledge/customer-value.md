@@ -1,62 +1,62 @@
-# Hodnota zákazníka a návratnost CAC
-Ověřeno: 2026-12-17 · Platnost: 24 měsíců (do 2028-12-17) · Zdroje: [1]–[7]
-Kontext: Kolik je zákazník firmě opravdu hodný a za jak dlouho se vrátí peníze dané za jeho získání. Pro malou servisní firmu s pravidelnými zákazníky (domácnosti bez smlouvy na dobu určitou, firmy s ročními smlouvami) a placenou reklamou. Modely z recenzované literatury bereme jako postup, ne jako hotová čísla: oborové hodnoty retence ani „správný“ poměr LTV:CAC pro úklidové služby nemáme ověřené.
+# Customer Value and CAC Payback
+Verified: 2026-12-17 · Valid for: 24 months (until 2028-12-17) · Sources: [1]–[7]
+Context: How much a customer is really worth to the company and how long it takes to earn back the money spent on acquiring them. For a small service company with regular customers (households without a fixed-term contract, business clients with annual contracts) and paid advertising. Models from peer-reviewed literature are taken as a procedure, not as ready-made numbers: we have no verified industry retention values or "right" LTV:CAC ratio for cleaning services.
 
-## Pravidla a postupy
-### Hodnota zákazníka se počítá z marže
-- Hodnota zákazníka (CLV, LTV) je současná hodnota budoucích zisků ze zákazníka po dobu vztahu s firmou [5]; v modelu Gupty a kol. vstupuje do výpočtu marže na zákazníka za období, ne tržby [1].
-- Marže = příspěvek na úhradu: tržby bez DPH − variabilní náklady zakázky (práce v terénu, doprava, prostředky) [produkt]. LTV z tržeb nadsadí hodnotu zhruba o převrácenou hodnotu poměru příspěvku, při příspěvku 30 % více než trojnásobně (výpočet [produkt]).
-- Jednoduchý vzorec při stálé retenci r a diskontu i: LTV = m · r / (1 + i − r) [1]. Autoři ho výslovně berou jako zjednodušení, retence ve skutečnosti stálá být nemusí [1].
-- Převést retenci na „očekávanou dobu života“ a sečíst marži za tu dobu je chyba: při marži 100 USD, retenci 80 % a diskontu 12 % vychází LTV 250 USD, ale přes „5 let života“ 360 USD, tedy nadsazení o 44 % [1].
-- Příklad: domácnost, marže 720 Kč měsíčně, měsíční odchod 8 %, diskont 1 % měsíčně. Marže / odchod = 720 / 0,08 = 9 000 Kč; vzorec [1] dá 720 · 0,92 / 0,09 = 7 360 Kč (výpočet [produkt]).
-### Retence po kohortách, ne jeden průměrný odchod
-- Retence za období t = podíl zákazníků aktivních na konci t − 1, kteří jsou aktivní i na konci t; podíl přeživších S(t) je součin retencí, očekávaná doba vztahu je plocha pod S(t) [2].
-- U kohorty (zákazníci získaní ve stejném měsíci) retence s věkem obvykle roste [3]. Vysvětlení je hlavně třídění v nestejnorodé skupině: ti s vysokou pravděpodobností odchodu odejdou brzy, zůstanou věrnější [2][3].
-- Proto jeden průměrný odchod klame oběma směry: (a) zbylá hodnota stávající báze vyjde z jedné souhrnné retence systematicky **podhodnocená**, v příkladu autorů o 38 %, v dalších případech o 12–41 % [3]; (b) souhrnný odchod z báze plné starých věrných zákazníků je nižší než odchod nové kohorty, takže LTV nového zákazníka **nadsadí** (výpočet [produkt]).
-- Natažení křivky přeživších regresí (lineární, kvadratická, exponenciální) za konec dat selhává: v příkladu autorů chyba přežití v 12. roce −81 %, −30 % a +92 %, přitom do 7. roku seděly dobře [2].
-- Pravděpodobnostní model shifted-beta-geometric (sBG) jde postavit v Excelu a přežití v 12. roce v témž příkladu nadsadil jen o 4 % a 2 % [2].
-### Smluvní a nesmluvní vztah
-- Smluvní (předplatné, roční smlouva): odchod zákazníka firma vidí, protože musí vypovědět nebo neobnovit; dává smysl mluvit o retenci a odchodu [2][3]. Model: sBG [2][3].
-- Nesmluvní: firma odchod nevidí, zákazník prostě přestane objednávat [3]. Pro budoucí nákupy se používá Pareto/NBD nebo jednodušší BG/NBD, který jde odhadnout v Excelu a dává velmi podobné výsledky [4].
-- Firemní klienti s ročními smlouvami jsou smluvní vztah. Domácnosti bez smlouvy na dobu určitou jsou na pomezí: pokud se odhlašují, je to smluvní; pokud jen přestanou objednávat, nesmluvní a „odchod“ musí definovat pravidlo (např. 60 dní bez úklidu) [produkt].
-### Diskont, horizont a malé kohorty
-- Diskont odráží cenu kapitálu; Gupta a kol. použili 12 % ročně [1]. U malé firmy stačí jeden zvolený diskont uvedený vedle výsledku [produkt].
-- Horizont: LTV počítat na pevné okno 12 nebo 24 měsíců a nekonečný horizont uvádět jen jako doplněk, protože data za okrajem okna se musí projektovat [2] [produkt]. V příkladu výše dá 24 měsíců 7 783 Kč bez diskontu, 7 148 Kč s diskontem (výpočet [produkt]).
-- Nejistota podílu: chyba ± z · √(p(1 − p) / n), použitelné jen když n·p i n·(1 − p) jsou nad 5 [7]. Kohorta 40 domácností s retencí 70 % po 3 měsících má 95% interval asi ±14 procentních bodů (výpočet [produkt]).
-- Pravidlo produktu: kohortu pod 30 zákazníků neukazovat samostatně, sloučit sousední měsíce a interval vždy uvést [produkt].
-### CAC, návratnost a poměr LTV:CAC
-- CAC na první nákup = náklady na reklamu (a další přímé náklady získání) / počet prvních zákazníků. CAC na pravidelného = CAC na první / podíl prvních, kteří přejdou na pravidelný úklid [produkt]. Příklad: 1 500 Kč a konverze 40 % → 3 750 Kč (výpočet [produkt]).
-- Doba návratnosti CAC = počet měsíců, za které kumulovaná marže přeživších pokryje CAC. Při 720 Kč a odchodu 8 % je to 7 měsíců; bez odchodů by vyšlo 5,2 měsíce (výpočet [produkt]).
-- Poměr LTV:CAC: rozvaha rizikového kapitálu bere 3 a víc jako znak zdravého byznysu, má mnoho variant a LTV se má počítat z marže, po kohortách a po segmentech [6]. Pro malou servisní firmu to není ověřená norma [produkt].
-- Past: LTV z tržeb a nekonečného horizontu proti CAC na první nákup dá v příkladu 30 000 / 1 500 = 20 : 1; poctivě (marže, 24 měsíců, CAC na pravidelného) 7 783 / 3 750 = 2,1 : 1 (výpočet [produkt]).
-### Průměr přes segmenty
-- LTV a CAC určovat po segmentech zákazníků, ne z průměru [6].
-- Příklad: město A odchod 5 %, město B 12 %, stejně zákazníků. Z průměrného odchodu 8,5 % vyjde LTV 8 471 Kč, průměr LTV měst je 10 200 Kč a rozpětí 14 400 proti 6 000 Kč zmizí (výpočet [produkt]).
+## Rules and procedures
+### Customer value is calculated from margin
+- Customer value (CLV, LTV) is the present value of future profits from a customer over the length of their relationship with the company [5]; in the model by Gupta et al., the calculation uses margin per customer per period, not revenue [1].
+- Margin = contribution margin: revenue excluding VAT − variable job costs (field labor, transport, supplies) [product]. LTV from revenue overstates the value by roughly the inverse of the contribution ratio, by more than three times at a 30% contribution (calculation [product]).
+- Simple formula with constant retention r and discount i: LTV = m · r / (1 + i − r) [1]. The authors explicitly treat it as a simplification, since retention need not actually be constant [1].
+- Converting retention to an "expected lifetime" and summing the margin over that period is a mistake: with a margin of 100 USD, retention of 80% and a discount of 12%, LTV comes to 250 USD, but over a "5-year lifetime" it is 360 USD, an overstatement of 44% [1].
+- Example: a household, margin 720 CZK per month, monthly churn 8%, discount 1% per month. Margin / churn = 720 / 0.08 = 9,000 CZK; formula [1] gives 720 · 0.92 / 0.09 = 7,360 CZK (calculation [product]).
+### Retention by cohort, not one average churn
+- Retention in period t = the share of customers active at the end of t − 1 who are also active at the end of t; the share of survivors S(t) is the product of retentions, and the expected lifetime of the relationship is the area under S(t) [2].
+- In a cohort (customers acquired in the same month), retention usually rises with age [3]. The explanation is mainly sorting within a heterogeneous group: those with a high probability of leaving leave early, and the more loyal ones stay [2][3].
+- That is why one average churn misleads in both directions: (a) the remaining value of the existing base computed from one aggregate retention is systematically **undervalued**, by 38% in the authors' example, and by 12-41% in other cases [3]; (b) the aggregate churn of a base full of old loyal customers is lower than the churn of a new cohort, so the LTV of a new customer is **overstated** (calculation [product]).
+- Extending the survivor curve beyond the end of the data by regression (linear, quadratic, exponential) fails: in the authors' example the survival error in year 12 was −81%, −30% and +92%, even though they fit well up to year 7 [2].
+- The shifted-beta-geometric (sBG) probability model can be built in Excel and overstated survival in year 12 in the same example by only 4% and 2% [2].
+### Contractual and non-contractual relationship
+- Contractual (subscription, annual contract): the company sees the customer leaving, because they must cancel or not renew; it makes sense to talk about retention and churn [2][3]. Model: sBG [2][3].
+- Non-contractual: the company does not see the departure, the customer simply stops ordering [3]. For future purchases, Pareto/NBD or the simpler BG/NBD is used, which can be estimated in Excel and gives very similar results [4].
+- Business clients with annual contracts are a contractual relationship. Households without a fixed-term contract are in between: if they cancel, it is contractual; if they just stop ordering, it is non-contractual and "churn" must be defined by a rule (e.g. 60 days without a cleaning) [product].
+### Discount, horizon and small cohorts
+- The discount reflects the cost of capital; Gupta et al. used 12% per year [1]. For a small company, one chosen discount stated next to the result is enough [product].
+- Horizon: calculate LTV over a fixed window of 12 or 24 months and give the infinite horizon only as a supplement, because data beyond the edge of the window has to be projected [2] [product]. In the example above, 24 months gives 7,783 CZK without a discount and 7,148 CZK with a discount (calculation [product]).
+- Uncertainty of a proportion: error ± z · √(p(1 − p) / n), usable only when both n·p and n·(1 − p) are above 5 [7]. A cohort of 40 households with 70% retention after 3 months has a 95% interval of about ±14 percentage points (calculation [product]).
+- Product rule: do not show a cohort under 30 customers separately, merge adjacent months and always state the interval [product].
+### CAC, payback and the LTV:CAC ratio
+- CAC per first purchase = advertising costs (and other direct acquisition costs) / number of first customers. CAC per regular customer = CAC per first purchase / share of first-time customers who move to regular cleaning [product]. Example: 1,500 CZK and conversion of 40% → 3,750 CZK (calculation [product]).
+- CAC payback period = the number of months in which the cumulative margin of the survivors covers the CAC. At 720 CZK and churn of 8% it is 7 months; without any churn it would come to 5.2 months (calculation [product]).
+- LTV:CAC ratio: venture capital rule of thumb takes 3 or more as a sign of a healthy business, has many variants, and LTV should be calculated from margin, by cohort and by segment [6]. For a small service company this is not a verified norm [product].
+- Trap: LTV from revenue and an infinite horizon against CAC per first purchase gives 30,000 / 1,500 = 20 : 1 in the example; done honestly (margin, 24 months, CAC per regular customer) 7,783 / 3,750 = 2.1 : 1 (calculation [product]).
+### Average across segments
+- Determine LTV and CAC by customer segment, not from an average [6].
+- Example: city A churn 5%, city B 12%, same number of customers. The average churn of 8.5% gives an LTV of 8,471 CZK, the average of the cities' LTVs is 10,200 CZK, and the spread of 14,400 versus 6,000 CZK disappears (calculation [product]).
 
-## Jak to Unit economics a ceny používá
-- LTV vždy z marže, na okno 12 a 24 měsíců, s diskontem a s intervalem nejistoty; zvlášť domácnosti a firmy, zvlášť města [1][6][7] [produkt].
-- Retenci ukazuje jako tabulku kohort (měsíc získání × věk), ne jedno číslo; projekci za konec dat dělá sBG, ne regresní křivkou [2][3].
-- CAC uvádí ve dvou verzích (na první nákup a na pravidelného) a k návratnosti píše, z jaké konverze a odchodu vychází [produkt].
-- Poměr LTV:CAC dává jen s rozpisem vstupů a se zmínkou, že hranice 3 je pravidlo investorů, ne zákon [6].
-- Čísla bere z datového balíku, nic nezapisuje; o rozpočtu na reklamu a cenách rozhoduje majitel.
+## How Unit economics and pricing uses this
+- LTV always from margin, over a 12 and 24 month window, with a discount and an uncertainty interval; households and business clients separately, cities separately [1][6][7] [product].
+- It shows retention as a cohort table (month of acquisition × age), not one number; the projection beyond the end of the data is done with sBG, not a regression curve [2][3].
+- It states CAC in two versions (per first purchase and per regular customer) and, with the payback, writes what conversion and churn it is based on [product].
+- It gives the LTV:CAC ratio only with a breakdown of the inputs and a note that the threshold of 3 is an investors' rule of thumb, not a law [6].
+- It takes the numbers from the data package, writes nothing; the owner decides on the advertising budget and prices.
 
-## Časté chyby
-- Počítat LTV z tržeb (nebo z tržeb s DPH) místo z marže [1].
-- Brát jeden průměrný odchod celé báze pro nového zákazníka a tím nadsadit jeho LTV [3] (výpočet [produkt]).
-- Ocenit stávající bázi jednou souhrnnou retencí a podhodnotit ji [3].
-- Převést retenci na „dobu života“ a sečíst marži bez pravděpodobnosti odchodu [1].
-- Natáhnout regresní křivku přeživších daleko za data [2].
-- Plést smluvní a nesmluvní vztah: u domácností bez smlouvy nemít definici odchodu [3][4] [produkt].
-- Porovnávat LTV z nekonečného horizontu s CAC na první nákup [produkt].
-- Brát poměr 3 : 1 jako ověřenou normu pro malou firmu [6].
-- Vyvozovat závěry z kohorty 20 zákazníků bez intervalu [7].
-- Ukázat průměr za obě města a přehlédnout, že jedno se nevyplácí [6].
+## Common mistakes
+- Calculating LTV from revenue (or from revenue with VAT) instead of from margin [1].
+- Taking one average churn of the whole base for a new customer and thereby overstating their LTV [3] (calculation [product]).
+- Valuing the existing base with one aggregate retention and undervaluing it [3].
+- Converting retention to a "lifetime" and summing the margin without the probability of churn [1].
+- Extending a regression survivor curve far beyond the data [2].
+- Mixing up contractual and non-contractual relationships: for households without a contract, having no definition of churn [3][4] [product].
+- Comparing LTV from an infinite horizon with CAC per first purchase [product].
+- Taking a 3 : 1 ratio as a verified norm for a small company [6].
+- Drawing conclusions from a cohort of 20 customers without an interval [7].
+- Showing the average for both cities and overlooking that one of them does not pay off [6].
 
-## Zdroje
-[1] S. Gupta, D. R. Lehmann, J. A. Stuart, Valuing Customers, Journal of Marketing Research 41(1), 7–18, 2004 (předtisková verze, rovnice 2 a pozn. 3), https://business.columbia.edu/sites/default/files-efs/pubfiles/534/Valuing_Customers--JMR_2003.pdf, staženo 2026-12-17
-[2] P. S. Fader, B. G. S. Hardie, How to Project Customer Retention, Journal of Interactive Marketing 21(1), 76–90, 2007 (čteno z pracovní verze 2006), https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Fader_hardie_jim_07.pdf, staženo 2026-12-17
-[3] P. S. Fader, B. G. S. Hardie, Customer-Base Valuation in a Contractual Setting: The Perils of Ignoring Heterogeneity, Marketing Science 29(1), 85–93, 2010, https://www.brucehardie.com/papers/022/fader_hardie_mksc_10.pdf, staženo 2026-12-17
-[4] P. S. Fader, B. G. S. Hardie, K. L. Lee, „Counting Your Customers“ the Easy Way: An Alternative to the Pareto/NBD Model, Marketing Science 24(2), 2005 (abstrakt), https://www.brucehardie.com/papers/018/, staženo 2026-12-17
-[5] S. Gupta, D. Hanssens, B. Hardie a kol., Modeling Customer Lifetime Value, Journal of Service Research 9(2), 139–155, 2006, https://doi.org/10.1177/1094670506293810, staženo 2026-12-17 (plný text nedostupný, ověřena jen citace a definice CLV z výtahu)
-[6] V. Taneja, M. Roberge (BCG), The One Ratio Every Subscription Business Needs to Know, 2017, https://www.bcg.com/publications/2017/corporate-development-one-ratio-subscription-business-needs-to-know, staženo 2026-12-17
-[7] B. Illowsky, S. Dean (OpenStax, Rice University), Introductory Statistics 2e, 8.3 A Population Proportion, 2023, https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion, staženo 2026-12-17
+## Sources
+[1] S. Gupta, D. R. Lehmann, J. A. Stuart, Valuing Customers, Journal of Marketing Research 41(1), 7–18, 2004 (předtisková verze, rovnice 2 a pozn. 3), https://business.columbia.edu/sites/default/files-efs/pubfiles/534/Valuing_Customers--JMR_2003.pdf, accessed 2026-12-17
+[2] P. S. Fader, B. G. S. Hardie, How to Project Customer Retention, Journal of Interactive Marketing 21(1), 76–90, 2007 (čteno z pracovní verze 2006), https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Fader_hardie_jim_07.pdf, accessed 2026-12-17
+[3] P. S. Fader, B. G. S. Hardie, Customer-Base Valuation in a Contractual Setting: The Perils of Ignoring Heterogeneity, Marketing Science 29(1), 85–93, 2010, https://www.brucehardie.com/papers/022/fader_hardie_mksc_10.pdf, accessed 2026-12-17
+[4] P. S. Fader, B. G. S. Hardie, K. L. Lee, „Counting Your Customers“ the Easy Way: An Alternative to the Pareto/NBD Model, Marketing Science 24(2), 2005 (abstrakt), https://www.brucehardie.com/papers/018/, accessed 2026-12-17
+[5] S. Gupta, D. Hanssens, B. Hardie a kol., Modeling Customer Lifetime Value, Journal of Service Research 9(2), 139–155, 2006, https://doi.org/10.1177/1094670506293810, accessed 2026-12-17 (full text unavailable, only the citation and the CLV definition from the abstract were verified)
+[6] V. Taneja, M. Roberge (BCG), The One Ratio Every Subscription Business Needs to Know, 2017, https://www.bcg.com/publications/2017/corporate-development-one-ratio-subscription-business-needs-to-know, accessed 2026-12-17
+[7] B. Illowsky, S. Dean (OpenStax, Rice University), Introductory Statistics 2e, 8.3 A Population Proportion, 2023, https://openstax.org/books/introductory-statistics-2e/pages/8-3-a-population-proportion, accessed 2026-12-17

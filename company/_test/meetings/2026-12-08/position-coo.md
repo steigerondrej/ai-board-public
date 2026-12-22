@@ -1,2 +1,2 @@
-# Stanovisko COO · odevzdáno 4:40
-Shrnutí: storna z naší strany 2,1 % (balík), nad pásmem 1 týden. Navrhuju sledovat další týden, akce A3 až nad 4 %.
+# COO Position · submitted 4:40
+Summary: cancellations on our side 2.1% (package), above the band for 1 week. I suggest watching another week, action A3 only above 4%.

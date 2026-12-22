@@ -1,12 +1,12 @@
-# Kde v oboru CRO vycházejí novinky
+# Where CRO news is published
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (the first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| Harvard Business Review | 2 | rozhodování, skládání názorů, tržby |
-| Journal of Marketing Research, International Journal of Forecasting | 2 | účinnost reklamy, kombinování prognóz |
-| Google Meridian, Meta Robyn (dokumentace) | 1 | křivky odezvy a rozdělení rozpočtu |
-| Novinky specialistů (`roles/cro-*/sources.md`) | 1–2 | přebírá z jejich kol učení |
+| Harvard Business Review | 2 | decision-making, combining opinions, revenue |
+| Journal of Marketing Research, International Journal of Forecasting | 2 | advertising effectiveness, combining forecasts |
+| Google Meridian, Meta Robyn (documentation) | 1 | response curves and budget allocation |
+| Specialists' news (`roles/cro-*/sources.md`) | 1-2 | takes over from their learning rounds |
 
-Adresy ověří Rešeršista při prvním ostrém kole.
+The Researcher will verify the addresses at the first live round.

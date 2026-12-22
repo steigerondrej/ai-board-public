@@ -1,5 +1,5 @@
-# Nástroje, které smí board použít při běhu bez tebe (ranní káva, porada), navíc k základu
-# (čtení, zápis do složky firmy, agenti, Python). Jeden vzor na řádek. Jen čtení dat!
-# Příklady (vyplní Průvodce při napojení podle tvých konektorů):
+# Tools the board may use when running without you (Morning coffee, board meeting), in addition to the base set
+# (reading, writing to the company folder, agents, Python). One pattern per line. Read-only data access only!
+# Examples (filled in by the Guide during connecting, based on your connectors):
 # mcp__supabase__execute_sql
 # mcp__google-ads__search

@@ -1,5 +1,5 @@
-# KPI a anomálie (týden 8.–14. 12.)
-- Storna celkem 4,6 % jsou hlavně změna definice od 1. 12. (přeplánování nad 2 h); po staru asi 2,8 %, Praha 1,8 % v normálu.
-- **Spouštěč A3 je formálně splněný a běží automaticky.** Doporučuji ho pozastavit, dokud majitel nerozhodne, jestli práh 4 % platí pro novou definici.
-- **Brno je skutečný signál:** storna (stará definice) 8 týdnů nad normálem, asi 8 %; hodnocení 4,76 → 4,40; zakázky 168 → 144 za 12 týdnů. Začalo to po odchodu 2 stálých uklízeček (15. 9., 20. 10.).
-- Leden −30 % je sezóna (předchozí roky −31 a −28 %).
+# KPIs and anomalies (week 8-14 Dec)
+- Total cancellations 4.6% are mainly due to the definition change as of 1 Dec (rescheduling over 2 h); on the old definition about 2.8%, Prague 1.8% is normal.
+- **Trigger A3 is formally met and runs automatically.** I recommend pausing it until the owner decides whether the 4% threshold applies to the new definition.
+- **Brno is a real signal:** cancellations (old definition) 8 weeks above normal, about 8%; rating 4.76 → 4.40; orders 168 → 144 over 12 weeks. It started after 2 regular cleaners left (15 Sep, 20 Oct).
+- January −30% is seasonal (previous years −31 and −28%).

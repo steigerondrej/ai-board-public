@@ -1,4 +1,4 @@
-# Skóre rolí
+# Role scoreboard
 
-| Role | Doporučení přijatá | Vyhodnocená | Splněno | Částečně | Nesplněno | Poslední chyba |
+| Role | Recommendations accepted | Evaluated | Met | Partially | Not met | Last mistake |
 |---|---|---|---|---|---|---|

@@ -1,57 +1,57 @@
-# Manažerská výsledovka
-Ověřeno: 2026-12-17 · Platnost: 12 měsíců (do 2027-12-17) · Zdroje: [1]–[5]
-Kontext: Interní pohled na výsledek po segmentech (město, typ zákazníka, služba) pro malou servisní firmu, kde většinu nákladů tvoří práce. Zákonná výsledovka v druhovém členění ho neobsahuje, staví se z účetních dat a provozního systému. Neplatí jako náhrada účetní závěrky a pravidla ESMA se na s.r.o. přímo nevztahují (jsou pro emitenty cenných papírů), bereme z nich jen princip poctivého očištěného čísla.
+# Management income statement
+Verified: 2026-12-17 · Valid for: 12 months (until 2027-12-17) · Sources: [1]-[5]
+Context: An internal view of results by segment (city, customer type, service) for a small service company where most costs are labor. The statutory income statement by nature of expense does not contain it, it is built from accounting data and the operating system. It is not a substitute for financial statements, and the ESMA rules do not apply directly to a s.r.o. (they are for issuers of securities), we take from them only the principle of an honest adjusted figure.
 
-## Pravidla a postupy
-### Příspěvek na úhradu po segmentech
-- Příspěvek na úhradu (contribution margin) = tržby − variabilní náklady; poměr příspěvku = podíl ceny, který zbývá po variabilních nákladech [1].
-- Výsledovka ve formátu příspěvku: tržby − variabilní náklady = příspěvek − fixní náklady = provozní zisk [1].
-- Po segmentech se od příspěvku odečtou ještě **přímé fixní náklady segmentu** (vedoucí pobočky, pronájem skladu ve městě), výsledek je marže segmentu; společná režie (vedení, účetní, IT) se odečte až za součtem segmentů [3].
-- Přímý náklad je ten, který by zrušením segmentu zmizel; společný náklad zůstane, i když segment zmizí [3]. Co je přímé na úrovni města, může být společné na úrovni jednotlivých zákazníků v tom městě 🟡 z obecné znalosti, neověřeno.
-- U úklidové firmy nejsou mzdy pracovníků v terénu automaticky variabilní: hodinová práce na DPP se zakázkou mizí, stálý úvazek ne hned [produkt].
-### Alokace režie a její pasti
-- Relevantní jsou jen budoucí výnosy a náklady, které se mezi variantami liší; náklad, který je ve všech variantách stejný, pro rozhodnutí relevantní není [2].
-- Utopený náklad (už vynaložený) nelze ovlivnit a do rozhodnutí nepatří [2]. Náklad, kterému se dá volbou vyhnout (celý nebo zčásti), je vyhnutelný [2].
-- Při rozhodnutí o zrušení segmentu se porovná celkový provozní zisk firmy se segmentem a bez něj, nebo jednodušeji příspěvek a vyhnutelné fixní náklady segmentu [3].
-- Společná režie se rozpočítává podle vzorce (rovným dílem, podle tržeb, podle plochy) a po zrušení segmentu nezmizí, převezmou ji zbylé segmenty [3]. Alokace tak umí udělat ze ziskového segmentu ztrátový [3].
-- V učebnicovém příkladu vykazuje produktová řada provozní ztrátu jen kvůli alokaci společných nákladů; po jejím zrušení by firma přišla o celou marži řady [3].
-- Příklad: pobočka s tržbami 560 tis. Kč měsíčně, variabilní náklady 420 tis. → příspěvek 140 tis.; přímé fixní 90 tis. → marže pobočky 50 tis.; alokovaná režie 80 tis. → „ztráta“ 30 tis. Zrušením firma neušetří 30 tis., ale přijde o 50 tis. měsíčně, protože 80 tis. režie zůstane (výpočet [produkt]).
-- Kromě čísel se posuzují vazby: zda zrušení části nabídky nesníží prodej jiné části [3].
-- Přímé fixní náklady nemusí zmizet hned: výpovědní lhůty nájmu a pracovních poměrů posunou úsporu o měsíce 🟡 z obecné znalosti, neověřeno.
-### Jednorázové položky a očištěný výsledek
-- Očištěný výsledek (např. „provozní zisk bez jednorázových položek“) je ukazatel mimo rámec účetních předpisů; ESMA ho nazývá alternativní ukazatel výkonnosti (APM) [4].
-- Každý takový ukazatel má mít definici, složky a způsob výpočtu a srozumitelný název, který neklame [4].
-- Odsouhlasení: ukazatel se převede na nejbližší řádek nebo mezisoučet výkazu a každá podstatná položka rozdílu se zvlášť pojmenuje a vysvětlí [4].
-- Očištěné číslo nesmí být ukázáno výrazněji než číslo z výkazu a nesmí od něj odvádět pozornost [4].
-- Položky se nemají chybně označovat jako jednorázové, mimořádné nebo neobvyklé; co ovlivnilo minulá období a ovlivní i budoucí (např. náklady na restrukturalizaci), je jen zřídka jednorázové [4].
-- K ukazateli patří srovnání s minulým obdobím a definice se má držet v čase; při změně se vysvětlí důvod a přepočítají srovnávací údaje [4].
-- Pravidlo produktu: položka, která se ve stejné kategorii objevila ve 2 z posledních 12 měsíců (odchodné, pokuta, oprava auta, nábor), není jednorázová a do očištění nepatří [produkt].
-### Měřítka výsledovky malé servisní firmy
-- Provozní zisk = mezisoučet „* Provozní výsledek hospodaření“ z výsledovky v druhovém členění [5]; marže provozního zisku = provozní zisk / tržby (I.) [produkt].
-- Hrubá marže = (tržby − přímé náklady zakázek: práce v terénu, materiál, doprava na zakázky) / tržby; v druhovém členění není jako řádek, skládá se z položek A a D [5] [produkt].
-- Podíl práce na tržbách = (D. Osobní náklady + práce subdodavatelů z A.3 Služby) / tržby [5] [produkt]. Bez subdodávek ukazatel klesne jen tím, že firma přesune lidi z pracovních smluv na faktury [produkt].
-- Oborové srovnávací hodnoty těchto poměrů tu neuvádíme, nemáme ověřený zdroj [produkt].
+## Rules and procedures
+### Contribution margin by segment
+- Contribution margin = revenue − variable costs; contribution margin ratio = the share of the price left after variable costs [1].
+- Income statement in contribution format: revenue − variable costs = contribution margin − fixed costs = operating profit [1].
+- By segment, the **direct fixed costs of the segment** (branch manager, warehouse rent in the city) are deducted from the contribution margin, and the result is the segment margin; common overhead (management, accountant, IT) is deducted only after the sum of segments [3].
+- A direct cost is one that would disappear if the segment were closed; a common cost stays even if the segment disappears [3]. What is direct at the city level can be common at the level of individual customers in that city 🟡 from general knowledge, unverified.
+- For a cleaning company, wages of field workers are not automatically variable: hourly work under an agreement to complete a job (DPP) disappears with the job, a permanent position does not right away [product].
+### Overhead allocation and its traps
+- Only future revenues and costs that differ between the options are relevant; a cost that is the same in all options is not relevant for the decision [2].
+- A sunk cost (already incurred) cannot be influenced and does not belong in the decision [2]. A cost that can be avoided by a choice (in whole or in part) is avoidable [2].
+- When deciding whether to close a segment, compare the company's total operating profit with and without the segment, or more simply the contribution margin and the avoidable fixed costs of the segment [3].
+- Common overhead is spread by a formula (equally, by revenue, by area) and does not disappear when the segment is closed, the remaining segments take it over [3]. Allocation can thus turn a profitable segment into a loss-making one [3].
+- In the textbook example, a product line shows an operating loss only because of the allocation of common costs; after closing it, the company would lose the whole margin of the line [3].
+- Example: a branch with revenue of 560k CZK per month, variable costs of 420k → contribution margin 140k; direct fixed costs 90k → branch margin 50k; allocated overhead 80k → "loss" of 30k. By closing it, the company does not save 30k but loses 50k per month, because the 80k of overhead stays (calculation [product]).
+- Besides the numbers, the links are assessed: whether closing one part of the offer will not reduce sales of another part [3].
+- Direct fixed costs may not disappear right away: notice periods for leases and employment relationships push the saving back by months 🟡 from general knowledge, unverified.
+### One-off items and the adjusted result
+- An adjusted result (e.g. "operating profit excluding one-off items") is a measure outside the accounting rules framework; ESMA calls it an alternative performance measure (APM) [4].
+- Every such measure should have a definition, components and method of calculation, and a clear name that does not mislead [4].
+- Reconciliation: the measure is reconciled to the nearest line or subtotal of the statement and each material item of the difference is named and explained separately [4].
+- The adjusted figure must not be shown more prominently than the figure from the statement and must not distract from it [4].
+- Items should not be wrongly labeled as one-off, extraordinary or unusual; what affected past periods and will also affect future ones (e.g. restructuring costs) is only rarely one-off [4].
+- The measure comes with a comparison to the previous period and the definition should be kept consistent over time; when it changes, the reason is explained and the comparative figures are restated [4].
+- Product rule: an item that appeared in the same category in 2 of the last 12 months (severance pay, fine, car repair, hiring) is not one-off and does not belong in the adjustment [product].
+### Income statement measures for a small service company
+- Operating profit = the subtotal "* Provozní výsledek hospodaření" (operating result) from the income statement by nature of expense [5]; operating profit margin = operating profit / revenue (I.) [product].
+- Gross margin = (revenue − direct job costs: field labor, materials, transport for jobs) / revenue; in the by-nature layout it is not a line, it is put together from items A and D [5] [product].
+- Labor share of revenue = (D. Personnel costs + subcontractor labor from A.3 Services) / revenue [5] [product]. Without subcontracts the measure drops just because the company moves people from employment contracts to invoices [product].
+- We do not give industry benchmark values for these ratios here, we have no verified source [product].
 
-## Jak to Reporting a plán používá
-- Měsíční výsledovku ukazuje dvakrát: zákonný pohled (druhové členění, stejné mezisoučty jako účetní) a manažerský po segmentech (příspěvek, marže segmentu, společná režie zvlášť pod čarou) [3][5].
-- Režii mezi města a typy zákazníků nerozpočítává do marže segmentu. Pokud ji majitel chce vidět, ukáže ji jako samostatný řádek pod marží s uvedeným klíčem [3] [produkt].
-- U otázky „zrušit pobočku / zákazníka?“ počítá jen rozdíl: ztracený příspěvek proti vyhnutelným fixním nákladům a kdy úspora reálně nastane; rozhodnutí nechává majiteli [2][3].
-- Očištěný výsledek dává vždy vedle vykázaného, se stejně velkým písmem, s tabulkou odsouhlasení a kontrolou, zda se „jednorázové“ položky neopakují [4] [produkt].
-- Čísla bere z datového balíku (účetní export a provozní systém), nic nezapisuje ani neúčtuje.
+## How Reporting and plan uses this
+- It shows the monthly income statement twice: the statutory view (by nature of expense, same subtotals as the accountant) and the management view by segment (contribution margin, segment margin, common overhead separately below the line) [3][5].
+- It does not spread overhead across cities and customer types into the segment margin. If the owner wants to see it, it shows it as a separate line below the margin with the key stated [3] [product].
+- For the question "close the branch / drop the customer?" it calculates only the difference: lost contribution margin against avoidable fixed costs and when the saving actually happens; it leaves the decision to the owner [2][3].
+- It always puts the adjusted result next to the reported one, in the same font size, with a reconciliation table and a check whether the "one-off" items repeat [4] [product].
+- It takes the numbers from the data package (accounting export and operating system), it does not record or post anything.
 
-## Časté chyby
-- Zrušit segment, protože po alokaci režie vychází ve ztrátě, i když má kladnou marži segmentu [3].
-- Počítat úsporu ze zrušení včetně alokované režie, která ve skutečnosti zůstane [2][3].
-- Zahrnout do rozhodnutí utopené náklady (už koupené vybavení pobočky) [2].
-- Brát mzdy v terénu jako plně variabilní a čekat, že zmizí se zakázkou [produkt].
-- Ukázat jen očištěný zisk, bez vykázaného čísla a bez odsouhlasení [4].
-- Označit za jednorázové to, co se opakuje (nábor, odchodné, opravy, restrukturalizace) [4].
-- Měnit definici očištěného ukazatele mezi měsíci bez vysvětlení a přepočtu srovnání [4].
-- Porovnávat podíl práce mezi měsíci, kdy se změnil poměr vlastních lidí a subdodavatelů [produkt].
+## Common mistakes
+- Closing a segment because it shows a loss after overhead allocation, even though it has a positive segment margin [3].
+- Calculating the saving from closing it including allocated overhead, which in reality stays [2][3].
+- Including sunk costs in the decision (branch equipment already bought) [2].
+- Treating field wages as fully variable and expecting them to disappear with the job [product].
+- Showing only the adjusted profit, without the reported figure and without the reconciliation [4].
+- Labeling as one-off what repeats (hiring, severance pay, repairs, restructuring) [4].
+- Changing the definition of the adjusted measure between months without explanation and restating the comparison [4].
+- Comparing the labor share between months when the ratio of own people and subcontractors changed [product].
 
-## Zdroje
-[1] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 3.1 Explain Contribution Margin and Calculate Contribution Margin per Unit, Contribution Margin Ratio, and Total Contribution Margin, 2019, https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin, staženo 2026-12-17
-[2] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.1 Identify Relevant Information for Decision-Making, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making, staženo 2026-12-17
-[3] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.4 Evaluate and Determine Whether to Keep or Discontinue a Segment or Product, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-4-evaluate-and-determine-whether-to-keep-or-discontinue-a-segment-or-product, staženo 2026-12-17
-[4] ESMA (European Securities and Markets Authority), ESMA Guidelines on Alternative Performance Measures, ESMA/2015/1415, 2015-10-05 (odst. 17, 22, 25–27, 35–37, 41), https://www.esma.europa.eu/sites/default/files/library/2015/10/2015-esma-1415en.pdf, staženo 2026-12-17
-[5] Ministerstvo financí ČR, Vyhláška č. 500/2002 Sb. pro podnikatele podvojného účetnictví, příloha č. 2 (výkaz zisku a ztráty, druhové členění), aktuální znění, https://www.zakonyprolidi.cz/cs/2002-500, staženo 2026-12-17
+## Sources
+[1] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 3.1 Explain Contribution Margin and Calculate Contribution Margin per Unit, Contribution Margin Ratio, and Total Contribution Margin, 2019, https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin, accessed 2026-12-17
+[2] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.1 Identify Relevant Information for Decision-Making, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making, accessed 2026-12-17
+[3] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.4 Evaluate and Determine Whether to Keep or Discontinue a Segment or Product, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-4-evaluate-and-determine-whether-to-keep-or-discontinue-a-segment-or-product, accessed 2026-12-17
+[4] ESMA (European Securities and Markets Authority), ESMA Guidelines on Alternative Performance Measures, ESMA/2015/1415, 2015-10-05 (para. 17, 22, 25-27, 35-37, 41), https://www.esma.europa.eu/sites/default/files/library/2015/10/2015-esma-1415en.pdf, accessed 2026-12-17
+[5] Ministerstvo financí ČR, Vyhláška č. 500/2002 Sb. pro podnikatele podvojného účetnictví, příloha č. 2 (výkaz zisku a ztráty, druhové členění), aktuální znění, https://www.zakonyprolidi.cz/cs/2002-500, accessed 2026-12-17

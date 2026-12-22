@@ -1,5 +1,5 @@
-# Changelog: AI a automatizace
+# Changelog: AI and automation
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cpto.md`): mandát (čím a za kolik, kvalita a bezpečnost AI, AI Act pro uživatele AI; hranice s `coo-procesy`, `cfo-pravo`, `coo-lide`, `cpto-it`, `cro-kreativa`), postup, výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 3 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík `company/_test/materials-ai/` (AI nástroje, které lidé už používají, pilot chatbota s ukázkami chyb, hodnocení úklidu z fotek, AI dispečer, náklady na tokeny) a pasti P-AI1 až P-AI8.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cpto.md`): mandate (what with and for how much, AI quality and safety, AI Act for AI users; boundaries with `coo-processes`, `cfo-legal`, `coo-people`, `cpto-it`, `cro-creative`), procedure, output (position up to 30 lines, short query up to 20), handbook of 3 chapters, card, exam in sparing mode (8 questions, 1 run).
+- Test company: data package `company/_test/materials-ai/` (AI tools people already use, chatbot pilot with examples of errors, cleaning rating from photos, AI dispatcher, token costs) and traps P-AI1 to P-AI8.

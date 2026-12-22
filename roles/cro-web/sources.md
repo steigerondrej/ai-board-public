@@ -1,14 +1,14 @@
-# Kde v oboru Web a konverze vycházejí novinky
+# Where news appears in the Web and conversion field
 
-Rytmus učení: měsíčně · Poslední kolo: 2026-12-16 (první, při stavbě role)
+Learning rhythm: monthly · Last round: 2026-12-16 (first, when the role was built)
 
-| Zdroj | Úroveň | Co tam hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| Baymard Institute (baymard.com) | 2 | výzkum formulářů, objednávek, mobilu |
-| Nielsen Norman Group (nngroup.com) | 2 | použitelnost, formuláře, výzkumné metody |
-| web.dev a Google Search Central | 1 | Core Web Vitals, změny metrik, page experience |
-| W3C WAI (w3.org/WAI) | 1 | WCAG, nové verze a výklady |
-| MPO, ČOI, EUR-Lex | 1 | zákon 424/2023 Sb., Akt o přístupnosti, dozor |
-| Kohavi a kol., sborníky KDD | 2 | metodika experimentů (čtvrtletně) |
+| Baymard Institute (baymard.com) | 2 | research on forms, checkout, mobile |
+| Nielsen Norman Group (nngroup.com) | 2 | usability, forms, research methods |
+| web.dev and Google Search Central | 1 | Core Web Vitals, metric changes, page experience |
+| W3C WAI (w3.org/WAI) | 1 | WCAG, new versions and interpretations |
+| MPO, ČOI (trade inspection), EUR-Lex | 1 | Act No. 424/2023 Coll., Accessibility Act, supervision |
+| Kohavi et al., KDD proceedings | 2 | experiment methodology (quarterly) |
 
-Adresy ověří Rešeršista při prvním ostrém kole.
+The Researcher will verify the addresses in the first live round.

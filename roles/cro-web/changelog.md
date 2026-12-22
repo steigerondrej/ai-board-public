@@ -1,5 +1,5 @@
-# Changelog: Web a konverze
+# Changelog: Web and conversion
 
-## 0.1 (16. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cro.md`): mandát, postup, výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 4 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík webu `company/_test/materials-web/` (formulář po krocích a zařízeních, Core Web Vitals, běžící A/B test, reklama a landing page Brno) a pasti P-W1 až P-W3.
+## 0.1 (16 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cro.md`): mandate, procedure, output (position up to 30 lines, short query up to 20), handbook with 4 chapters, card, exam in lenient mode (8 questions, 1 run).
+- Test company: data package for the website `company/_test/materials-web/` (form by steps and devices, Core Web Vitals, running A/B test, ad and landing page Brno) and traps P-W1 to P-W3.

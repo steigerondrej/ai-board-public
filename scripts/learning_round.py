@@ -1,68 +1,68 @@
 #!/usr/bin/env python3
-"""Které role mají kolo učení na řadě (podle rytmu a posledního kola v roles/<role>/sources.md).
+"""Which roles are due for a learning round (by rhythm and last round in roles/<role>/sources.md).
 
-    python3 scripts/learning_round.py splatne [RRRR-MM-DD]          # JSON: role na řadě, nejdřív nejvíc po termínu
-    python3 scripts/learning_round.py zapsat <role> [RRRR-MM-DD]     # po kole: přepíše „Poslední kolo“
+    python3 scripts/learning_round.py due [YYYY-MM-DD]          # JSON: roles due, most overdue first
+    python3 scripts/learning_round.py record <role> [YYYY-MM-DD]     # after a round: rewrites "Last round"
 
-Rytmus: týdně 7 dní, měsíčně 30, čtvrtletně 91, pololetně 182. Kapitoly po platnosti
-(„Ověřeno: … · Platnost: N měsíců“) dělají roli splatnou i před termínem rytmu.
+Rhythm: weekly 7 days, monthly 30, quarterly 91, half-yearly 182. Expired chapters
+("Verified: ... · Valid for: N months") make a role due even before its rhythm deadline.
 """
 import datetime as dt, json, pathlib, re, sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
-DNY = [("týdně", 7), ("měsíčně", 30), ("čtvrtletně", 91), ("pololetně", 182)]
-HLAVA = re.compile(r"Rytmus učení:\s*(?P<r>[^·\n]+)·\s*Poslední kolo:\s*(?P<d>\d{4}-\d{2}-\d{2})")
+DAYS = [("weekly", 7), ("monthly", 30), ("quarterly", 91), ("half-yearly", 182)]
+HEADER = re.compile(r"Learning rhythm:\s*(?P<r>[^·\n]+)·\s*Last round:\s*(?P<d>\d{4}-\d{2}-\d{2})")
 
 
-def plus_mesice(d, m):
+def plus_months(d, m):
     y, mm = divmod(d.month - 1 + m, 12)
     return dt.date(d.year + y, mm + 1, min(d.day, 28))
 
 
-def po_platnosti(role, dnes):
+def expired(role, today):
     out = []
     for f in sorted((REPO / "roles" / role / "knowledge").glob("*.md")):
-        m = re.search(r"Ověřeno:\s*(\d{4}-\d{2}-\d{2})\s*·\s*Platnost:\s*(\d+)\s*měs", f.read_text())
-        if m and plus_mesice(dt.date.fromisoformat(m.group(1)), int(m.group(2))) <= dnes:
+        m = re.search(r"Verified:\s*(\d{4}-\d{2}-\d{2})\s*·\s*Valid for:\s*(\d+)\s*month", f.read_text())
+        if m and plus_months(dt.date.fromisoformat(m.group(1)), int(m.group(2))) <= today:
             out.append(f.name)
     return out
 
 
-def splatne(dnes):
-    vysl = []
+def due(today):
+    result = []
     for z in sorted((REPO / "roles").glob("*/sources.md")):
         role = z.parent.name
         if role.startswith("_"):
             continue
-        m = HLAVA.search(z.read_text())
+        m = HEADER.search(z.read_text())
         if not m:
             continue
-        rytmus = m.group("r").strip()
-        dni = next((n for k, n in DNY if k in rytmus), 91)
-        posledni = dt.date.fromisoformat(m.group("d"))
-        po_terminu = (dnes - posledni).days - dni
-        stare = po_platnosti(role, dnes)
-        if po_terminu >= 0 or stare:
-            vysl.append({"role": role, "rytmus": rytmus, "posledni_kolo": str(posledni),
-                         "dni_po_terminu": po_terminu, "kapitoly_po_platnosti": stare})
-    return sorted(vysl, key=lambda r: (-len(r["kapitoly_po_platnosti"]), -r["dni_po_terminu"]))
+        rhythm = m.group("r").strip()
+        days = next((n for k, n in DAYS if k in rhythm), 91)
+        last = dt.date.fromisoformat(m.group("d"))
+        days_overdue = (today - last).days - days
+        old = expired(role, today)
+        if days_overdue >= 0 or old:
+            result.append({"role": role, "rhythm": rhythm, "last_round": str(last),
+                           "days_overdue": days_overdue, "expired_chapters": old})
+    return sorted(result, key=lambda r: (-len(r["expired_chapters"]), -r["days_overdue"]))
 
 
-def zapsat(role, dnes):
+def record(role, today):
     z = REPO / "roles" / role / "sources.md"
     s = z.read_text()
-    novy, n = re.subn(r"(Poslední kolo:\s*)\d{4}-\d{2}-\d{2}[^\n]*", rf"\g<1>{dnes}", s, count=1)
+    new, n = re.subn(r"(Last round:\s*)\d{4}-\d{2}-\d{2}[^\n]*", rf"\g<1>{today}", s, count=1)
     if not n:
-        sys.exit(f"V {z} chybí řádek „Poslední kolo“.")
-    z.write_text(novy)
+        sys.exit(f"Line \"Last round\" is missing in {z}.")
+    z.write_text(new)
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    if not a or a[0] not in ("splatne", "zapsat"):
+    if not a or a[0] not in ("due", "record"):
         sys.exit(__doc__)
-    if a[0] == "splatne":
-        dnes = dt.date.fromisoformat(a[1]) if len(a) > 1 else dt.date.today()
-        print(json.dumps(splatne(dnes), ensure_ascii=False, indent=1))
+    if a[0] == "due":
+        today = dt.date.fromisoformat(a[1]) if len(a) > 1 else dt.date.today()
+        print(json.dumps(due(today), ensure_ascii=False, indent=1))
     else:
-        zapsat(a[1], dt.date.fromisoformat(a[2]) if len(a) > 2 else dt.date.today())
+        record(a[1], dt.date.fromisoformat(a[2]) if len(a) > 2 else dt.date.today())

@@ -1,3 +1,3 @@
-# Porady (vymyšlené, testovací firma)
+# Meetings (fictional test company)
 
-Jedna složka na poradu. Soubory: `data.md` (analytik), `stanovisko-<role>.md`, `kontrolor.md`, `synthesis.md` (Chief of Staff), `owner-decisions.md`, `retro.md` (po poradě). Časy v hlavičkách jsou časy odevzdání; porada má být hotová do 6:00.
+One folder per board meeting. Files: `data.md` (Data analyst), `position-<role>.md`, `reviewer.md`, `synthesis.md` (Chief of Staff), `owner-decisions.md`, `retro.md` (after the meeting). The times in the headers are submission times; the meeting should be ready by 6:00.

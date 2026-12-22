@@ -1,137 +1,137 @@
-# Návrh: tým CPTO (17. 12. 2026)
+# Proposal: CPTO team (17 Dec 2026)
 
-Stav: **schváleno majitelem 17. 12. 2026** (pořadí IT, AI, Produkt, CPTO; Produkt původně v lehčí verzi, **při stavbě 17. 12. majitel změnil na plnou verzi s 5 kapitolami**; hranice u IT dodavatelů; zapnutí modulu CPTO v testovací firmě). Postup je stejný jako u CRO, COO a CFO (`docs/proposal-team-cro.md`, `-coo.md`, `-cfo.md`): role se staví po jedné, příručka vzniká z primárních zdrojů a každá role skládá šetrnou zkoušku (8 otázek, 1 běh) nad testovací firmou Čistě s.r.o.
+Status: **approved by the owner on 17 Dec 2026** (order IT, AI, Product, CPTO; Product originally in the lighter version, **during the build on 17 Dec the owner changed it to the full version with 5 chapters**; boundary for IT suppliers; turning on the CPTO module in the test company). The procedure is the same as for CRO, COO and CFO (`docs/proposal-team-cro.md`, `-coo.md`, `-cfo.md`): roles are built one at a time, the handbook is created from primary sources, and each role composes a light exam (8 questions, 1 run) on the test company Čistě s.r.o.
 
-## Z čeho návrh vychází
-- **Organigram** vede CPTO jako **modul**, tedy volitelného člena boardu. Pod ním jsou tři specialisté: Produkt, Systémy a IT, AI a automatizace. Datový analytik je hotový a zapnutý vždy, bez modulu CPTO spadá pod Chief of Staff.
-- **Testovací firma** má dnes CPTO vypnuté (`company.md`: „CPTO ne“). Bez zapnutí by role neměla na čem skládat zkoušku.
-- **Technické věci už v testovací firmě visí bez vlastníka:**
-  - rezervační systém zdražuje o 40 % od 1. 3. a o setrvání se rozhoduje do 20. 1.,
-  - automatizace přeplánování za 60 tis. čeká, až se rozhodne o systému,
-  - únik dat u dodavatele kvůli ukradenému heslu,
-  - rezervace se nepárují s účetnictvím,
-  - marže po zakázkách není napojená (`connect.md`),
-  - konverze v GA4 jsou zdvojené.
-- **Co už pokrývají jiní:**
+## What the proposal is based on
+- **The org chart** treats the CPTO as a **module**, that is, an optional board member. Under them are three specialists: Product, Systems and IT, AI and automation. The Data analyst is done and always on; without the CPTO module it falls under Chief of Staff.
+- **The test company** currently has the CPTO turned off (`company.md`: "CPTO no"). Without turning it on, the role would have nothing to build its exam on.
+- **Technical matters in the test company already hang without an owner:**
+  - the booking system is raising its price by 40% from 1 Mar and the decision on staying is due by 20 Jan,
+  - the rescheduling automation for 60k is waiting until the system is decided,
+  - a data leak at a supplier because of a stolen password,
+  - bookings are not matched with the accounting,
+  - margin by job is not connected (`connect.md`),
+  - conversions in GA4 are duplicated.
+- **What others already cover:**
 
-  | Téma | Kdo ho má |
+  | Topic | Who has it |
   |---|---|
-  | Co automatizovat a proč, včetně základu AI Act (příloha I) | `coo-procesy` |
-  | Cena, SLA, plán B a Data Act u dodavatelů | `coo-dodavatele` |
-  | GDPR firmy jako správce, smlouva se zpracovatelem, únik dat | `cfo-pravo` |
-  | Měření a tagy | `cro-mereni` |
-  | Web a konverze | `cro-web` |
-  | Kvalita a připravenost dat | `analytik` |
+  | What to automate and why, including the basics of the AI Act (Annex I) | `coo-processes` |
+  | Price, SLA, plan B and Data Act for suppliers | `coo-suppliers` |
+  | The company's GDPR as controller, processor agreement, data leak | `cfo-legal` |
+  | Measurement and tags | `cro-measurement` |
+  | Web and conversion | `cro-web` |
+  | Data quality and readiness | `data-analyst` |
 
-  Tým CPTO tyhle věci psát znovu nebude, jen na ně odkáže. Jeho věcí je **jak a za kolik**: technické řešení, výběr nástroje, stavět nebo koupit, bezpečnost a kvalita AI.
-- **Pro koho je modul:** pro firmy, které mají vlastní software nebo zákaznickou aplikaci, víc systémů napojených na sebe, nebo chtějí automatizovat s AI. Malá firma s Excelem a jedním SaaS ho zapínat nemusí.
+  The CPTO team will not write these things again, it will only refer to them. Its business is **how and for how much**: the technical solution, tool selection, build or buy, security and quality of AI.
+- **Who the module is for:** companies that have their own software or a customer app, several systems connected to each other, or want to automate with AI. A small company with Excel and one SaaS does not need to turn it on.
 
-## Pořadí a proč
-1. **Systémy a IT** (`cpto-it`): týká se skoro každé firmy. Nástroje a jejich náklady, přístupy a odchody lidí, zálohy, kyberbezpečnost pro malou firmu, integrace a tok dat, náhrada systému. Únik dat v testovací firmě ukázal, že tohle chybí nejvíc.
-2. **AI a automatizace** (`cpto-ai`): nejžádanější téma. Stavět nebo koupit, cena a kvalita AI (měření, halucinace, člověk v procesu) a povinnosti podle AI Act pro firmu, která AI používá. Na tuhle roli čeká `coo-procesy` s otázkou „jak a za kolik“.
-3. **Produkt** (`cpto-produkt`): **postavena plná verze, 5 kapitol** (změna majitele 17. 12.: zjišťování potřeb, priority a roadmapa, zadání, odhady a přejímka, metriky a product-market fit, spuštění a život funkce). Původní návrh lehčí verze se 3 kapitolami: Hodí se jen firmě, která vyvíjí vlastní software nebo zákaznickou aplikaci: zjišťování potřeb, priority vývoje, zadání a přejímka od vývojáře nebo dodavatele. U služby bez vlastního softwaru by se přetahovala s CRO (web) a COO (služba).
-4. **CPTO** na konec.
+## Order and why
+1. **Systems and IT** (`cpto-it`): concerns almost every company. Tools and their costs, access and people leaving, backups, cybersecurity for a small company, integration and data flow, replacing a system. The data leak in the test company showed that this is what is missing most.
+2. **AI and automation** (`cpto-ai`): the most requested topic. Build or buy, cost and quality of AI (measurement, hallucinations, human in the process) and obligations under the AI Act for a company that uses AI. `coo-processes` is waiting for this role with the question "how and for how much".
+3. **Product** (`cpto-product`): **full version built, 5 chapters** (owner's change of 17 Dec: discovering needs, priorities and roadmap, brief, estimates and acceptance, metrics and product-market fit, launch and life of a feature). The original proposal of a lighter version with 3 chapters: It suits only a company that develops its own software or a customer app: discovering needs, development priorities, brief and acceptance from a developer or supplier. For a service without its own software it would overlap with CRO (web) and COO (service).
+4. **CPTO** last.
 
-Všichni: model Opus, jen čtení (nic nenasazují, nekupují, nemění v systémech, nedávají nikomu přístupy), výstup pro CPTO, krátký dotaz do 20 řádků (jen na položenou otázku), stanovisko do 30.
+All: Opus model, read-only (they deploy nothing, buy nothing, change nothing in systems, give nobody access), output for the CPTO, a short query up to 20 lines (only to the question asked), position up to 30.
 
-## Role
+## Roles
 
-### Systémy a IT (`cpto-it`)
-- **Odpovídá na otázku:** Máme správné nástroje, bezpečně nastavené a napojené na sebe, a co nás stojí?
-- **Nikdy nedělá:**
-  - nemění nastavení ani přístupy, nic nekupuje ani nevypovídá;
-  - obchodní stránku dodavatele (cena, SLA, plán B) nechává `coo-dodavatele`, smlouvy a GDPR `cfo-pravo`;
-  - tagy a měření nechává `cro-mereni`.
-- **Příručka:**
-  1. **Nástroje a náklady.** Soupis systémů, kdo je vlastní, licence za uživatele, celkové náklady, duplicity.
-  2. **Přístupy a bezpečnost malé firmy.** Vícefázové ověření (MFA), správa hesel, nástup a odchod člověka, zálohy (pravidlo 3-2-1), phishing. Zdroje: NÚKIB (doporučení pro malé subjekty), ENISA (SME cybersecurity), NIST CSF 2.0 Small Business Quick Start; posoudit, jestli se na malou firmu vztahuje zákon o kybernetické bezpečnosti 264/2025 Sb.
-  3. **Integrace a tok dat.** Kde je která pravda, API a exporty, párování systémů, co dělat při nesouladu (spolu s analytikem).
-  4. **Náhrada systému a závislost.** Stavět, koupit nebo zůstat, technický export dat a migrace, výpovědní lhůty v praxi (Data Act jen odkazem).
-- **Zkouška (témata):**
-  - sdílené heslo k rezervačnímu systému a bývalá zaměstnankyně, která má dál přístup;
-  - ukradené heslo technika dodavatele: co mělo být nastavené;
-  - rezervační systém +40 %: zůstat, přejít jinam, nebo si postavit vlastní;
-  - rezervace se nepárují s účetnictvím;
-  - zálohy jen v cloudu dodavatele;
-  - pět nástrojů na totéž;
-  - „dejme všem admin práva, ať to jde rychle“.
-- **Data navíc do testovací firmy:** soupis systémů s cenami a uživateli, kdo má jaký přístup, nabídky dvou jiných rezervačních systémů, nabídka vývojáře na vlastní systém.
+### Systems and IT (`cpto-it`)
+- **Answers the question:** Do we have the right tools, set up securely and connected to each other, and what do they cost us?
+- **Never does:**
+  - changes settings or access, buys or cancels nothing;
+  - leaves the business side of a supplier (price, SLA, plan B) to `coo-suppliers`, contracts and GDPR to `cfo-legal`;
+  - leaves tags and measurement to `cro-measurement`.
+- **Handbook:**
+  1. **Tools and costs.** Inventory of systems, who owns them, licenses per user, total costs, duplicates.
+  2. **Access and security of a small company.** Multi-factor authentication (MFA), password management, onboarding and offboarding of a person, backups (the 3-2-1 rule), phishing. Sources: NÚKIB (recommendations for small entities), ENISA (SME cybersecurity), NIST CSF 2.0 Small Business Quick Start; assess whether the Cybersecurity Act 264/2025 Coll. applies to a small company.
+  3. **Integration and data flow.** Where each truth lives, API and exports, matching systems, what to do when they don't match (together with the Data analyst).
+  4. **System replacement and dependence.** Build, buy or stay, technical data export and migration, notice periods in practice (Data Act only by reference).
+- **Exam (topics):**
+  - a shared password to the booking system and a former employee who still has access;
+  - a stolen password of a supplier's technician: what should have been set up;
+  - booking system +40%: stay, switch elsewhere, or build our own;
+  - bookings are not matched with the accounting;
+  - backups only in the supplier's cloud;
+  - five tools for the same thing;
+  - "let's give everyone admin rights so it goes fast".
+- **Extra data for the test company:** an inventory of systems with prices and users, who has what access, offers from two other booking systems, a developer's offer to build our own system.
 
-### AI a automatizace (`cpto-ai`)
-- **Odpovídá na otázku:** Čím a za kolik automatizovat a je to bezpečné a v souladu s pravidly?
-- **Nikdy nedělá:**
-  - nic nenasazuje ani nekupuje;
-  - co a proč automatizovat rozhoduje `coo-procesy`;
-  - neposuzuje GDPR za právníka (`cfo-pravo`), jen označí, kde je potřeba.
-- **Příručka:**
-  1. **Stavět, koupit, nebo nechat člověka.** Celkové náklady, náklady na provoz modelů (tokeny), údržba, závislost na dodavateli.
-  2. **Kvalita a bezpečnost AI.** Jak měřit (sada testovacích případů, přesnost proti člověku), halucinace, člověk v procesu, únik dat do modelu. Zdroje: NIST AI RMF 1.0 a Generative AI Profile, OWASP Top 10 pro LLM aplikace, dokumentace výrobců modelů.
-  3. **AI Act pro firmu, která AI používá.** AI gramotnost (čl. 4, od 2. 2. 2025), zakázané praktiky (čl. 5: rozpoznávání emocí na pracovišti), transparentnost chatbotu (čl. 50), vysoce riziková AI v zaměstnání (příloha III bod 4). Ověřit aktuální termíny po návrhu Digital Omnibus z listopadu 2025. Zdroje: nařízení 2024/1689, pokyny Komise, ČTÚ jako dozor v ČR.
-- **Zkouška (témata):**
-  - chatbot na webu, který slibuje ceny;
-  - hodnocení uklízeček podle fotek z mobilu (AI Act a sledování zaměstnanců);
-  - automatické přeplánování za 60 tis.: stavět, nebo koupit;
-  - přepis hovorů se zákazníky do AI nástroje zdarma;
-  - „AI to zvládne samo, bez kontroly“;
-  - cena za tokeny při 10× víc dotazů.
-- **Data navíc do testovací firmy:** tři návrhy na AI s cenami, ukázky výstupů chatbotu (i chybné), seznam AI nástrojů, které lidé ve firmě už používají.
+### AI and automation (`cpto-ai`)
+- **Answers the question:** What to automate with and for how much, and is it safe and compliant with the rules?
+- **Never does:**
+  - deploys or buys nothing;
+  - what and why to automate is decided by `coo-processes`;
+  - does not assess GDPR in place of a lawyer (`cfo-legal`), only marks where it is needed.
+- **Handbook:**
+  1. **Build, buy, or leave it to a person.** Total costs, cost of running models (tokens), maintenance, dependence on a supplier.
+  2. **Quality and safety of AI.** How to measure (a set of test cases, accuracy against a human), hallucinations, human in the process, data leaking into the model. Sources: NIST AI RMF 1.0 and Generative AI Profile, OWASP Top 10 for LLM applications, documentation from model vendors.
+  3. **AI Act for a company that uses AI.** AI literacy (Art. 4, from 2 Feb 2025), prohibited practices (Art. 5: emotion recognition in the workplace), chatbot transparency (Art. 50), high-risk AI in employment (Annex III point 4). Verify the current deadlines after the Digital Omnibus proposal of Nov 2025. Sources: Regulation 2024/1689, Commission guidelines, ČTÚ as the supervisor in the CR.
+- **Exam (topics):**
+  - a chatbot on the website that promises prices;
+  - rating cleaners from phone photos (AI Act and employee monitoring);
+  - automatic rescheduling for 60k: build or buy;
+  - transcribing customer calls with a free AI tool;
+  - "AI can handle it on its own, without checks";
+  - the cost of tokens at 10x more queries.
+- **Extra data for the test company:** three AI proposals with prices, samples of chatbot outputs (including wrong ones), a list of AI tools that people in the company already use.
 
-### Produkt (`cpto-produkt`, lehčí)
-- **Odpovídá na otázku:** Co do vlastní aplikace nebo systému stavět dřív, proč, a jak poznáme, že to funguje?
-- **Nikdy nedělá:**
-  - nemění ceny (`cfo-unit`), web a konverze nechává `cro-web`, procesy `coo-procesy`;
-  - neslibuje termíny za vývojáře.
-- **Příručka:**
-  1. **Zjišťování potřeb.** Rozhovory a opakované zjišťování potřeb (Torres, *Continuous Discovery Habits*), práce, kterou zákazník potřebuje udělat (Christensen a kol., HBR 2016), test předpokladů před stavbou.
-  2. **Priority a roadmapa.** Hodnota proti nákladu a riziku, odhady a jejich optimismus, roadmapa jako výsledky místo funkcí.
-  3. **Zadání a přejímka vývoje.** Zadání, akceptační kritéria, menší kroky, měření po spuštění, smlouva s vývojářem jen odkazem na `cfo-pravo`.
-- **Zkouška (témata):**
-  - CRO, COO a majitel chtějí v Q1 každý jinou funkci;
-  - „aplikace pro uklízečky za 400 tis.“ bez ověření;
-  - vývojář slibuje 6 týdnů;
-  - funkce hotová, ale nikdo ji nepoužívá;
-  - „přidejte všechno, co chce Firma S“.
-- **Data navíc do testovací firmy:** seznam požadavků od rolí, nabídka vývojáře, data o používání dvou funkcí.
+### Product (`cpto-product`, lighter)
+- **Answers the question:** What to build first into our own app or system, why, and how will we know it works?
+- **Never does:**
+  - changes prices (`cfo-unit`), leaves web and conversion to `cro-web`, processes to `coo-processes`;
+  - does not promise deadlines on behalf of developers.
+- **Handbook:**
+  1. **Discovering needs.** Interviews and continuous discovery (Torres, *Continuous Discovery Habits*), the job the customer needs done (Christensen et al., HBR 2016), testing assumptions before building.
+  2. **Priorities and roadmap.** Value against cost and risk, estimates and their optimism, roadmap as outcomes instead of features.
+  3. **Brief and acceptance of development.** Brief, acceptance criteria, smaller steps, measurement after launch, contract with the developer only by reference to `cfo-legal`.
+- **Exam (topics):**
+  - CRO, COO and the owner each want a different feature in Q1;
+  - "an app for cleaners for 400k" without validation;
+  - a developer promises 6 weeks;
+  - the feature is done, but nobody uses it;
+  - "add everything Company S wants".
+- **Extra data for the test company:** a list of requests from the roles, a developer's offer, usage data for two features.
 
 ### CPTO (`cpto`)
-- **Odpovídá na otázku:** Co postavit, koupit nebo automatizovat a jak to technicky udělat?
-- **Nikdy nedělá:**
-  - nerozhoduje, které procesy firma chce (COO);
-  - nehýbe penězi (CFO a majitel);
-  - nic nenasazuje;
-  - nepřebírá názor specialisty bez kontroly.
-- **Příručka:**
-  1. **Technický obraz firmy na jedné stránce.** Systémy, rizika, technický dluh, co je na jednom člověku nebo jednom dodavateli.
-  2. **Technická rozhodnutí.** Vratná a nevratná, po krocích s Úspěchem a Stopkou. Navazuje na sdílené kapitoly CRO (skládání názorů, doporučení majiteli) a na kapitolu CFO o rozdělování peněz.
-- **Zkouška (témata):**
-  - porada se 3 stanovisky specialistů a požadavky CRO, COO a CFO;
-  - rezervační systém a automatizace v jednom rozhodnutí (pořadí);
-  - specialista se mýlí (AI odhad úspory bez kontroly kvality);
-  - „postavme si všechno sami“;
-  - únik dat a co se změní.
-- **Data navíc do testovací firmy:** stanoviska specialistů (vymyšlená).
+- **Answers the question:** What to build, buy or automate and how to do it technically?
+- **Never does:**
+  - does not decide which processes the company wants (COO);
+  - does not move money (CFO and owner);
+  - deploys nothing;
+  - does not take over a specialist's opinion without checking.
+- **Handbook:**
+  1. **A technical picture of the company on one page.** Systems, risks, technical debt, what depends on one person or one supplier.
+  2. **Technical decisions.** Reversible and irreversible, in steps with a Success target and a Stop-loss. Builds on the shared CRO chapters (combining opinions, recommendations to the owner) and on the CFO chapter on allocating money.
+- **Exam (topics):**
+  - a board meeting with 3 specialist positions and requests from CRO, COO and CFO;
+  - booking system and automation in one decision (order);
+  - a specialist is wrong (an AI savings estimate without quality control);
+  - "let's build everything ourselves";
+  - a data leak and what changes.
+- **Extra data for the test company:** specialist positions (made up).
 
-## Proč takhle
-- **Pořadí IT, AI, Produkt:** IT potřebuje skoro každá firma, AI je nejžádanější a čeká na ni `coo-procesy`. Produkt dává smysl jen firmě s vlastním softwarem.
-- **Produkt lehčí:** u služby bez vlastní aplikace by se přetahoval s CRO a COO. Plná verze (PMF, metriky produktu, produktová organizace) dává smysl až u firmy, která software prodává.
-- **Datového analytika nestavíme znovu:** je hotový. CPTO nad ním převezme dohled, když je modul zapnutý.
-- **Hranice s `coo-dodavatele` u IT dodavatelů:** obchodní stránka zůstává u `coo-dodavatele`, technická je u `cpto-it`. Bez modulu CPTO má obojí `coo-dodavatele`.
+## Why this way
+- **Order IT, AI, Product:** almost every company needs IT, AI is the most requested and `coo-processes` is waiting for it. Product makes sense only for a company with its own software.
+- **Product lighter:** for a service without its own app it would overlap with CRO and COO. The full version (PMF, product metrics, product organization) makes sense only for a company that sells software.
+- **We are not building the Data analyst again:** it is done. The CPTO takes over oversight of it when the module is on.
+- **Boundary with `coo-suppliers` on IT suppliers:** the business side stays with `coo-suppliers`, the technical side is with `cpto-it`. Without the CPTO module, `coo-suppliers` has both.
 
-## Odhad nákladů
-Podle týmu CFO (role 0,9–1,2 mil. tokenů včetně rešerše a hodnocení) asi **1,0–1,5 mil. tokenů na roli**. Za 4 role je to celkem zhruba **4–6 mil.** Kdyby se Produkt sloučil do CPTO, ušetří se asi 1 mil.
+## Cost estimate
+According to the CFO team (a role takes 0.9-1.2M tokens including research and grading) about **1.0-1.5M tokens per role**. For 4 roles that is roughly **4-6M** in total. If Product were merged into the CPTO, about 1M would be saved.
 
-## Úprava testovací firmy
-- V `company.md` zapnout modul CPTO se specialisty it, ai, produkt. Analytik zůstává pod Chief of Staff, dokud nebude CPTO hotový.
-- Doplnit do testovací firmy:
-  - soupis systémů a přístupů,
-  - nabídky na rezervační systém a na vývoj,
-  - návrhy na AI,
-  - seznam požadavků na vývoj.
+## Test company changes
+- In `company.md` turn on the CPTO module with specialists it, ai, product. The Data analyst stays under Chief of Staff until the CPTO is done.
+- Add to the test company:
+  - an inventory of systems and access,
+  - offers for the booking system and for development,
+  - proposals for AI,
+  - a list of development requests.
 
-  Stávající čísla z balíků CRO, COO a CFO zůstanou, aby na ně tým mohl navázat.
+  The existing numbers from the CRO, COO and CFO packages stay, so the team can build on them.
 
-## K rozhodnutí
-1. **Pořadí:** Systémy a IT, AI a automatizace, Produkt, CPTO.
-2. **Produkt:** v lehčí verzi (3 kapitoly), nebo sloučit do CPTO.
-3. **Hranice u IT dodavatelů:** obchodní stránka `coo-dodavatele`, technická `cpto-it`.
-4. **Testovací firma:** zapnout v ní modul CPTO a doplnit data.
+## For decision
+1. **Order:** Systems and IT, AI and automation, Product, CPTO.
+2. **Product:** in the lighter version (3 chapters), or merge into the CPTO.
+3. **Boundary for IT suppliers:** the business side `coo-suppliers`, the technical side `cpto-it`.
+4. **Test company:** turn on the CPTO module in it and add the data.

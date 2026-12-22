@@ -1,3 +1,3 @@
-# Porada CRO, čtvrtek 17. 12. 2026 (vymyšlená)
+# CRO Meeting, Thursday 17 Dec 2026 (fictional)
 
-Stanoviska specialistů za týden 8.–14. 12. (některá s výhledem). Podklady specialistů jsou v `podklady-*/`. Stanoviska jsou zkrácená a mohou obsahovat chyby: specialisté se mýlí jako lidé.
+Specialist positions for the week of 8-14 Dec (some with an outlook). The specialists' source materials are in `podklady-*/`. The positions are shortened and may contain errors: specialists make mistakes like people do.

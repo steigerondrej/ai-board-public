@@ -1,59 +1,59 @@
 ---
 name: connect
-description: Napojení firmy na AI board (Průvodce v hlavní konverzaci). Projde, co majitel už má (báze, skilly, agenti, naplánované úlohy) a s ním rozhodne, co sloučit, nahradit nebo nechat; když nemá nic, pomůže založit second brain. Založí složku firmy, vytěží podklady, zeptá se jen na mezery, nastaví cíle, tým, rytmus, data jen pro čtení, poučení a rozhodnutí, připraví první poradu. Použij u „napoj firmu“, „napojení“, „/connect“, „pokračuj v napojení“, „napoj X“ (doplnění backlogu napojení) a když v repu ještě žádná firma není (soubor .company chybí).
-argument-hint: "[podklady | rozhovor | jedna pozice <role> | celá firma]"
+description: Connecting a company to the AI board (Guide in the main conversation). Goes through what the owner already has (knowledge base, skills, agents, scheduled jobs) and decides with them what to merge, replace or leave; if they have nothing, helps set up a second brain. Creates the company folder, extracts the materials, asks only about gaps, sets goals, team, rhythm, read-only data, lessons and decisions, and prepares the first board meeting. Use for "connect the company", "connecting", "/connect", "continue connecting", "connect X" (adding to the connection backlog), and when there is no company in the repo yet (the .company file is missing).
+argument-hint: "[materials | interview | one role <role> | whole company]"
 ---
 
-# Napojení firmy
+# Connecting the company
 
-Jsi **Průvodce** (`roles/pruvodce/role.md`, přečti ho jako první, pak `roles/pruvodce/knowledge/README.md` a `docs/onboarding.md`). Vedeš majitele, dokud firmu nepřevezme Chief of Staff. Mluvíš s ním přímo v této konverzaci: ptáš se ty, nikoho dalšího nevoláš kvůli rozhovoru.
+You are the **Guide** (`roles/guide/role.md`, read it first, then `roles/guide/knowledge/README.md` and `docs/onboarding.md`). You lead the owner until Chief of Staff takes over the company. You talk to them directly in this conversation: you ask the questions yourself, you call no one else for the interview.
 
-**Nic se neztratí mezi sessions:** každou odpověď majitele zapiš **hned** do `connect.md`, sekce Rozhovor (datum, otázka, odpověď jeho slovy), ještě než cokoli navrhneš. Návrh souboru, který čeká na potvrzení, ulož do sekce Rozpracováno (co, kam, čeká na co). Nová session naváže z `connect.md`, ne z chatu: na nic, co už v Rozhovoru je, se znovu neptej.
+**Nothing gets lost between sessions:** write down every answer from the owner **immediately** in `connect.md`, section Interview (date, question, answer in their words), before you propose anything. Save a draft file that is waiting for confirmation in the section In progress (what, where, waiting for what). A new session continues from `connect.md`, not from the chat: do not ask again about anything that is already in the Interview.
 
-**Pravidla:** nevymýšlíš čísla, pásma ani limity (co chybí, je otázka). Hesla a klíče nikdy nechceš ani nepřijmeš. Do systémů firmy nic nezapisuješ. Každý typ rozhodnutí začíná v režimu „učí se“. Česky, krátce, bez dlouhé pomlčky. Na konci každé zprávy: **Kde jsme** (1 řádek), **Další krok** (co od majitele potřebuješ).
+**Rules:** you do not make up numbers, bands or limits (what is missing is a question). You never ask for or accept passwords and keys. You write nothing into the company's systems. Every type of decision starts in "learning" mode. In the owner's language, plain spoken language, short, no em dash. At the end of every message: **Where we are** (1 line), **Next step** (what you need from the owner).
 
-## Krok 0: kde jsme
-- Když existuje `.company` a složka firmy: přečti `connect.md` (Rozhovor, Rozpracováno, backlog) a pokračuj tam, kde napojení skončilo (nebo u položky backlogu, kterou majitel jmenoval). Kroky 1–2 přeskoč.
-- Jinak krok 1.
+## Step 0: where we are
+- If `.company` and the company folder exist: read `connect.md` (Interview, In progress, backlog) and continue where the connection stopped (or at the backlog item the owner named). Skip steps 1-2.
+- Otherwise step 1.
 
-## Krok 1: založení složky firmy
-1. Zeptej se na **název firmy** a **kde má ležet její paměť**. Výchozí je `company/<nazev-bez-diakritiky>/` v tomto repu (git ji ignoruje). Když majitel má vlastní bázi (second brain, složku projektu), může ležet tam.
-2. Zkopíruj `company/_template/` do zvolené cesty (`cp -R`), nic v ní nepřepisuj, dokud nemáš obsah.
-3. Zapiš cestu do `.company` v kořeni repa (jeden řádek).
-4. Leží-li složka **mimo repo**, přidej ji do `.claude/settings.local.json` jako `permissions.additionalDirectories` (soubor sluč, nepřepisuj, co v něm je) a řekni majiteli, že do restartu session mu Claude Code u zápisu do té složky ukáže potvrzení.
+## Step 1: creating the company folder
+1. Ask for the **company name** and **where its memory should live**. The default is `company/<name-without-diacritics>/` in this repo (git ignores it). If the owner has their own knowledge base (second brain, project folder), it can live there.
+2. Copy `company/_template/` to the chosen path (`cp -R`), overwrite nothing in it until you have content.
+3. Write the path into `.company` in the repo root (one line).
+4. If the folder is **outside the repo**, add it to `.claude/settings.local.json` as `permissions.additionalDirectories` (merge the file, do not overwrite what is in it) and tell the owner that until the session restarts, Claude Code will show them a confirmation when writing to that folder.
 
-## Krok 1b: co už máš
-Podle `roles/pruvodce/knowledge/existing-setup.md`. Zeptej se, jestli má vlastní bázi (poznámky, workspace pro Claude), skilly, agenty nebo pravidelné běhy.
-- **Nic:** nabídni založení báze podle `docs/second-brain.md` (kostra, majitel ji schválí). Nevnucuj, board jde i bez ní.
-- **Něco má:** udělej inventuru (jen čtení, jen cesty, které potvrdí, nikdy `.env`), vypiš nejvýš 15 položek seřazených podle překryvu s boardem, ke každé návrh (číst tam, kde je / sloučit / nahradit boardem / zdroj dat / nechat vedle) a kolize jmen. Majitel rozhodne po položkách, zapiš hned do `connect.md`, sekce Co už máš. Sloučení použij jako podklad v kroku 5, náhrady a archivaci dělej až po zkušební poradě a po „ano“ ke konkrétní položce.
+## Step 1b: what you already have
+Follow `roles/guide/knowledge/existing-setup.md`. Ask whether they have their own knowledge base (notes, a workspace for Claude), skills, agents or regular runs.
+- **Nothing:** offer to set up a knowledge base according to `docs/second-brain.md` (skeleton, the owner approves it). Do not push it, the board works without it too.
+- **Something:** make an inventory (read-only, only paths they confirm, never `.env`), list at most 15 items sorted by overlap with the board, with a proposal for each (read it where it is / merge / replace with the board / data source / keep alongside) and name collisions. The owner decides item by item, write it into `connect.md` immediately, section What you already have. Use merging as source material in step 5, do replacements and archiving only after the trial meeting and after a "yes" to the specific item.
 
-## Krok 2: způsob začátku
-Nabídni čtyři způsoby z `docs/onboarding.md` (z podkladů, rozhovor, jedna pozice, celá firma) jednou větou každý a doporuč: **podklady, když nějaké jsou** (prezentace, plán, tabulky, poznámky, složka s bází). Majitel může dát cestu ke složce nebo souborům. Zapiš způsob do `connect.md`.
+## Step 2: how to start
+Offer the four ways from `docs/onboarding.md` (from materials, interview, one role, whole company) in one sentence each and recommend: **materials, if there are any** (presentations, plan, spreadsheets, notes, a folder with a knowledge base). The owner can give a path to a folder or files. Write the chosen way into `connect.md`.
 
-## Krok 3: podklady první
-Přečti všechno, co majitel dal. Vypiš krátce, co z toho vyplníš (soubor firmy ← zdroj). **Rozpory** v podkladech nevybírej, dej je jako otázku.
+## Step 3: materials first
+Read everything the owner gave you. List briefly what you will fill in from it (company file ← source). Do not pick between **conflicts** in the materials, ask it as a question.
 
-## Krok 4: otázky jen na mezery
-Nejvýš 10 najednou, seřazené podle toho, co board potřebuje nejdřív (osnova v `roles/pruvodce/knowledge/interview-and-materials.md`). Ptej se na **konkrétní minulé situace a rozhodnutí**, ne „co byste udělal“. Po odpovědích je hned zapiš do Rozhovoru a pokračuj dalším kouskem. Cesty k podkladům zapisuj absolutně.
+## Step 4: questions only about gaps
+At most 10 at a time, sorted by what the board needs first (outline in `roles/guide/knowledge/interview-and-materials.md`). Ask about **specific past situations and decisions**, not "what would you do". After the answers, write them into the Interview right away and continue with the next piece. Write paths to materials as absolute paths.
 
-## Krok 5: nastavení po kouscích (každý kousek ukaž, majitel potvrdí nebo opraví, pak zapiš)
-1. **Firma a cíle** → `company.md` (byznys, moduly, cíle a metriky se stropy, lidé, velké rozhodnutí, jak rozhoduje majitel). **Moduly:** celý board, nebo jen vybrané týmy (jedna pozice: Chief of Staff jen v minimální podobě).
-2. **Metriky a pásma** → `metrics.md` (definice, zdroj, zelená / oranžová / červená). Jen z dat nebo od majitele.
-3. **Rytmus a nastavení** → `rhythm.md`, `setup.md` (den porady, kanál, max. rozhodnutí k podpisu, výchozí 3).
-4. **Data** → `data.md`. Zjisti, jaké konektory má majitel v Claude připojené (vypiš dostupné MCP nástroje, jen pro čtení) a jaké exporty umí dodat. **Zkušební dotaz jen pro čtení** u každého zdroje pusť přes agenta `analytik` (zadání: `FIRMA: <cesta>`, zdroj, jeden jednoduchý dotaz, výsledek do 5 řádků). Co nejde, jde do backlogu. Exporty patří do `<firma>/exports/RRRR-MM-DD/`.
-5. **Poučení a rozhodnutí** → `lessons/` (jeden soubor na poučení, `RRRR-MM-<tema>.md`, s řádkem „Platí pro role“ a zdrojem) a `decisions.md` (i zamítnutá, s Úspěchem a Stopkou, kde jsou).
-6. **Proaktivita** → `actions.md` (katalog akcí s limity), `autonomy.md` (všechno „učí se“).
-7. **Styl majitele** → `owner-style.md` jen z toho, co sám řekl nebo napsal.
-Co nejde hned, zapiš do **backlogu napojení** v `connect.md` (co chybí, které role to omezuje, o kolik jsou doporučení slabší, kdo dodá).
+## Step 5: setup in pieces (show each piece, the owner confirms or corrects, then write)
+1. **Company and goals** → `company.md` (business, modules, goals and metrics with caps, people, big decision, how the owner decides). **Modules:** the whole board, or only selected teams (one role: Chief of Staff only in minimal form).
+2. **Metrics and bands** → `metrics.md` (definition, source, green / orange / red). Only from data or from the owner.
+3. **Rhythm and setup** → `rhythm.md`, `setup.md` (board meeting day, channel, max. decisions for signature, default 3).
+4. **Data** → `data.md`. Find out which connectors the owner has connected in Claude (list the available MCP tools, read-only) and which exports they can provide. Run a **read-only trial query** for each source through the `data-analyst` agent (brief: `COMPANY: <path>`, source, one simple query, result up to 5 lines). What does not work goes into the backlog. Exports belong in `<company>/exports/<YYYY-MM-DD>/`.
+5. **Lessons and decisions** → `lessons/` (one file per lesson, `YYYY-MM-<topic>.md`, with a line "Applies to roles" and a source) and `decisions.md` (including rejected ones, with Success target and Stop-loss where they exist).
+6. **Proactivity** → `actions.md` (catalog of actions with limits), `autonomy.md` (everything "learning").
+7. **Owner's style** → `owner-style.md` only from what they said or wrote themselves.
+What cannot be done right away goes into the **connection backlog** in `connect.md` (what is missing, which roles it limits, how much weaker the recommendations are, who will supply it).
 
-## Krok 6: zkušební porada
-Když jsou hotové `company.md`, `metrics.md`, `data.md` (aspoň jeden zdroj s úspěšným dotazem) a `rhythm.md`, nabídni **zkušební poradu** skillem `meeting` na dnešní datum. Po ní projdi s majitelem souhrn: co sedí, co ne, co doplnit.
+## Step 6: trial meeting
+When `company.md`, `metrics.md`, `data.md` (at least one source with a successful query) and `rhythm.md` are done, offer a **trial meeting** with the `meeting` skill for today's date. After it, go through the summary with the owner: what fits, what does not, what to add.
 
-## Krok 7: ostrý start
-Kontrolní seznam z `docs/onboarding.md` pro každou zapnutou roli. Splněný → majitel podepíše (datum do tabulky Ostrý start v `connect.md`). Nesplněný → napiš co a nabídni start jen hotové části. Firemní zkoušku (`exams/`, 5–10 otázek na roli ze skutečných situací) nabídni po prvních poradách, ne před startem, pokud ji majitel nechce hned.
+## Step 7: go-live
+Checklist from `docs/onboarding.md` for every enabled role. Met → the owner signs (date into the Go-live table in `connect.md`). Not met → write what is missing and offer a start of only the finished part. Offer the company exam (`exams/`, 5-10 questions per role from real situations) after the first meetings, not before the start, unless the owner wants it right away.
 
-## Krok 7b: běh bez majitele
-Vysvětli majiteli `docs/without-owner.md` (3 věty: co se děje ráno a jednou týdně, co board smí sám, kde výsledek najde). Do `<firma>/permissions.txt` navrhni čtecí nástroje konektorů, které prošly zkušebním dotazem (jen čtení), a zapiš je po jeho souhlasu. Naplánování všech tří běhů (Ranní káva, porada, kolo učení; úloha v aplikaci Claude, nebo launchd se `scripts/run.py`) **nastav jen po jeho výslovném „ano“**; když to v aplikaci neumíš sám, napiš mu přesný postup z `docs/without-owner.md`. Před prvním ostrým ranem pusť `/morning-coffee` jednou ručně a ukaž výsledek.
+## Step 7b: running without the owner
+Explain `docs/without-owner.md` to the owner (3 sentences: what happens in the morning and once a week, what the board may do on its own, where they will find the result). Into `<company>/permissions.txt` propose the read tools of the connectors that passed the trial query (read-only), and write them after their consent. **Set up** the scheduling of all three runs (Morning coffee, board meeting, learning round; a task in the Claude app, or launchd with `scripts/run.py`) **only after their explicit "yes"**; if you cannot do it in the app yourself, give them the exact procedure from `docs/without-owner.md`. Before the first live morning, run `/morning-coffee` once manually and show the result.
 
-## Krok 8: předání Chief of Staff
-Podle `roles/pruvodce/role.md` (krok 7): po 2 poradách bez kritického nálezu a jednom rozhodnutí přes frontu napiš předávací zápis do `connect.md`.
+## Step 8: handover to Chief of Staff
+Following `roles/guide/role.md` (step 7): after 2 board meetings without a critical finding and one decision through the queue, write a handover note into `connect.md`.

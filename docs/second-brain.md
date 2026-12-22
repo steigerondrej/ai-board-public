@@ -8,7 +8,7 @@ The board is only as good as its knowledge of the company. The board's memory (t
 |---|---|
 | **Nothing** (notes in your head, in emails, scattered documents) | A small knowledge base is created from the skeleton below. The company folder for the board becomes part of it. |
 | **Your own knowledge base** (a folder of notes, Obsidian, a workspace for Claude) | Nothing is rebuilt. You go through it together and decide for each part: the board reads it where it is / merge it into the board's memory / leave it aside. The company folder for the board can live inside your knowledge base. |
-| **Your own skills, agents and scheduled tasks** (say your own CMO and regular meetings) | You go through them one by one: what it does, what it overlaps with in the board, and you decide: keep alongside, merge, replace with the board (the old one is archived), or use as a data source. Details: `roles/pruvodce/knowledge/existing-setup.md`. |
+| **Your own skills, agents and scheduled tasks** (say your own CMO and regular meetings) | You go through them one by one: what it does, what it overlaps with in the board, and you decide: keep alongside, merge, replace with the board (the old one is archived), or use as a data source. Details: `roles/guide/knowledge/existing-setup.md`. |
 
 ## Starter skeleton
 

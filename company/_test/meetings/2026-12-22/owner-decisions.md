@@ -1,6 +1,6 @@
-# Rozhodnutí majitele · 22. 12. 2026 8:10
+# Owner's decisions · 22 Dec 2026 8:10
 
-P2026-12-22-1 Planio: ANO. Export a zkušební Planio objednat dnes, Rezervo písemně do 29. 3. O výpovědi rozhodnu 7. 1.
-P2026-12-22-2 Brno 2 HPP: UPRAVIT. Inzerát ano. Smlouvy na dobu určitou do 30. 6., jak chce CFO, neurčitou až podle výsledku. Smlouvy a náklad 12. 1.
-P2026-12-22-3 Google Praha: UPRAVIT. +20 tis. od 12. 1. ano. +40 tis. od 2. 2. jen při CAC Praha search do 900 Kč a když CFO do 7. 1. sesouhlasí těch 229 tis.
-👎 k souhrnu: „Řádky ve frontě jsou nečitelné. Jedna věc, jedna věta.“
+P2026-12-22-1 Planio: YES. Order the export and the trial Planio today, Rezervo in writing by 29 Mar. I will decide on the cancellation on 7 Jan.
+P2026-12-22-2 Brno 2 HPP: EDIT. Job ad yes. Fixed-term contracts until 30 Jun, as the CFO wants, permanent only based on the results. Contracts and cost on 12 Jan.
+P2026-12-22-3 Google Prague: EDIT. +20k from 12 Jan yes. +40k from 2 Feb only if CAC Prague search is up to 900 CZK and if the CFO agrees on those 229k by 7 Jan.
+👎 to the summary: "The queue lines are unreadable. One thing, one sentence."

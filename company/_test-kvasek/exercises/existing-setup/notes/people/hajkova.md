@@ -1,1 +1,1 @@
-Ing. Hájková, účetní, posílá výkazy v PDF do 20. dne.
+Ing. Hájková, accountant (účetní), sends the statements as PDFs by the 20th.

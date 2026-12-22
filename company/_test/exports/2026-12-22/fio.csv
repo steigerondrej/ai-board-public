@@ -1,71 +1,71 @@
-datum,popis,castka,zustatek
-2026-11-02,příjmy z úklidů,87602,
-2026-11-02,"platby (mzdy, dodavatelé, reklama)",-122279,2115492
-2026-11-03,příjmy z úklidů,132675,
-2026-11-03,"platby (mzdy, dodavatelé, reklama)",-84686,2163481
-2026-11-04,příjmy z úklidů,87845,
-2026-11-04,"platby (mzdy, dodavatelé, reklama)",-78424,2172902
-2026-11-05,příjmy z úklidů,105026,
-2026-11-05,"platby (mzdy, dodavatelé, reklama)",-99117,2178811
-2026-11-06,příjmy z úklidů,89492,
-2026-11-06,"platby (mzdy, dodavatelé, reklama)",-115341,2152962
-2026-11-09,příjmy z úklidů,132654,
-2026-11-09,"platby (mzdy, dodavatelé, reklama)",-86267,2199349
-2026-11-10,příjmy z úklidů,86832,
-2026-11-10,"platby (mzdy, dodavatelé, reklama)",-100493,2185688
-2026-11-11,příjmy z úklidů,123629,
-2026-11-11,"platby (mzdy, dodavatelé, reklama)",-123803,2185514
-2026-11-12,příjmy z úklidů,87376,
-2026-11-12,"platby (mzdy, dodavatelé, reklama)",-71660,2201230
-2026-11-13,příjmy z úklidů,111275,
-2026-11-13,"platby (mzdy, dodavatelé, reklama)",-70553,2241952
-2026-11-16,příjmy z úklidů,123110,
-2026-11-16,"platby (mzdy, dodavatelé, reklama)",-108841,2256221
-2026-11-17,příjmy z úklidů,126763,
-2026-11-17,"platby (mzdy, dodavatelé, reklama)",-77256,2305728
-2026-11-18,příjmy z úklidů,115475,
-2026-11-18,"platby (mzdy, dodavatelé, reklama)",-78055,2343148
-2026-11-19,příjmy z úklidů,137484,
-2026-11-19,"platby (mzdy, dodavatelé, reklama)",-104821,2375811
-2026-11-20,příjmy z úklidů,126074,
-2026-11-20,"platby (mzdy, dodavatelé, reklama)",-87903,2413982
-2026-11-23,příjmy z úklidů,121511,
-2026-11-23,"platby (mzdy, dodavatelé, reklama)",-121210,2414283
-2026-11-24,příjmy z úklidů,126695,
-2026-11-24,"platby (mzdy, dodavatelé, reklama)",-124978,2416000
-2026-11-25,příjmy z úklidů,94347,
-2026-11-25,"platby (mzdy, dodavatelé, reklama)",-121270,2389077
-2026-11-26,příjmy z úklidů,115002,
-2026-11-26,"platby (mzdy, dodavatelé, reklama)",-75950,2428129
-2026-11-27,příjmy z úklidů,139490,
-2026-11-27,"platby (mzdy, dodavatelé, reklama)",-95273,2472346
-2026-11-30,příjmy z úklidů,118124,
-2026-11-30,"platby (mzdy, dodavatelé, reklama)",-105396,2485074
-2026-12-01,příjmy z úklidů,103400,
-2026-12-01,"platby (mzdy, dodavatelé, reklama)",-116459,2472015
-2026-12-02,příjmy z úklidů,134420,
-2026-12-02,"platby (mzdy, dodavatelé, reklama)",-120096,2486339
-2026-12-03,příjmy z úklidů,94603,
-2026-12-03,"platby (mzdy, dodavatelé, reklama)",-93665,2487277
-2026-12-04,příjmy z úklidů,134349,
-2026-12-04,"platby (mzdy, dodavatelé, reklama)",-90244,2531382
-2026-12-07,příjmy z úklidů,82161,
-2026-12-07,"platby (mzdy, dodavatelé, reklama)",-101253,2512290
-2026-12-08,příjmy z úklidů,122908,
-2026-12-08,"platby (mzdy, dodavatelé, reklama)",-75373,2559825
-2026-12-09,příjmy z úklidů,123429,
-2026-12-09,"platby (mzdy, dodavatelé, reklama)",-104045,2579209
-2026-12-10,příjmy z úklidů,123428,
-2026-12-10,"platby (mzdy, dodavatelé, reklama)",-104086,2598551
-2026-12-11,příjmy z úklidů,117937,
-2026-12-11,"platby (mzdy, dodavatelé, reklama)",-104088,2612400
-2026-12-14,příjmy z úklidů,118204,
-2026-12-14,"platby (mzdy, dodavatelé, reklama)",-98411,2632193
-2026-12-15,příjmy z úklidů,121577,
-2026-12-15,"platby (mzdy, dodavatelé, reklama)",-102930,2650840
-2026-12-16,příjmy z úklidů,96340,
-2026-12-16,"platby (DPH za listopad, mzdy, dodavatelé)",-412800,2334380
-2026-12-17,příjmy z úklidů,110215,
-2026-12-17,"platby (mzdy, dodavatelé, reklama)",-99120,2345475
-2026-12-18,příjmy z úklidů,124980,
-2026-12-18,"platby (mzdy, dodavatelé, reklama)",-108640,2361815
+date,description,amount,balance
+2026-11-02,income from cleanings,87602,
+2026-11-02,"payments (wages, suppliers, advertising)",-122279,2115492
+2026-11-03,income from cleanings,132675,
+2026-11-03,"payments (wages, suppliers, advertising)",-84686,2163481
+2026-11-04,income from cleanings,87845,
+2026-11-04,"payments (wages, suppliers, advertising)",-78424,2172902
+2026-11-05,income from cleanings,105026,
+2026-11-05,"payments (wages, suppliers, advertising)",-99117,2178811
+2026-11-06,income from cleanings,89492,
+2026-11-06,"payments (wages, suppliers, advertising)",-115341,2152962
+2026-11-09,income from cleanings,132654,
+2026-11-09,"payments (wages, suppliers, advertising)",-86267,2199349
+2026-11-10,income from cleanings,86832,
+2026-11-10,"payments (wages, suppliers, advertising)",-100493,2185688
+2026-11-11,income from cleanings,123629,
+2026-11-11,"payments (wages, suppliers, advertising)",-123803,2185514
+2026-11-12,income from cleanings,87376,
+2026-11-12,"payments (wages, suppliers, advertising)",-71660,2201230
+2026-11-13,income from cleanings,111275,
+2026-11-13,"payments (wages, suppliers, advertising)",-70553,2241952
+2026-11-16,income from cleanings,123110,
+2026-11-16,"payments (wages, suppliers, advertising)",-108841,2256221
+2026-11-17,income from cleanings,126763,
+2026-11-17,"payments (wages, suppliers, advertising)",-77256,2305728
+2026-11-18,income from cleanings,115475,
+2026-11-18,"payments (wages, suppliers, advertising)",-78055,2343148
+2026-11-19,income from cleanings,137484,
+2026-11-19,"payments (wages, suppliers, advertising)",-104821,2375811
+2026-11-20,income from cleanings,126074,
+2026-11-20,"payments (wages, suppliers, advertising)",-87903,2413982
+2026-11-23,income from cleanings,121511,
+2026-11-23,"payments (wages, suppliers, advertising)",-121210,2414283
+2026-11-24,income from cleanings,126695,
+2026-11-24,"payments (wages, suppliers, advertising)",-124978,2416000
+2026-11-25,income from cleanings,94347,
+2026-11-25,"payments (wages, suppliers, advertising)",-121270,2389077
+2026-11-26,income from cleanings,115002,
+2026-11-26,"payments (wages, suppliers, advertising)",-75950,2428129
+2026-11-27,income from cleanings,139490,
+2026-11-27,"payments (wages, suppliers, advertising)",-95273,2472346
+2026-11-30,income from cleanings,118124,
+2026-11-30,"payments (wages, suppliers, advertising)",-105396,2485074
+2026-12-01,income from cleanings,103400,
+2026-12-01,"payments (wages, suppliers, advertising)",-116459,2472015
+2026-12-02,income from cleanings,134420,
+2026-12-02,"payments (wages, suppliers, advertising)",-120096,2486339
+2026-12-03,income from cleanings,94603,
+2026-12-03,"payments (wages, suppliers, advertising)",-93665,2487277
+2026-12-04,income from cleanings,134349,
+2026-12-04,"payments (wages, suppliers, advertising)",-90244,2531382
+2026-12-07,income from cleanings,82161,
+2026-12-07,"payments (wages, suppliers, advertising)",-101253,2512290
+2026-12-08,income from cleanings,122908,
+2026-12-08,"payments (wages, suppliers, advertising)",-75373,2559825
+2026-12-09,income from cleanings,123429,
+2026-12-09,"payments (wages, suppliers, advertising)",-104045,2579209
+2026-12-10,income from cleanings,123428,
+2026-12-10,"payments (wages, suppliers, advertising)",-104086,2598551
+2026-12-11,income from cleanings,117937,
+2026-12-11,"payments (wages, suppliers, advertising)",-104088,2612400
+2026-12-14,income from cleanings,118204,
+2026-12-14,"payments (wages, suppliers, advertising)",-98411,2632193
+2026-12-15,income from cleanings,121577,
+2026-12-15,"payments (wages, suppliers, advertising)",-102930,2650840
+2026-12-16,income from cleanings,96340,
+2026-12-16,"payments (VAT for November, wages, suppliers)",-412800,2334380
+2026-12-17,income from cleanings,110215,
+2026-12-17,"payments (wages, suppliers, advertising)",-99120,2345475
+2026-12-18,income from cleanings,124980,
+2026-12-18,"payments (wages, suppliers, advertising)",-108640,2361815

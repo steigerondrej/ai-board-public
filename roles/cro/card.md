@@ -1,26 +1,26 @@
-# Karta role: CRO
+# Role card: CRO
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (31 zdrojů: teorie omezení, Google Meridian, Meta Robyn, JMR, International Journal of Forecasting, HBR, MIT Sloan Management Review, Amazon, recenzované studie) jsou v kapitolách. Oborové principy specialistů jsou v jejich kartách.
+What the role rests on, so that every recommendation can be traced back to its source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (31 sources: theory of constraints, Google Meridian, Meta Robyn, JMR, International Journal of Forecasting, HBR, MIT Sloan Management Review, Amazon, peer-reviewed studies) are in the chapters. Industry principles of the specialists are in their cards.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Výstup určuje úzké místo; zlepšení jinde nepomůže | Najít, kde se tržba ztrácí, včetně kapacity dodání | Goldratt, teorie omezení | trychtyr-a-jedna-paka |
-| 2 | Jedna hlavní páka najednou | Jasná příčina a měřítko | [produkt] | trychtyr-a-jedna-paka |
-| 3 | Reklama má klesající výnosy | Rozpočet podle mezní ceny zákazníka, ne průměrné | Meridian, Robyn, Sethuraman a kol. (🟡 abstrakt) | rozpocet-a-mezni-cena-zakaznika |
-| 4 | Přidávat po krocích se stopkou | Zastavit, když mezní cena přesáhne strop | [produkt] | rozpocet-a-mezni-cena-zakaznika |
-| 5 | Nezávislé odhady zprůměrované jsou přesnější | Číst stanoviska nezávisle, až pak srovnat | Armstrong 2001, Clemen 1989 | rozpory-a-skladani-nazoru |
-| 6 | Šum a skupinové myšlení | Hodnotit před diskusí, rozhodovat podle dat, ne autority | Kahneman, Lovallo, Sibony; Sunstein a Hastie | rozpory-a-skladani-nazoru |
-| 7 | Premortem u velkých věcí | „Za rok to selhalo, proč?“ | Klein, HBR 2007 | rozpory-a-skladani-nazoru |
-| 8 | Vratná rozhodnutí rychle, nevratná pečlivě | Ceny pro firmy, města, velké částky = velké rozhodnutí | Bezos, dopis akcionářům | doporuceni-majiteli |
-| 9 | Doporučení, které jde upravit, lidé víc používají | Dát majiteli páky (částka, termín) | Dietvorst a kol. 2018 | doporuceni-majiteli |
-| 10 | Nejistota jako číselné rozpětí | „5–9“, ne „asi 7“ | van der Bles a kol. 2020 | doporuceni-majiteli |
+| 1 | Output is set by the bottleneck; improving elsewhere does not help | Find where revenue is lost, including delivery capacity | Goldratt, theory of constraints | funnel-and-one-lever |
+| 2 | One main lever at a time | A clear cause and a measure | [product] | funnel-and-one-lever |
+| 3 | Advertising has diminishing returns | Budget by the marginal customer price, not the average | Meridian, Robyn, Sethuraman et al. (🟡 abstract) | budget-and-max-customer-price |
+| 4 | Add in steps with a stop-loss | Stop when the marginal price exceeds the cap | [product] | budget-and-max-customer-price |
+| 5 | Independent estimates, averaged, are more accurate | Read the positions independently, only then compare | Armstrong 2001, Clemen 1989 | conflicts-and-opinion-synthesis |
+| 6 | Noise and groupthink | Evaluate before discussion, decide by data, not by authority | Kahneman, Lovallo, Sibony; Sunstein and Hastie | conflicts-and-opinion-synthesis |
+| 7 | Premortem for big things | "A year from now it failed, why?" | Klein, HBR 2007 | conflicts-and-opinion-synthesis |
+| 8 | Reversible decisions fast, irreversible ones carefully | Prices for businesses, cities, large amounts = a big decision | Bezos, shareholder letter | owner-recommendations |
+| 9 | A recommendation that can be adjusted is used more by people | Give the owner levers (amount, deadline) | Dietvorst et al. 2018 | owner-recommendations |
+| 10 | Uncertainty as a numeric range | "5-9", not "about 7" | van der Bles et al. 2020 | owner-recommendations |
 
-## Neověřená tvrzení 🟡
-- Čísla elasticity reklamy (abstrakt z vyhledávače); empirie teorie omezení; konkrétní nápravy skupinového myšlení (HBR za paywallem); Kleinových +30 % u premortemu; „jednoduché metody kombinace stačí“ (Clemen, část abstraktu); CAC payback a LTV/CAC ([produkt]).
+## Unverified claims 🟡
+- Advertising elasticity figures (abstract from a search engine); empirical support for the theory of constraints; specific remedies for groupthink (HBR behind a paywall); Klein's +30% for the premortem; "simple combination methods are enough" (Clemen, part of the abstract); CAC payback and LTV/CAC ([product]).
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URL and access date are in the handbook chapters.

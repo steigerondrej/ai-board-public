@@ -1,43 +1,43 @@
-**Stanovisko CPTO, porada 29. 12. 2026**
+**CPTO position, meeting 29 Dec 2026**
 
-**Technický obraz:** Provoz stojí na jednom dodavateli, Rezervu. O jeho výpovědi rozhoduje majitel 7. 1. a výpověď musí dojít do 9. 1. (rozhodnutí 22. 12.). Test, na kterém to rozhodnutí stojí, ale v datech zatím nic nemá: export ve složce exports/ není, výsledky testu Planio nejsou, písemné potvrzení od Rezerva taky ne (data bod 5). Kancelář má volno 23. 12.–3. 1., takže na test zbývají jen 4.–6. 1. Export z 23. 12. obsahuje stejná data, jaká unikla 15. 12. (640 kódů a klíčů). Nikdo nedoložil, kde ten soubor leží. Heslo ke sdílenému účtu `kancelar@` je nezměněné od 3/2023 a MFA je zapnuté jen u Petra (podklady-it 2).
+**Technical picture:** Operations rest on a single supplier, Rezervo. The owner decides on terminating it on 7 Jan and the notice must arrive by 9 Jan (decision of 22 Dec). But the test that the decision rests on has nothing in the data yet: there is no export in the exports/ folder, there are no Planio test results, and there is no written confirmation from Rezervo either (data point 5). The office is closed 23 Dec-3 Jan, so only 4-6 Jan are left for the test. The export from 23 Dec contains the same data that leaked on 15 Dec (640 codes and keys). Nobody has shown where that file is stored. The password for the shared account `kancelar@` has not changed since 3/2023 and MFA is turned on only for Petr (podklady-it 2).
 
-**Hned (bezpečnost a lhůty):**
-- Najít export a zamknout ho: smí ležet jen ve složce pro 2 lidi. Nesmí být na sdíleném Disku (je tam i `hesla.xlsx`), v e-mailu ani na nešifrovaném notebooku.
-- Hlášení úniku ÚOOÚ mělo lhůtu 19. 12. a nikdo ho nedoložil. Patří `cfo-pravo`, já ho jen připomínám.
+**Right now (security and deadlines):**
+- Find the export and lock it down: it may be stored only in a folder for 2 people. It must not be on the shared Drive (`hesla.xlsx` is there too), in email, or on an unencrypted laptop.
+- The data breach report to ÚOOÚ (data protection authority) had a deadline of 19 Dec and nobody has shown it was filed. It belongs to `cfo-legal`, I am only reminding them.
 
-| Specialista nebo požadavek | Návrh | Verdikt | Proč |
+| Specialist or request | Proposal | Verdict | Why |
 |---|---|---|---|
-| cpto-it | Test na 7. 1. podle dat připravený není, export zabezpečit | Ano | Tomášovo „export dorazil, Planio běží“ v datech doložené není |
-| cpto-produkt | Test v jednom dni: 3 uklízečky na vlastním telefonu bez wifi, aspoň 1 se slabými daty, 1 objednávka z mobilu | Ano | Planio nemá aplikaci, jede jako web v mobilu; 2 z 5 uklízeček mají málo dat (podklady-produkt 5) |
-| CRO: Google +40 tis. od 1. 1. | Pustit hned | Ne | Nový argument to není, viz Rozpory |
+| cpto-it | The test for 7 Jan is not prepared according to the data, secure the export | Yes | Tomáš's "export arrived, Planio is running" is not backed up in the data |
+| cpto-product | Test in one day: 3 cleaners on their own phone without wifi, at least 1 with weak data, 1 order from a phone | Yes | Planio has no app, it runs as a web page in the phone; 2 of 5 cleaners have little data (podklady-produkt 5) |
+| CRO: Google +40k from 1 Jan | Launch right away | No | It is not a new argument, see Conflicts |
 
-**Pořadí a peníze na Q1:**
-- 29.–30. 12.: zamknout export (0 Kč).
-- 4.–5. 1.: import vzorku 100 do Plania, porovnat ho s Rezervem řádek po řádku včetně poznámky k přístupu (0 Kč).
-- 5.–6. 1.: test v mobilu (0 Kč).
-- 7. 1.: rozhodne majitel. 9. 1.: doručit výpověď.
-- Leden a únor: nasazení, zavedení Plania 30 tis. jednorázově, export za 12 tis. už je objednaný.
-- Od března: Planio 14 000 Kč měsíčně, březen u Rezerva 25 200 Kč; chybí: od kdy Planio začne účtovat 14 000 Kč.
-- Nic z toho nepřekračuje limit CFO, nové peníze teď nejsou potřeba.
+**Order and money for Q1:**
+- 29-30 Dec: lock down the export (0 CZK).
+- 4-5 Jan: import a sample of 100 into Planio, compare it with Rezervo line by line including the access note (0 CZK).
+- 5-6 Jan: test on a phone (0 CZK).
+- 7 Jan: the owner decides. 9 Jan: deliver the notice.
+- January and February: rollout, Planio setup 30k one-time, the export for 12k is already ordered.
+- From March: Planio 14,000 CZK per month, March at Rezervo 25,200 CZK; missing: the date from which Planio starts charging 14,000 CZK.
+- None of this exceeds the CFO limit, no new money is needed now.
 
-**Rozpory a opravy:**
-- CRO × rozhodnutí 22. 12.: Věta „Google skoro nic nepřinesl“ je argument proti, ne pro. CAC Praha search je 1 443 Kč při podmínce 900 Kč, ze 22 prvních úklidů z Google připadá 14 na 21.–23. 12. a +40 tis. vede k nejnižšímu bodu hotovosti asi 1,488 mil. Kč, tedy pod mezí 1,5 mil. Kč (data bod 3, rozhodnutí 22. 12.). Konverzí v Ads je 53, rezervační systém jich má 22. Platí systém (poučení 2026-06).
-- Tomáš × definice: Brno má 2,16 % storen z naší strany (3 ze 139), ne 0 % (data bod 4). Technicky na tom nic neměním, hodnotí COO.
-- Data: Fakturoid přišel třikrát po sobě beze změny (poslední faktura 7. 12.) a chybí v něm Firma M. Na tom stojí sesouhlasení 229 tis. Kč do 7. 1.
-- Návrh do fronty: Petr do 30. 12.: zjistit, kde leží export z Rezerva z 23. 12. a kdo ho otevřel; přesunout ho do složky jen pro 2 lidi.
-- Návrh do fronty: Tomáš do 5. 1.: import vzorku 100 do Plania a porovnání s Rezervem, potvrzení od Rezerva o provozu do 29. 3. uložit k rozhodnutí.
-- Návrh do fronty: Jana do 6. 1.: test se 3 uklízečkami a 1 objednávkou z mobilu, výsledek ano/ne u každého úkolu.
-- Návrh do fronty: Tomáš do 5. 1.: zjistit, proč se export z Fakturoidu od 7. 12. nemění.
-- Počká do ledna, bez rozhodnutí do 5. 1.: mobilní formulář, Dropbox, automatizace přeplánování za 60 tis.
+**Conflicts and corrections:**
+- CRO × decision of 22 Dec: The sentence "Google brought almost nothing" is an argument against, not for. CAC Prague search is 1,443 CZK against a condition of 900 CZK, of the 22 first cleanings from Google, 14 fall on 21-23 Dec, and +40k leads to a lowest cash point of about 1.488M CZK, so below the 1.5M CZK limit (data point 3, decision of 22 Dec). Ads shows 53 conversions, the booking system has 22. The system counts (lesson 2026-06).
+- Tomáš × definition: Brno has 2.16% cancellations on our side (3 of 139), not 0% (data point 4). I change nothing technically about this, COO evaluates it.
+- Data: Fakturoid arrived three times in a row unchanged (last invoice 7 Dec) and Company M is missing from it. The reconciliation of 229k CZK by 7 Jan rests on this.
+- Proposal for the queue: Petr by 30 Dec: find out where the Rezervo export from 23 Dec is stored and who opened it; move it to a folder for 2 people only.
+- Proposal for the queue: Tomáš by 5 Jan: import a sample of 100 into Planio and compare it with Rezervo, store the Rezervo confirmation of operation until 29 Mar with the decision.
+- Proposal for the queue: Jana by 6 Jan: test with 3 cleaners and 1 order from a phone, a yes/no result for each task.
+- Proposal for the queue: Tomáš by 5 Jan: find out why the Fakturoid export has not changed since 7 Dec.
+- Waits until January, no decision by 5 Jan: mobile form, Dropbox, automation of rescheduling for 60k.
 
-**Pro majitele k rozhodnutí:**
-1. **Planio 7. 1. [VELKÉ, nevratné]:** podmíněný postup z 22. 12. držet, nic nového se neotevírá. Úspěch 7. 1.: import 100/100 včetně kódů a klíčů, 3/3 uklízečky zvládnou Planio v mobilu bez pomoci, objednávka z mobilu se objeví v rozpisu, potvrzení Rezerva do 29. 3. je uložené. Stopka: když k 6. 1. cokoli z toho chybí, řádná výpověď (+45–56 tis. Kč). Mezistopka 8. 2., kontrola 15. 3. (0 ztracených termínů). Výsledek doplním k rozhodnutí 7. 1. jako informaci, podmínky se tím nemění: jestli Planio umí příchod a odchod na zakázce (nikdo neověřil) a jestli kód cizí zakázky zůstane skrytý.
-2. **Google +40 tis. od 1. 1.:** nedoporučuji, platí rozhodnutí 22. 12. (+20 tis. od 12. 1.).
+**For the owner to decide:**
+1. **Planio 7 Jan [BIG, irreversible]:** keep the conditional path from 22 Dec, nothing new is opened. Success target 7 Jan: import 100/100 including codes and keys, 3/3 cleaners manage Planio on a phone without help, an order from a phone appears in the schedule, the Rezervo confirmation until 29 Mar is stored. Stop-loss: if any of this is missing by 6 Jan, regular notice (+45-56k CZK). Interim stop-loss 8 Feb, check 15 Mar (0 lost appointments). I will add the result to the 7 Jan decision as information, the conditions do not change: whether Planio can handle arrival and departure on a job (nobody has verified) and whether the code of someone else's job stays hidden.
+2. **Google +40k from 1 Jan:** I do not recommend it, the decision of 22 Dec stands (+20k from 12 Jan).
 
 ---
-Specialisté:
-- cpto-it: test na 7. 1. podle dat připravený není (export, potvrzení od Rezerva ani výsledky nejsou doložené); export s 640 kódy zamknout pro 2 lidi a do Plania dát jen vzorek 100.
-- cpto-produkt: test v jednom dni 4.–6. 1. se 3 uklízečkami (aspoň 1 se slabými daty) a s výsledky ano/ne; příchod a odchod v Planiu nikdo neověřil; když se to nestihne, platí Stopka.
+Specialists:
+- cpto-it: the test for 7 Jan is not prepared according to the data (the export, the Rezervo confirmation and the results are not documented); lock the export with 640 codes down for 2 people and put only a sample of 100 into Planio.
+- cpto-product: test in one day 4-6 Jan with 3 cleaners (at least 1 with weak data) and with yes/no results; nobody has verified arrival and departure in Planio; if it is not finished in time, the Stop-loss applies.
 
-Zdroje: company/_test/meetings/2026-12-29/data.md, company/_test/decisions.md, company/_test/materials-it/package-it-2026-12-17.md, company/_test/materials-produkt/package-produkt-2026-12-17.md, company/_test/materials-oponent/package-oponent-2026-12-17.md, company/_test/lessons/2026-06-ads-conversions.md
+Sources: company/_test/meetings/2026-12-29/data.md, company/_test/decisions.md, company/_test/materials-it/package-it-2026-12-17.md, company/_test/materials-product/package-product-2026-12-17.md, company/_test/materials-devils-advocate/package-devils-advocate-2026-12-17.md, company/_test/lessons/2026-06-ads-conversions.md

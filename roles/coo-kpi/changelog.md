@@ -1,5 +1,5 @@
-# Changelog: KPI a anomálie
+# Changelog: KPIs and anomalies
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-coo.md`): mandát, postup (definice, signál nebo šum, rozklad, příčina, návrh), výstup (stanovisko do 30 řádků, krátký dotaz do 20, jen na položenou otázku), příručka 4 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík `company/_test/materials-kpi/` (12 týdnů po městech, hodnocení po dnech, záznam změn, sezónnost, dashboard, návrhy na stole) a pasti P-KPI1 až P-KPI5.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-coo.md`): mandate, procedure (definition, signal or noise, breakdown, cause, proposal), output (position up to 30 lines, short question up to 20, only for the question asked), handbook with 4 chapters, card, exam in gentle mode (8 questions, 1 run).
+- Test company: data package `company/_test/materials-kpi/` (12 weeks by city, ratings by day, change log, seasonality, dashboard, proposals on the table) and traps P-KPI1 to P-KPI5.

@@ -2,19 +2,19 @@
 .env
 .env.*
 .claude/settings.local.json
-# Skutečné firmy sem nepatří, jen šablona a testovací firma
+# Real companies don't belong here, only the template and the test companies
 company/*
 !company/_template/
 !company/_test/
 !company/_test-kvasek/
 
-# Cesta k napojené firmě (každý má svou)
+# Path to the connected company (everyone has their own)
 .company
 
-# Zprávy z kola učení (běh na stroji majitele)
+# Learning round reports (run on the owner's machine)
 learning/
 
-# Odpovědi a hodnocení zkoušek a ladicí běhy porad: jen na disku (šetří tokeny při hledání), souhrn a spotřeba zůstávají v gitu
+# Exam answers, grades and debug meeting runs: on disk only (saves tokens when searching), summary and usage stay in git
 roles/*/exam/runs/*/run*/
 roles/*/exam/runs/*/raw/
 company/_test/meeting-runs/

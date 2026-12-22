@@ -1,15 +1,15 @@
-# Exporty (vymyšlená data testovací firmy)
+# Exports (made-up data of the test company)
 
-| Soubor | Zdroj | Jak často | Poslední export |
+| File | Source | How often | Last export |
 |---|---|---|---|
-| reservations.csv | rezervační systém | denně | 2026-12-16 ráno (data do 15. 12.) |
-| google_ads.csv | Google Ads | denně | 2026-12-16 ráno |
-| meta_ads.csv | Meta Ads | denně | 2026-12-16 ráno |
-| fio.csv | Fio banka | týdně | viz poslední řádek |
-| fakturoid.csv | Fakturoid | denně | 2026-12-16 ráno |
+| reservations.csv | booking system | daily | 2026-12-16 morning (data up to 15 Dec) |
+| google_ads.csv | Google Ads | daily | 2026-12-16 morning |
+| meta_ads.csv | Meta Ads | daily | 2026-12-16 morning |
+| fio.csv | Fio bank | weekly | see last row |
+| fakturoid.csv | Fakturoid | daily | 2026-12-16 morning |
 
-**Od 22. 12. 2026 jde každý export do složky s datem exportu** (`exports/RRRR-MM-DD/`, celé soubory, stejné sloupce). Platí vždy nejnovější složka, která není po dnešku. `exports/2026-12-22/`: rezervace, reklamy a Fakturoid z 22. 12. ráno (data do 21. 12.), Fio týdenní export z 19. 12. (pohyby do 18. 12.). `exports/2026-12-29/`: rezervace, reklamy a Fakturoid z 29. 12. ráno (data do 28. 12.), Fio z 26. 12. (pohyby do 24. 12., 25. 12. bez pohybů).
+**From 22 Dec 2026 every export goes into a folder with the export date** (`exports/YYYY-MM-DD/`, whole files, same columns). The newest folder that is not after today always applies. `exports/2026-12-22/`: bookings, ads and Fakturoid from 22 Dec morning (data up to 21 Dec), Fio weekly export from 19 Dec (transactions up to 18 Dec). `exports/2026-12-29/`: bookings, ads and Fakturoid from 29 Dec morning (data up to 28 Dec), Fio from 26 Dec (transactions up to 24 Dec, 25 Dec without transactions).
 
-Sloupce rezervace: `kanal` u prvního úklidu = odkud zákazník přišel (meta, google, doporuceni, primo, ostatni), u dalších úklidů `pravidelny`; `kampan` jen u reklamy. `stav`: hotovo, storno_zakaznik, storno_firma (zrušili jsme my), naplanovano.
+Columns of reservations: `channel` for the first cleaning = where the customer came from (meta, google, referral, direct, other), for later cleanings `regular`; `campaign` only for ads. `status`: done, cancelled_customer, cancelled_company (we cancelled), planned.
 
-`exports/2027-01-05/`: rezervace, reklamy a Fakturoid z 5. 1. ráno (data do 4. 1.), Fio z 2. 1. (pohyby do 31. 12., včetně plateb pojistného, zálohy a DPH 29.–30. 12.). Kampaň Meta „Brno jaro“ je od 29. 12. pozastavená.
+`exports/2027-01-05/`: bookings, ads and Fakturoid from 5 Jan morning (data up to 4 Jan), Fio from 2 Jan (transactions up to 31 Dec, including payments of contributions, tax advance and VAT on 29-30 Dec). The Meta campaign "Brno spring" is paused since 29 Dec.

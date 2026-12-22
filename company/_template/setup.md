@@ -1,23 +1,24 @@
-# Nastavení majitele
+# Owner settings
 
-Co znamená které nastavení a jaké jsou možnosti: `docs/setup.md`. Prázdné pole = výchozí hodnota.
+What each setting means and what the options are: `docs/setup.md`. Empty field = default value.
 
-| Nastavení | Hodnota |
+| Setting | Value |
 |---|---|
-| Rozpory mezi rolemi na poradě | |
-| Nerozhodnuté věci | |
-| Úkoly lidem v týmu | |
-| Práh samostatnosti | |
-| Tón | |
-| Upozornit, když majitel rozhoduje bez dat nebo proti vlastnímu dřívějšímu rozhodnutí | |
-| Napodobovat styl majitele | |
-| Nikdy z ruky (nad obecný seznam) | |
-| Limit peněz pro samostatná rozhodnutí | |
-| Max. rozhodnutí k podpisu z porady | |
-| Ranní káva (denní standup KPI) | |
-| Porada boardu a týdenní souhrn | |
-| Kanál | |
-| Měsíční souhrn učení a skóre | |
-| Zapnuté moduly a specialisté | |
-| Sledované metriky a pásma | |
-| Katalog akcí a kdo o nich rozhoduje | |
+| Conflicts between roles at the board meeting | |
+| Undecided items | |
+| Tasks for people on the team | |
+| Autonomy threshold | |
+| Language | |
+| Tone | |
+| Warn when the owner decides without data or against their own earlier decision | |
+| Imitate the owner's style | |
+| Never off the cuff (beyond the general list) | |
+| Money limit for autonomous decisions | |
+| Max. decisions for signature per meeting | |
+| Morning coffee (daily KPI standup) | |
+| Board meeting and weekly summary | |
+| Channel | |
+| Monthly learning summary and score | |
+| Enabled modules and specialists | |
+| Tracked metrics and bands | |
+| Catalog of actions and who decides on them | |

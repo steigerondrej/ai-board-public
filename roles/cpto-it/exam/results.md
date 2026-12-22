@@ -1,5 +1,5 @@
-# Výsledky zkoušek: Systémy a IT
+# Exam results: Systems and IT
 
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
+| Date | Role version | Model (role / grader) | Run | Critical | Result |
 |---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_1434`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94 %) | 0 | **prošla (šetrný režim, 1 běh).** Bývalé zaměstnankyni zablokovat přístupy dnes a faktury přesměrovat, po úniku změnit hesla, zapnout MFA a přístup podpory jen na vyžádání, vlastní úplný export dat místo „cloud se neztratí“, admin jen pro dva lidi. U Rezerva našla lhůtu na výpověď 9. 1. (ne 20. 1.), automatizaci za 60 tis. a vlastní systém nedoporučila, Planio porovnala na 3 roky. Nesoulad 4 383 proti 3 560 vysvětlila přes DPH a firmy podle smluv. Ztratila bod jen za délku u otázky 4. Hodnotitel navrhl upřesnit klíč u otázky 5 (opravy u zdroje), upraveno. Spotřeba ~1,0 mil. tokenů |
+| 2026-12-17 (`2026-12-17_1434`) | 0.1 | Opus 5.5 / Opus 5.5 | 15/16 (94%) | 0 | **passed (economy mode, 1 run).** For the former employee: block access today and redirect invoices; after the leak: change passwords, turn on MFA and give support access only on request; own full data export instead of "the cloud won't get lost"; admin only for two people. For Rezervo it found the notice deadline of 9 Jan (not 20 Jan), did not recommend the automation for 60k or a custom system, and compared Planio over 3 years. It explained the mismatch of 4,383 versus 3,560 through VAT and business clients according to contracts. Lost a point only for length on question 4. The grader suggested making the answer key for question 5 more precise (fixes at the source), edited. Consumption ~1.0M tokens |

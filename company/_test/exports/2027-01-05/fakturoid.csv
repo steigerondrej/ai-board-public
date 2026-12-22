@@ -1,4 +1,4 @@
-cislo,klient,vystaveno,splatnost,castka_kc,zaplaceno_dne
+number,client,issued,due,amount_czk,paid_on
 20260001,Kanceláře Vinohrady s.r.o.,2026-10-07,2026-11-06,9900,2026-11-18
 20260002,Reality Holešovice,2026-09-24,2026-10-24,42600,2026-10-25
 20260003,Fitness Brno-střed,2026-11-20,2026-12-20,18400,2026-12-18

@@ -1,26 +1,26 @@
-# Karta role: Web a konverze
+# Role card: Web and conversion
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (43 zdrojů: Baymard, NN/g, GOV.UK, web.dev, W3C, zákon 424/2023, ČOI, Kohavi a kol.) jsou v kapitolách.
+What the role rests on, so that every recommendation can be traced back to a source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (43 sources: Baymard, NN/g, GOV.UK, web.dev, W3C, Act 424/2023, ČOI, Kohavi et al.) are in the chapters.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-16
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-16
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Povinná registrace a překvapivá cena jsou časté důvody odchodu | Rezervace bez účtu, cena od začátku | Baymard Institute | formulare-a-objednavka |
-| 2 | Méně polí, popisky nad polem, srozumitelné chyby u pole | Zadání pro webaře pole po poli | Baymard, NN/g, GOV.UK | formulare-a-objednavka |
-| 3 | Celek se rozkládá po zařízeních a krocích | Propad mobilu se nesmí schovat za desktop | [produkt] | formulare-a-objednavka |
-| 4 | Vzorek a doba testu se určí předem, celé týdny, bez průběžného koukání | Rozpracovaný test se nevyhlašuje | Kohavi a kol. (exp-platform.com) | ab-testy |
-| 5 | Nečekaně dobrý výsledek je spíš chyba (Twyman), kontrola SRM | Prověřit dřív, než se slaví | Kohavi a kol. | ab-testy |
-| 6 | Při malém provozu jen velká změna, jinak výzkum | Barvy tlačítek netestovat | Kohavi a kol., NN/g | ab-testy |
-| 7 | Core Web Vitals: LCP do 2,5 s, INP do 200 ms, CLS do 0,1 (75. percentil, polní data) | Search Console má přednost před Lighthouse | web.dev | rychlost-a-core-web-vitals |
-| 8 | Skripty třetích stran zpomalují | Chat, kalendář, mapy jen s důvodem a odloženě | web.dev | rychlost-a-core-web-vitals |
-| 9 | WCAG 2.2 AA: dotykové cíle aspoň 24 × 24 px, kontrast 4,5 : 1 | Kontrola formuláře a kalendáře | W3C | pristupnost |
-| 10 | Zákon 424/2023 Sb. od 28. 6. 2025, výjimka jen pro mikropodnik, dozor ČOI | Firma nad 10 lidí výjimku nemá; výklad ověřit u právníka | zákon 424/2023, ČOI | pristupnost |
+| 1 | Mandatory registration and a surprise price are common reasons for leaving | Booking without an account, price shown from the start | Baymard Institute | forms-and-checkout |
+| 2 | Fewer fields, labels above the field, clear errors at the field | Brief for the web developer field by field | Baymard, NN/g, GOV.UK | forms-and-checkout |
+| 3 | The total breaks down by device and by step | A mobile drop-off must not hide behind desktop | [product] | forms-and-checkout |
+| 4 | Sample size and test duration are set in advance, full weeks, no peeking along the way | A test in progress is not declared a result | Kohavi et al. (exp-platform.com) | ab-tests |
+| 5 | An unexpectedly good result is more likely an error (Twyman), check SRM | Verify before celebrating | Kohavi et al. | ab-tests |
+| 6 | With low traffic, only a big change, otherwise research | Don't test button colors | Kohavi et al., NN/g | ab-tests |
+| 7 | Core Web Vitals: LCP under 2.5 s, INP under 200 ms, CLS under 0.1 (75th percentile, field data) | Search Console takes priority over Lighthouse | web.dev | speed-and-core-web-vitals |
+| 8 | Third-party scripts slow the site down | Chat, calendar, maps only with a reason and loaded deferred | web.dev | speed-and-core-web-vitals |
+| 9 | WCAG 2.2 AA: touch targets at least 24 × 24 px, contrast 4.5 : 1 | Check the form and the calendar | W3C | accessibility |
+| 10 | Act 424/2023 Coll. as of 28 Jun 2025, exemption only for a microenterprise, supervision by ČOI (trade inspection) | A company over 10 people has no exemption; verify the interpretation with a lawyer | Act 424/2023, ČOI | accessibility |
 
-## Neověřená tvrzení 🟡
-- Číselný vliv recenzí a garancí na konverzi; datum směrnice 2019/882 (EUR-Lex neotevřen); verze EN 301 549; jak se do limitu 10 zaměstnanců počítají DPP.
+## Unverified claims 🟡
+- The numeric effect of reviews and guarantees on conversion; the date of Directive 2019/882 (EUR-Lex not opened); the version of EN 301549; how DPP (agreements to complete a job) count toward the limit of 10 employees.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URL and access date are in the handbook chapters.

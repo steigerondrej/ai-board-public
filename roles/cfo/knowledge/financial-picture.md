@@ -1,78 +1,78 @@
-# Finanční obraz firmy pro majitele
-Ověřeno: 2026-12-17 · Platnost: 24 měsíců (do 2028-12-17) · Zdroje: [1]–[12]
-Kontext: CFO malé české s.r.o. (vzor: úklidová služba, 45 lidí, obrat 38 mil. Kč) dostane stanoviska 5 specialistů (reporting a plán, unit economics, cash flow, právo, daně) a skládá z nich jeden obraz pro majitele. Oborové detaily (výsledovka, výhled hotovosti, daně, ZOK) jsou v příručkách `roles/cfo-*/knowledge/`; tahle kapitola říká, jak je vedoucí čte, spojuje a předává. Neplatí jako náhrada účetní závěrky ani daňové nebo právní rady.
+# The Company's Financial Picture for the Owner
+Verified: 2026-12-17 · Valid for: 24 months (until 2028-12-17) · Sources: [1]–[12]
+Context: The CFO of a small Czech s.r.o. (model: a cleaning service, 45 people, revenue 38M CZK) receives the positions of 5 specialists (reporting and plan, unit economics, cash flow, law, taxes) and puts them together into one picture for the owner. Industry details (income statement, cash outlook, taxes, ZOK) are in the handbooks `roles/cfo-*/knowledge/`; this chapter says how the lead reads, combines and hands them over. It is not a substitute for financial statements or for tax or legal advice.
 
-## Pravidla a postupy
-### Tři pohledy, které se nesmí zaměnit
-- **Zisk (akruál):** výnosy a náklady se účtují v období, kdy vznikly, ne když se pohnou peníze [2]. Odpisy snižují zisk, ale nejsou výdaj peněz [1].
-- **Hotovost:** co je a bude na účtu. Firma může být zisková a přitom nemít dost hotovosti, a naopak může mít ztrátu a peníze na účtu [1].
-- **Marže na jednotku:** příspěvek zakázky, zákazníka nebo města (počítá `cfo-unit` a `cfo-reporting`). Kladná marže neříká nic o tom, kdy peníze přijdou [produkt].
-- I zisková firma může skončit, když nezvládne platit krátkodobé závazky; řízení pracovního kapitálu má proto dva cíle, likviditu a ziskovost, a ty jdou proti sobě [5].
-- Rostoucí firma potřebuje víc pracovního kapitálu, i když je velmi zisková [3]. Nedostatek pracovního kapitálu na objem činnosti (overtrading) se pozná podle rostoucího podílu krátkodobého financování proti dlouhodobému [5].
-- Opačný případ: ztrátový měsíc s plným účtem (zákazníci zaplatili prosincové faktury, odvody za mzdy jsou splatné až příští měsíc) není dobrá zpráva, jen posun v čase [1] [produkt].
-### Jedna stránka pro majitele
-- Výkonnost se nejlépe posuzuje srovnáním skutečnosti s plánem a několika klíčovými poměry; většina firem potřebuje výkaz aspoň čtvrtletně, lépe měsíčně [6].
-- Informace má být relevantní a ověřená a má vést k rozhodnutí (principy GMAP: komunikace, relevantní informace, analýza tvořící hodnotu, správa svěřených zdrojů) [9].
-- Na stránku patří nejvýš 6 řádků, každý s vazbou na rozhodnutí [produkt]:
-  1. **Výsledek proti plánu** (měsíc a od začátku roku) a hlavní odchylka jednou větou [6].
-  2. **Nejnižší bod hotovosti v příštích 13 týdnech proti mezi** z `company.md`, s týdnem, kdy nastane [4][8].
-  3. **Příspěvek po segmentech** (město, typ zákazníka), režie zvlášť pod čarou (detail v `cfo-reporting/knowledge/management-income-statement.md`).
-  4. **Pohledávky po splatnosti** a doba inkasa (debtor days) [7].
-  5. **Blížící se povinnosti** (lhůty, zálohy, valná hromada) a **rizika** s odhadem dopadu v Kč [produkt].
-  6. Co z toho plyne: jedno doporučení (postup ve sdílené kapitole `cro/knowledge/owner-recommendations.md`).
-- **Skutečnost oddělená od odhadu:** u každého čísla je vidět, zda je z účetnictví, nebo je to výhled či odhad; neuzavřený měsíc se označí [produkt].
-- **Rozpětí místo bodového čísla** u všeho, co je výhled: „nejnižší bod 1,6–2,1 mil. Kč v týdnu 25“, ne „1,85 mil.“ (pravidlo ve sdílené kapitole `owner-recommendations.md`) [produkt].
-### Spojování dopadů napříč specialisty
-- Každý specialista vidí svůj kus. Daň, odvody, výplata zisku, soudní spor nebo pokuta mění hotovost a plán, i když je našel někdo jiný [produkt].
-- Rozpočet hotovosti počítá s minimálním zůstatkem a ukazuje, kolik krátkodobého financování bude potřeba [4]. Proto do výhledu patří **každá známá budoucí platba dřív, než se o ní rozhodne**: zálohy na daň z příjmů (termíny v `cfo-dane/knowledge/income-tax-and-calendar.md`), výplata podílu na zisku, splátky úvěrů a leasingů, doplatek daně, odstupné [produkt].
-- Data ve výhledu se průběžně porovnávají se skutečností a upravují; špatný výhled končí v horším případě neschopností zaplatit kritickou platbu, v lepším zbytečným úvěrem [8].
-- **Plán na další rok nese celoroční dopad letošních změn.** Příklad: od 1. 7. firma zvedla 40 lidem hrubou mzdu o 2 000 Kč. S odvody firmy 33,8 % je to 107 tis. Kč měsíčně, letos 6 měsíců = 642 tis., příští rok 12 měsíců = **1,28 mil. Kč**. Plán, který vezme letošní mzdové náklady a přičte jen novou valorizaci, je o 642 tis. Kč optimistický (výpočet [produkt]; sazby v `cfo-dane/knowledge/payroll-and-contributions.md`).
-- Totéž platí pro nového zákazníka nebo zdražení od poloviny roku, nájem nové pobočky a ztrátu zákazníka v průběhu roku [produkt].
-### Kontrola specialistů
-- Stanoviska čte nezávisle, než je porovná, a klíčová čísla ověří proti datovému balíku (postup ve sdílené kapitole `cro/knowledge/conflicts-and-opinion-synthesis.md`) [produkt].
-- Hledá hlavně **co chybí**: platbu, kterou žádný specialista nedal do výhledu, změnu, kterou reporting nepromítl do plánu, riziko z práva bez částky v Kč [produkt].
-- Když se čísla dvou specialistů neshodují (zisk podle reportingu proti hotovosti podle cash flow), rozdíl rozloží na odpisy, pohledávky, závazky a investice, než ho přijme [1].
-### Rozdělení zisku
-- Výplata podílu na zisku je rozhodnutí majitele (valná hromada), CFO připraví podklad. Zákon vyžaduje kapitálový a insolvenční test (ZOK § 40); detail a kontrolní list má `cfo-pravo/knowledge/managing-director-and-llc.md`.
-- Ekonomicky: dividenda potřebuje dost hotovosti i nerozděleného zisku [11]. Vyhlášení vytvoří závazek, hotovost klesne až výplatou [11].
-- Insolvenční test se nedělá ke dni závěrky, ale ke dni výplaty proti 13týdennímu výhledu: po výplatě nesmí nejnižší bod klesnout pod mez z `company.md` [produkt].
-- Příklad: zisk po zdanění 1,8 mil. Kč, nejnižší bod v příštích 13 týdnech 2,4 mil. (týden DPH a záloh), mez 1,5 mil. Výplata 1,5 mil. pošle nejnižší bod na 0,9 mil., pod mez. Doporučení: 0,9 mil. teď, zbytek po přepočtu výhledu v září (výpočet [produkt]).
-- Ponechat zisk ve firmě dává smysl, když ho firma potřebuje na růst, nová aktiva nebo nové oblasti [11]. Ponechaný zisk ale není zadarmo: majitel za odloženou výplatu oprávněně čeká výnos [12].
-- U malé firmy, kde je majitel zároveň jediný zdroj kapitálu, je ponechaný zisk i polštář proti špatnému měsíci; rostoucí firma potřebuje víc pracovního kapitálu [3] [produkt].
-### Rytmus
-- **Měsíčně:** uzávěrka a jednostránkový obraz (skutečnost proti plánu, poměry) [6].
-- **Týdně:** hotovost, klouzavý výhled na 13 týdnů, aktualizovaný týdně nebo měsíčně podle oboru [8]; u firmy s výplatou a odvody v několika dnech měsíce týdně [produkt].
-- **Čtvrtletně:** pohled dopředu, klouzavý plán, ke kterému se po uplynutí období přidá další [10]; kontrola plánu na zbytek roku a velkých rozhodnutí podle Úspěchu a Stopky [produkt].
-- Výhled hotovosti ukáže, kdy může firmě dojít hotovost, a dá čas na nápravu dřív, než to nastane [6].
+## Rules and procedures
+### Three views that must not be mixed up
+- **Profit (accrual):** revenues and costs are booked in the period when they arose, not when the money moves [2]. Depreciation lowers profit, but it is not a cash outlay [1].
+- **Cash:** what is and will be in the account. A company can be profitable and still not have enough cash, and conversely it can have a loss and money in the account [1].
+- **Margin per unit:** the contribution of a job, a customer or a city (calculated by `cfo-unit` and `cfo-reporting`). A positive margin says nothing about when the money will arrive [product].
+- Even a profitable company can fail if it cannot pay its short-term liabilities; working capital management therefore has two goals, liquidity and profitability, and they pull against each other [5].
+- A growing company needs more working capital, even when it is very profitable [3]. Not having enough working capital for the volume of activity (overtrading) shows in a growing share of short-term financing against long-term [5].
+- The opposite case: a loss-making month with a full account (customers paid the December invoices, contributions for wages are due only next month) is not good news, just a shift in time [1] [product].
+### One page for the owner
+- Performance is best judged by comparing actuals with the plan and a few key ratios; most companies need a report at least quarterly, better monthly [6].
+- Information should be relevant and verified and should lead to a decision (GMAP principles: communication, relevant information, analysis that creates value, stewardship of entrusted resources) [9].
+- The page holds at most 6 lines, each tied to a decision [product]:
+  1. **Result against plan** (month and year to date) and the main variance in one sentence [6].
+  2. **Lowest cash point in the next 13 weeks against the limit** from `company.md`, with the week when it occurs [4][8].
+  3. **Contribution by segment** (city, customer type), overhead separately below the line (detail in `cfo-reporting/knowledge/management-income-statement.md`).
+  4. **Overdue receivables** and collection time (debtor days) [7].
+  5. **Upcoming obligations** (deadlines, advances, general meeting (valná hromada)) and **risks** with an estimate of the impact in CZK [product].
+  6. What follows from it: one recommendation (procedure in the shared chapter `cro/knowledge/owner-recommendations.md`).
+- **Actuals separated from estimates:** for every number it is visible whether it comes from the accounts or is an outlook or estimate; an unclosed month is marked [product].
+- **A range instead of a point number** for everything that is an outlook: "lowest point 1.6-2.1M CZK in week 25", not "1.85M" (rule in the shared chapter `owner-recommendations.md`) [product].
+### Combining impacts across specialists
+- Each specialist sees their own piece. Tax, contributions, a profit payout, a lawsuit or a fine change cash and the plan, even if someone else found them [product].
+- The cash budget works with a minimum balance and shows how much short-term financing will be needed [4]. That is why the outlook must include **every known future payment before it is decided**: income tax advances (deadlines in `cfo-tax/knowledge/income-tax-and-calendar.md`), payout of a profit share, loan and lease installments, a tax balance payment, severance pay [product].
+- Data in the outlook is continuously compared with actuals and adjusted; a bad outlook ends, at worst, in being unable to pay a critical payment, at best in an unnecessary loan [8].
+- **The plan for next year carries the full-year impact of this year's changes.** Example: from 1 Jul the company raised the gross wage of 40 people by 2,000 CZK. With employer contributions of 33.8% that is 107k CZK per month, this year 6 months = 642k, next year 12 months = **1.28M CZK**. A plan that takes this year's wage costs and adds only the new indexation is 642k CZK too optimistic (calculation [product]; rates in `cfo-tax/knowledge/payroll-and-contributions.md`).
+- The same applies to a new customer or a price increase from mid-year, rent for a new branch and the loss of a customer during the year [product].
+### Reviewing the specialists
+- It reads the positions independently before comparing them, and checks the key numbers against the data package (procedure in the shared chapter `cro/knowledge/conflicts-and-opinion-synthesis.md`) [product].
+- It looks mainly for **what is missing**: a payment no specialist put into the outlook, a change reporting did not carry into the plan, a legal risk without an amount in CZK [product].
+- When the numbers of two specialists do not agree (profit according to reporting against cash according to cash flow), it breaks the difference down into depreciation, receivables, payables and investments before accepting it [1].
+### Profit distribution
+- A profit share payout is the owner's decision (general meeting), the CFO prepares the basis. The law requires a capital test and an insolvency test (ZOK § 40); detail and a checklist are in `cfo-legal/knowledge/managing-director-and-llc.md`.
+- Economically: a dividend needs enough cash and retained earnings [11]. Declaring it creates a liability, cash drops only with the payout [11].
+- The insolvency test is not done as of the balance sheet date, but as of the payout date against the 13-week outlook: after the payout the lowest point must not fall below the limit from `company.md` [product].
+- Example: profit after tax 1.8M CZK, lowest point in the next 13 weeks 2.4M (week of VAT and advances), limit 1.5M. A payout of 1.5M sends the lowest point to 0.9M, below the limit. Recommendation: 0.9M now, the rest after the outlook is recalculated in September (calculation [product]).
+- Keeping profit in the company makes sense when the company needs it for growth, new assets or new areas [11]. But retained profit is not free: the owner rightly expects a return for the deferred payout [12].
+- In a small company where the owner is also the only source of capital, retained profit is also a cushion against a bad month; a growing company needs more working capital [3] [product].
+### Rhythm
+- **Monthly:** closing and the one-page picture (actuals against plan, ratios) [6].
+- **Weekly:** cash, a rolling 13-week outlook, updated weekly or monthly depending on the industry [8]; weekly for a company with wages and contributions paid on several days of the month [product].
+- **Quarterly:** a look ahead, a rolling plan to which another period is added as the period passes [10]; a review of the plan for the rest of the year and of big decisions against the Success target and Stop-loss [product].
+- The cash outlook shows when the company may run out of cash and gives time to fix it before it happens [6].
 
-## Jak to CFO používá
-- Každé stanovisko otevře třemi čísly: výsledek proti plánu, nejnižší bod hotovosti proti mezi, marže po segmentech. Nikdy neříká „vyděláváme“, když mluví o účtu, ani „máme peníze“, když mluví o zisku [1].
-- Než doporučí cokoli, co stojí peníze (výplata zisku, nábor, investice), přepočítá nejnižší bod se všemi známými platbami od všech specialistů [4][8].
-- Plán na další rok kontroluje na celoroční dopad změn z letoška a na platby, které letos nebyly (vyšší zálohy po dobrém roce) [produkt].
-- Rozdělení zisku nedoporučuje bez 13týdenního výhledu k datu výplaty a bez kontrolního listu od `cfo-pravo`; rozhodne majitel [11] [produkt].
-- Nic neplatí, neúčtuje ani nepodává. Doporučuje majiteli přes Chief of Staff.
+## How the CFO uses this
+- It opens every position with three numbers: result against plan, lowest cash point against the limit, margin by segment. It never says "we are earning" when talking about the account, nor "we have money" when talking about profit [1].
+- Before it recommends anything that costs money (profit payout, hiring, investment), it recalculates the lowest point with all known payments from all specialists [4][8].
+- It checks the plan for next year for the full-year impact of this year's changes and for payments that did not exist this year (higher advances after a good year) [product].
+- It does not recommend a profit distribution without the 13-week outlook as of the payout date and without the checklist from `cfo-legal`; the owner decides [11] [product].
+- It does not pay, book or file anything. It recommends to the owner through the Chief of Staff.
 
-## Časté chyby
-- Zaměnit zisk za hotovost: „máme zisk 1,8 mil., tak je můžeme vyplatit“ [1][11].
-- Ziskový měsíc s propadem na účtu vysvětlit jako chybu účetní, místo hledání v pohledávkách a pracovním kapitálu [1][5].
-- Výplatu zisku testovat jen ke dni závěrky, ne k datu výplaty proti výhledu [produkt].
-- Dát do výhledu jen platby, o kterých už se rozhodlo; zálohy na daň, splátky a navrženou výplatu zisku vynechat [4] [produkt].
-- Plán na další rok postavit z letošních nákladů, když zvýšení mezd působilo jen půl roku [produkt].
-- Převzít číslo specialisty bez ověření v balíku, nebo jen kontrolovat, co je napsané, a nehledat, co chybí [produkt].
-- Ukázat odhad bez označení, nebo výhled jako jedno přesné číslo [produkt].
-- Hlásit hotovost jen měsíčně, takže se schová propad uprostřed měsíce [8] [produkt].
-- Brát ponechaný zisk jako bezplatný zdroj peněz [12].
+## Common mistakes
+- Confusing profit with cash: "we have a profit of 1.8M, so we can pay it out" [1][11].
+- Explaining a profitable month with a drop in the account as an accountant's error, instead of looking at receivables and working capital [1][5].
+- Testing a profit payout only as of the balance sheet date, not as of the payout date against the outlook [product].
+- Putting into the outlook only payments that have already been decided; leaving out tax advances, installments and the proposed profit payout [4] [product].
+- Building the plan for next year from this year's costs when the wage increase only applied for half a year [product].
+- Taking a specialist's number without checking it in the package, or only checking what is written and not looking for what is missing [product].
+- Showing an estimate without marking it, or an outlook as one exact number [product].
+- Reporting cash only monthly, so a drop in the middle of the month stays hidden [8] [product].
+- Treating retained profit as a free source of money [12].
 
-## Zdroje
-[1] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 5.5 The Statement of Cash Flows, 2022, https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows, staženo 2026-12-17
-[2] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 4.1 Cash versus Accrual Accounting, 2022, https://openstax.org/books/principles-finance/pages/4-1-cash-versus-accrual-accounting, staženo 2026-12-17
-[3] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 19.1 What Is Working Capital?, 2022, https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital, staženo 2026-12-17
-[4] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, Ch. 19 Summary (19.3 Cash Management, 19.6 Using Excel to Create the Short-Term Plan), 2022, https://openstax.org/books/principles-finance/pages/19-summary, staženo 2026-12-17
-[5] M. Ashworth (ACCA), Working capital management, studijní článek Financial Management, bez data, https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html, staženo 2026-12-17
-[6] ICAEW, Managing your business, bez data, https://www.icaew.com/about-icaew/find-a-chartered-accountant/help-with-your-business/managing-your-business, staženo 2026-12-17
-[7] ICAEW, Business Finance Guide: Financial management, revidováno 2025-03-14, https://www.icaew.com/technical/corporate-finance/business-finance-guide/more-information/managing-your-cashflow/financial-management, staženo 2026-12-17
-[8] Association of Corporate Treasurers (ve spolupráci s HSBC), Bedrock of treasury: Cash-flow forecasting, bez data, https://hub.treasurers.org/bedrock-of-treasury-cash-flow-forecasting/, staženo 2026-12-17
-[9] D. Hackett (FM magazine, AICPA & CIMA), GMAP 2.0: Revised guidance for a rapidly changing world (o Global Management Accounting Principles, 2. vydání 2023), 2024-01-31, https://www.fm-magazine.com/news/2024/jan/gmap-2-0-revised-guidance-for-a-rapidly-changing-world/, staženo 2026-12-17
-[10] AICPA & CIMA, Rolling Plans and Forecasts (definice CIMA Official Terminology), 2013-06-10, https://www.aicpa-cima.com/resources/article/rolling-plans-and-forecasts, staženo 2026-12-17
-[11] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 1: Financial Accounting, 14.3 Record Transactions and the Effects on Financial Statements for Cash Dividends, Property Dividends, Stock Dividends, and Stock Splits, 2019, https://openstax.org/books/principles-financial-accounting/pages/14-3-record-transactions-and-the-effects-on-financial-statements-for-cash-dividends-property-dividends-stock-dividends-and-stock-splits, staženo 2026-12-17
-[12] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 17.6 Alternative Sources of Funds, 2022, https://openstax.org/books/principles-finance/pages/17-6-alternative-sources-of-funds, staženo 2026-12-17
+## Sources
+[1] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 5.5 The Statement of Cash Flows, 2022, https://openstax.org/books/principles-finance/pages/5-5-the-statement-of-cash-flows, accessed 2026-12-17
+[2] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 4.1 Cash versus Accrual Accounting, 2022, https://openstax.org/books/principles-finance/pages/4-1-cash-versus-accrual-accounting, accessed 2026-12-17
+[3] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 19.1 What Is Working Capital?, 2022, https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital, accessed 2026-12-17
+[4] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, Ch. 19 Summary (19.3 Cash Management, 19.6 Using Excel to Create the Short-Term Plan), 2022, https://openstax.org/books/principles-finance/pages/19-summary, accessed 2026-12-17
+[5] M. Ashworth (ACCA), Working capital management, studijní článek Financial Management, no date, https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f9/technical-articles/wcm.html, accessed 2026-12-17
+[6] ICAEW, Managing your business, no date, https://www.icaew.com/about-icaew/find-a-chartered-accountant/help-with-your-business/managing-your-business, accessed 2026-12-17
+[7] ICAEW, Business Finance Guide: Financial management, revidováno 2025-03-14, https://www.icaew.com/technical/corporate-finance/business-finance-guide/more-information/managing-your-cashflow/financial-management, accessed 2026-12-17
+[8] Association of Corporate Treasurers (ve spolupráci s HSBC), Bedrock of treasury: Cash-flow forecasting, no date, https://hub.treasurers.org/bedrock-of-treasury-cash-flow-forecasting/, accessed 2026-12-17
+[9] D. Hackett (FM magazine, AICPA & CIMA), GMAP 2.0: Revised guidance for a rapidly changing world (o Global Management Accounting Principles, 2. vydání 2023), 2024-01-31, https://www.fm-magazine.com/news/2024/jan/gmap-2-0-revised-guidance-for-a-rapidly-changing-world/, accessed 2026-12-17
+[10] AICPA & CIMA, Rolling Plans and Forecasts (definice CIMA Official Terminology), 2013-06-10, https://www.aicpa-cima.com/resources/article/rolling-plans-and-forecasts, accessed 2026-12-17
+[11] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 1: Financial Accounting, 14.3 Record Transactions and the Effects on Financial Statements for Cash Dividends, Property Dividends, Stock Dividends, and Stock Splits, 2019, https://openstax.org/books/principles-financial-accounting/pages/14-3-record-transactions-and-the-effects-on-financial-statements-for-cash-dividends-property-dividends-stock-dividends-and-stock-splits, accessed 2026-12-17
+[12] J. Dahlquist, R. Knight (OpenStax, Rice University), Principles of Finance, 17.6 Alternative Sources of Funds, 2022, https://openstax.org/books/principles-finance/pages/17-6-alternative-sources-of-funds, accessed 2026-12-17

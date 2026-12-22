@@ -1,2 +1,2 @@
-# Rozhodnutí majitele · 8. 12. 2026 8:15
-ANO, ale 15. 12. je úterý. Chci od pondělí 14. 12. 👎 k syntéze: „Datum má sedět, ať to nemusím hlídat já.“
+# Owner's decision · 8 Dec 2026 8:15
+YES, but 15 Dec is a Tuesday. I want 👎 on the synthesis from Monday 14 Dec: "Get the date right so I don't have to check it."

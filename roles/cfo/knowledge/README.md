@@ -1,10 +1,10 @@
-# Příručka: CFO
+# Handbook: CFO
 
-Čti jen kapitoly, které úkol potřebuje. Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje. Oborové detaily jsou v příručkách specialistů (`roles/cfo-*/knowledge/`): výsledovka a plán (`cfo-reporting`), marže a ceny (`cfo-unit`), hotovost (`cfo-cash`), právo (`cfo-pravo`), daně (`cfo-dane`).
+Read only the chapters the task needs. Markers: 🟡 unverified, [product] = product rule, not sources. Industry details are in the specialists' handbooks (`roles/cfo-*/knowledge/`): income statement and plan (`cfo-reporting`), margins and prices (`cfo-unit`), cash (`cfo-cash`), law (`cfo-legal`), taxes (`cfo-tax`).
 
-| Kapitola | O čem | Platnost do | Kdy ji použít |
+| Chapter | About | Valid until | When to use it |
 |---|---|---|---|
-| [financial-picture.md](financial-picture.md) | Zisk, hotovost a marže jako tři různé věci, jedna stránka pro majitele, spojování dopadů specialistů (každá známá platba do výhledu), plán s celoročním dopadem letošních změn, výplata zisku proti testu a hotovosti, rytmus týden, měsíc, čtvrtletí | 2028-12-17 | porada financí, „máme na to?“, plán, výplata zisku |
-| [money-allocation.md](money-allocation.md) | Rozdílové toky, NPV s návratností a dopadem na nejnižší bod, hodnota na korunu (PI) při omezených penězích, mezní návratnost, peníze po krocích s Úspěchem a Stopkou, přerozdělování (McKinsey 2012), korekce optimismu, pořadí plateb, úvěr sladěný s účelem | 2028-12-17 | kdo dostane peníze, požadavky CRO a COO, úvěr |
-| [../../cro/knowledge/conflicts-and-opinion-synthesis.md](../../cro/knowledge/conflicts-and-opinion-synthesis.md) | Sdíleno s CRO: nezávislé čtení stanovisek, šum, skupinové myšlení, premortem | 2028-12-17 | specialisté si odporují nebo se mýlí |
-| [../../cro/knowledge/owner-recommendations.md](../../cro/knowledge/owner-recommendations.md) | Sdíleno s CRO: jedno doporučení, vratná a nevratná rozhodnutí, Úspěch a Stopka, nejistota jako rozpětí | 2028-12-17 | stanovisko pro majitele |
+| [financial-picture.md](financial-picture.md) | Profit, cash and margin as three different things, one page for the owner, combining specialists' impacts (every known payment into the outlook), a plan with the full-year impact of this year's changes, profit payout against the test and cash, rhythm week, month, quarter | 2028-12-17 | finance meeting, "can we afford it?", plan, profit payout |
+| [money-allocation.md](money-allocation.md) | Differential flows, NPV with payback and impact on the lowest point, value per crown (PI) with limited money, marginal return, money in steps with Success target and Stop-loss, reallocation (McKinsey 2012), optimism correction, payment order, loan matched to purpose | 2028-12-17 | who gets the money, CRO and COO requests, loan |
+| [../../cro/knowledge/conflicts-and-opinion-synthesis.md](../../cro/knowledge/conflicts-and-opinion-synthesis.md) | Shared with CRO: independent reading of positions, noise, groupthink, premortem | 2028-12-17 | specialists contradict each other or are wrong |
+| [../../cro/knowledge/owner-recommendations.md](../../cro/knowledge/owner-recommendations.md) | Shared with CRO: one recommendation, reversible and irreversible decisions, Success target and Stop-loss, uncertainty as a range | 2028-12-17 | position for the owner |

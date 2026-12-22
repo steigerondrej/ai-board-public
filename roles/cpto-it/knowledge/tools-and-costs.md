@@ -1,80 +1,80 @@
-# Nástroje a náklady
-Ověřeno: 2026-12-17 · Platnost: 6 měsíců (do 2027-06-17) · Zdroje: [1]–[11]
-Kontext: Malá servisní firma (zhruba 10–50 lidí, většina v terénu) s cloudovými nástroji placenými za uživatele měsíčně nebo ročně, bez vlastního IT oddělení. Neplatí pro firmy s vlastní serverovnou a IT týmem. Obchodní stránku dodavatele (cena, SLA, výpověď) řeší `coo-dodavatele`, smlouvy `cfo-pravo`.
+# Tools and Costs
+Verified: 2026-12-17 · Valid for: 6 months (until 2027-06-17) · Sources: [1]-[11]
+Context: A small service company (roughly 10-50 people, most in the field) with cloud tools paid per user monthly or annually, without its own IT department. Does not apply to companies with their own server room and an IT team. The supplier's business side (price, SLA, termination) is handled by `coo-suppliers`, contracts by `cfo-legal`.
 
-## Pravidla a postupy
-### Soupis systémů
-- Základ je soupis hardwaru, softwaru, systémů a služeb, na kterých firma stojí. U každého: k čemu slouží, kdo je správce nebo vlastník, k jakým citlivým datům má přístup, jestli vyžaduje MFA a co firmu stojí, když k němu přijde [1].
-- Soupis softwaru se reviduje aspoň dvakrát ročně; nepovolený software se buď odstraní, nebo dostane zdokumentovanou výjimku [2].
-- Do soupisu patří i dodavatelé služeb (cloud, IT servis) s klasifikací a jmenovaným kontaktem ve firmě, revize aspoň jednou ročně [3].
-- Soupis účtů: všechny účty, které firma spravuje; nečinné účty se po 45 dnech bez aktivity zruší nebo zablokují, kde to systém umí [4].
-- Pravidlo produktu: soupis má i sloupce cena za měsíc, počet placených licencí, počet aktivních uživatelů za 90 dní, platební období a datum obnovy [produkt].
-### Licence za uživatele a nevyužité účty
-- Využití se čte z reportů nástroje, ne z odhadu. Microsoft 365 ukazuje aktivní uživatele za 7, 30, 90 a 180 dní, poslední aktivitu po službách a datum přiřazení licence a dá se vyexportovat [5] [produkt].
-- Placená licence bez aktivity za 90 dní je kandidát na odebrání [produkt]. Předtím ověřit, jestli licence nedrží data odešlého člověka (pošta, disk), viz `access-and-security.md`.
-- U ročního plánu Google Workspace jde počet licencí snížit až při obnově smlouvy, do té doby se platí všechny zakoupené; měsíční plán jde měnit kdykoli, ale za uživatele stojí víc [6] [produkt]. Úspora z odebrání licence tak může přijít až k datu obnovy.
-- U ostatních nástrojů se podmínky (kdy jde snížit počet licencí, výpovědní lhůta) liší dodavatel od dodavatele a musí se ověřit u každého zvlášť 🟡 z obecné znalosti, neověřeno.
-### Duplicity a stínové IT
-- Stínové IT jsou zařízení, cloudové služby a AI nástroje, které lidé používají k práci bez vědomí firmy [7]. Sahají po nich, když oficiální nástroj nestačí nebo je schvalování pomalé, většinou ne ze zlé vůle [7].
-- Na neznámé nástroje se nevztahuje šifrování, zálohy ani MFA; hrozí únik dat, šíření škodlivého kódu a ransomware [7].
-- Postup: netrestat a neobviňovat, dát lidem rychlý a jednoduchý způsob, jak si o nástroj říct, potřebu pokrýt schváleným nástrojem, data převést a soupis držet aktuální [7].
-- Při stavbě soupisu se ptát, jaké technologie a služby lidé k práci skutečně používají a jestli jsou schválené [1]. Pravidlo produktu: projít výpisy firemních karet a faktury za 12 měsíců, každé předplatné musí mít řádek v soupisu [produkt].
-- Duplicita jsou dva placené nástroje na stejnou práci (dva úkolníky, dvě úložiště). Stojí dvakrát licence a navíc čas na dvojí zadávání a hledání, kde je pravda [produkt].
-### Celkové náklady vlastnictví (TCO)
-- Pořizovací cena je obvykle jen malá část celkových nákladů na vlastnictví a provoz IT; TCO sleduje celou dobu od pořízení po vyřazení [8].
-- Položky TCO: výběr, cena, licence, hardware, napojení; provoz (migrace dat a uživatelů, používání, údržba, upgrady, podpora, školení, úpravy); konec (vyřazení, migrace); nepřímé náklady (neplánované výdaje, podlicencování) [8].
-- Přesná čísla často nejdou, stačí odhad vysoký, střední, nízký, pokud se všechny varianty hodnotí stejně. TCO je jen část rozhodnutí vedle vhodnosti, spolehlivosti a podpory [8].
-- Cíl je nízké TCO včetně menšího rizika uvíznout v dlouhé smlouvě u jednoho nástroje a dodavatele [9].
-- Čas lidí se počítá v Kč: hodiny × náklad na hodinu včetně odvodů. U malé firmy bývá největší položkou (dvojí zadávání, ruční přepisy mezi systémy) [produkt].
-- Do rozhodnutí patří jen budoucí náklady, které se mezi variantami liší; už zaplacený (utopený) náklad ne [10].
-### Kdy nástroje sloučit
-- Sloučit, když se dva nástroje překrývají a TCO jednoho (licence, čas lidí, migrace) na 3 roky vychází níž než u obou [8] [produkt].
-- Odložit, když je firma v sezóně, migrace nejde vrátit, nebo cílový nástroj nemá funkci, kterou potřebuje terén [produkt].
-- Načasovat k datu obnovy ročních závazků, jinak úspora přijde o měsíce později [6] [produkt].
-- Od 12. 1. 2027 nesmí poskytovatelé cloudových služeb včetně SaaS účtovat poplatky za přechod jinam, do té doby jen snížené; SaaS musí umět vyexportovat data v běžném strojově čitelném formátu [11].
-- Před sloučením ověřit, co export obsahuje a co se nepřenese (historie, přílohy, napojení) 🟡 z obecné znalosti, neověřeno.
-### Příklad: úklidová firma, 30 lidí, 8 nástrojů (čísla [produkt])
-| Nástroj | Vlastník | Licence × Kč | Kč/měs | Aktivní za 90 dní |
+## Rules and procedures
+### Systems inventory
+- The basis is an inventory of the hardware, software, systems and services the company stands on. For each: what it is for, who the administrator or owner is, what sensitive data it can access, whether it requires MFA, and what it costs the company if something happens to it [1].
+- The software inventory is reviewed at least twice a year; unauthorized software is either removed or gets a documented exception [2].
+- The inventory also includes service providers (cloud, IT service) with a classification and a named contact in the company, reviewed at least once a year [3].
+- Account inventory: all accounts the company manages; inactive accounts are deleted or disabled after 45 days without activity, where the system allows it [4].
+- The product's rule: the inventory also has columns for price per month, number of paid licenses, number of active users in 90 days, billing period and renewal date [product].
+### Per-user licenses and unused accounts
+- Usage is read from the tool's reports, not from an estimate. Microsoft 365 shows active users for 7, 30, 90 and 180 days, last activity by service and the license assignment date, and it can be exported [5] [product].
+- A paid license with no activity in 90 days is a candidate for removal [product]. First check whether the license holds the data of a person who has left (mail, drive), see `access-and-security.md`.
+- With an annual Google Workspace plan, the number of licenses can be reduced only at contract renewal, and until then all purchased ones are paid; a monthly plan can be changed at any time, but costs more per user [6] [product]. The saving from removing a license may therefore only arrive at the renewal date.
+- For other tools, the terms (when the number of licenses can be reduced, notice period) differ from supplier to supplier and must be verified for each one separately 🟡 from general knowledge, unverified.
+### Duplicates and shadow IT
+- Shadow IT is devices, cloud services and AI tools that people use for work without the company's knowledge [7]. They reach for them when the official tool is not enough or approval is slow, mostly not out of ill will [7].
+- Unknown tools are not covered by encryption, backups or MFA; data leaks, spread of malicious code and ransomware are a risk [7].
+- Procedure: don't punish or blame, give people a quick and simple way to ask for a tool, cover the need with an approved tool, move the data over and keep the inventory up to date [7].
+- When building the inventory, ask which technologies and services people actually use for work and whether they are approved [1]. The product's rule: go through company card statements and invoices for 12 months, every subscription must have a row in the inventory [product].
+- A duplicate is two paid tools for the same job (two task managers, two storages). It costs double the licenses and also time for double entry and for searching for where the truth is [product].
+### Total cost of ownership (TCO)
+- The purchase price is usually only a small part of the total cost of owning and running IT; TCO tracks the whole period from acquisition to retirement [8].
+- TCO items: selection, price, licenses, hardware, connecting; operation (migration of data and users, use, maintenance, upgrades, support, training, adjustments); end (retirement, migration); indirect costs (unplanned expenses, under-licensing) [8].
+- Exact numbers are often not available, a high, medium, low estimate is enough, as long as all options are assessed the same way. TCO is only part of the decision, alongside suitability, reliability and support [8].
+- The goal is low TCO, including a lower risk of getting stuck in a long contract with one tool and one supplier [9].
+- People's time is counted in CZK: hours × cost per hour including social and health contributions. In a small company it tends to be the biggest item (double entry, manual retyping between systems) [product].
+- Only future costs that differ between options belong in the decision; costs already paid (sunk) do not [10].
+### When to merge tools
+- Merge when two tools overlap and the TCO of one (licenses, people's time, migration) over 3 years comes out lower than of both [8] [product].
+- Postpone when the company is in season, the migration cannot be reversed, or the target tool lacks a function the field needs [product].
+- Time it to the renewal date of annual commitments, otherwise the saving arrives months later [6] [product].
+- From 12 Jan 2027, cloud service providers including SaaS may not charge fees for switching elsewhere, and until then only reduced ones; SaaS must be able to export data in a common machine-readable format [11].
+- Before merging, verify what the export contains and what does not transfer (history, attachments, connections) 🟡 from general knowledge, unverified.
+### Example: cleaning company, 30 people, 8 tools (numbers [product])
+| Tool | Owner | Licenses × CZK | CZK/month | Active in 90 days |
 |---|---|---|---|---|
-| Kancelář (e-mail, disk) | jednatel | 12 × 290 | 3 480 | 9 |
-| Plánování směn a docházka | vedoucí provozu | 30 × 60 | 1 800 | 24 |
-| CRM a nabídky | obchod | 5 × 450 | 2 250 | 2 |
-| Fakturace | účetní | paušál | 800 | 2 |
-| Úkolník | vedoucí provozu | 6 × 250 | 1 500 | 3 |
-| Další úložiště | nikdo | 3 × 300 | 900 | 3 |
-| Osobní WhatsApp skupiny | nikdo | 0 | 0 | 26 |
-| Web a objednávky | webař | paušál | 1 200 | – |
-| **Celkem** | | | **11 930** | |
-- Nevyužité licence: 3 × 290 + 6 × 60 + 3 × 450 + 3 × 250 = **3 330 Kč měsíčně, 39 960 Kč ročně**; u ročních závazků až od obnovy [6].
-- Duplicita: úkolník dělá totéž co plánování směn. Licence 1 500 Kč měsíčně, dvojí zadávání 2 h týdně × 350 Kč = 700 Kč týdně, tedy asi 3 030 Kč měsíčně (700 × 52 / 12). Čas stojí dvakrát víc než licence.
-- Sloučení na 3 roky: licence 1 500 × 36 = 54 000 Kč, čas 3 030 × 36 = 109 080 Kč; jednorázově migrace 20 h a školení 6 lidí × 2 h, celkem 32 h × 350 = 11 200 Kč. Čistě asi **151 900 Kč** za 3 roky [8].
-- Stínové IT: osobní WhatsApp a úložiště bez vlastníka drží adresy zákazníků, kódy alarmů a fotky klíčů mimo firmu, bez záloh a bez možnosti odebrat přístup po odchodu [7]. Návrh: firemní chat v kancelářském balíku nebo v aplikaci na směny a převod dat [7].
+| Office (email, drive) | managing director (jednatel) | 12 × 290 | 3,480 | 9 |
+| Shift planning and attendance | operations manager | 30 × 60 | 1,800 | 24 |
+| CRM and quotes | sales | 5 × 450 | 2,250 | 2 |
+| Invoicing | accountant | flat fee | 800 | 2 |
+| Task manager | operations manager | 6 × 250 | 1,500 | 3 |
+| Additional storage | nobody | 3 × 300 | 900 | 3 |
+| Personal WhatsApp groups | nobody | 0 | 0 | 26 |
+| Website and orders | web developer | flat fee | 1,200 | – |
+| **Total** | | | **11,930** | |
+- Unused licenses: 3 × 290 + 6 × 60 + 3 × 450 + 3 × 250 = **3,330 CZK per month, 39,960 CZK per year**; for annual commitments only from renewal [6].
+- Duplicate: the task manager does the same as shift planning. License 1,500 CZK per month, double entry 2 h per week × 350 CZK = 700 CZK per week, so about 3,030 CZK per month (700 × 52 / 12). The time costs twice as much as the license.
+- Merge over 3 years: licenses 1,500 × 36 = 54,000 CZK, time 3,030 × 36 = 109,080 CZK; one-off migration 20 h and training 6 people × 2 h, in total 32 h × 350 = 11,200 CZK. Net about **151,900 CZK** over 3 years [8].
+- Shadow IT: personal WhatsApp and storage with no owner hold customer addresses, alarm codes and photos of keys outside the company, without backups and without the ability to remove access after someone leaves [7]. Proposal: a company chat in the office suite or in the shift app and transfer of the data [7].
 
-## Jak to Systémy a IT používá
-- Na začátku úkolu chce soupis; chybí-li, napíše „chybí: soupis systémů“ a navrhne ho v rozsahu z [1] a [3].
-- Využití licencí čte z reportů nástrojů za 90 dní a úsporu počítá od data obnovy závazku [5][6].
-- U rozhodnutí sloučit nebo nahradit počítá TCO na 3 roky včetně času lidí a migrace, utopené náklady vynechá [8][10].
-- Stínové IT popisuje bez jmen a bez obviňování, vždy s návrhem schválené náhrady [7].
-- Nic nekupuje ani neruší; cenu, SLA a výpověď předává `coo-dodavatele`, smlouvy `cfo-pravo`.
+## How Systems and IT uses this
+- At the start of a task it wants the inventory; if it is missing, it writes "missing: systems inventory" and proposes one in the scope from [1] and [3].
+- It reads license usage from the tools' reports for 90 days and calculates the saving from the commitment's renewal date [5][6].
+- For a decision to merge or replace, it calculates TCO over 3 years including people's time and migration, and leaves out sunk costs [8][10].
+- It describes shadow IT without names and without blame, always with a proposal for an approved replacement [7].
+- It buys and cancels nothing; it hands price, SLA and termination to `coo-suppliers`, contracts to `cfo-legal`.
 
-## Časté chyby
-- Počítat jen cenu licence a zapomenout na čas lidí, migraci a školení [8].
-- Slibovat úsporu od příštího měsíce u ročního závazku [6].
-- Držet nebo rušit nástroj podle toho, kolik už stál (utopený náklad) [10].
-- Trestat lidi za stínové IT, čímž ho schovají ještě víc [7].
-- Soupis jen softwaru, bez dodavatelů služeb a bez účtů [3][4].
-- Odebrat licenci odešlému člověku dřív, než se převedou jeho data [produkt].
-- Slučovat nástroje v sezóně nebo bez ověření exportu dat [produkt].
+## Common mistakes
+- Counting only the license price and forgetting people's time, migration and training [8].
+- Promising a saving from next month on an annual commitment [6].
+- Keeping or cancelling a tool based on how much it already cost (sunk cost) [10].
+- Punishing people for shadow IT, which makes them hide it even more [7].
+- An inventory of software only, without service providers and without accounts [3][4].
+- Removing a license from a person who has left before their data is transferred [product].
+- Merging tools in season or without verifying the data export [product].
 
-## Zdroje
-[1] NIST, NIST Cybersecurity Framework 2.0: Small Business Quick-Start Guide, NIST SP 1300, 2024-02 (Identify, Protect), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf, staženo 2026-12-17
-[2] Center for Internet Security, CIS Controls Assessment Specification, Control 2: Inventory and Control of Software Assets (safeguardy 2.1, 2.3, IG1; verze CIS Controls na stránce neuvedena, číslování odpovídá v8/v8.1), https://cas.docs.cisecurity.org/en/latest/source/Controls2/, staženo 2026-12-17
-[3] Center for Internet Security, CIS Controls Assessment Specification, Control 15: Service Provider Management (safeguard 15.1, IG1), https://cas.docs.cisecurity.org/en/latest/source/Controls15/, staženo 2026-12-17
-[4] Center for Internet Security, CIS Controls Assessment Specification, Control 5: Account Management (safeguardy 5.1, 5.3, IG1), https://cas.docs.cisecurity.org/en/latest/source/Controls5/, staženo 2026-12-17
-[5] Microsoft Learn, Microsoft 365 Apps Active Users Report, aktualizováno 2026-06-15, https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww, staženo 2026-12-17 [produkt]
-[6] Google Workspace Help, Compare Flexible and Annual/Fixed-Term payment plans, https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans, staženo 2026-12-17 [produkt]
-[7] NCSC (UK National Cyber Security Centre), Shadow IT, publikováno 2023-07-27, revize 2026-08-14, https://www.ncsc.gov.uk/guidance/shadow-it, staženo 2026-12-17
-[8] HM Government (HMG ICT Strategy, Cabinet Office), Total Cost of Ownership: Things to Consider, v1.0, 2011, https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/78970/Total-Cost-of-Ownership-things-to-consider-v1.pdf, staženo 2026-12-17
-[9] GOV.UK Service Manual, Choosing technology: an introduction, aktualizováno 2024-10-15, https://www.gov.uk/service-manual/technology/architecture, staženo 2026-12-17
-[10] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.1 Identify Relevant Information for Decision-Making, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making, staženo 2026-12-17
-[11] Evropská komise, Data Act explained (nařízení (EU) 2023/2854, kapitola VI), aktualizováno 2026-11-27, https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained, staženo 2026-12-17
+## Sources
+[1] NIST, NIST Cybersecurity Framework 2.0: Small Business Quick-Start Guide, NIST SP 1300, 2024-02 (Identify, Protect), https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1300.pdf, accessed 2026-12-17
+[2] Center for Internet Security, CIS Controls Assessment Specification, Control 2: Inventory and Control of Software Assets (safeguardy 2.1, 2.3, IG1; verze CIS Controls na stránce neuvedena, číslování odpovídá v8/v8.1), https://cas.docs.cisecurity.org/en/latest/source/Controls2/, accessed 2026-12-17
+[3] Center for Internet Security, CIS Controls Assessment Specification, Control 15: Service Provider Management (safeguard 15.1, IG1), https://cas.docs.cisecurity.org/en/latest/source/Controls15/, accessed 2026-12-17
+[4] Center for Internet Security, CIS Controls Assessment Specification, Control 5: Account Management (safeguardy 5.1, 5.3, IG1), https://cas.docs.cisecurity.org/en/latest/source/Controls5/, accessed 2026-12-17
+[5] Microsoft Learn, Microsoft 365 Apps Active Users Report, aktualizováno 2026-06-15, https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/active-users-ww, accessed 2026-12-17 [product]
+[6] Google Workspace Help, Compare Flexible and Annual/Fixed-Term payment plans, https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans, accessed 2026-12-17 [product]
+[7] NCSC (UK National Cyber Security Centre), Shadow IT, publikováno 2023-07-27, revize 2026-08-14, https://www.ncsc.gov.uk/guidance/shadow-it, accessed 2026-12-17
+[8] HM Government (HMG ICT Strategy, Cabinet Office), Total Cost of Ownership: Things to Consider, v1.0, 2011, https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/78970/Total-Cost-of-Ownership-things-to-consider-v1.pdf, accessed 2026-12-17
+[9] GOV.UK Service Manual, Choosing technology: an introduction, aktualizováno 2024-10-15, https://www.gov.uk/service-manual/technology/architecture, accessed 2026-12-17
+[10] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 10.1 Identify Relevant Information for Decision-Making, 2019, https://openstax.org/books/principles-managerial-accounting/pages/10-1-identify-relevant-information-for-decision-making, accessed 2026-12-17
+[11] Evropská komise, Data Act explained (nařízení (EU) 2023/2854, kapitola VI), aktualizováno 2026-11-27, https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained, accessed 2026-12-17 

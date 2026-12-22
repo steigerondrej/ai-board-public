@@ -1,5 +1,5 @@
-# Firemní zkoušky
+# Company exams
 
-Jedna složka na roli: `exams/<role-id>/questions.md`, `key.md`, `results.md`. Postup: `docs/certification.md#dve-roviny`.
+One folder per role: `exams/<role-id>/questions.md`, `key.md`, `results.md`. Procedure: `docs/certification.md#dve-roviny`.
 
-Výsledky mají u každé chyby příčinu: **znalost** (→ příručka v repu), **kontext** (→ company.md, poučení, rozhodnutí), **data** (→ backlog napojení), **úsudek** (→ mandát role).
+For every mistake, the results give a cause: **knowledge** (→ handbook in the repo), **context** (→ company.md, lessons, decisions), **data** (→ connection backlog), **judgment** (→ the role's mandate).

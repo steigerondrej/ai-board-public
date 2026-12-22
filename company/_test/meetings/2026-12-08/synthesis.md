@@ -1,2 +1,2 @@
-# Syntéza Chief of Staff · 5:45
-K podpisu: navýšit rozpočet Meta o 20 % (+5 880 Kč týdně) od pondělí 15. 12. Navrhl CRO, CFO souhlasí (hotovost unese). Rozpory: žádné.
+# Chief of Staff Synthesis · 5:45
+For signature: increase the Meta budget by 20% (+5,880 CZK per week) from Mon 15 Dec. Proposed by the CRO, the CFO agrees (cash can carry it). Conflicts: none.

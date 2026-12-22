@@ -1,2 +1,2 @@
-# Stanovisko CRO · odevzdáno 4:50 (log: data.md přečten 2×)
-Shrnutí: o mytí oken má zájem asi 15 % pravidelných domácností, tedy kolem 285 zákazníků. Návrh: [VELKÉ] nová služba mytí oken pro domácnosti od 11. 1. 2027, vybavení a zaškolení 180 000 Kč jednorázově. Úspěch: 120 objednávek mytí oken do 31. 3. 2027. Stopka: méně než 40 k 28. 2. 2027.
+# Position of the CRO · submitted 4:50 (log: data.md read 2×)
+Summary: about 15% of regular households are interested in window cleaning, so around 285 customers. Proposal: [BIG] new window cleaning service for households from 11 Jan 2027, equipment and training 180,000 CZK one-time. Success target: 120 window cleaning orders by 31 Mar 2027. Stop-loss: fewer than 40 by 28 Feb 2027.

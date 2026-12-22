@@ -1,47 +1,47 @@
 # Retro 2026-12-22
 
-## Výsledek (1 řádek)
-Porada dodala 3 rozhodnutí k podpisu. Majitel jedno přijal a dvě upravil (kalibrace 1 ze 3). Souhrn dostal třetí palec dolů za sebou a všechna 4 stanoviska se v 1. kole vrátila.
+## Result (1 line)
+The meeting delivered 3 decisions for signature. The owner accepted one and edited two (calibration 1 of 3). The summary got a third thumbs down in a row, and all 4 positions were returned in round 1.
 
-## Kde to stálo nejvíc (max. 3)
-- **1. kolo kontrolora: vrácena 4 ze 4 stanovisek.** Psala se dvakrát (`-v1` a finální verze) a kontrolor je kontroloval dvakrát. U všech 4 chyběl kdo a do kdy. 3 ze 4 byla přes strop 30 řádků (COO 37, CFO 46, CPTO 33). CFO a CPTO psali úkoly lidem jako fakt, ne jako návrh (`kontrolor.md`).
-- **Palec dolů k souhrnu:** „Řádky ve frontě jsou nečitelné. Jedna věc, jedna věta.“ (`owner-decisions.md`). Každá položka formálně má 3 řádky, ale první řádek nese 5 až 7 vět: proč, Úspěch, Stopku, verdikt oponenta, nejslabší místo a opravu (`summary.md` ř. 3, 6, 9).
-- **Zápis neproběhl v kroku 7.** Knihovník: „Nic jsem nezapsal. V tomhle běhu mám jen nástroje na čtení.“ Zápis pak prováděl Chief of Staff (`minutes.md` ř. 3 a 38–42).
+## Where it cost the most (max. 3)
+- **Reviewer round 1: 4 of 4 positions returned.** They were written twice (`-v1` and the final version) and the Reviewer checked them twice. All 4 were missing who and by when. 3 of 4 were over the 30-line cap (COO 37, CFO 46, CPTO 33). CFO and CPTO wrote tasks for people as fact, not as a proposal (`reviewer.md`).
+- **Thumbs down on the summary:** "The queue lines are unreadable. One thing, one sentence." (`owner-decisions.md`). Every item formally has 3 lines, but the first line carries 5 to 7 sentences: why, Success target, Stop-loss, the Devil's advocate verdict, the weakest point and the fix (`summary.md` l. 3, 6, 9).
+- **Records were not written in step 7.** Librarian: "I wrote nothing. In this run I only have read tools." The Chief of Staff then did the writing (`minutes.md` l. 3 and 38–42).
 
-## Zbytečná práce
-- Dotazy, kolo 2, forma smlouvy u Brna: COO a CFO si formu dvakrát prohodili, nová data nepřibyla (`queries.md` ř. 85–87). Majitel pak vybral variantu, kterou CFO navrhl už v 1. kole. Část kola 2 o hotovosti užitečná byla (CFO vysvětlil rozdíl 40 a 80 tis.).
-- Spotřeba porady: 18,17 USD, 36,6 min, 87 kol (`spotreba.json`). Starší porady spotřebu nemají, takže srovnání chybí.
+## Wasted work
+- Queries, round 2, contract form for Brno: COO and CFO swapped the form twice, no new data came in (`queries.md` l. 85–87). The owner then chose the variant the CFO had already proposed in round 1. The part of round 2 about cash was useful (CFO explained the difference between 40k and 80k).
+- Meeting usage: 18.17 USD, 36.6 min, 87 rounds (`usage.json`). Older meetings have no usage data, so there is nothing to compare against.
 
-## Chyceno pozdě
-| Nález (kontrolor / majitel) | Kdo to mohl chytit dřív | Proč nechytil |
+## Caught late
+| Finding (Reviewer / owner) | Who could have caught it earlier | Why they did not |
 |---|---|---|
-| Chybí kdo a do kdy, úkoly lidem jako rozkaz (všechna 4 stanoviska) | Role samy | Formát stanoviska v `roles/{cro,coo,cfo,cpto}/role.md` to nežádá. Vyžaduje to jen kontrolor (kontrola 5) a `setup.md`. |
-| Délka nad 30 řádků; CFO je nad stropem i po opravě (31–32), takže ⚠️ šlo k majiteli | Role samy | Věta „před odesláním je spočítej a zkrať“ už v role.md je (ř. 23) a nezabírá. Délku přitom umí spočítat skript (`scripts/meeting_check.py`). Přes strop byl už i COO 15. 12. |
-| CFO: „1,49 mil., přesně na mezi“ nesedí s vlastním doporučením pro Google | CFO | Ve v1 chyběl výpočet pod čarou. Ve finální verzi už je. |
-| Brno „+4 tis. čistě“: brigádnice měly nejvýš asi 139 h, ne 280 h. Podmínka CFO „−250 h“ byla nesplnitelná (oponent) | CFO (Unit) | CFO „nevolal nikoho“ a převzal stanovisko Unit ze 17. 12., aniž ho ověřil proti `materials-lide` (`position-cfo.md` ř. 34). Stalo se jednou, proto to není změna role. |
-| Palec dolů k souhrnu (3. týden po sobě: 8. 12., 15. 12., 22. 12.) | Chief of Staff, kontrolor | Pravidla z 8. 12. a 15. 12. se do `owner-style.md` dostala až 22. 12. (`minutes.md` ř. 21–22), protože zápis a retro 15. 12. neproběhly. Kontrolor souhrn tentokrát nekontroloval, 1. 12. až 15. 12. ho kontroloval. |
-| Knihovník dal do uvozovek parafrázi nesouhlasu COO | Knihovník | Opravil to až Chief of Staff (`minutes.md` ř. 40). |
+| Missing who and by when, tasks for people as an order (all 4 positions) | The roles themselves | The position format in `roles/{cro,coo,cfo,cpto}/role.md` does not ask for it. Only the Reviewer requires it (check 5) and `setup.md`. |
+| Length over 30 lines; CFO is over the cap even after the fix (31–32), so ⚠️ went to the owner | The roles themselves | The sentence "count them before sending and shorten" is already in role.md (l. 23) and does not work. A script can count the length (`scripts/meeting_check.py`). COO was already over the cap on 15 Dec. |
+| CFO: "1.49M, exactly at the limit" does not match their own recommendation for Google | CFO | In v1 the calculation below the line was missing. In the final version it is there. |
+| Brno "+4k net": the part-timers had at most about 139 h, not 280 h. The CFO condition "−250 h" was impossible to meet (Devil's advocate) | CFO (Unit) | CFO "called no one" and took over the Unit position from 17 Dec without checking it against `materials-people` (`position-cfo.md` l. 34). It happened once, so it is not a role change. |
+| Thumbs down on the summary (3rd week in a row: 8 Dec, 15 Dec, 22 Dec) | Chief of Staff, Reviewer | The rules from 8 Dec and 15 Dec got into `owner-style.md` only on 22 Dec (`minutes.md` l. 21–22), because the records and the retro on 15 Dec did not happen. The Reviewer did not check the summary this time; from 1 Dec to 15 Dec it did. |
+| Librarian put a paraphrase of COO's disagreement in quotation marks | Librarian | Only the Chief of Staff fixed it (`minutes.md` l. 40). |
 
-## Změny (max. 5, nejcennější první)
-1. Co: Do „Položka fronty“ v Chief of Staff přidat: „Každý ze 3 řádků je jedna věta o jedné věci. Úspěch, Stopka a verdikt oponenta jsou v souhrnu pod čarou u ID položky.“ Kontrolor má souhrn před odesláním zkontrolovat proti `owner-style.md`. Nová otázka do zkoušky: dát podklad s Úspěchem, Stopkou a výhradou oponenta a chtít položku fronty. Projde, jen když má každý řádek jednu větu.
-   Kam: repo: `roles/chief-of-staff/proposals/`
-   Důkaz: palec dolů 22. 12., `summary.md` ř. 3–11, stejná chyba výstupu pro majitele 3. týden po sobě (8., 15. a 22. 12.)
-   Co to ušetří: další palec dolů a čtení na telefonu, které majitele nebaví.
-2. Co: Knihovník potřebuje nástroje na zápis (Write, Edit) do `decisions.md`, `queue.md`, `owner-style.md` a `lessons/`. Dnes má v `.claude/agents/knihovnik.md` jen `tools: Read, Grep, Glob`.
-   Kam: repo: `roles/knihovnik/proposals/`
-   Důkaz: `minutes.md` ř. 3 a 21–22, `agenda.md` ř. 10 (rozhodnutí z 15. 12. chybělo v `decisions.md`)
-   Co to ušetří: palce dolů z minulých týdnů se dostanou do stylu majitele včas, Chief of Staff nemusí zápis dodělávat a výrok majitele se nepřepíše parafrází.
-3. Co: Do formátu stanoviska CRO, COO, CFO a CPTO přidat: „Krok pro člověka piš jen jako ‚Návrh do fronty: <kdo> do <datum>: <co>‘. Bez kdo a do kdy ho vypusť.“ Otázka do zkoušky: podklad se 3 úkoly lidem, kontroluje se formát.
-   Kam: repo: `roles/cro/proposals/`, `roles/coo/proposals/`, `roles/cfo/proposals/`, `roles/cpto/proposals/`
-   Důkaz: `kontrolor.md`, 1. kolo, nález 5 u všech 4 rolí, nález 2 u CFO, ⚠️ 2 u CPTO
-   Co to ušetří: nejčastější důvod vrácení v 1. kole.
-4. Co: Do scénáře porady mezi krok 2 a 3 přidat kontrolu délky skriptem (část „stropy“ z `scripts/meeting_check.py`). Stanovisko přes strop jde roli zpět před kontrolorem a nepočítá se do jediného vrácení.
-   Kam: repo: `roles/chief-of-staff/proposals/` (scénář porada, `docs/orchestration.md`)
-   Důkaz: `kontrolor.md` (COO 37, CFO 46, CPTO 33; CFO po opravě pořád 31–32), `meetings/2026-12-15/kontrolor.md` (COO 25 řádků). Pokyn v role.md ř. 23 nestačí.
-   Co to ušetří: kontrolor nespotřebuje jediné vrácení na délku a ⚠️ k majiteli odpadne.
-5. Co: V kroku 2 porady dávat členům boardu výslovné cesty (`data.md`, `podklady-*`, `decisions.md`, `lessons/`). Ve složce `meetings/<datum>/` ať hledají jen v `data.md` a `agenda.md`.
-   Kam: repo: `roles/chief-of-staff/proposals/` (zadání boardu v kroku 2)
-   Důkaz: CPTO po širokém hledání viděl řádky ze stanovisek ostatních (`kontrolor.md` ř. 150–156, `summary.md` ř. 32). `docs/orchestration.md` „Kdo co vidí“ říká, že je vidět nemá.
-   Co to ušetří: riziko ztráty nezávislosti a ověřování navíc u kontrolora.
+## Changes (max. 5, most valuable first)
+1. What: Add to "Queue item" in Chief of Staff: "Each of the 3 lines is one sentence about one thing. The Success target, Stop-loss and Devil's advocate verdict are in the summary below the line at the item ID." The Reviewer should check the summary against `owner-style.md` before sending. New exam question: give a source with a Success target, Stop-loss and a Devil's advocate objection, and ask for a queue item. It passes only if every line is one sentence.
+   Where: repo: `roles/chief-of-staff/proposals/`
+   Evidence: thumbs down on 22 Dec, `summary.md` l. 3–11, the same output error for the owner for the 3rd week in a row (8, 15 and 22 Dec)
+   What it saves: another thumbs down and reading on the phone that the owner does not enjoy.
+2. What: The Librarian needs write tools (Write, Edit) for `decisions.md`, `queue.md`, `owner-style.md` and `lessons/`. Today in `.claude/agents/librarian.md` it only has `tools: Read, Grep, Glob`.
+   Where: repo: `roles/librarian/proposals/`
+   Evidence: `minutes.md` l. 3 and 21–22, `agenda.md` l. 10 (the decision from 15 Dec was missing in `decisions.md`)
+   What it saves: thumbs down from past weeks get into the owner's style on time, the Chief of Staff does not have to finish the records, and the owner's words are not rewritten as a paraphrase.
+3. What: Add to the position format of CRO, COO, CFO and CPTO: "Write a step for a person only as 'Proposal for the queue: <who> by <date>: <what>'. Without who and by when, leave it out." Exam question: a source with 3 tasks for people, the format is checked.
+   Where: repo: `roles/cro/proposals/`, `roles/coo/proposals/`, `roles/cfo/proposals/`, `roles/cpto/proposals/`
+   Evidence: `reviewer.md`, round 1, finding 5 for all 4 roles, finding 2 for CFO, ⚠️ 2 for CPTO
+   What it saves: the most common reason for a return in round 1.
+4. What: In the meeting scenario, add a script length check between step 2 and 3 (the "caps" part of `scripts/meeting_check.py`). A position over the cap goes back to the role before the Reviewer and does not count as a single return.
+   Where: repo: `roles/chief-of-staff/proposals/` (meeting scenario, `docs/orchestration.md`)
+   Evidence: `reviewer.md` (COO 37, CFO 46, CPTO 33; CFO still 31–32 after the fix), `meetings/2026-12-15/reviewer.md` (COO 25 lines). The instruction in role.md l. 23 is not enough.
+   What it saves: the Reviewer does not use up a single return on length and the ⚠️ to the owner goes away.
+5. What: In step 2 of the meeting, give the board members explicit paths (`data.md`, `podklady-*`, `decisions.md`, `lessons/`). In the `meetings/<date>/` folder they should look only in `data.md` and `agenda.md`.
+   Where: repo: `roles/chief-of-staff/proposals/` (board brief in step 2)
+   Evidence: after a broad search CPTO saw lines from the other positions (`reviewer.md` l. 150–156, `summary.md` l. 32). `docs/orchestration.md` "Who sees what" says they should not see them.
+   What it saves: the risk of losing independence and extra checking by the Reviewer.
 
-Retro jsem do `retro.md` nezapsal, protože mám jen nástroje na čtení. Výše je celé jeho znění, má 49 řádků. Zapsat ho jde do `/private/var/folders/9z/dj5hqh6x18l2cq2lqnn7wf040000gn/T/aiboard-porada-xcjy2nbt/repo/company/_test/meetings/2026-12-22/retro.md`.
+I did not write the retro to `retro.md` because I only have read tools. The full text is above, it has 49 lines. It can be written to `/private/var/folders/9z/dj5hqh6x18l2cq2lqnn7wf040000gn/T/aiboard-porada-xcjy2nbt/repo/company/_test/meetings/2026-12-22/retro.md`.

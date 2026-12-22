@@ -1,12 +1,12 @@
-# Kde v oboru Unit economics a ceny vycházejí novinky
+# Where news comes from in the Unit economics and pricing field
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (the first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| e-Sbírka a Zákony pro lidi: zákon 589/1992 Sb. a 592/1992 Sb. (pojistné), zákoník práce 262/2006 Sb. (DPP), zákon o ochraně spotřebitele 634/1992 Sb. | 1 | sazby pojistného, hranice u DPP, uvádění cen |
-| ČSSZ a VZP (pojistné zaměstnavatele, rozhodný příjem) | 1 | každoroční změny hranic a sazeb |
-| Recenzované časopisy (Journal of Marketing Research, Marketing Science) a autoři Fader a Hardie | 2 | hodnota zákazníka, retence |
-| Odborné knihy a články o cenotvorbě (Nagle a Müller, HBR) | 2 | cenotvorba, vyhodnocení změn cen |
+| e-Sbírka and Zákony pro lidi: Act No. 589/1992 Coll. and No. 592/1992 Coll. (contributions), Labour Code No. 262/2006 Coll. (agreement to complete a job, DPP), Consumer Protection Act No. 634/1992 Coll. | 1 | contribution rates, DPP thresholds, price display |
+| ČSSZ (social security administration) and VZP (health insurer) (employer contributions, relevant income) | 1 | yearly changes to thresholds and rates |
+| Peer-reviewed journals (Journal of Marketing Research, Marketing Science) and the authors Fader and Hardie | 2 | customer value, retention |
+| Professional books and articles on pricing (Nagle and Müller, HBR) | 2 | pricing, evaluating price changes |
 
-Sazby pojistného a hranice u DPP kontrolovat každý leden (mění se s rokem), metody pomalu.
+Check contribution rates and DPP thresholds every January (they change with the year), methods slowly.

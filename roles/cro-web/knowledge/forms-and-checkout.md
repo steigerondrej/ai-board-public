@@ -1,60 +1,60 @@
-# Formuláře a objednávka
-Ověřeno: 2026-12-16 · Platnost: 12 měsíců (do 2027-12-16) · Zdroje: [1]–[14]
-Kontext: Rezervace úklidu je vícekrokový formulář, a každé pole, krok nebo nejasnost v něm stojí rezervace. Role potřebuje vědět, co výzkum o formulářích a odchodech říká, aby uměla najít místo, kde lidi odpadají, a navrhnout opravu podloženou daty.
+# Forms and ordering
+Verified: 2026-12-16 · Valid for: 12 months (until 2027-12-16) · Sources: [1]–[14]
+Context: Booking a cleaning is a multi-step form, and every field, step or unclear point in it costs bookings. The role needs to know what research says about forms and drop-offs, so it can find the place where people drop out and propose a fix backed by data.
 
-## Pravidla a postupy
-### Proč lidi odcházejí
-- Průměrná míra opuštění košíku je **70,22 %** (neváženě, 50 studií z let 2006–2025) [1]. Je to e-commerce, ne služby, ale mechanismy jsou stejné.
-- Důvody odchodu u lidí, kteří nejen prohlíželi: **40 %** vysoké dodatečné náklady (doprava, daně, poplatky), **19 %** nedůvěra webu s kartou, **18 %** povinná registrace, **17 %** dlouhý nebo složitý proces, **17 %** chyby a pády webu, **12 %** nebylo vidět celkovou cenu předem, **9 %** málo platebních metod [1].
-- Lepší design checkoutu podle Baymardu zvedne konverzi velkých e-shopů o **35,26 %** [1].
-### Pole a rozložení
-- Průměrný checkout měl v roce 2024 **11,3 pole** (2019: 12,7), přitom většině webů stačí **8** [2]. Počet polí ovlivňuje použitelnost mnohem víc než počet kroků [2].
-- Jeden sloupec. Vícesloupcové formuláře vedou k přeskočeným a špatně pochopeným polím, má je **16 %** webů [3]. Výjimka: 2–3 pole na řádku, když tvoří jeden celek (datum, PSČ a město) [3].
-- Popisek nad polem, ne placeholder: text v poli po začátku psaní zmizí, zatěžuje paměť, ztěžuje kontrolu a opravu chyb a má špatný kontrast [5].
-- Povinná a nepovinná pole: Baymard doporučuje označit obojí, protože u formulářů s označenými jen nepovinnými poli **32 %** uživatelů narazilo na chybu kvůli vynechanému povinnému poli; obojí označuje jen **14 %** webů [4]. GOV.UK naopak píše „(optional)“ k nepovinným a hvězdičky zakazuje [7]. Shoda obou: nepovinná pole vždy výslovně označit, nejlépe je úplně vyhodit.
-- Na každou informaci se ptát jen jednou, nic nenechat zadávat znovu [7]. Nechtít e-mail ani telefon dvakrát [9].
-### Validace a chybové hlášky
-- Kontrolovat pole hned po opuštění, ne během psaní; hlášku dát přímo k poli, červeně s ikonou, nikdy jen v tooltipu [6]. Když lidi narazí na stejnou chybu 3× a víc, je to chyba designu [6].
-- Hláška říká, co je špatně a jak to opravit, konkrétně („Zadejte telefon“), ne obecně „Toto pole je povinné“ [8]. Při chybě nemazat vyplněné odpovědi a dát souhrn chyb nahoře [8].
-### Mobil
-- Správný `type` (email, tel) vyvolá správnou klávesnici a základní validaci; `autocomplete` (email, tel) zrychlí vyplnění [9].
-- Dotykové cíle aspoň **48 × 48 px** (zhruba 9 mm, velikost bříška prstu) a **8 px** od sebe [10].
-### Vícekrokový formulář a výběr termínu
-- Ukázat seznam kroků s krátkými názvy a zvýrazněným aktuálním krokem, dát tlačítka Zpět a Dál, umožnit vrátit se bez ztráty dat [11]. Tlačítko pro postup „Pokračovat“, ne „Další“, a odkaz Zpět nahoře [7].
-- Kalendář je vhodný pro termíny blízko dnešku; nedostupné dny zašednout a zakázat, nelogické (minulost) odebrat, dnešek označit „dnes“ [12]. Když je volných termínů málo (do 10), ukázat je jako seznam místo prázdného kalendáře [12].
-- Volné časy jako velká tlačítka se sloty (ne roletka), u každého jasné „od–do“ [produkt].
-### Landing page z kampaně
-- Cílová stránka musí hned ukázat to, co reklama slíbila, jinak klesá důvěra [13]. Google hodnotí „zkušenost se vstupní stránkou“ jako jednu ze 3 složek skóre kvality, srovnáním s inzerenty na stejné hledání za posledních 90 dní [14].
-- Jedna hlavní výzva k akci nad ohybem, nadpis zopakuje slovo z reklamy (město, typ úklidu, cena) [produkt].
-- Recenze a garance (např. „předěláme zdarma“) u ceny a u posledního kroku 🟡 z obecné znalosti, neověřeno.
+## Rules and procedures
+### Why people leave
+- The average cart abandonment rate is **70.22%** (unweighted, 50 studies from 2006-2025) [1]. This is e-commerce, not services, but the mechanisms are the same.
+- Reasons for leaving among people who were not just browsing: **40%** high extra costs (shipping, taxes, fees), **19%** distrust of the site with a card, **18%** forced account creation, **17%** long or complicated process, **17%** site errors and crashes, **12%** total price not visible upfront, **9%** too few payment methods [1].
+- According to Baymard, better checkout design raises the conversion of large e-shops by **35.26%** [1].
+### Fields and layout
+- The average checkout in 2024 had **11.3 fields** (2019: 12.7), while most sites need only **8** [2]. The number of fields affects usability much more than the number of steps [2].
+- One column. Multi-column forms lead to skipped and misunderstood fields, and **16%** of sites have them [3]. Exception: 2-3 fields per row when they form one unit (date, ZIP code and city) [3].
+- Label above the field, not a placeholder: the text in the field disappears once typing starts, strains memory, makes it harder to check and fix errors, and has poor contrast [5].
+- Required and optional fields: Baymard recommends marking both, because in forms with only the optional fields marked, **32%** of users ran into an error due to a skipped required field; only **14%** of sites mark both [4]. GOV.UK, on the other hand, writes "(optional)" next to optional fields and forbids asterisks [7]. What both agree on: always mark optional fields explicitly, ideally drop them altogether.
+- Ask for each piece of information only once, never make people enter anything again [7]. Don't ask for email or phone twice [9].
+### Validation and error messages
+- Check the field right after the user leaves it, not while they are typing; put the message right at the field, in red with an icon, never only in a tooltip [6]. When people hit the same error 3 times or more, it is a design error [6].
+- The message says what is wrong and how to fix it, specifically ("Enter your phone number"), not generally "This field is required" [8]. On error, don't delete the answers already filled in, and put an error summary at the top [8].
+### Mobile
+- The right `type` (email, tel) brings up the right keyboard and basic validation; `autocomplete` (email, tel) speeds up filling in [9].
+- Touch targets at least **48 × 48 px** (about 9 mm, the size of a fingertip pad) and **8 px** apart [10].
+### Multi-step form and date selection
+- Show a list of steps with short names and the current step highlighted, add Back and Next buttons, and allow going back without losing data [11]. The button to move forward is "Continue", not "Next", and the Back link is at the top [7].
+- A calendar suits dates close to today; gray out and disable unavailable days, remove illogical ones (the past), mark today as "today" [12]. When there are few free dates (up to 10), show them as a list instead of an empty calendar [12].
+- Free times as large buttons with slots (not a dropdown), with a clear "from-to" on each [product].
+### Landing page from a campaign
+- The landing page must immediately show what the ad promised, otherwise trust drops [13]. Google rates "landing page experience" as one of 3 components of the quality score, by comparison with advertisers on the same search over the last 90 days [14].
+- One main call to action above the fold, the headline repeats a word from the ad (city, type of cleaning, price) [product].
+- Reviews and a guarantee (e.g. "we redo it for free") next to the price and at the last step 🟡 from general knowledge, unverified.
 
-## Jak to Web a konverze používá
-- Projde formulář krok za krokem a spočítá pole proti laťce 8 [2]; každé pole, které nejde obhájit, navrhne vyhodit nebo přesunout až po rezervaci.
-- Zkontroluje, že celková cena (včetně příplatků za dopravu, víkend, prostředky) je vidět před zadáním kontaktu, protože skryté náklady jsou důvod č. 1 [1].
-- Ověří, že rezervace jde bez zakládání účtu (18 % odchodů [1]); účet nabídne až po potvrzení [produkt].
-- U každé kampaně porovná text reklamy s nadpisem landing page (město Praha/Brno, služba, cena) [13].
-- Ve funnelu v GA4 najde krok s největším propadem a na mobilu zkontroluje velikost tlačítek, klávesnice a hlášky [6][9][10].
+## How Web and conversion uses this
+- Goes through the form step by step and counts the fields against the bar of 8 [2]; every field that can't be defended, it proposes to drop or move until after the booking.
+- Checks that the total price (including surcharges for travel, weekend, supplies) is visible before the contact is entered, because hidden costs are reason no. 1 [1].
+- Verifies that booking works without creating an account (18% of drop-offs [1]); it offers an account only after confirmation [product].
+- For each campaign, compares the ad text with the landing page headline (city Prague/Brno, service, price) [13].
+- In the GA4 funnel, finds the step with the biggest drop and on mobile checks the button sizes, keyboards and messages [6][9][10].
 
-## Časté chyby
-- Placeholder místo popisku („Jméno a příjmení“ uvnitř pole) [5].
-- Cena až v posledním kroku nebo příplatky, které se objeví až po zadání adresy [1].
-- Obecná hláška „Formulář obsahuje chyby“ nahoře bez označení konkrétního pole [6][8].
-- Dvousloupcový formulář na desktopu, který se na mobilu rozpadne [3].
-- Kalendář, kde jsou obsazené dny klikatelné a chyba vyskočí až po výběru [12].
-- Landing page s víc rovnocennými tlačítky (zavolat, napsat, rezervovat, ceník) [produkt].
+## Common mistakes
+- Placeholder instead of a label ("Full name" inside the field) [5].
+- Price only in the last step, or surcharges that appear only after the address is entered [1].
+- A generic message "The form contains errors" at the top without marking the specific field [6][8].
+- A two-column form on desktop that falls apart on mobile [3].
+- A calendar where booked days are clickable and the error pops up only after selection [12].
+- A landing page with several equal buttons (call, write, book, price list) [product].
 
-## Zdroje
-[1] Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026), Baymard Institute, aktualizováno 2026-10-28, https://baymard.com/lists/cart-abandonment-rate, staženo 2026-12-16
-[2] Checkout Optimization: Minimize Form Fields (E. Scott), Baymard Institute, 2024-06-26, https://baymard.com/blog/checkout-flow-average-form-fields, staženo 2026-12-16
-[3] Avoid Extensive Multicolumn Layouts (E. Scott), Baymard Institute, 2023-10-31, https://baymard.com/blog/avoid-multi-column-forms, staženo 2026-12-16
-[4] E-Commerce Checkouts Need to Mark Both Required Fields and Optional Fields Explicitly (Only 14% Do So) (E. Scott), Baymard Institute, 2018-10-02 (přepsáno, první verze 2014-12), https://baymard.com/blog/required-optional-form-fields, staženo 2026-12-16
-[5] Placeholders in Form Fields Are Harmful (K. Sherwin), Nielsen Norman Group, 2014-05-11 (revize 2018-09-10), https://www.nngroup.com/articles/form-design-placeholders/, staženo 2026-12-16
-[6] 10 Design Guidelines for Reporting Errors in Forms (R. Krause), Nielsen Norman Group, 2019-02-03 (revize 2024-12-12), https://www.nngroup.com/articles/errors-forms-design-guidelines/, staženo 2026-12-16
-[7] Question pages, GOV.UK Design System, bez data, https://design-system.service.gov.uk/patterns/question-pages/, staženo 2026-12-16
-[8] Error message, GOV.UK Design System, bez data, https://design-system.service.gov.uk/components/error-message/, staženo 2026-12-16
-[9] Sign-up form best practices (S. Dutton), Google web.dev, bez data, https://web.dev/articles/sign-up-form-best-practices, staženo 2026-12-16
-[10] Accessible tap targets (název podle URL, autoři D. Gash, M. Kearney, P. H. Lauke, R. Andrew, R. Dodson), Google web.dev, bez data, https://web.dev/articles/accessible-tap-targets, staženo 2026-12-16
-[11] Wizards: Definition and Design Recommendations (R. Budiu), Nielsen Norman Group, 2017-06-25, https://www.nngroup.com/articles/wizards/, staženo 2026-12-16
-[12] Date-Input Form Fields: UX Design Guidelines (A. Li), Nielsen Norman Group, 2017-01-22, https://www.nngroup.com/articles/date-input/, staženo 2026-12-16
-[13] A Link is a Promise (K. Pernice), Nielsen Norman Group, 2014-12-14, https://www.nngroup.com/articles/link-promise/, staženo 2026-12-16
-[14] About Quality Score for Search campaigns, Nápověda Google Ads, bez data, https://support.google.com/google-ads/answer/2404197, staženo 2026-12-16
+## Sources
+[1] Cart Abandonment Rate: 50 Statistics & Why People Abandon (2026), Baymard Institute, aktualizováno 2026-10-28, https://baymard.com/lists/cart-abandonment-rate, accessed 2026-12-16
+[2] Checkout Optimization: Minimize Form Fields (E. Scott), Baymard Institute, 2024-06-26, https://baymard.com/blog/checkout-flow-average-form-fields, accessed 2026-12-16
+[3] Avoid Extensive Multicolumn Layouts (E. Scott), Baymard Institute, 2023-10-31, https://baymard.com/blog/avoid-multi-column-forms, accessed 2026-12-16
+[4] E-Commerce Checkouts Need to Mark Both Required Fields and Optional Fields Explicitly (Only 14% Do So) (E. Scott), Baymard Institute, 2018-10-02 (přepsáno, první verze 2014-12), https://baymard.com/blog/required-optional-form-fields, accessed 2026-12-16
+[5] Placeholders in Form Fields Are Harmful (K. Sherwin), Nielsen Norman Group, 2014-05-11 (revize 2018-09-10), https://www.nngroup.com/articles/form-design-placeholders/, accessed 2026-12-16
+[6] 10 Design Guidelines for Reporting Errors in Forms (R. Krause), Nielsen Norman Group, 2019-02-03 (revize 2024-12-12), https://www.nngroup.com/articles/errors-forms-design-guidelines/, accessed 2026-12-16
+[7] Question pages, GOV.UK Design System, no date, https://design-system.service.gov.uk/patterns/question-pages/, accessed 2026-12-16
+[8] Error message, GOV.UK Design System, no date, https://design-system.service.gov.uk/components/error-message/, accessed 2026-12-16
+[9] Sign-up form best practices (S. Dutton), Google web.dev, no date, https://web.dev/articles/sign-up-form-best-practices, accessed 2026-12-16
+[10] Accessible tap targets (název podle URL, autoři D. Gash, M. Kearney, P. H. Lauke, R. Andrew, R. Dodson), Google web.dev, no date, https://web.dev/articles/accessible-tap-targets, accessed 2026-12-16
+[11] Wizards: Definition and Design Recommendations (R. Budiu), Nielsen Norman Group, 2017-06-25, https://www.nngroup.com/articles/wizards/, accessed 2026-12-16
+[12] Date-Input Form Fields: UX Design Guidelines (A. Li), Nielsen Norman Group, 2017-01-22, https://www.nngroup.com/articles/date-input/, accessed 2026-12-16
+[13] A Link is a Promise (K. Pernice), Nielsen Norman Group, 2014-12-14, https://www.nngroup.com/articles/link-promise/, accessed 2026-12-16
+[14] About Quality Score for Search campaigns, Nápověda Google Ads, no date, https://support.google.com/google-ads/answer/2404197, accessed 2026-12-16

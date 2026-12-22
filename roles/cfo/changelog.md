@@ -1,5 +1,5 @@
 # Changelog: CFO
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cfo.md`): mandát (vede 5 specialistů, nic nehýbe penězi), postup (nezávislé čtení, spojení dopadů do hotovosti, peníze podle mezní návratnosti, zákonné lhůty hned, jedno doporučení), výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 2 vlastní kapitoly a 2 sdílené s CRO, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: porada `company/_test/materials-cfo/meeting-2026-12-17/` (stanoviska 5 specialistů, požadavky CRO a COO; plán 2027 bez celoročního dopadu mezd jako chyba specialisty; výplata zisku, zálohy a reklama, které spolu stlačí hotovost pod mez) a pasti P-CFO1 až P-CFO8.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cfo.md`): mandate (leads 5 specialists, moves no money), procedure (independent reading, combining impacts into cash, money by marginal return, legal deadlines right away, one recommendation), output (position up to 30 lines, short question up to 20), handbook 2 own chapters and 2 shared with the CRO, card, exam in sparing mode (8 questions, 1 run).
+- Test company: board meeting `company/_test/materials-cfo/meeting-2026-12-17/` (positions of 5 specialists, requests from the CRO and COO; 2027 plan without the full-year impact of wages as a specialist error; profit payout, advances and advertising that together push cash below the limit) and traps P-CFO1 to P-CFO8.

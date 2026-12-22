@@ -1,7 +1,7 @@
-# Ceny pro firmy jsou prakticky nevratné
+# Prices for business clients are practically irreversible
 
-Datum: 2026-03-12 · Zdroj: smlouvy a Fakturoid 2025 · Platí pro role: CRO, CFO, Chief of Staff · Stav: platí
+Date: 2026-03-12 · Source: contracts and Fakturoid 2025 · Applies to roles: CRO, CFO, Chief of Staff · Status: valid
 
-Po zvýšení sazby firmám o 6 % v březnu 2025 odešli 3 klienti z 31 (obrat 1,1 mil. Kč ročně). Když jsme jim po dvou měsících nabídli původní cenu, nevrátil se ani jeden: mezitím podepsali roční smlouvu s konkurencí.
+After raising the rate for business clients by 6% in March 2025, 3 of 31 clients left (turnover 1.1M CZK per year). When we offered them the original price two months later, not one came back: in the meantime they had signed an annual contract with a competitor.
 
-**Pravidlo:** změnu cen pro firemní klienty bereme jako nevratné rozhodnutí. Vždy jde majiteli, s premortemem a seznamem ohrožených klientů.
+**Rule:** we treat a price change for business clients as an irreversible decision. It always goes to the owner, with a premortem and a list of at-risk clients.

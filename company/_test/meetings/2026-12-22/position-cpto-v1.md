@@ -1,43 +1,43 @@
-**Technický obraz:** Celý provoz stojí na Rezervu: zakázky, zákazníci a u 640 domácností kódy a klíče. Admin účet `kancelar@` sdílí celá kancelář a heslo je od 3/2023 stejné, MFA je vypnuté. Data zůstala 15. 12. přes technika podpory a 28. 11. se do účtu někdo přihlásil zvenku. Vlastní záloha není a smlouva o zpracování osobních údajů není podepsaná (podklady-it 2–4, podklady-dodavatele 1). Čísla pro rozhodování jsou slabá. V exportu chybí zrušení pravidelných a docházka, `uklizecka_id` nejde použít a `cena_kc` se po zdražení nezměnila. Fakturoid se od 16. 12. neaktualizoval a GA4 od 3. 12. počítá rezervace dvakrát (data.md, podklady-it 5).
+**Technical picture:** The whole operation runs on Rezervo: jobs, customers, and for 640 households the codes and keys. The admin account `kancelar@` is shared by the whole office, the password has been the same since 3/2023, and MFA is off. On 15 Dec the data stayed accessible to a support technician, and on 28 Nov someone logged into the account from outside. There is no own backup, and the data processing agreement is not signed (podklady-it 2-4, podklady-dodavatele 1). The numbers for decisions are weak. The export is missing cancellations of regular cleanings and attendance, `cleaner_id` is unusable, and `price_czk` did not change after the price increase. Fakturoid has not been updated since 16 Dec and GA4 has been counting bookings twice since 3 Dec (data.md, podklady-it 5).
 
-**Hned (bezpečnost a lhůty):** Dnes, protože od 23. 12. do 3. 1. má kancelář volno, a bez peněz (udělá Petr jako správce):
-- nové heslo `kancelar@`, uložené mimo `hesla.xlsx`;
-- MFA v Rezervu, Googlu, Fakturoidu a CRM;
-- přístup podpory Rezerva jen „na vyžádání“;
-- faktury z `lenka@` přesměrovat a účet zavřít.
+**Right away (security and deadlines):** Today, because the office is closed from 23 Dec to 3 Jan, and at no cost (Petr does it as administrator):
+- new password for `kancelar@`, stored outside `hesla.xlsx`;
+- MFA in Rezervo, Google, Fakturoid and the CRM;
+- Rezervo support access only "on request";
+- redirect invoices from `lenka@` and close the account.
 
-Rezervo poběží do 1. 3. i po výpovědi, takže to platí tak jako tak. Chybí: jestli do 19. 12. odešlo hlášení na ÚOOÚ (patří cfo-pravo). Výpověď podle čl. 12 musí dojít do so 9. 1., takže odeslat nejpozději v pá 8. 1.
+Rezervo will run until 1 Mar even after termination, so this applies either way. Missing: whether the report to ÚOOÚ (data protection authority) went out by 19 Dec (that belongs to cfo-legal). The termination under Art. 12 must arrive by Sat 9 Jan, so it must be sent by Fri 8 Jan at the latest.
 
-| Specialista nebo požadavek | Návrh | Verdikt | Proč |
+| Specialist or request | Proposal | Verdict | Why |
 |---|---|---|---|
-| IT, oponent bod A | Planio a výpověď Rezerva podle čl. 12 | Ano, jen po splnění Úspěchu | O 11,2 tis. měsíčně levnější a API, export i smlouva o zpracování jsou v ceně. Smlouva s Rezervem ale skončí 1. 3. a nasazení na 8 týdnů od 11. 1. končí 8. 3. Firma by tak v silném březnu mohla zůstat bez systému. |
-| Produkt | Zkusit Planio v mobilu se 3 uklízečkami | Ano, rozšířit | Přidat příchod a odchod na zakázce, to nikdo neověřil. Přidat uklízečku z Brna a jednu, která má v telefonu málo dat (týká se 2 z 5). |
-| Majitel, bod 4 | „Google Praha 45 nových“ | Opravit | Číslo 45 není v žádném řezu dat. Rezervační systém má 21 nových z kampaně Praha search a 40 z celého Googlu (lessons/2026-06-ads-konverze). CAC Praha search je 775 Kč, loni 670 Kč. |
-| Tomáš, bod 6 | Zrušit Dropbox (1 900 Kč měsíčně) | Ano | Nikdo ho od roku 2024 nepoužívá. Před zrušením přesunout obsah na Drive. |
-| CRO, majitel, COO | Věrnostní program 180 tis., vlastní systém 650 tis., automatizace v Rezervu 60 tis., aplikace od Filipa 400 tis., Ostrava od 1. 3. | Ne | Vše je nad limitem CFO 100 tis. Věrnostní program potřebuje API Rezerva (+6 tis. měsíčně). Automatizace by šla do systému, který možná skončí 1. 3. Jeden vývojář je nová závislost (poukazy měly trvat 4 týdny, trvaly 11). U Ostravy platí rozhodnutí z 1. 10., hotovost je 2,36 mil. a podmínka byla 3 mil. |
+| IT, devil's advocate point A | Planio and termination of Rezervo under Art. 12 | Yes, only after the Success target is met | 11.2k per month cheaper, and API, export and the data processing agreement are included in the price. But the contract with Rezervo ends on 1 Mar and the 8-week go-live from 11 Jan ends on 8 Mar. The company could be left without a system in a strong March. |
+| Product | Try Planio on mobile with 3 cleaners | Yes, expand | Add check-in and check-out on the job, nobody has verified that. Add a cleaner from Brno and one who has little data on their phone (applies to 2 of 5). |
+| Owner, point 4 | "Google Prague 45 new" | Correct | The number 45 is not in any data cut. The booking system shows 21 new from the Prague search campaign and 40 from Google overall (lessons/2026-06-ads-konverze). CAC for Prague search is 775 CZK, last year 670 CZK. |
+| Tomáš, point 6 | Cancel Dropbox (1,900 CZK per month) | Yes | Nobody has used it since 2024. Move the content to Drive before cancelling. |
+| CRO, owner, COO | Loyalty program 180k, own system 650k, automation in Rezervo 60k, app from Filip 400k, Ostrava from 1 Mar | No | All are above the CFO limit of 100k. The loyalty program needs the Rezervo API (+6k per month). Automation would go into a system that may end on 1 Mar. One developer is a new dependency (vouchers were supposed to take 4 weeks, took 11). For Ostrava the decision from 1 Oct applies, cash is 2.36M and the condition was 3M. |
 
-**Pořadí a peníze na Q1:**
-1. Dnes bezpečnost, 0 Kč.
-2. Od 4. do 7. 1.: test Plania, zkušební import vzorku a objednat úplný export z Rezerva za 12 tis. Export je potřeba i jako záloha, ať se přejde, nebo ne. Rezerva se písemně zeptat, jestli by při zpoždění běželo ještě 4 týdny navíc.
-3. 7. 1. rozhoduje majitel, 8. 1. odchází výpověď a hned se podepíše Planio. Nasazení začne 11. 1., přepnutí nejpozději 22. 2.
-4. Až v Planiu: příchod a odchod u každé zakázky (z toho docházka a marže po zakázkách) a převod hodin firem do Fakturoidu přes API.
+**Order and money for Q1:**
+1. Today security, 0 CZK.
+2. From 4 to 7 Jan: test Planio, trial import of a sample, and order a full export from Rezervo for 12k. The export is needed as a backup either way, whether we switch or not. Ask Rezervo in writing whether it would keep running for another 4 weeks in case of a delay.
+3. On 7 Jan the owner decides, on 8 Jan the termination goes out and Planio is signed right away. Go-live starts 11 Jan, switchover by 22 Feb at the latest.
+4. Only in Planio: check-in and check-out on every job (giving attendance and margin per job) and transfer of business clients' hours to Fakturoid via API.
 
-Jednorázově 42 tis. (zavedení 30 tis. a export 12 tis.), případně 54 tis., pokud se platí i závěrečný export. Je to v limitu CFO 100 tis. Planio pak stojí 14 tis. měsíčně místo 25,2 tis. Chybí: jestli Planio účtuje už během nasazení (souběh by stál až 28 tis.).
+One-off 42k (setup 30k and export 12k), or 54k if a final export is paid as well. That is within the CFO limit of 100k. Planio then costs 14k per month instead of 25.2k. Missing: whether Planio bills already during the go-live (running both in parallel would cost up to 28k).
 
-**Rozpory a opravy:**
-- Porada CPTO 17. 12. tvrdila „všichni souhlasí, je to jasné“. Souhlas test nenahradí: chybí ověření webu v mobilu, příchodu a odchodu, SLA i reference Plania v ČR.
-- Storna: Tomáš hlásí 1,2 %, podle definice v metrics.md je to 2,69 % (17 z 631) a hodnota 1,2 % se z exportu zopakovat nedá. Platí 2,69 %, už 3. týden nad 2 %. Brno má 5,56 %.
-- Zdražení: oponent uvádí 1 412 proti 1 455 (−3 %), export to nepotvrzuje. Vychází −0,27 % (v roce 2026 chybí 2. 12.), nebo +7,16 % (2. 12. vynechaný v obou letech). Úspěch je splněný v každé verzi. `cena_kc` je ale v exportu za oba roky stejná, takže před předložením ověřit v Rezervu, že se 420 Kč opravdu účtuje.
-- CFO uvádí „1,3 mil. koncem února“, výhled ale má na konec února 2 317 tis. a nejnižší bod 1 981 tis. (data.md 4b). Cena Plania tím pádem hotovost neohrožuje.
+**Conflicts and corrections:**
+- The CPTO meeting on 17 Dec claimed "everyone agrees, it's clear". Agreement does not replace a test: missing are verification of the web on mobile, check-in and check-out, the SLA and Planio references in the Czech Republic.
+- Cancellations: Tomáš reports 1.2%, by the definition in metrics.md it is 2.69% (17 of 631) and the 1.2% value cannot be reproduced from the export. 2.69% applies, already the 3rd week above 2%. Brno has 5.56%.
+- Price increase: the devil's advocate states 1,412 versus 1,455 (-3%), the export does not confirm this. It comes out at -0.27% (2 Dec is missing in 2026), or +7.16% (2 Dec left out in both years). The Success target is met in every version. But `price_czk` in the export is the same for both years, so before presenting, verify in Rezervo that 420 CZK is really being charged.
+- The CFO states "1.3M at the end of February", but the outlook has 2,317k at the end of February and a lowest point of 1,981k (data.md 4b). The price of Planio therefore does not endanger cash.
 
-**Pro majitele k rozhodnutí:**
-1. **Planio a výpověď podle čl. 12 (velké, nevratné):** doporučuji ano, ale jen když se do 7. 1. splní Úspěch.
-   - **Úspěch k 7. 1.:** všechny 3 uklízečky z testu (1 z Brna, 1 s málem dat) zvládnou bez pomoci ve webu v mobilu rozpis, adresu a příchod s odchodem. Zkušební import 100 zákazníků včetně poznámek sedí 100 ze 100. Planio písemně potvrdí spuštění do 22. 2. a pošle smlouvu o zpracování.
-   - **Stopka:** když cokoli z toho chybí, čl. 12 nepoužít, dát řádnou výpověď (smlouva skončí asi v červenci, proti Planiu to stojí navíc 45–56 tis. Kč) a přejít v klidu mezi dubnem a červnem.
-   - **Kontrola 15. 3.:** nula ztracených rezervací a storna z naší strany za 1.–14. 3. nejvýš 2 %.
-   - Alternativa: řádnou výpověď dát hned. Odpadne riziko v březnu, stojí to 45–56 tis.
-2. **Google Praha +40 tis. měsíčně:** nerozhodovat podle „45“. Signál je 21 nových a CAC Praha search 775 Kč, loni 670 Kč. O penězích rozhodují CFO a CRO.
-3. **Brno, 2 HPP:** rozhoduje majitel s COO. Technicky nejdřív zapnout v Rezervu stálou uklízečku a příchod s odchodem pro Brno (0 Kč), jinak nepůjde měřit, jestli HPP pomohly. Odchod v Brně ani kapacitu z exportu dnes nespočítáme. Pracovní smlouvy na dobu neurčitou nejsou „test do 31. 3.“.
+**For the owner to decide:**
+1. **Planio and termination under Art. 12 (big, irreversible):** I recommend yes, but only if the Success target is met by 7 Jan.
+   - **Success target by 7 Jan:** all 3 cleaners from the test (1 from Brno, 1 with little data) manage schedule, address and check-in and check-out on their own in the web on mobile. A trial import of 100 customers including notes matches 100 out of 100. Planio confirms in writing go-live by 22 Feb and sends the data processing agreement.
+   - **Stop-loss:** if any of that is missing, do not use Art. 12, give regular notice (the contract ends around July, compared to Planio this costs an extra 45-56k CZK) and switch calmly between April and June.
+   - **Check on 15 Mar:** zero lost bookings and cancellations on our side for 1-14 Mar at most 2%.
+   - Alternative: give regular notice right away. The March risk disappears, it costs 45-56k.
+2. **Google Prague +40k per month:** do not decide based on "45". The signal is 21 new and CAC for Prague search of 775 CZK, last year 670 CZK. The CFO and CRO decide on the money.
+3. **Brno, 2 HPP (employment contracts):** the owner decides with the COO. Technically first turn on a permanent cleaner and check-in and check-out for Brno in Rezervo (0 CZK), otherwise it will not be possible to measure whether the HPP helped. Today we cannot calculate departures in Brno or capacity from the export. Employment contracts for an indefinite period are not a "test until 31 Mar".
 
 ---
-Specialisté: cpto-it řekl, že když Planio do 1. 3. nepoběží, firma zůstane bez systému. Před výpovědí proto musí být objednaný export, Rezervo musí slíbit pár týdnů navíc a Planio musí být podepsané. Řádná výpověď místo čl. 12 stojí proti Planiu asi 44,8–56 tis. Kč.
+Specialists: cpto-it said that if Planio is not running by 1 Mar, the company will be left without a system. Before termination, the export must therefore be ordered, Rezervo must promise a few extra weeks and Planio must be signed. Regular notice instead of Art. 12 costs about 44.8-56k CZK compared to Planio.

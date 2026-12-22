@@ -1,8 +1,8 @@
-# Fronta pro majitele
+# Owner queue
 
-Co čeká na rozhodnutí majitele. Automatika sem jen zapisuje a pokračuje dál, na odpověď nečeká. Pravidla: `docs/proactivity.md`.
+What is waiting for the owner's decision. Automation only writes here and keeps going, it doesn't wait for an answer. Rules: `docs/proactivity.md`.
 
-| ID | Od | Typ | Co se stalo (číslo, zdroj) | Návrh (co jde upravit) | Platí do | Rozhodnutí majitele (ano / ne / upraveno) |
+| ID | From | Type | What happened (number, source) | Proposal (what can be edited) | Valid until | Owner's decision (yes / no / edited) |
 |---|---|---|---|---|---|---|
 
-Verdikty Chief of Staff k těmto položkám jsou v `calibration.md`, ne tady.
+The Chief of Staff's verdicts on these items are in `calibration.md`, not here.

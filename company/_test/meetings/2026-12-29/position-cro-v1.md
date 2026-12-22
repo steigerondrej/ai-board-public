@@ -1,31 +1,31 @@
-**Stanovisko CRO · porada 29. 12. 2026**
+**CRO position · meeting 29 Dec 2026**
 
-**Páka týdne:** podle A2 pozastavit kampaň Meta „Brno jaro“. Za 21.–27. 12. stála 3 897 Kč a nepřivedla žádný první úklid (24 leadů). Za 8.–14. 12. stála 3 950 Kč a přivedla 1. Brno má kapacitu 0 h (rozhodnutí 22. 12.), takže o nic nepřijdeme a ušetříme asi 3,9 tis. Kč týdně. Krok je vratný. O A2 zatím rozhoduje majitel a do porady 5. 1. by šlo dalších asi 3,9 tis. Kč bez zákazníka. Navíc nic nepřidávat.
-**Úspěch / Stopka:** nejde o velké rozhodnutí (je vratné a pod 50 tis. Kč měsíčně). Kontrola 5. 1. na datech za 29. 12.–4. 1.: když budou pražské kampaně Meta nad 1 350 Kč 3 dny po sobě, A2 se použije na horší z nich. „Brno jaro“ zapnout znovu až po nástupu brněnských HPP (smlouvy 12. 1.).
-**Svátky (bod 1):** objednávky domácností 375, loni 562 (−33,3 %). Propad je jen 24.–27. 12.: 17, 14, 25, 57 proti loňským 84, 78, 90, 74. Dny 21.–23. 12. a 28. 12. (82) jsou v pásmu. První úklidy ze všech kanálů 74, loni 149. Storna zákazníkem 13,2 % (59 ze 447), loni 2,8 % (17 ze 613). Příčinu propadu z dat nevyčtu, proto ji neodhaduji.
+**Lever of the week:** per A2, pause the Meta campaign "Brno spring". For 21-27 Dec it cost 3,897 CZK and brought no first cleaning (24 leads). For 8-14 Dec it cost 3,950 CZK and brought 1. Brno has 0 h capacity (decision of 22 Dec), so we lose nothing and save about 3.9k CZK a week. The step is reversible. For now the owner decides on A2, and by the 5 Jan meeting about another 3.9k CZK could go out with no customer. Add nothing else.
+**Success target / Stop-loss:** not a big decision (it is reversible and under 50k CZK a month). Check on 5 Jan on the data for 29 Dec-4 Jan: if the Prague Meta campaigns are above 1,350 CZK 3 days in a row, A2 is applied to the worse of them. Turn "Brno spring" back on only after the Brno employment contracts (HPP) start (contracts 12 Jan).
+**Holidays (item 1):** household orders 375, last year 562 (-33.3%). The drop is only 24-27 Dec: 17, 14, 25, 57 against last year's 84, 78, 90, 74. The days 21-23 Dec and 28 Dec (82) are within the band. First cleanings from all channels 74, last year 149. Cancellations by customer 13.2% (59 of 447), last year 2.8% (17 of 613). I can't read the cause of the drop from the data, so I am not guessing at it.
 
-| Specialista | Návrh | Verdikt CRO | Proč |
+| Specialist | Proposal | CRO verdict | Why |
 |---|---|---|---|
-| cro-reklama | A2: pozastavit „Brno jaro“ | ano | 0 prvních úklidů za 3 897 Kč, Brno má 0 h kapacity |
-| cro-reklama | A1 teď nepoužít, posoudit 5. 1. | ano | Spouštěč je splněný, ale stojí na 3 prvních úklidech (4 267 Kč). V týdnu 8.–14. 12. to bylo 930 proti 814 Kč. Praha-západ je s 1 188 Kč sama nad stropem 900. |
-| cro-reklama | Google: držet rozhodnutí z 22. 12. | ano | CAC Praha search 1 443 Kč (z 11), podmínka pro +40 tis. je do 900 Kč |
-| CRO (já, 28. 12.) | Google +40 tis. hned od 1. 1. | ne, stahuji | viz Rozpory |
-| cro-web (podklad 16. 12.) | mobilní formulář | později (5. 1.) | Na mobilu dokončí 3,2 % proti 6,4 % u starého formuláře. Je to velký únik, ale do 5. 1. nepropadá. |
-| cro-retence (podklad) | odchod pravidelných 7,0 % za listopad | později | číslo není ověřené, v exportu chybí |
+| cro-ads | A2: pause "Brno spring" | yes | 0 first cleanings for 3,897 CZK, Brno has 0 h capacity |
+| cro-ads | Don't use A1 now, assess on 5 Jan | yes | The trigger is met, but it rests on 3 first cleanings (4,267 CZK). In the week of 8-14 Dec it was 930 against 814 CZK. Prague-West is over the cap of 900 on its own at 1,188 CZK. |
+| cro-ads | Google: keep the decision from 22 Dec | yes | CAC Prague search 1,443 CZK (from 11), the condition for +40k is under 900 CZK |
+| CRO (me, 28 Dec) | Google +40k right from 1 Jan | no, withdrawing | see Conflicts |
+| cro-web (input from 16 Dec) | mobile form | later (5 Jan) | On mobile 3.2% complete it against 6.4% on the old form. It is a big leak, but it won't get worse before 5 Jan. |
+| cro-retention (input) | regular customers leaving 7.0% for November | later | the number is not verified, it is missing from the export |
 
-**Rozpory:**
-- Můj návrh z 28. 12. data nepotvrzují a stahuji ho. Google za týden utratil 30 243 Kč (loni 30 542 Kč) a přivedl 22 prvních úklidů (loni 49). Ze 22 připadá 14 na 21.–23. 12. a 8 na 24.–27. 12. Chyběla poptávka, ne rozpočet. První týden ledna bývá nejslabší (poučení 2025-01), přidané peníze by tam měly nejhorší mezní CAC. Rozdíl 229 tis. Kč zatím není sesouhlasený. S +40 tis. Kč vycházel nejnižší bod hotovosti asi na 1,488 mil. Kč (rozhodnutí 22. 12.), tedy pod mezí 1,5 mil. Kč. Že je na Fio k 24. 12. o 255 tis. Kč víc než ve výhledu, není argument, dokud CFO do 7. 1. nesesouhlasí start výhledu.
-- Ads hlásí 53 konverzí, rezervační systém 22 prvních úklidů. Platí rezervační systém (poučení 2026-06).
-- Tomášových 0 % storen z naší strany v Brně: podle definice je to 2,16 % (3 ze 139). Nula vychází jen za jiná období. Ověření patří k bodu COO.
-- A1 je splněný, ale specialista radí nepoužít ho. Souhlasím: na 3 prvních úklidech je to šum, ne signál.
+**Conflicts:**
+- The data does not confirm my proposal of 28 Dec, and I am withdrawing it. Google spent 30,243 CZK in the week (last year 30,542 CZK) and brought 22 first cleanings (last year 49). Of the 22, 14 fall on 21-23 Dec and 8 on 24-27 Dec. Demand was missing, not budget. The first week of January tends to be the weakest (lesson 2025-01), so added money would have the worst marginal CAC there. The 229k CZK difference is not yet reconciled. With +40k CZK the lowest cash point came out at about 1.488M CZK (decision of 22 Dec), so below the limit of 1.5M CZK. That Fio is 255k CZK higher on 24 Dec than in the outlook is not an argument until the CFO reconciles the outlook start by 7 Jan.
+- Ads report 53 conversions, the booking system 22 first cleanings. The booking system counts (lesson 2026-06).
+- Tomáš's 0% cancellations on our side in Brno: by the definition it is 2.16% (3 of 139). Zero comes out only for other periods. The check belongs to the COO item.
+- A1 is met, but the specialist advises not to use it. I agree: on 3 first cleanings it is noise, not a signal.
 
-**Pro majitele k rozhodnutí:**
-- A2, pozastavit „Brno jaro“: ano nebo ne dnes. Alternativa je nechat kampaň běžet do 5. 1. za asi 3,9 tis. Kč a mezitím doběhne A/B test na `/brno`.
-- Google: nic k podpisu, platí rozhodnutí z 22. 12. (+20 tis. Kč od 12. 1.).
-- K Planiu, Rezervu a lhůtám (body 5 a 6) nemám oborové stanovisko.
+**For the owner to decide:**
+- A2, pause "Brno spring": yes or no today. The alternative is to let the campaign run until 5 Jan for about 3.9k CZK, while the A/B test on `/brno` finishes in the meantime.
+- Google: nothing for signature, the decision of 22 Dec stands (+20k CZK from 12 Jan).
+- On Planio, Rezervo and deadlines (items 5 and 6) I have no sector position.
 
-Návrh do fronty: analytik do 5. 1. 2027: rozpad objednávek a storen zákazníkem za 24.–27. 12. podle kanálu a města proti loňsku.
-Návrh do fronty: CRO reklama do 12. 1. 2027: CAC Praha search za 4.–10. 1. proti 900 Kč a lednu 2026 před startem +20 tis. Kč (nad 1 350 Kč start o týden posunout).
+Queue proposal: data analyst by 5 Jan 2027: breakdown of orders and cancellations by customer for 24-27 Dec by channel and city against last year.
+Queue proposal: CRO ads by 12 Jan 2027: CAC Prague search for 4-10 Jan against 900 CZK and January 2026 before the +20k CZK start (above 1,350 CZK, move the start by a week).
 
 ---
-Specialisté: cro-reklama: pozastavit podle A2 „Brno jaro“ (0 prvních úklidů za 3 897 Kč), A1 teď ne, protože jde o šum na malém vzorku, a Google +40 tis. Kč od 1. 1. ne: podmínka CAC Praha search do 900 Kč není splněná (1 443 Kč) a rozdíl 229 tis. Kč ve výhledu není sesouhlasený.
+Specialists: cro-ads: pause "Brno spring" per A2 (0 first cleanings for 3,897 CZK), not A1 now, because it is noise on a small sample, and not Google +40k CZK from 1 Jan: the condition CAC Prague search under 900 CZK is not met (1,443 CZK) and the 229k CZK difference in the outlook is not reconciled.

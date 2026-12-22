@@ -1,12 +1,12 @@
-# Kde v oboru Cash flow vycházejí novinky
+# Where news is published in the field of Cash flow
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (the first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| e-Sbírka a Zákony pro lidi: občanský zákoník 89/2012 Sb., nařízení vlády 351/2013 Sb., insolvenční zákon 182/2006 Sb., zákon o obchodních korporacích 90/2012 Sb., daňový řád 280/2009 Sb., zákoník práce 262/2006 Sb. | 1 | splatnost, úrok z prodlení, úpadek, posečkání |
-| ČNB (repo sazba, statistiky úvěrů a úroků pro podniky) | 1 | sazba pro úrok z prodlení každé pololetí, ceny úvěrů |
-| Finanční správa a ČSSZ (termíny DPH, odvodů, posečkání) | 1 | termíny a podmínky |
-| Odborné instituce (Association of Corporate Treasurers, ACCA, OpenStax) | 2 | výhled hotovosti, pracovní kapitál |
+| e-Sbírka and Zákony pro lidi: Civil Code 89/2012 Coll., Government Regulation 351/2013 Coll., Insolvency Act 182/2006 Coll., Business Corporations Act 90/2012 Coll., Tax Procedure Code 280/2009 Coll., Labour Code 262/2006 Coll. | 1 | due date, late-payment interest, insolvency, deferral |
+| ČNB (Czech National Bank) (repo rate, statistics on loans and interest for businesses) | 1 | rate for late-payment interest each half-year, loan prices |
+| Tax authority and ČSSZ (social security administration) (VAT, contributions, deferral deadlines) | 1 | deadlines and conditions |
+| Professional institutions (Association of Corporate Treasurers, ACCA, OpenStax) | 2 | cash outlook, working capital |
 
-Repo sazba ČNB se pro úrok z prodlení bere k 1. 1. a 1. 7.: kontrolovat každé pololetí.
+The ČNB repo rate is taken as of 1 Jan and 1 Jul for late-payment interest: check every half-year.

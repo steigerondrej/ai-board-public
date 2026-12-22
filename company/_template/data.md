@@ -1,6 +1,6 @@
-# Data firmy
+# Company data
 
-Všechno jen čtení. Zápisy do systémů jen po „ano“ majitele.
+Read-only for everything. Writes to systems only after the owner's "yes".
 
-| Zdroj | Co v něm je | Přístup (konektor, skript) | Které role ho čtou | Známé chytáky |
+| Source | What it contains | Access (connector, script) | Which roles read it | Known pitfalls |
 |---|---|---|---|---|

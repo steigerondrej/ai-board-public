@@ -1,9 +1,9 @@
-# Konverze v Google Ads nejsou objednávky
+# Google Ads conversions are not orders
 
-Datum: 2026-06-03 · Zdroj: porovnání Ads a rezervačního systému, březen až květen 2026 · Platí pro role: CRO, analytik · Stav: platí
+Date: 2026-06-03 · Source: comparison of Ads and the booking system, March to May 2026 · Applies to roles: CRO, data-analyst · Status: valid
 
-Konverze v Google Ads počítají i telefonáty delší než 10 s. Asi třetina hovorů je kratší než 30 s (dotaz na cenu, omyl). Za březen až květen Ads ukázalo 512 konverzí, rezervační systém 389 objednávek z Google (podle UTM a gclid), tedy o 24 % méně.
+Conversions in Google Ads also count phone calls longer than 10 s. About a third of calls are shorter than 30 s (price inquiry, wrong number). For March to May, Ads showed 512 conversions, the booking system 389 orders from Google (by UTM and gclid), so 24% fewer.
 
-**Pravidlo:** počet objednávek z reklamy hlásit vždy z rezervačního systému. Číslo z Ads uvádět jen jako „konverze v Ads“.
+**Rule:** always report the number of orders from advertising from the booking system. Use the Ads number only as "conversions in Ads".
 
-2026-12-22: za 14.–20. 12. rezervační systém Google celkem 40 prvních úklidů, Praha search 21; majitelových 45 se nepotvrdilo. Zdroj čísla 45 není ověřený.
+2026-12-22: for 14-20 Dec the booking system shows 40 first cleanings from Google in total, Prague search 21; the owner's 45 was not confirmed. The source of the number 45 is not verified.

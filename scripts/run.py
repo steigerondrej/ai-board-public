@@ -1,55 +1,55 @@
 #!/usr/bin/env python3
-"""Pustí scénář boardu bez majitele (pro naplánovanou úlohu, cron nebo launchd).
+"""Runs a board scenario without the owner (for a scheduled task, cron, or launchd).
 
-    python3 scripts/run.py morning-coffee        # každý pracovní den ráno
-    python3 scripts/run.py meeting            # týdenní porada
-    python3 scripts/run.py learning-round        # kolo učení rolí (výchozí pondělí 4:00), firmu nepotřebuje
+    python3 scripts/run.py morning-coffee        # every workday morning
+    python3 scripts/run.py meeting            # weekly board meeting
+    python3 scripts/run.py learning-round        # role learning round (default Monday 4:00), does not need a company
 
-Běží v repu nad firmou ze souboru .company. Nikdy se na nic neptá: povolené nástroje jsou
-pevný základ (čtení, zápis do složky firmy, agenti, Python) a k tomu řádky ze souboru
-<firma>/permissions.txt (jeden vzor nástroje na řádek, třeba mcp__supabase__execute_sql).
-Co povolené není, Claude Code v tomto režimu odmítne a běh pokračuje bez toho.
-Výstup jde do <firma>/morning-coffee/ nebo <firma>/meetings/, log do <firma>/logs/.
+Runs in the repo on the company from the .company file. Never asks anything: the allowed tools are
+a fixed base (read, write into the company folder, agents, Python) plus lines from the file
+<company>/permissions.txt (one tool pattern per line, e.g. mcp__supabase__execute_sql).
+Whatever is not allowed, Claude Code in this mode refuses and the run continues without it.
+Output goes to <company>/morning-coffee/ or <company>/meetings/, log to <company>/logs/.
 """
 import datetime as dt, json, pathlib, subprocess, sys
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
-ZAKLAD = ["Read", "Write", "Edit", "Grep", "Glob", "Agent", "Bash(python3:*)", "Bash(ls:*)", "Bash(mkdir:*)"]
+BASE = ["Read", "Write", "Edit", "Grep", "Glob", "Agent", "Bash(python3:*)", "Bash(ls:*)", "Bash(mkdir:*)"]
 
 
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in ("morning-coffee", "meeting", "learning-round"):
         sys.exit(__doc__)
-    scenar = sys.argv[1]
+    scenario = sys.argv[1]
     f = REPO / ".company"
-    if scenar == "learning-round" and not f.exists():
+    if scenario == "learning-round" and not f.exists():
         f = None
     elif not f.exists():
-        sys.exit("Žádná napojená firma (.company chybí). Nejdřív napojení: otevři repo v Claude Code a pozdrav.")
+        sys.exit("No connected company (.company is missing). Connect first: open the repo in Claude Code and say hello.")
     if f is None:
-        firma = REPO / "learning"
-        firma.mkdir(exist_ok=True)
+        company = REPO / "learning"
+        company.mkdir(exist_ok=True)
     else:
-        firma = pathlib.Path(f.read_text().strip())
-        firma = firma if firma.is_absolute() else REPO / firma
-    dnes = dt.date.today()
-    if scenar == "morning-coffee" and dnes.weekday() >= 5 and "--i-o-vikendu" not in sys.argv:
+        company = pathlib.Path(f.read_text().strip())
+        company = company if company.is_absolute() else REPO / company
+    today = dt.date.today()
+    if scenario == "morning-coffee" and today.weekday() >= 5 and "--weekends-too" not in sys.argv:
         return
-    povolene = ZAKLAD + [l.strip() for l in (firma / "permissions.txt").read_text().splitlines()
-                         if l.strip() and not l.startswith("#")] if (firma / "permissions.txt").exists() else ZAKLAD
-    if scenar == "learning-round":
-        povolene += ["WebSearch", "WebFetch", "Bash(git status:*)", "Bash(git restore:*)"]
-    prikaz = ["claude", "-p", f"/{scenar} {dnes.isoformat()}\nFIRMA: {firma}\nDATUM: {dnes.isoformat()}\nBěžíš bez majitele: nikoho se neptej a na nic nečekej.",
-              "--permission-mode", "dontAsk", "--permission-prompts", "none", "--allowedTools", " ".join(povolene),
-              "--add-dir", str(firma), "--output-format", "json"]
-    (firma / "logs").mkdir(exist_ok=True)
-    log = firma / "logs" / f"{dnes.isoformat()}_{scenar}.json"
-    r = subprocess.run(prikaz, cwd=REPO, capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    allowed = BASE + [l.strip() for l in (company / "permissions.txt").read_text().splitlines()
+                      if l.strip() and not l.startswith("#")] if (company / "permissions.txt").exists() else BASE
+    if scenario == "learning-round":
+        allowed += ["WebSearch", "WebFetch", "Bash(git status:*)", "Bash(git restore:*)"]
+    command = ["claude", "-p", f"/{scenario} {today.isoformat()}\nCOMPANY: {company}\nDATE: {today.isoformat()}\nYou run without the owner: ask no one anything and wait for nothing.",
+               "--permission-mode", "dontAsk", "--permission-prompts", "none", "--allowedTools", " ".join(allowed),
+               "--add-dir", str(company), "--output-format", "json"]
+    (company / "logs").mkdir(exist_ok=True)
+    log = company / "logs" / f"{today.isoformat()}_{scenario}.json"
+    r = subprocess.run(command, cwd=REPO, capture_output=True, text=True, stdin=subprocess.DEVNULL)
     log.write_text(r.stdout or r.stderr)
     try:
         print(json.loads(r.stdout)["result"])
     except Exception:
-        print(f"Běh skončil chybou, detail v {log}")
+        print(f"The run ended with an error, details in {log}")
         sys.exit(1)
 
 

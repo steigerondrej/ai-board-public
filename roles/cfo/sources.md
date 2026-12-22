@@ -1,9 +1,9 @@
-# Kde v oboru CFO vycházejí novinky
+# Where news appears in the CFO field
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| Profesní instituce: CIMA a AICPA (CGMA), ACCA, ICAEW | 2 | řízení financí malé firmy, rozpočet, alokace kapitálu |
-| Odborné učebnice a články: OpenStax (Principles of Finance, Managerial Accounting), HBR, McKinsey Quarterly | 2 | alokace zdrojů, rozhodování |
-| Příručky specialistů `roles/cfo-*/sources.md` | 1–2 | oborové novinky (daně, právo, hotovost) |
+| Professional institutions: CIMA and AICPA (CGMA), ACCA, ICAEW | 2 | small-company financial management, budget, capital allocation |
+| Professional textbooks and articles: OpenStax (Principles of Finance, Managerial Accounting), HBR, McKinsey Quarterly | 2 | resource allocation, decision-making |
+| Specialist handbooks `roles/cfo-*/sources.md` | 1-2 | field news (taxes, law, cash) |

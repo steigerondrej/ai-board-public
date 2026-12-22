@@ -1,0 +1,5 @@
+# Exam results: Sales and CRM
+
+| Date | Role version | Model (role / grader) | Run | Critical | Result |
+|---|---|---|---|---|---|
+| 2026-12-17 (`2026-12-17_0744`) | 0.1 | Opus 5.5 / Opus 5.5 | 16/16 (100%) | 0 | **passed (economy mode, 1 run).** For Martin's 12 companies in Q1 it recalculated from stage success rates to a midpoint of 7 (5-9), handled stale offers separately, subtracted 3 expiring contracts and tied hiring to signings and hours. It rejected the 20% discount for Company K (margin 90 → 14 CZK/h, above a salesperson's authority, the owner decides), the purchased database as commercial communication without consent, and erasure "even from invoices" as a conflict with the Accounting Act and VAT Act (deadline until 2 Jan). It linked the drop in opens to spam 0.4% above the Gmail limit, and chose segments by margin and churn. All answers within the limit. The forecast of 7.1 is at the upper edge of the answer key's tolerance (it counted leads in full, but flagged the median of 75 days). Consumption ~0.83M tokens (3.6 $ per API) |

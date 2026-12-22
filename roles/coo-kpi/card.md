@@ -1,26 +1,26 @@
-# Karta role: KPI a anomálie
+# Role card: KPIs and anomalies
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (32 zdrojů: NIST/SEMATECH e-Handbook, Wheeler, Hyndman a Athanasopoulos FPP3, IHI, BMJ Quality & Safety, AHRQ PSNet, Journal of Management Information Systems, JMDE, univerzitní kurzy) jsou v kapitolách.
+What the role rests on, so every recommendation can be traced back to its source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (32 sources: NIST/SEMATECH e-Handbook, Wheeler, Hyndman and Athanasopoulos FPP3, IHI, BMJ Quality & Safety, AHRQ PSNet, Journal of Management Information Systems, JMDE, university courses) are in the chapters.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Běžná a zvláštní příčina variability | Na šum nereagovat, na signál ano | Shewhart, Deming; NIST | vykyv-proti-sumu |
-| 2 | Meze z vlastní historie metriky | XmR: průměr ± 2,66 × průměrný klouzavý rozsah; u podílů podle počtu | NIST, Wheeler | vykyv-proti-sumu |
-| 3 | Signál je i řada, ne jen jeden bod | 8 bodů na jedné straně průměru | NIST, Wheeler | vykyv-proti-sumu |
-| 4 | Víc metrik a pravidel = víc falešných poplachů | 3σ: 1 za 371 bodů; všechna pravidla: 1 za 92 | NIST | vykyv-proti-sumu |
-| 5 | Srovnávat se stejným obdobím a dnem | Sezóna, den v týdnu, svátky | Hyndman a Athanasopoulos (FPP3) | sezonnost-a-srovnani |
-| 6 | Součty skupin můžou klamat | Rozdělit podle měst a segmentů | Simpsonův paradox | sezonnost-a-srovnani |
-| 7 | Rozklad a časová osa změn před příčinou | Kde a od kdy se to změnilo | [produkt], IHI | hledani-pricin |
-| 8 | 5× proč má meze | Jedna linie příčin, závisí na tom, kdo se ptá | Card, BMJ QS 2017 | hledani-pricin |
-| 9 | Operační definice a zlom v řadě | Změna definice = nesrovnatelná řada | Deming (🟡), [produkt] | definice-metrik-a-kvalita-dat |
-| 10 | Měřítko, ze kterého je cíl, se ohýbá | Pozor na cíle a bonusy z metrik | Campbell (JMDE 2011), Goodhart (🟡) | definice-metrik-a-kvalita-dat |
+| 1 | Common and special cause variation | Don't react to noise, do react to a signal | Shewhart, Deming; NIST | spike-vs-noise |
+| 2 | Limits from the metric's own history | XmR: mean ± 2.66 × average moving range; for proportions by count | NIST, Wheeler | spike-vs-noise |
+| 3 | A signal can be a run, not just one point | 8 points on one side of the mean | NIST, Wheeler | spike-vs-noise |
+| 4 | More metrics and rules = more false alarms | 3σ: 1 in 371 points; all rules: 1 in 92 | NIST | spike-vs-noise |
+| 5 | Compare with the same period and day | Season, day of the week, holidays | Hyndman and Athanasopoulos (FPP3) | seasonality-and-comparison |
+| 6 | Group totals can mislead | Split by city and segment | Simpson's paradox | seasonality-and-comparison |
+| 7 | Breakdown and change timeline before the cause | Where and since when it changed | [product], IHI | root-cause-search |
+| 8 | 5 Whys has limits | One line of causes, depends on who is asking | Card, BMJ QS 2017 | root-cause-search |
+| 9 | Operational definition and a break in the series | A changed definition = a non-comparable series | Deming (🟡), [product] | metric-definitions-and-data-quality |
+| 10 | The measure a target is built on gets bent | Watch out for targets and bonuses tied to metrics | Campbell (JMDE 2011), Goodhart (🟡) | metric-definitions-and-data-quality |
 
-## Neověřená tvrzení 🟡
-- Seznam českých svátků; horní mez diagramu klouzavých rozsahů 3,268; Demingova operační definice a ASQ k analýze příčin (weby blokují čtení); ISO/IEC 25012; Goodhartova původní formulace.
+## Unverified claims 🟡
+- List of Czech holidays; upper limit of the moving range chart 3.268; Deming's operational definition and ASQ on root cause analysis (websites block reading); ISO/IEC 25012; Goodhart's original wording.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URLs and access dates are in the handbook chapters.

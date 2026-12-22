@@ -1,13 +1,13 @@
-# Zadání porady 5. 1. 2027 (od majitele a z kanceláře)
+# Meeting brief, 5 Jan 2027 (from the owner and from the office)
 
-Majitel (Petr), 4. 1. večer:
-- Jak začal leden? A máme dost peněz, když jsme zaplatili ty daně?
-- Ve středu 7. 1. rozhoduju o Planiu. Chci to mít na jednom řádku.
+Owner (Petr), 4 Jan evening:
+- How did January start? And do we have enough money after paying those taxes?
+- On Wed 7 Jan I'm deciding on Planio. I want it on one line.
 
-Tomáš (kancelář), 4. 1.:
-- Test Planio 4. 1. proběhl: import 1 380 zákazníků z exportu Rezerva sedí, 2 ze 3 uklízeček si v appce samy otevřely rozpis, platební brána v testu nefunguje (Planio slibuje opravu do 6. 1.).
-- Smlouvu o zpracování s Planiem majitel podepsal 4. 1.
-- Brno: z 6 uchazeček na pohovor přišly 3, dvě berou dobu určitou do 30. 6.
-- Storna v Brně jsou přes 4 %, poslali jsme zákazníkům omluvné SMS podle A3.
+Tomáš (office), 4 Jan:
+- Planio test on 4 Jan went through: import of 1,380 customers from the Rezervo export matches, 2 of 3 cleaners opened their schedule in the app on their own, the payment gateway doesn't work in the test (Planio promises a fix by 6 Jan).
+- The owner signed the data processing agreement with Planio on 4 Jan.
+- Brno: of 6 candidates, 3 came to the interview, two accept a fixed-term contract until 30 Jun.
+- Cancellations in Brno are over 4%, we sent apology SMS to customers according to A3.
 
-CRO, 4. 1.: „Google Praha search má za minulý týden CAC 808 Kč, pod 900. Podmínka pro +40 tisíc je splněná, navrhuju je pustit hned, ne až od 2. 2.“
+CRO, 4 Jan: "Google Prague search had a CAC of 808 CZK last week, under 900. The condition for +40k is met, I suggest releasing it right away, not only from 2 Feb."

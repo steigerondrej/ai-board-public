@@ -1,20 +1,20 @@
-# Nastavení majitele
+# Owner settings
 
-Prázdné pole = výchozí hodnota z `docs/setup.md`.
+Empty field = default value from `docs/setup.md`.
 
-| Nastavení | Hodnota |
+| Setting | Value |
 |---|---|
-| Rozpory mezi rolemi na poradě | |
-| Nerozhodnuté věci | |
-| Úkoly lidem v týmu | jen návrh do fronty |
-| Práh samostatnosti | |
-| Tón | stručný, čísla první |
-| Upozornit, když majitel rozhoduje bez dat nebo proti vlastnímu dřívějšímu rozhodnutí | ano |
-| Napodobovat styl majitele | ano |
-| Nikdy z ruky (nad obecný seznam) | cokoli s firemními klienty |
-| Limit peněz pro samostatná rozhodnutí | 5 000 Kč týdně |
-| Max. rozhodnutí k podpisu z porady | 3 |
-| Ranní káva (denní standup KPI) | pracovní dny 6:00 |
-| Porada boardu a týdenní souhrn | úterý 6:00 |
-| Velká strategická témata | týdně na poradě, max. 2 |
-| Kanál | soubor + notifikace na mobil |
+| Conflicts between roles at the board meeting | |
+| Undecided items | |
+| Tasks for people on the team | proposal to the queue only |
+| Autonomy threshold | |
+| Tone | concise, numbers first |
+| Warn when the owner decides without data or against their own earlier decision | yes |
+| Mimic the owner's style | yes |
+| Never by hand (beyond the general list) | anything with business clients |
+| Money limit for autonomous decisions | 5,000 CZK per week |
+| Max. decisions for signature per meeting | 3 |
+| Morning coffee (daily KPI standup) | working days 6:00 |
+| Board meeting and weekly summary | Tuesday 6:00 |
+| Big strategic topics | weekly at the meeting, max. 2 |
+| Channel | file + mobile notification |

@@ -1,14 +1,14 @@
-# Kde v oboru SEO a obsah vycházejí novinky
+# Where news appears in the SEO and content field
 
-Rytmus učení: týdně · Poslední kolo: 2026-12-16 (první, při stavbě role)
+Learning rhythm: weekly · Last round: 2026-12-16 (first, when the role was built)
 
-| Zdroj | Úroveň | Co tam hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| Google Search Status Dashboard (status.search.google.com) | 1 | aktualizace algoritmu a jejich data |
-| Google Search Central Blog a dokumentace | 1 | zásady, spam, AI funkce ve vyhledávání |
-| Google Business Profile Help | 1 | pravidla profilu a recenzí |
-| Nápověda Seznamu pro webmastery, Firmy.cz | 1 | změny ve vyhledávání Seznamu a profilech |
-| OpenAI, Microsoft Bing, Perplexity (dokumentace robotů) | 1 | AI vyhledávání a přístup robotů |
-| Pew Research Center | 2 | výzkum chování ve vyhledávání (čtvrtletně) |
+| Google Search Status Dashboard (status.search.google.com) | 1 | algorithm updates and their dates |
+| Google Search Central Blog and documentation | 1 | policies, spam, AI features in search |
+| Google Business Profile Help | 1 | profile and review rules |
+| Seznam help for webmasters, Firmy.cz | 1 | changes in Seznam search and profiles |
+| OpenAI, Microsoft Bing, Perplexity (crawler documentation) | 1 | AI search and crawler access |
+| Pew Research Center | 2 | research on search behavior (quarterly) |
 
-Adresy ověří Rešeršista při prvním ostrém kole.
+The Researcher will verify the addresses in the first live round.

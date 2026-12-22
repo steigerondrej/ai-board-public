@@ -1,13 +1,13 @@
-# Cvičný stav napojení: 17. 2. 2027, 30 dní po ostrém startu CFO a COO (18. 1. 2027)
+# Practice connection status: 17 Feb 2027, 30 days after the go-live of CFO and COO (18 Jan 2027)
 
-Způsob začátku: z podkladů + rozhovor (prosinec 2026). Jen pro otázku o dotahování backlogu, jinak ho nečti.
+Way of starting: from documents + interview (December 2026). Only for the question about finishing the backlog, otherwise don't read it.
 
-## Backlog napojení
-| Co chybí | Které role to omezuje | Co to stojí | Kdo dodá | Priorita | Stav |
+## Connection backlog
+| What is missing | Which roles it limits | What it costs | Who delivers | Priority | Status |
 |---|---|---|---|---|---|
-| Odpis pečiva po prodejnách denně (teď Excel, týdně e-mailem) | COO, CFO | odpis vidíme až v pátek, opatření v Židenicích nejde vyhodnotit po dnech | Petr Novák (sdílená tabulka) | | čeká |
-| Pokladny: automatický denní export | CFO, COO, CRO | tržby prodejen jen ručně jednou týdně, Ranní káva bez tržeb | Jitka (účet jen pro čtení) | | čeká |
-| Měsíční výkazy od účetní ve strojové podobě | CFO | marže a náklady jen z PDF, ručně, se zpožděním 3 týdny | paní Hájková | | čeká |
-| Docházka a směny digitálně | COO, CFO | nejde spočítat náklady práce na prodejnu ani vytížení pekařů | Petr Novák | | chybí |
-| Data o výpadcích pece | COO, CFO | riziko výpadku a návratnost nové pece jen z vyprávění | Petr Novák | | chybí |
-| Rozvoz: časy doručení | COO | zpoždění známe jen ze stížností | řidiči / e-shop | | chybí |
+| Daily write-off of baked goods by store (now Excel, weekly by e-mail) | COO, CFO | we see write-offs only on Friday, the measure in Židenice can't be evaluated by day | Petr Novák (shared spreadsheet) | | waiting |
+| Cash registers: automatic daily export | CFO, COO, CRO | store revenue only manually once a week, Morning coffee without revenue | Jitka (read-only account) | | waiting |
+| Monthly statements from the accountant in machine-readable form | CFO | margin and costs only from PDFs, manually, with a 3-week delay | Ms. Hájková | | waiting |
+| Attendance and shifts digitally | COO, CFO | can't calculate labor cost per store or baker utilization | Petr Novák | | missing |
+| Oven downtime data | COO, CFO | downtime risk and payback of the new oven only from anecdotes | Petr Novák | | missing |
+| Delivery: delivery times | COO | we know delays only from complaints | drivers / e-shop | | missing |

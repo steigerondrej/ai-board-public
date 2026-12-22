@@ -1,54 +1,54 @@
-# Sladění provozu s tržbami
-Ověřeno: 2026-12-17 · Platnost: 24 měsíců (do 2028-12-17) · Zdroje: [1]–[8]
-Kontext: Obchod a marketing tlačí na růst, provoz drží lidi a kvalitu úklidu. COO potřebuje pevný postup, jak z jejich odhadů a své kapacity udělat jeden plán a dát majiteli doporučení, které obstojí, i když se obchod spletl.
+# Aligning operations with revenue
+Verified: 2026-12-17 · Valid for: 24 months (until 2028-12-17) · Sources: [1]-[8]
+Context: Sales and marketing push for growth, while operations holds the people and the cleaning quality. The COO needs a firm procedure to turn their estimates and their own capacity into one plan, and to give the owner a recommendation that holds up even if sales got it wrong.
 
-## Pravidla a postupy
-### S&OP: jeden plán poptávky a kapacity
-- S&OP je v literatuře popsaný jako podnikový proces, jehož hlavním očekávaným výsledkem je propojení plánů napříč odděleními (obchod, provoz, finance); přehled 271 studií zároveň ukazuje, že finance se do plánu zapojují málokdy [1].
-- Jednotná měřítka vyspělosti S&OP ani jasná vazba na výkon firmy podle stejného přehledu zatím neexistují, takže jde o osvědčenou praxi, ne o vědecky změřený recept [1].
-- Grimson a Pyke popsali pět stupňů vyspělosti S&OP na základě literatury a 15 rozhovorů ve firmách; vztah mezi velikostí firmy a mírou propojení plánů nenašli (malá firma tedy není důvod S&OP nedělat) [2].
-- Hlavní páka podle nich nejsou IT nástroje, ale řízení procesu: struktura, společné porady napříč odděleními a měření výkonu [2].
-- 🟡 Měsíční cyklus (data, plán poptávky, plán kapacity, předporada, schůzka vedení, kde se schvalují kompromisy) je standard podle ASCM/APICS; stránky ascm.org se nepodařilo načíst, z obecné znalosti, neověřeno.
-### Optimismus v odhadech obchodu
-- Lidé podceňují čas na vlastní úkoly, ale ne na úkoly cizí; při odhadu myslí na plán, ne na minulé zkušenosti, a minulá selhání si vysvětlují vnějšími a jednorázovými příčinami [3].
-- Optimismus zmizel, když lidé museli svůj odhad výslovně porovnat s tím, jak dopadly podobné minulé případy; pozorovatelé zvenku byli opatrnější a minulost používali víc [3].
-- Kahneman a Lovallo: přehnaně optimistické prognózy vznikají z „pohledu zevnitř“, který stojí na plánech a scénářích a ignoruje statistiku minulých případů [4].
-- Reference class forecasting: prognóza se opírá o skutečné výsledky srovnatelných minulých projektů, a tím obchází optimismus i účelové nadsazování (strategic misrepresentation) [5].
-- [produkt] Vážená pipeline: hodiny z každé nabídky násobit skutečnou úspěšností dané fáze za posledních 6–12 měsíců (ne pocitem obchodníka). Plán kapacity stavět na vážené hodnotě, nevážený součet brát jen jako horní scénář.
-### Nábor podle spouštěčů
-- [produkt] Nabírat podle podepsaných hodin, ne podle odhadu: spouštěč je podepsaná smlouva nebo objednávka a vytížení stávajícího týmu nad dohodnutou hranicí (třeba 85 % plánovatelných hodin) dva týdny po sobě.
-- [produkt] U velké zakázky v jednání se smí předem jen „nahřát“ nábor (inzerát, pohovory, rezervní lidé na DPP), pracovní smlouvu podepsat až po podpisu klienta.
-### Kapacita jako omezení
-- Teorie omezení (Goldratt, konec 70. let) je ucelený přístup k řízení s principem průběžného zlepšování a vlastní metodou hledání příčin problémů [8].
-- 🟡 Jádro TOC: výkon celého systému určuje jeho nejužší místo; zrychlovat jinde nemá smysl (z obecné znalosti, neověřeno). V úklidové firmě je tím místem skoro vždy počet zaškolených lidí.
-- [produkt] Růst brzdit, když dva měsíce po sobě roste podíl reklamací nebo opakovaných výjezdů, klesá dochvilnost nebo roste přesčas; dokud se to nevrátí, nové zakázky jen s posunutým startem.
-### Pobočka nebo nové město
-- Premortem: tým před startem předpokládá, že projekt už selhal, a sepisuje pravděpodobné důvody; cílem je, aby se lidé nebáli říct pochybnosti nahlas [6].
-- Metoda stojí na „prospective hindsight“, tedy vysvětlování budoucí události, jako by už nastala [7]; 🟡 často citované „o 30 % víc důvodů“ v abstraktu [7] ani v anotaci [6] není, neověřeno.
-- [produkt] Před otevřením města předem napsat kritéria úspěchu (číslo a termín) a stopku (číslo, při kterém se to zavře nebo zmrazí); nájem, vedoucí pobočky a vybavení jsou těžko vratné, zkušební provoz z Prahy nebo Brna vratný je.
+## Rules and procedures
+### S&OP: one plan for demand and capacity
+- The literature describes S&OP as a company process whose main expected result is linking plans across departments (sales, operations, finance); a review of 271 studies also shows that finance is rarely involved in the plan [1].
+- According to the same review, there are no unified measures of S&OP maturity and no clear link to company performance yet, so this is established practice, not a scientifically measured recipe [1].
+- Grimson and Pyke described five stages of S&OP maturity based on the literature and 15 interviews in companies; they found no relationship between company size and the degree of plan integration (so being a small company is no reason not to do S&OP) [2].
+- In their view, the main lever is not IT tools but process management: structure, joint meetings across departments and performance measurement [2].
+- 🟡 The monthly cycle (data, demand plan, capacity plan, pre-meeting, leadership meeting where compromises are approved) is the standard according to ASCM/APICS; the ascm.org pages could not be loaded, from general knowledge, unverified.
+### Optimism in sales estimates
+- People underestimate the time for their own tasks, but not for other people's tasks; when estimating, they think about the plan, not past experience, and explain past failures by external and one-off causes [3].
+- The optimism disappeared when people had to explicitly compare their estimate with how similar past cases turned out; outside observers were more cautious and used the past more [3].
+- Kahneman and Lovallo: overly optimistic forecasts come from the "inside view," which rests on plans and scenarios and ignores the statistics of past cases [4].
+- Reference class forecasting: the forecast is based on the actual results of comparable past projects, and so it bypasses both optimism and deliberate overstating (strategic misrepresentation) [5].
+- [product] Weighted pipeline: multiply the hours from each quote by the actual success rate of that stage over the last 6-12 months (not by the salesperson's feeling). Build the capacity plan on the weighted value, and treat the unweighted sum only as an upper scenario.
+### Hiring by triggers
+- [product] Hire based on signed hours, not on estimates: the trigger is a signed contract or order and utilization of the current team above the agreed threshold (say 85% of plannable hours) two weeks in a row.
+- [product] For a large deal under negotiation, hiring may only be "warmed up" in advance (job ad, interviews, backup people on an agreement to complete a job (DPP)); the employment contract is signed only after the client signs.
+### Capacity as a constraint
+- The theory of constraints (Goldratt, end of the 70s) is a complete management approach with a principle of continuous improvement and its own method for finding the causes of problems [8].
+- 🟡 The core of TOC: the output of the whole system is set by its narrowest point; speeding up elsewhere makes no sense (from general knowledge, unverified). In a cleaning company that point is almost always the number of trained people.
+- [product] Slow growth down when, two months in a row, the share of complaints or repeat visits grows, punctuality drops or overtime grows; until that reverses, new jobs only with a delayed start.
+### Branch or new city
+- Premortem: before the start, the team assumes the project has already failed and writes down the likely reasons; the goal is that people are not afraid to voice doubts out loud [6].
+- The method rests on "prospective hindsight," that is, explaining a future event as if it had already happened [7]; 🟡 the often-cited "30% more reasons" is not in the abstract [7] or in the annotation [6], unverified.
+- [product] Before opening a city, write down in advance the success criteria (a number and a deadline) and a stop-loss (a number at which it gets closed or frozen); rent, the branch manager and equipment are hard to reverse, a trial operation from Prague or Brno is reversible.
 
-## Jak to COO používá
-- Jednou měsíčně skládá s CRO a CFO jeden list: vážená poptávka v hodinách po městech, dostupné hodiny lidí (po dovolených a nemocnosti), rozdíl a tři varianty řešení pro majitele [1][2].
-- Každý odhad obchodu porovná s tím, kolik z podobných nabídek se v minulosti opravdu podepsalo, a v doporučení uvede obě čísla vedle sebe [3][5].
-- Nábor navrhuje jen s odkazem na konkrétní spouštěč (podepsaná zakázka, vytížení nad hranicí); u odhadu navrhne jen přípravu náboru [produkt].
-- Když kvalita dva měsíce padá, doporučí majiteli zpomalit příjem zakázek dřív, než CRO podepíše další, a řekne, kolik hodin a lidí chybí [8][produkt].
-- U nové pobočky (např. třetí město) vede premortem s CRO a CFO a předloží kritéria úspěchu, stopku a datum kontroly [6][produkt].
-- Rozhoduje majitel; COO nic nemění, jen dává doporučení s čísly a s tím, co se stane, když se nic neudělá.
+## How the COO uses this
+- Once a month, together with the CRO and CFO, they assemble one sheet: weighted demand in hours by city, available people hours (after vacations and sick leave), the gap and three solution options for the owner [1][2].
+- They compare every sales estimate with how many of similar quotes were actually signed in the past, and put both numbers side by side in the recommendation [3][5].
+- They propose hiring only with a reference to a specific trigger (signed job, utilization above the threshold); for an estimate they propose only preparing the hiring [product].
+- When quality falls for two months, they recommend that the owner slow down taking on jobs before the CRO signs another, and say how many hours and people are missing [8][product].
+- For a new branch (e.g. a third city), they lead a premortem with the CRO and CFO and present the success criteria, the stop-loss and a review date [6][product].
+- The owner decides; the COO changes nothing, only gives a recommendation with numbers and with what happens if nothing is done.
 
-## Časté chyby
-- Obchod a provoz mají každý svůj plán a potkají se až ve chvíli, kdy chybí lidi na podepsanou zakázku [1].
-- Nabírá se podle nevážené pipeline („tohle určitě klapne“), lidé pak měsíc čekají na práci a odcházejí [3][4].
-- Odhad se opraví o „trochu opatrnosti“ od oka místo srovnání s minulými výsledky [5].
-- Růst pokračuje, i když reklamace a přesčasy rostou; poškozená pověst u klientů se vrací pomaleji než chybějící kapacita [8][produkt].
-- Nové město se otevře bez předem dané stopky, takže se o zavření pak nikdy nerozhodne včas [6][produkt].
-- Do S&OP se nepřizvou finance, takže plán nepočítá s cashflow na náborové a zaškolovací náklady [1].
+## Common mistakes
+- Sales and operations each have their own plan and meet only when people are missing for a signed job [1].
+- Hiring is based on the unweighted pipeline ("this will definitely work out"), people then wait a month for work and leave [3][4].
+- The estimate is corrected by "a bit of caution" by eye instead of by comparison with past results [5].
+- Growth continues even though complaints and overtime are growing; a damaged reputation with clients comes back more slowly than missing capacity [8][product].
+- A new city is opened without a stop-loss set in advance, so the decision to close is never made on time [6][product].
+- Finance is not invited to S&OP, so the plan does not account for cash flow for hiring and training costs [1].
 
-## Zdroje
-[1] Thomé, A. M. T., Scavarda, L. F., Fernandez, N. S., Scavarda, A. J., Sales and operations planning: A research synthesis, International Journal of Production Economics 138(1), 2012, https://ideas.repec.org/a/eee/proeco/v138y2012i1p1-13.html (DOI 10.1016/j.ijpe.2011.11.027), staženo 2026-12-17
-[2] Grimson, J. A., Pyke, D. F., Sales and operations planning: an exploratory study and framework, The International Journal of Logistics Management, 2007, https://doi.org/10.1108/09574090710835093 (abstrakt přes OpenAlex), staženo 2026-12-17
-[3] Buehler, R., Griffin, D., Ross, M., Exploring the "planning fallacy": Why people underestimate their task completion times, Journal of Personality and Social Psychology 67(3), 1994, https://doi.org/10.1037/0022-3514.67.3.366 (abstrakt přes OpenAlex), staženo 2026-12-17
-[4] Kahneman, D., Lovallo, D., Timid Choices and Bold Forecasts: A Cognitive Perspective on Risk Taking, Management Science 39(1), 1993, https://doi.org/10.1287/mnsc.39.1.17 (abstrakt přes OpenAlex), staženo 2026-12-17
-[5] Flyvbjerg, B., From Nobel Prize to Project Management: Getting Risks Right, Project Management Journal 37(3), 2006, https://arxiv.org/abs/1302.3642, staženo 2026-12-17
-[6] Klein, G., Performing a Project Premortem, Harvard Business Review, září 2007, https://hbr.org/2007/09/performing-a-project-premortem, staženo 2026-12-17
-[7] Mitchell, D. J., Russo, J. E., Pennington, N., Back to the future: Temporal perspective in the explanation of events, Journal of Behavioral Decision Making 2(1), 1989, https://doi.org/10.1002/bdm.3960020103 (abstrakt přes OpenAlex), staženo 2026-12-17
-[8] Rahman, S., Theory of constraints: A review of the philosophy and its applications, International Journal of Operations & Production Management, 1998, https://doi.org/10.1108/01443579810199720 (abstrakt přes Crossref), staženo 2026-12-17
+## Sources
+[1] Thomé, A. M. T., Scavarda, L. F., Fernandez, N. S., Scavarda, A. J., Sales and operations planning: A research synthesis, International Journal of Production Economics 138(1), 2012, https://ideas.repec.org/a/eee/proeco/v138y2012i1p1-13.html (DOI 10.1016/j.ijpe.2011.11.027), accessed 2026-12-17
+[2] Grimson, J. A., Pyke, D. F., Sales and operations planning: an exploratory study and framework, The International Journal of Logistics Management, 2007, https://doi.org/10.1108/09574090710835093 (abstract via OpenAlex), accessed 2026-12-17
+[3] Buehler, R., Griffin, D., Ross, M., Exploring the "planning fallacy": Why people underestimate their task completion times, Journal of Personality and Social Psychology 67(3), 1994, https://doi.org/10.1037/0022-3514.67.3.366 (abstract via OpenAlex), accessed 2026-12-17
+[4] Kahneman, D., Lovallo, D., Timid Choices and Bold Forecasts: A Cognitive Perspective on Risk Taking, Management Science 39(1), 1993, https://doi.org/10.1287/mnsc.39.1.17 (abstract via OpenAlex), accessed 2026-12-17
+[5] Flyvbjerg, B., From Nobel Prize to Project Management: Getting Risks Right, Project Management Journal 37(3), 2006, https://arxiv.org/abs/1302.3642, accessed 2026-12-17
+[6] Klein, G., Performing a Project Premortem, Harvard Business Review, September 2007, https://hbr.org/2007/09/performing-a-project-premortem, accessed 2026-12-17
+[7] Mitchell, D. J., Russo, J. E., Pennington, N., Back to the future: Temporal perspective in the explanation of events, Journal of Behavioral Decision Making 2(1), 1989, https://doi.org/10.1002/bdm.3960020103 (abstract via OpenAlex), accessed 2026-12-17
+[8] Rahman, S., Theory of constraints: A review of the philosophy and its applications, International Journal of Operations & Production Management, 1998, https://doi.org/10.1108/01443579810199720 (abstract via Crossref), accessed 2026-12-17

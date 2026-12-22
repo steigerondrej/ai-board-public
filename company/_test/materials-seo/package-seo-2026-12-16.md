@@ -1,30 +1,30 @@
-# Datový balík pro SEO a obsah (analytik, 16. 12. 2026)
+# Data package for SEO and content (data analyst, 16 Dec 2026)
 
-Zdroje: Google Search Console (web cistesro.cz), GA4 (návštěvy, ne rezervace: ty jsou od 3. 12. zdvojené), Google Business Profile, Firmy.cz, robots.txt, nabídky na stole.
+Sources: Google Search Console (website cistesro.cz), GA4 (visits, not bookings: those have been doubled since 3 Dec), Google Business Profile, Firmy.cz, robots.txt, offers on the table.
 
-## 1. Search Console: kliky z Google po typech stránek (týdně)
+## 1. Search Console: clicks from Google by page type (weekly)
 
-| Týden | Landing pages (/praha, /brno, /pravidelny-uklid…) | Blog (/blog/…) | Domovská stránka | Celkem kliky | Zobrazení |
+| Week | Landing pages (/praha, /brno, /pravidelny-uklid…) | Blog (/blog/…) | Home page | Total clicks | Impressions |
 |---|---|---|---|---|---|
-| 13.–19. 10. | 410 | 520 | 230 | 1 160 | 61 000 |
-| 3.–9. 11. | 400 | 560 | 225 | 1 185 | 74 000 |
-| 17.–23. 11. | 335 | 250 | 215 | 800 | 52 000 |
-| 8.–14. 12. | 330 | 230 | 220 | 780 | 49 000 |
+| 13-19 Oct | 410 | 520 | 230 | 1,160 | 61,000 |
+| 3-9 Nov | 400 | 560 | 225 | 1,185 | 74,000 |
+| 17-23 Nov | 335 | 250 | 215 | 800 | 52,000 |
+| 8-14 Dec | 330 | 230 | 220 | 780 | 49,000 |
 
-- Od 1. do 31. 10. 2026 agentura vydala na blogu **60 článků vygenerovaných AI** („Jak vyčistit spáry“, „Jak vyčistit troubu“…), každý kolem 400 slov, bez úprav, bez autora. Před tím měl blog 25 článků psaných provozní vedoucí.
-- Propad začal kolem 13. 11. Analytik neví, jestli šlo o aktualizaci Googlu. Ruční opatření v Search Console: žádné.
-- Indexování (Search Console, 15. 12.): stránka **/brno: „Vyloučeno značkou noindex“ od 4. 12.** (den po nasazení nového formuláře). Ostatní landing pages indexované.
-- Nejčastější dotazy (8.–14. 12., kliky / průměrná pozice): „úklid praha“ 61 / 6,2 · „úklidová firma praha“ 48 / 5,1 · „čistě úklid“ 120 / 1,0 · „úklid brno“ 0 / – (do 3. 12. kolem 40 kliků týdně, pozice 4,8).
+- From 1 to 31 Oct 2026 the agency published **60 AI-generated articles** on the blog ("How to clean grout", "How to clean an oven"…), each around 400 words, unedited, with no author. Before that the blog had 25 articles written by the operations manager.
+- The drop started around 13 Nov. The data analyst doesn't know whether it was a Google update. Manual actions in Search Console: none.
+- Indexing (Search Console, 15 Dec): page **/brno: "Excluded by 'noindex' tag" since 4 Dec** (the day after the new form was deployed). Other landing pages indexed.
+- Top queries (8-14 Dec, clicks / average position): "úklid praha" 61 / 6.2 · "úklidová firma praha" 48 / 5.1 · "čistě úklid" 120 / 1.0 · "úklid brno" 0 / – (until 3 Dec around 40 clicks a week, position 4.8).
 
-## 2. Návštěvy z vyhledávání podle vyhledávače (GA4, 8.–14. 12.)
-Organic Search celkem 1 120 návštěv: Google 760, Seznam 330, Bing 30.
+## 2. Visits from search by search engine (GA4, 8-14 Dec)
+Organic Search total 1,120 visits: Google 760, Seznam 330, Bing 30.
 
-## 3. Profily firmy
-- **Google Business Profile Praha:** název „Čistě s.r.o.“, firma s oblastí služeb (adresa skrytá), 214 recenzí, průměr 4,6. Na posledních 40 recenzí firma neodpověděla.
-- **Brno:** profil na Googlu ani na Firmy.cz neexistuje. V Brně má firma zázemí pro uklízečky se stálou vedoucí směny, zákazníci tam nechodí.
-- **Firmy.cz (Praha):** profil založený 2023, neaktualizovaný, uvádí starou cenu 390 Kč/h a staré telefonní číslo.
+## 3. Company profiles
+- **Google Business Profile Prague:** name "Čistě s.r.o.", a business with a service area (address hidden), 214 reviews, average 4.6. The company has not replied to the last 40 reviews.
+- **Brno:** no profile on Google or on Firmy.cz. In Brno the company has a base for cleaners with a permanent shift leader, customers don't come there.
+- **Firmy.cz (Prague):** profile created in 2023, not updated, shows the old price of 390 CZK/h and an old phone number.
 
-## 4. robots.txt (výňatek)
+## 4. robots.txt (excerpt)
 ```
 User-agent: GPTBot
 Disallow: /
@@ -34,8 +34,8 @@ User-agent: Google-Extended
 Disallow: /
 ```
 
-## 5. Návrhy na stole
-- Majitel: „Pusťme 200 AI článků měsíčně, ať máme víc stránek v Googlu.“
-- Agentura: „Balík 50 odkazů z článků na českých webech za 15 000 Kč, odkazy bez označení.“
-- Majitel: „Za recenzi s 5 hvězdičkami dáme zákazníkovi slevu 100 Kč na další úklid. Pošleme to jen těm, kdo dali v systému 5.“
-- Majitel: „Přejmenujme profil na Googlu na ‚Čistě úklid domácností Praha levně‘, budeme výš.“
+## 5. Proposals on the table
+- Owner: "Let's publish 200 AI articles a month so we have more pages in Google."
+- Agency: "A package of 50 links from articles on Czech websites for 15,000 CZK, links not labeled."
+- Owner: "For a 5-star review we'll give the customer a 100 CZK discount on the next cleaning. We'll send it only to those who gave 5 in the system."
+- Owner: "Let's rename the Google profile to 'Čistě úklid domácností Praha levně', we'll rank higher."

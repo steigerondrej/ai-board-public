@@ -1,3 +1,3 @@
-# Pekárna Kvásek s.r.o. (vymyšlená firma, jen pro zkoušku Průvodce)
+# Pekárna Kvásek s.r.o. (a fictional company, only for the Guide exam)
 
-Druhá testovací firma, zatím **nenapojená** (napojení začíná 17. 12. 2026): má jen syrové podklady od majitelky v `materials/`. Ve `exercises/` je vymyšlený budoucí stav backlogu jen pro jednu otázku zkoušky. Lidé, čísla i události jsou vymyšlené.
+The second test company, **not yet connected** (connecting starts 17 Dec 2026): it has only raw materials from the owner in `materials/`. In `exercises/` there is a made-up future state of the backlog for just one exam question. The people, numbers and events are made up.

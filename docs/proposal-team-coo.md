@@ -1,34 +1,34 @@
-# Návrh: tým COO (17. 12. 2026)
+# Proposal: COO team (17 Dec 2026)
 
-Stav: **schváleno majitelem 17. 12. 2026** (pořadí, sloučení Procesů s Týmem a úkoly, lehčí Dodavatelé, doplnění modulů ve `company.md`). Stejný postup jako u CRO (`docs/proposal-team-cro.md`): role po jedné, příručka z primárních zdrojů, šetrná zkouška (8 otázek, 1 běh) nad testovací firmou Čistě s.r.o.
+Status: **approved by the owner on 17 Dec 2026** (order, merging Processes with Team and tasks, lighter Suppliers, adding modules in `company.md`). Same procedure as for the CRO (`docs/proposal-team-cro.md`): roles one at a time, handbook from primary sources, a lean exam (8 questions, 1 run) on the test company Čistě s.r.o.
 
-## Pořadí a proč
-1. **KPI a anomálie** (`coo-kpi`): ostatní role stojí na tom, že se výkyv pozná a rozliší od šumu.
-2. **Lidé a nábor** (`coo-lide`): v testovací firmě je největší provozní problém Brno (odešly 2 ze 7 stálých uklízeček, odchod zákazníků 14 %), a jde o pracovní právo s vysokým rizikem (DPP, cizinci, sledování zaměstnanců).
-3. **Procesy a úkoly** (`coo-procesy`): **návrh sloučit** Procesy s Týmem a úkoly. V malé firmě řeší postupy a úkoly stejní lidé a agenda porad je výstup obojího. Stejná logika jako sloučení Obchodu s CRM.
-4. **Dodavatelé a partneři** (`coo-dodavatele`): **lehčí verze** (3 kapitoly). Malá firma má málo dodavatelů, ale pár kritických (rezervační systém, pojištění, prostředky).
-5. **COO** na konec.
+## Order and why
+1. **KPIs and anomalies** (`coo-kpi`): the other roles rely on being able to recognize a swing and tell it apart from noise.
+2. **People and hiring** (`coo-people`): in the test company the biggest operational problem is Brno (2 of 7 permanent cleaners left, customer churn 14%), and it involves high-risk labour law (DPP, foreigners, employee monitoring).
+3. **Processes and tasks** (`coo-processes`): **proposal to merge** Processes with Team and tasks. In a small company the same people handle procedures and tasks, and the meeting agenda is the output of both. Same logic as merging Sales with CRM.
+4. **Suppliers and partners** (`coo-suppliers`): **lighter version** (3 chapters). A small company has few suppliers, but a few critical ones (booking system, insurance, supplies).
+5. **COO** last.
 
-Všichni: model Opus, jen čtení, výstup pro COO, krátký dotaz do 20 řádků (jen na položenou otázku), stanovisko do 30. Splněný spouštěč nahlásí a doporučí, co si myslí.
+All: Opus model, read-only, output for the COO, short query up to 20 lines (only for the question asked), position up to 30. A met trigger is reported along with a recommendation of what it thinks.
 
-## Role
+## Roles
 
-| Role | Odpovídá na otázku | Nikdy nedělá | Příručka (kapitoly a primární zdroje) | Zkouška (témata) | Data navíc do testovací firmy |
+| Role | Answers the question | Never does | Handbook (chapters and primary sources) | Exam (topics) | Extra data for the test company |
 |---|---|---|---|---|---|
-| **KPI a anomálie** `coo-kpi` | Co se v provozu pohnulo, je to skutečný výkyv a proč? | Nevyhlásí trend z jednoho dne; nemění definice metrik bez analytika | 1. Výkyv proti šumu: regulační diagramy (NIST Engineering Statistics Handbook, Wheeler) · 2. Sezónnost a srovnání (rok proti roku, dny v týdnu) · 3. Hledání příčin: rozklad metriky, 5× proč, Ishikawa (Toyota, ASQ) · 4. Definice metrik a kvalita dat | storna 1,8 → 3,4 % (trend, ne šum), hodnocení pod 4,5 jeden den, leden proti prosinci, výkyv v jednom městě, špatně definovaná metrika, falešný poplach | denní KPI za 12 týdnů po městech |
-| **Lidé a nábor** `coo-lide` | Máme dost správných lidí, proč odcházejí a koho nabrat? | Nedává odměny ani nenabírá bez CFO a majitele; neposuzuje smlouvy za právníka (`cfo-pravo`) | 1. Pracovní právo malé firmy: HPP, DPP, DPČ a jejich limity 2026, evidence DPP, minimální mzda, pracovní doba, sledování zaměstnanců (zákoník práce § 316) · 2. Nábor a výběr: strukturovaný pohovor (metaanalýzy Schmidt a Hunter 1998, Sackett a kol. 2022) · 3. Nástup, fluktuace a její náklady, rozhovory při odchodu · 4. Cizinci a agentury práce (zaměstnanecká karta, dočasná ochrana, MPSV) | DPP nad limit hodin, GPS sledování, nábor 3 lidí podle odhadu, odchod stálých uklízeček v Brně, pohovor „podle pocitu“, brigádnice bez povolení k práci, bonus bez CFO | docházka a směny, odchody zaměstnanců s důvody |
-| **Procesy a úkoly** `coo-procesy` (sloučené) | Kde se práce zasekává, jaký postup chybí a kdo co do kdy udělá? | Nic sám nezavádí ani neautomatizuje (jak a za kolik je CPTO); neúkoluje lidi bez vedoucí | 1. Postupy a kontrolní seznamy (SOP; evidence k checklistům, WHO a Gawande) · 2. Úzká místa a tok práce (Lean, Littleův zákon) · 3. Úkoly, odpovědnost a porady (RACI, přetížení, agenda s výstupem) · 4. Co automatizovat a jak to spočítat (předání CPTO) | storna kvůli přeplánování, nástup nové uklízečky bez postupu, úkol visí 3 týdny, porada bez rozhodnutí, „zautomatizujme všechno“, přetížená vedoucí provozu | úkoly z nástroje (ClickUp) a log přeplánování |
-| **Dodavatelé a partneři** `coo-dodavatele` (lehčí) | Jsou kritičtí dodavatelé spolehliví, za dobrou cenu a máme plán B? | Nepodepisuje ani nevypovídá smlouvy; právní posouzení je `cfo-pravo` | 1. Výběr a hodnocení: celkové náklady, matice kritičnosti (Kraljic, HBR 1983) · 2. Smlouvy, SLA a závislost na jednom dodavateli · 3. Pojištění odpovědnosti a škody u zákazníka (občanský zákoník § 2913 a dál) | rezervační systém zdraží o 40 %, výpadek systému a SLA, rozbitá váza a pojistka, levnější prostředky, jediný dodavatel | seznam dodavatelů se smlouvami a incidenty |
-| **COO** `coo` | Co se v provozu pohnulo, proč a kdo s tím co udělá? | Neřeší akvizici ani obchod (CRO), peníze bez CFO; nepřebírá názor specialisty bez kontroly | 1. Provozní model a kapacita (kapacita jako omezení tržeb) · 2. Jedna provozní páka týdně · 3. Rozpory mezi specialisty a s CRO (navazuje na příručku CRO) | porada se 4 stanovisky, CRO chce nábor podle 12 firem, plán stabilizace Brna s CFO, specialista se mýlí | stanoviska specialistů (vymyšlená) |
+| **KPIs and anomalies** `coo-kpi` | What moved in operations, is it a real swing and why? | Doesn't declare a trend from a single day; doesn't change metric definitions without the data analyst | 1. Swing vs. noise: control charts (NIST Engineering Statistics Handbook, Wheeler) · 2. Seasonality and comparison (year over year, days of the week) · 3. Finding causes: metric decomposition, 5 whys, Ishikawa (Toyota, ASQ) · 4. Metric definitions and data quality | cancellations 1.8 → 3.4% (trend, not noise), rating below 4.5 on one day, January vs. December, swing in one city, badly defined metric, false alarm | daily KPIs for 12 weeks by city |
+| **People and hiring** `coo-people` | Do we have enough of the right people, why are they leaving and who should we hire? | Doesn't give rewards or hire without the CFO and the owner; doesn't assess contracts in place of the lawyer (`cfo-legal`) | 1. Labour law for a small company: employment contract (HPP), agreement to complete a job (DPP), agreement to perform work (DPČ) and their 2026 limits, DPP records, minimum wage, working time, employee monitoring (Labour Code § 316) · 2. Hiring and selection: structured interview (meta-analyses Schmidt and Hunter 1998, Sackett et al. 2022) · 3. Onboarding, turnover and its costs, exit interviews · 4. Foreigners and employment agencies (employee card, temporary protection, MPSV (labour ministry)) | DPP over the hours limit, GPS monitoring, hiring 3 people based on an estimate, permanent cleaners leaving in Brno, interview "by gut feeling", part-timer without a work permit, bonus without the CFO | attendance and shifts, employee departures with reasons |
+| **Processes and tasks** `coo-processes` (merged) | Where does work get stuck, what procedure is missing and who does what by when? | Doesn't introduce or automate anything on its own (how and for how much is the CPTO's job); doesn't assign tasks to people without the manager | 1. Procedures and checklists (SOP; evidence for checklists, WHO and Gawande) · 2. Bottlenecks and work flow (Lean, Little's law) · 3. Tasks, responsibility and meetings (RACI, overload, agenda with an output) · 4. What to automate and how to calculate it (handoff to the CPTO) | cancellations due to rescheduling, new cleaner starting without a procedure, task hanging for 3 weeks, meeting without a decision, "let's automate everything", overloaded operations manager | tasks from the tool (ClickUp) and a rescheduling log |
+| **Suppliers and partners** `coo-suppliers` (lighter) | Are critical suppliers reliable, at a good price, and do we have a plan B? | Doesn't sign or terminate contracts; legal assessment is for `cfo-legal` | 1. Selection and evaluation: total cost, criticality matrix (Kraljic, HBR 1983) · 2. Contracts, SLA and dependence on a single supplier · 3. Liability insurance and damage at the customer's (Civil Code § 2913 and following) | booking system price goes up 40%, system outage and SLA, broken vase and the insurance policy, cheaper supplies, single supplier | list of suppliers with contracts and incidents |
+| **COO** `coo` | What moved in operations, why and who will do what about it? | Doesn't handle acquisition or sales (CRO), money without the CFO; doesn't take over a specialist's opinion without review | 1. Operating model and capacity (capacity as a constraint on revenue) · 2. One operational lever per week · 3. Conflicts between specialists and with the CRO (builds on the CRO handbook) | meeting with 4 positions, CRO wants hiring based on 12 businesses, Brno stabilization plan with the CFO, specialist is wrong | specialists' positions (made up) |
 
-## Odhad nákladů
-Podle dosavadních rolí asi **1,1–1,7 mil. tokenů na roli** (rešerše 0,3 mil., zkouška 0,8–1,1 mil.), celkem tedy zhruba **6–8 mil.** za tým.
+## Cost estimate
+Based on the roles so far, about **1.1-1.7M tokens per role** (research 0.3M, exam 0.8-1.1M), so roughly **6-8M** for the whole team.
 
-## Úprava testovací firmy, nezávisle na návrhu
-CRO při zkoušce zjistil, že v `company.md` nejsou mezi zapnutými specialisty CRO Kreativa, SEO, Měření a Hlas zákazníka. Navrhuji je doplnit; u COO zapnout podle tohoto návrhu (kpi, lide, procesy, dodavatele).
+## Test company adjustment, independent of the proposal
+During the exam the CRO found that in `company.md` the CRO's Creative, SEO, Measurement and Voice of the customer specialists are not among the enabled specialists. I propose adding them; for the COO, enable them per this proposal (kpi, lide, procesy, dodavatele).
 
-## K rozhodnutí
-1. Pořadí (KPI, Lidé, Procesy a úkoly, Dodavatelé, COO).
-2. Sloučit Procesy s Týmem a úkoly.
-3. Dodavatelé v lehčí verzi.
-4. Doplnit zapnuté specialisty v `company.md`.
+## For decision
+1. Order (KPIs, People, Processes and tasks, Suppliers, COO).
+2. Merge Processes with Team and tasks.
+3. Suppliers in the lighter version.
+4. Add the enabled specialists in `company.md`.

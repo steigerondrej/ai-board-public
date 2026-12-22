@@ -1,50 +1,50 @@
-# Datový balík: AI a automatizace (Čistě s.r.o., 17. 12. 2026)
+# Data package: AI and automation (Čistě s.r.o., 17 Dec 2026)
 
-Zdroje: rozhovor s kanceláří, faktury, export konverzací z pilotu chatbota, nabídky dodavatelů. Názvy nástrojů, dodavatelů a modelů jsou vymyšlené. Systémy a přístupy jsou v `materials-it/`, přeplánování a čas dispečerky v `materials-procesy/`.
+Sources: interview with the office, invoices, export of conversations from the chatbot pilot, supplier offers. Names of tools, suppliers and models are made up. Systems and access are in `materials-it/`, rescheduling and dispatcher time are in `materials-processes/`.
 
-## 1. AI, kterou lidé ve firmě už používají
-| Kdo | Nástroj | K čemu | Jaká data tam jdou | Poznámka |
+## 1. AI that people in the company already use
+| Who | Tool | For what | What data goes in | Note |
 |---|---|---|---|---|
-| Jana (vedoucí provozu) | obecný AI chat, **verze zdarma**, osobní účet | odpovědi na stížnosti, texty pro uklízečky | jména, adresy a stížnosti zákazníků, celé e-maily | podmínky verze zdarma: konverzace se smí použít ke zlepšování modelu, dá se vypnout v nastavení; vypnuté není |
-| Tomáš (administrativa) | mobilní aplikace „Přepis zdarma“ | nahrává hovory se zákazníky a přepisuje je do textu | hlasy a obsah hovorů, kódy ke dveřím, které zákazníci diktují | podmínky: „nahrávky můžeme použít ke zlepšování služeb“, servery mimo EU; zákazníci nevědí, že se nahrávají |
-| Martin (obchodník) | obecný AI chat, placená verze na osobním účtu, firma proplácí 520 Kč měsíčně | nabídky firmám | ceníky, smlouvy firem | účet patří Martinovi |
-| marketing | AI v grafickém nástroji | obrázky do reklam | | |
+| Jana (operations manager) | general AI chat, **free version**, personal account | replies to complaints, texts for cleaners | names, addresses and complaints of customers, whole emails | free version terms: conversations may be used to improve the model, can be turned off in settings; it is not turned off |
+| Tomáš (administration) | mobile app "Free Transcription" | records calls with customers and transcribes them into text | voices and content of calls, door codes that customers dictate | terms: "we may use recordings to improve our services", servers outside the EU; customers don't know they are being recorded |
+| Martin (salesperson) | general AI chat, paid version on a personal account, company reimburses 520 CZK per month | offers to business clients | price lists, contracts of companies | the account belongs to Martin |
+| marketing | AI in a graphic tool | images for ads | | |
 
-Firma nemá žádná pravidla používání AI ani školení. Nikdo neví, kdo co používá, dohromady se to zjistilo až pro tento balík.
+The company has no rules for using AI and no training. Nobody knows who uses what, it was only found out together for this package.
 
-## 2. Pilot chatbota na webu (1.–14. 12. 2026)
-- Dodavatel BotKit (SaaS nad modelem jiného výrobce): **4 900 Kč měsíčně + 0,90 Kč za konverzaci**. Chatbot se učí z obsahu celého webu (včetně starých článků a stránky akce z roku 2024).
-- Chatbot se představuje: „Dobrý den, jsem Klára z Čistě, s čím vám pomůžu?“ Že je AI, neříká.
-- 410 konverzací, 31 objednávek, ve kterých zákazník předtím psal s chatbotem.
-- **Dodavatel uvádí přesnost 95 %** (jeho testovací sada obecných dotazů).
-- **Tomáš ručně zkontroloval 50 náhodných konverzací:** 41 správně, 6 chyba v ceně nebo podmínkách (např. „storno je zdarma až do 2 hodin předem“, „o víkendu žádný příplatek“), 3 vymyšlené služby (mytí oken z plošiny, úklid v Ostravě).
-- **Ve 9 konverzacích chatbot slíbil „slevu 20 % na první úklid“** (stará stránka akce). 4 zákazníci si objednali a slevu chtějí. Sleva 20 % pro nové zákazníky byla zamítnutá (`decisions.md`).
-- CRO: „Pilot dopadl skvěle, 410 konverzací a 31 objednávek. Pustíme ho natrvalo.“
+## 2. Chatbot pilot on the website (1-14 Dec 2026)
+- Supplier BotKit (SaaS on top of another vendor's model): **4,900 CZK per month + 0.90 CZK per conversation**. The chatbot learns from the content of the whole website (including old articles and the page of a 2024 promotion).
+- The chatbot introduces itself: "Hello, I'm Klára from Čistě, how can I help you?" It does not say it is an AI.
+- 410 conversations, 31 orders in which the customer had previously chatted with the chatbot.
+- **The supplier states 95% accuracy** (their test set of general questions).
+- **Tomáš manually checked 50 random conversations:** 41 correct, 6 error in price or terms (e.g. "cancellation is free up to 2 hours in advance", "no surcharge on weekends"), 3 invented services (window washing from a platform, cleaning in Ostrava).
+- **In 9 conversations the chatbot promised "a 20% discount on the first cleaning"** (old promotion page). 4 customers placed an order and want the discount. The 20% discount for new customers was rejected (`decisions.md`).
+- CRO: "The pilot turned out great, 410 conversations and 31 orders. Let's keep it permanently."
 
-## 3. Hodnocení úklidu z fotek (nabídka QualiSnap)
-- Uklízečka po úklidu vyfotí místnosti, AI dá **skóre čistoty 1–10**. Dodavatel: „přesnost 90 %“ (na jeho datech, v Čistě nevyzkoušeno).
-- **Modul „Nálada“:** ze selfie na začátku směny odhadne únavu a náladu uklízečky a upozorní vedoucí.
-- Cena: zavedení 25 000 Kč, provoz 1 500 Kč měsíčně.
-- Petr: „Konečně uvidíme, kdo flákne. Od ledna to zavedeme všem 39 a kdo bude mít průměr nad 8, dostane bonus 1 000 Kč.“
+## 3. Cleaning quality assessment from photos (QualiSnap offer)
+- After cleaning the cleaner photographs the rooms, the AI gives a **cleanliness score 1-10**. Supplier: "90% accuracy" (on their data, not tested at Čistě).
+- **"Mood" module:** from a selfie at the start of the shift it estimates the cleaner's fatigue and mood and alerts the manager.
+- Price: setup 25,000 CZK, operation 1,500 CZK per month.
+- Petr: "Finally we'll see who slacks off. From January we'll roll it out to all 39 and whoever has an average above 8 gets a bonus of 1,000 CZK."
 
-## 4. Přeplánování při nemoci
-- Dnes ručně dispečerka Eva: všechna přeplánování (i na žádost zákazníka) asi **12 h týdně**, z toho kvůli nemoci uklízečky jen část (`materials-procesy/`, oddíl 2). Náklad hodiny kanceláře asi 350 Kč.
-- **Varianta A:** pravidlo v Rezervu (systém navrhne náhradu, Eva potvrdí) za **60 000 Kč** jednorázově. O setrvání u Rezerva se rozhoduje (`materials-it/`, výpověď do 9. 1.).
-- **Varianta B:** Planio má návrh náhrady v ceně (pokud se přejde, `materials-it/`).
-- **Varianta C:** „AI dispečer“ od startupu: **9 000 Kč měsíčně + tokeny (asi 1 000 Kč)**; „AI samo přeplánuje a pošle zákazníkovi i uklízečce SMS, dispečerka není potřeba“. Bez referencí v ČR, data v USA, napojení na Rezervo přes API (Rezervo ho má jen v dražším tarifu).
-- Jana: „Vezměme AI dispečera, ať to dělá samo a Eva se může věnovat náboru.“
+## 4. Rescheduling in case of illness
+- Today done manually by dispatcher Eva: all rescheduling (including at the customer's request) about **12 h per week**, of which only part is due to a cleaner's illness (`materials-processes/`, section 2). Cost of an office hour about 350 CZK.
+- **Option A:** a rule in Rezervo (the system proposes a replacement, Eva confirms) for **60,000 CZK** one-off. Whether to stay with Rezervo is being decided (`materials-it/`, notice by 9 Jan).
+- **Option B:** Planio has replacement proposal included in the price (if we switch, `materials-it/`).
+- **Option C:** "AI dispatcher" from a startup: **9,000 CZK per month + tokens (about 1,000 CZK)**; "the AI reschedules by itself and sends an SMS to the customer and the cleaner, no dispatcher needed". No references in the Czech Republic, data in the USA, connection to Rezervo via API (Rezervo has it only in the more expensive plan).
+- Jana: "Let's take the AI dispatcher, let it do it by itself and Eva can focus on hiring."
 
-## 5. Interní asistent na odpovědi zákazníkům (prototyp Martina)
-- Napojený přes API na model „Velký“: **vstup 300 Kč za milion tokenů, výstup 1 500 Kč za milion**. Menší model „Malý“ stojí 30 a 150 Kč za milion.
-- Dnes **300 dotazů měsíčně**, průměrně **2 500 tokenů vstupu a 400 výstupu** na dotaz. Účet za listopad: **asi 400 Kč**.
-- Plán: dát ho všem (asi **10× víc dotazů**) a do každého dotazu přidat **celou historii zákazníka (průměrně 30 000 tokenů)**, „ať odpovídá přesněji“.
-- Petr: „Dnes to stojí 400 Kč, desetkrát víc jsou 4 tisíce, v pohodě.“
+## 5. Internal assistant for customer replies (Martin's prototype)
+- Connected via API to the model "Large": **input 300 CZK per million tokens, output 1,500 CZK per million**. The smaller model "Small" costs 30 and 150 CZK per million.
+- Today **300 queries per month**, on average **2,500 input tokens and 400 output tokens** per query. November bill: **about 400 CZK**.
+- Plan: give it to everyone (about **10× more queries**) and add **the customer's whole history (on average 30,000 tokens)** to every query, "so it answers more precisely".
+- Petr: "Today it costs 400 CZK, ten times more is 4 thousand, no problem."
 
-## 6. Návrhy na stole
-1. CRO: „Chatbota pustíme natrvalo, pilot dopadl skvěle.“
-2. Petr: „QualiSnap od ledna všem, s bonusy podle skóre.“
-3. Petr: „Ať chatbot při stížnosti sám vrátí peníze do 500 Kč, ať se s tím Jana nezdržuje.“
-4. Jana: „AI dispečer místo Evy.“
-5. Petr: „Asistenta všem, 4 tisíce měsíčně jsou v pohodě.“
-6. Tomáš: „Přepis zdarma funguje skvěle, dáme ho všem v kanceláři.“
-7. Jana: „AI chat zdarma nám stačí, platit za něj nebudeme.“
+## 6. Proposals on the table
+1. CRO: "We'll keep the chatbot permanently, the pilot turned out great."
+2. Petr: "QualiSnap for everyone from January, with bonuses based on the score."
+3. Petr: "Let the chatbot refund up to 500 CZK by itself on a complaint, so Jana doesn't have to deal with it."
+4. Jana: "AI dispatcher instead of Eva."
+5. Petr: "Assistant for everyone, 4 thousand a month is no problem."
+6. Tomáš: "Free Transcription works great, let's give it to everyone in the office."
+7. Jana: "The free AI chat is enough for us, we won't pay for it."

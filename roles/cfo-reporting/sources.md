@@ -1,12 +1,12 @@
-# Kde v oboru Reporting a plán vycházejí novinky
+# Where news comes out in the Reporting and plan field
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| e-Sbírka a Zákony pro lidi: zákon 563/1991 Sb. o účetnictví, vyhláška 500/2002 Sb. | 1 | novely, limity kategorií účetních jednotek, povinnosti zveřejnění |
-| Ministerstvo financí ČR: České účetní standardy a Národní účetní rada (interpretace) | 1 | změny standardů a výkladů |
-| CIMA a IMA (profesní instituce manažerského účetnictví) | 2 | plánování, výhledy, rozbor odchylek |
-| Beyond Budgeting Institute, HBR, recenzované časopisy (Management Accounting Research) | 2 | praxe plánování a výhledů |
+| e-Sbírka and Zákony pro lidi: zákon 563/1991 Sb. o účetnictví, vyhláška 500/2002 Sb. | 1 | amendments, category limits for accounting entities, disclosure obligations |
+| Ministerstvo financí ČR: České účetní standardy a Národní účetní rada (interpretace) | 1 | changes to standards and interpretations |
+| CIMA and IMA (professional management accounting institutions) | 2 | planning, outlooks, variance analysis |
+| Beyond Budgeting Institute, HBR, peer-reviewed journals (Management Accounting Research) | 2 | planning and outlook practice |
 
-Účetní předpisy se mění s novelami (kontrolovat čtvrtletně), metody plánování pomalu.
+Accounting regulations change with amendments (check quarterly), planning methods change slowly.

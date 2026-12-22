@@ -1,7 +1,7 @@
-# Leden je u domácností sezónní propad
+# January is a seasonal dip for households
 
-Datum: 2025-02-05 · Zdroj: rezervační systém 2023–2025 · Platí pro role: CRO, COO, analytik, Chief of Staff · Stav: platí
+Date: 2025-02-05 · Source: booking system 2023–2025 · Applies to roles: CRO, COO, data-analyst, Chief of Staff · Status: valid
 
-Prosinec je nejsilnější měsíc (vánoční úklidy), v lednu jsou objednávky domácností o 25–35 % níž než v prosinci a vrací se v únoru. První pracovní týden ledna bývá nejslabší. Pravidelní zákazníci si v lednu často jen posouvají termíny.
+December is the strongest month (Christmas cleanings), in January household orders are 25-35% lower than in December and return in February. The first working week of January tends to be the weakest. Regular customers often just move their dates in January.
 
-**Pravidlo:** propad domácností v lednu proti prosinci není signál. Porovnávat s lednem minulého roku.
+**Rule:** a drop in households in January compared to December is not a signal. Compare with January of the previous year.

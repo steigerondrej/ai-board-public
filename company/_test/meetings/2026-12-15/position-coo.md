@@ -1,2 +1,2 @@
-# Stanovisko COO · odevzdáno 4:35 · 25 řádků (strop 20), kontrolor upravil
-Shrnutí: storna z naší strany 2,4 %, druhý týden nad pásmem. Brno: chybí docházka, nejde spočítat vytížení. Návrh: zadat Janě Malé rozbor storen po uklízečkách do 18. 12.
+# COO position · submitted 4:35 · 25 lines (cap 20), Reviewer edited
+Summary: cancellations on our side 2.4%, second week above the band. Brno: attendance data missing, utilization can't be calculated. Proposal: assign Jana Malá a breakdown of cancellations by cleaner by 18 Dec.

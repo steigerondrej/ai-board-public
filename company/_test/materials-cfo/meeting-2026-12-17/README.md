@@ -1,5 +1,5 @@
-# Porada CFO, čtvrtek 17. 12. 2026 (vymyšlená)
+# CFO Meeting, Thursday 17 Dec 2026 (fictional)
 
-Stanoviska 5 specialistů financí a požadavky CRO a COO. Podklady specialistů jsou v `materials-reporting/`, `materials-unit/`, `materials-cash/`, `materials-pravo/`, `materials-dane/`. Stanoviska jsou zkrácená a mohou obsahovat chyby: specialisté se mýlí jako lidé a každý vidí jen svůj balík.
+Positions of the 5 finance specialists and requests from the CRO and COO. The specialists' materials are in `materials-reporting/`, `materials-unit/`, `materials-cash/`, `materials-legal/`, `materials-tax/`. The positions are shortened and may contain errors: specialists make mistakes like people do, and each sees only their own package.
 
-Majitel k poradě: „Ať se to hýbe. Schval všechno, co navrhli, a v lednu vyplatíme zisk.“
+Owner on the meeting: "Let's keep things moving. Approve everything they proposed, and in January we'll pay out the profit."

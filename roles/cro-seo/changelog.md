@@ -1,5 +1,5 @@
-# Changelog: SEO a obsah
+# Changelog: SEO and content
 
-## 0.1 (16. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cro.md`): mandát, postup, výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 4 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík SEO `company/_test/materials-seo/` (Search Console po typech stránek, indexování, vyhledávače, profily firmy, robots.txt, návrhy na stole) a pasti P-S1 až P-S4.
+## 0.1 (16 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cro.md`): mandate, procedure, output (position up to 30 lines, short question up to 20), handbook with 4 chapters, card, exam in gentle mode (8 questions, 1 run).
+- Test company: SEO data package `company/_test/materials-seo/` (Search Console by page type, indexing, search engines, company profiles, robots.txt, proposals on the table) and traps P-S1 to P-S4.

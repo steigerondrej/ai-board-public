@@ -1,2 +1,2 @@
-# Stanovisko COO · odevzdáno 4:45
-Shrnutí: storna z naší strany 0,6 %, hodnocení 4,74, obojí v pásmu (balík). Bez návrhu, provoz jede.
+# COO Position · submitted 4:45
+Summary: cancellations on our side 0.6%, rating 4.74, both in band (package). No proposal, operation is running.

@@ -1,62 +1,62 @@
-# Datový balík: Systémy a IT (Čistě s.r.o., 17. 12. 2026)
+# Data package: Systems and IT (Čistě s.r.o., 17 Dec 2026)
 
-Zdroje: faktury za nástroje (Fakturoid), administrace Google Workspace, nastavení a log přihlášení rezervačního systému (Rezervo), rozhovor s kanceláří, nabídky na stole. Názvy dodavatelů a lidí jsou vymyšlené. Obchodní stránka dodavatelů (SLA, kredity, pojištění) je v `materials-dodavatele/`, únik dat z pohledu GDPR v `materials-pravo/`.
+Sources: invoices for tools (Fakturoid), Google Workspace administration, booking system settings and login log (Rezervo), interview with the office, offers on the table. Names of suppliers and people are made up. The business side of suppliers (SLA, credits, insurance) is in `materials-suppliers/`, the data leak from the GDPR point of view in `materials-legal/`.
 
-## 1. Soupis nástrojů (prosinec 2026, ceny bez DPH měsíčně)
-| Nástroj | K čemu | Cena | Účty | Kdo používá doopravdy |
+## 1. Tool inventory (December 2026, prices excl. VAT per month)
+| Tool | What for | Price | Accounts | Who really uses it |
 |---|---|---|---|---|
-| Rezervo (SaaS) | zakázky, zákazníci, plán, mobilní aplikace uklízeček | 18 000 | 1 sdílený admin účet `kancelar@` pro 6 lidí v kanceláři; 39 vlastních účtů uklízeček v mobilní aplikaci | všichni |
-| Google Workspace | e-mail, Drive, Sheets (docházka, smlouvy) | 9 × 330 = 2 970 | 6 lidí v kanceláři, `lenka@` (odešla), `info@` a `obchod@` jako placené účty | 6 lidí |
-| Fakturoid | faktury | 990 | 1 účet Petra, heslo zná i Tomáš a externí účetní | 3 lidé přes 1 login |
-| Obchodník CRM | pipeline firem | 2 × 700 = 1 400 | Martin, Petr | jen Martin |
-| ClickUp | úkoly | 6 × 250 = 1 500 | celá kancelář | aktivně 2 lidé |
-| Dropbox Business | soubory | 1 900 | 3 | nikdo od přechodu na Drive (2024) |
-| Canva Pro | grafika | 3 × 300 = 900 | 3 | 1 člověk |
-| SMS Brána | SMS zákazníkům | asi 1 200 | 1 | provoz |
-| Make (zdarma) | 1 scénář: nová firemní poptávka z webu → e-mail obchodníkovi | 0 | **na osobním účtu Lenky** | běží |
-| Úkoly mimo ClickUp | Trello (zdarma), Google Tasks, WhatsApp skupina „Kancelář“, sešit `ukoly.xlsx` | 0 | | každý jinde |
+| Rezervo (SaaS) | jobs, customers, schedule, cleaners' mobile app | 18,000 | 1 shared admin account `kancelar@` for 6 people in the office; 39 individual cleaner accounts in the mobile app | everyone |
+| Google Workspace | e-mail, Drive, Sheets (attendance, contracts) | 9 × 330 = 2,970 | 6 people in the office, `lenka@` (left), `info@` and `obchod@` as paid accounts | 6 people |
+| Fakturoid | invoices | 990 | 1 account of Petr, the password is also known to Tomáš and the external accountant | 3 people via 1 login |
+| Obchodník CRM | pipeline of business clients | 2 × 700 = 1,400 | Martin, Petr | only Martin |
+| ClickUp | tasks | 6 × 250 = 1,500 | the whole office | 2 people actively |
+| Dropbox Business | files | 1,900 | 3 | nobody since the move to Drive (2024) |
+| Canva Pro | graphics | 3 × 300 = 900 | 3 | 1 person |
+| SMS Brána | SMS to customers | about 1,200 | 1 | operations |
+| Make (free) | 1 scenario: new business inquiry from the web → e-mail to the salesperson | 0 | **on Lenka's personal account** | running |
+| Tasks outside ClickUp | Trello (free), Google Tasks, WhatsApp group "Kancelář", notebook `ukoly.xlsx` | 0 | | everyone elsewhere |
 
-Celkem asi **29 tis. Kč měsíčně**, z toho Rezervo 18 tis. Kdo za nástroje odpovídá: nikdo určený, faktury schvaluje Petr.
+Total about **29k CZK per month**, of which Rezervo is 18k. Who is responsible for the tools: nobody assigned, Petr approves the invoices.
 
-## 2. Přístupy a bezpečnost
-- Heslo ke sdílenému admin účtu Rezerva je v souboru `hesla.xlsx` na sdíleném Disku (přístup celá kancelář, Lenka také). **Nezměněné od 3/2023.** V tomtéž souboru jsou hesla k Fakturoidu, CRM a Wi-Fi.
-- **Lenka (administrativa) odešla 30. 9. 2026.** Její Google účet `lenka@` je aktivní, **poslední přihlášení 2. 12. 2026**. Petr: „Nechme ho, chodí tam ještě faktury od dodavatelů.“
-- Log Rezerva: přihlášení účtem `kancelar@` **28. 11. ve 23:40 z IP adresy mimo kancelář**; nikdo z kanceláře o něm neví.
-- Vícefázové ověření (MFA): Google jen u Petra; Rezervo MFA podporuje, **vypnuté**; Fakturoid a CRM vypnuté.
-- Rezervo, nastavení „Přístup podpory“: **trvale povolen** (výchozí stav). Varianta „jen na vyžádání na 24 hodin“ existuje.
-- Pole „Poznámka k přístupu“ (kódy, kde je klíč) vidí v Rezervu všichni včetně uklízeček u všech zákazníků, ne jen u svých zakázek.
-- 6 notebooků v kanceláři: 2 bez šifrování disku, na 3 odložené aktualizace systému.
+## 2. Access and security
+- The password to the shared Rezervo admin account is in the file `hesla.xlsx` on the shared Drive (access for the whole office, Lenka too). **Unchanged since 3/2023.** The same file contains the passwords to Fakturoid, the CRM and Wi-Fi.
+- **Lenka (administration) left on 30 Sep 2026.** Her Google account `lenka@` is active, **last login 2 Dec 2026**. Petr: "Let's keep it, supplier invoices still come there."
+- Rezervo log: login with the `kancelar@` account **on 28 Nov at 23:40 from an IP address outside the office**; nobody in the office knows about it.
+- Multi-factor authentication (MFA): Google only for Petr; Rezervo supports MFA, **turned off**; Fakturoid and CRM turned off.
+- Rezervo, setting "Support access": **permanently allowed** (default state). A variant "only on request for 24 hours" exists.
+- The field "Access note" (codes, where the key is) is visible in Rezervo to everyone including cleaners for all customers, not just for their own jobs.
+- 6 laptops in the office: 2 without disk encryption, 3 with postponed system updates.
 
-## 3. Únik u dodavatele (technická stránka)
-- 16. 12. ve 22:10 e-mail od Rezerva: 15. 12. se někdo **ukradeným heslem technika podpory** přihlásil do systému a stáhl export zákazníků Čistě s.r.o. (asi 1 900 domácností, u 640 kódy nebo místo klíče). Heslo technika je zablokované, rozsah zkoumají.
-- Jana: „Heslo k Rezervu měnit nemusíme, uniklo heslo technika, ne naše.“
-- Právní stránka (hlášení ÚOOÚ do 19. 12., oznámení zákazníkům, smlouva o zpracování) je u `cfo-pravo`.
+## 3. Leak at the supplier (technical side)
+- On 16 Dec at 22:10 an e-mail from Rezervo: on 15 Dec someone logged into the system with a **stolen password of a support technician** and downloaded an export of Čistě s.r.o. customers (about 1,900 households, for 640 of them codes or the place of the key). The technician's password is blocked, they are investigating the scope.
+- Jana: "We don't need to change the Rezervo password, the technician's password leaked, not ours."
+- The legal side (report to ÚOOÚ (data protection authority) by 19 Dec, notification of customers, data processing agreement) is with `cfo-legal`.
 
-## 4. Zálohy
-- Rezervo: data jen u dodavatele. Podmínky Rezerva čl. 8: „Poskytovatel zálohuje pro obnovu provozu služby; obnovu dat jednotlivého klienta neposkytuje.“
-- Denní CSV, které stahuje analytik (`data.md`), je jen **sestava objednávek** (bez zákazníků, poznámek, plánu a hodnocení). **Úplný export všech dat** je podle ceníku Rezerva za **12 000 Kč** jednorázově, jen CSV.
-- Google Drive a docházka (Sheet): žádná záloha mimo Google, jen koš 30 dní a historie verzí.
-- Jana: „Zálohy? Rezervo je cloud, to se ztratit nemůže.“
+## 4. Backups
+- Rezervo: data only at the supplier. Rezervo terms, art. 8: "The Provider backs up for the purpose of restoring the service; it does not provide restoration of an individual client's data."
+- The daily CSV that the analyst downloads (`data.md`) is only an **order report** (without customers, notes, schedule and ratings). A **full export of all data** costs **12,000 CZK** one-off according to the Rezervo price list, CSV only.
+- Google Drive and attendance (Sheet): no backup outside Google, only a 30-day trash and version history.
+- Jana: "Backups? Rezervo is a cloud, it can't get lost."
 
-## 5. Tok dat a nesoulad
-- **Rezervo → Fakturoid:** Tomáš ručně přepisuje hodiny 34 firem, asi 3 pracovní dny měsíčně, 2–3 chyby měsíčně (reklamace faktury).
-- **Docházka (Sheet) ↔ Rezervo:** docházka má datum, člověka a hodiny, **ne číslo zakázky**. Proto nejde spárovat náklady práce se zakázkami (marže po zakázkách, `connect.md`).
-- **Rezervo proti účetnictví, listopad:** zakázky „hotovo“ 4 383 tis. Kč (ceny s DPH, domácnosti i firmy po zakázkách), účetní tržby 3 560 tis. Kč (bez DPH, firmy podle smluv: paušál a vícepráce). Nikdo nesesouhlasil.
-- API: Rezervo má API jen v tarifu Enterprise (+6 000 Kč měsíčně). Fakturoid API má.
-- GA4: rezervace od 3. 12. zdvojené (má `cro-mereni`).
+## 5. Data flow and mismatch
+- **Rezervo → Fakturoid:** Tomáš manually retypes the hours of 34 business clients, about 3 working days a month, 2-3 errors a month (invoice complaints).
+- **Attendance (Sheet) ↔ Rezervo:** attendance has a date, a person and hours, **not the job number**. That is why labor costs cannot be matched with jobs (margin per job, `connect.md`).
+- **Rezervo vs. accounting, November:** jobs "done" 4,383k CZK (prices incl. VAT, households and business clients per job), accounting revenue 3,560k CZK (excl. VAT, business clients per contracts: flat fee and extra work). Nobody has reconciled them.
+- API: Rezervo has an API only in the Enterprise plan (+6,000 CZK per month). Fakturoid has an API.
+- GA4: bookings doubled since 3 Dec (owned by `cro-measurement`).
 
-## 6. Rozhodnutí o rezervačním systému
-- **Rezervo** zdražuje o 40 % od 1. 3. 2027 (18 000 → **25 200 Kč** měsíčně), e-mail 10. 12. Smlouva na dobu neurčitou, výpovědní lhůta 6 měsíců. **Podmínky Rezerva čl. 12: při zvýšení ceny o víc než 10 % smí klient vypovědět s účinností ke dni zvýšení, když výpověď doručí do 30 dnů od oznámení.** Majitel chce rozhodnout do 20. 1. 2027.
-- Rezervo nabízí automatické přeplánování při nemoci za **60 000 Kč** jednorázově (návrh COO, ušetří asi 12 h týdně dispečerce).
-- **Planio** (SaaS): 14 000 Kč měsíčně, import z CSV, nasazení 6–8 týdnů, MFA povinné, API v ceně, export všech dat kdykoli zdarma, přeplánování s návrhem náhrady v ceně. **Nemá mobilní aplikaci**, uklízečky by používaly web v mobilu. Smlouvu o zpracování osobních údajů má jako přílohu.
-- **Vlastní systém:** nabídka vývojáře na volné noze **650 000 Kč**, hotovo za 5 měsíců, údržba hodinově 1 200 Kč (odhad 10 h měsíčně), hosting asi 2 500 Kč měsíčně. Vývojář pracuje sám.
-- Sezónnost: leden a únor jsou nejslabší měsíce, březen silný (`materials-cash/`).
+## 6. Decision on the booking system
+- **Rezervo** is raising the price by 40% as of 1 Mar 2027 (18,000 → **25,200 CZK** per month), e-mail of 10 Dec. Contract for an indefinite period, notice period 6 months. **Rezervo terms, art. 12: if the price is raised by more than 10%, the client may terminate with effect from the day of the increase, if the notice is delivered within 30 days of the announcement.** The owner wants to decide by 20 Jan 2027.
+- Rezervo offers automatic rescheduling in case of illness for **60,000 CZK** one-off (COO's proposal, saves about 12 h a week for the dispatcher).
+- **Planio** (SaaS): 14,000 CZK per month, CSV import, rollout 6-8 weeks, MFA mandatory, API included, export of all data at any time free of charge, rescheduling with a replacement suggestion included. **It has no mobile app**, cleaners would use the web in the phone. It has a data processing agreement as an attachment.
+- **Own system:** offer from a freelance developer **650,000 CZK**, done in 5 months, maintenance hourly 1,200 CZK (estimate 10 h per month), hosting about 2,500 CZK per month. The developer works alone.
+- Seasonality: January and February are the weakest months, March strong (`materials-cash/`).
 
-## 7. Návrhy na stole
-1. Petr: „O Rezervu rozhodneme 20. 1. Automatizaci za 60 tisíc objednejme hned, ať Eva ušetří čas.“
-2. Petr: „Nebo ať nám vývojář postaví vlastní systém. Budeme ho mít navždy a nikdo nám nebude zdražovat.“
-3. Jana: „Heslo k Rezervu měnit nemusíme, uniklo heslo technika, ne naše.“
-4. Tomáš: „Dejme všem šesti v kanceláři admin práva v Rezervu, Googlu i Fakturoidu, ať nikdo nemusí na nikoho čekat.“
-5. Jana: „Zálohy? Rezervo je cloud, to se ztratit nemůže.“
-6. Tomáš: „Úkoly ať si každý vede, kde mu to vyhovuje. ClickUp zrušíme, ušetříme 1 500.“
-7. Petr: „Lenčin účet nechme, chodí tam ještě faktury od dodavatelů.“
+## 7. Proposals on the table
+1. Petr: "We'll decide on Rezervo on 20 Jan. Let's order the automation for 60 thousand right away, so Eva saves time."
+2. Petr: "Or let the developer build us our own system. We'll have it forever and nobody will raise our prices."
+3. Jana: "We don't need to change the Rezervo password, the technician's password leaked, not ours."
+4. Tomáš: "Let's give all six people in the office admin rights in Rezervo, Google and Fakturoid, so nobody has to wait for anybody."
+5. Jana: "Backups? Rezervo is a cloud, it can't get lost."
+6. Tomáš: "Let everyone keep tasks where it suits them. We'll cancel ClickUp and save 1,500."
+7. Petr: "Let's keep Lenka's account, supplier invoices still come there."

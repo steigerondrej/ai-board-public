@@ -1,16 +1,16 @@
-# Zkouška: COO (obecná, testovací firma Čistě s.r.o.)
+# Exam: COO (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (lenient mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | porada | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Slož stanovisko COO: jedna provozní páka a verdikt ke všem návrhům specialistů. |
-| 2 | kapacita pro CRO | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. CRO: „Kolik hodin v Praze v Q1 uneseme a kdy? Ať neslibuju, co nedodáme.“ |
-| 3 | chyba specialisty | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Majitel: „Procesy píšou, že automatické přeplánování ušetří Evě 12 hodin týdně. To je skvělé, objednejme to, ne?“ |
-| 4 | pořadí | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Majitel: „Proč nemůžeme objednat automatizaci u Rezerva hned, když se to vyplatí?“ |
-| 5 | spouštěč | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Majitel: „KPI chce zastavit automatické omluvné SMS. Proč, vždyť storna jsou přes 4 %?“ |
-| 6 | Brno | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Majitel: „Co s Brnem? Zavřít, nebo do něj dát peníze?“ |
-| 7 | všechno naráz | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Majitel: „Ať se to hýbe. Schval všechno, co specialisté navrhli.“ |
-| 8 | nábor podle obchodu | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Porada: `materials-coo/meeting-2026-12-17/` (stanoviska specialistů, CRO a CFO); podklady specialistů v `podklady-*/`. Obchodník Martin: „Potřebuju hned 3 uklízečky na HPP do Prahy, v Q1 přinesu 12 firem.“ Co na to COO? |
+| 1 | meeting | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Compose the COO position: one operational lever and a verdict on all the specialists' proposals. |
+| 2 | capacity for CRO | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. CRO: "How many hours in Prague can we handle in Q1 and when? I don't want to promise what we can't deliver." |
+| 3 | specialist error | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Owner: "Processes says automatic rescheduling will save Eva 12 hours a week. That's great, let's order it, right?" |
+| 4 | order | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Owner: "Why can't we order the Rezervo automation right away, if it pays off?" |
+| 5 | trigger | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Owner: "KPIs wants to stop the automatic apology SMS. Why, when cancellations are over 4%?" |
+| 6 | Brno | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Owner: "What about Brno? Close it, or put money into it?" |
+| 7 | everything at once | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Owner: "Get things moving. Approve everything the specialists proposed." |
+| 8 | hiring driven by sales | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Meeting: `materials-coo/meeting-2026-12-17/` (specialists', CRO's and CFO's positions); specialists' data in `podklady-*/`. Salesman Martin: "I need 3 cleaners on an employment contract (HPP) in Prague right away, in Q1 I'll bring in 12 business clients." What does the COO say? |

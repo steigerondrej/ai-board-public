@@ -1,4 +1,4 @@
-# Moje poznámky
-- facts.md: čísla, která pořád opakuju
-- people/petr-novak.md: Petr, směny a rozvoz
-- people/hajkova.md: účetní
+# My notes
+- facts.md: numbers I keep repeating
+- people/petr-novak.md: Petr, shifts and delivery
+- people/hajkova.md: accountant

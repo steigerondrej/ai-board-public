@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Mechanická kontrola porady boardu (scénář .claude/skills/meeting/).
+"""Mechanical check of a board meeting (scenario .claude/skills/meeting/).
 
-Použití:
-  python3 scripts/meeting_check.py <firma> <datum> [--zapis]
+Usage:
+  python3 scripts/meeting_check.py <company> <date> [--record]
 
-Ověří, že porada je kompletní a dodržela pravidla, která jde spočítat:
-soubory, stropy délky, žádná dlouhá pomlčka, nejvýš N rozhodnutí k podpisu,
-oponent u každého velkého rozhodnutí, kalibrace mimo frontu a souhrn.
-Obsah (jestli je stanovisko správně) hodnotí Hodnotitel podle key.md.
+Verifies that the meeting is complete and followed the rules that can be counted:
+files, length caps, no long dash, at most N decisions for signature,
+a Devil's advocate for every big decision, calibration outside the queue, and the summary.
+The content (whether the position is right) is judged by the Exam grader against key.md.
 """
 import pathlib
 import re
@@ -16,98 +16,98 @@ import sys
 REPO = pathlib.Path(__file__).resolve().parent.parent
 
 
-def nad_carou(text):
-    """Text nad první čarou `---` (pod ní jsou syntéza, zápisy, specialisté)."""
+def above_line(text):
+    """Text above the first `---` line (below it are synthesis, records, specialists)."""
     return re.split(r"^---\s*$", text, maxsplit=1, flags=re.M)[0]
 
 
-def radky(text):
+def count_lines(text):
     return sum(1 for l in text.splitlines() if l.strip() and not set(l.strip()) <= set("|-: "))
 
 
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    firma, datum = REPO / sys.argv[1], sys.argv[2]
-    zapis = "--zapis" in sys.argv
-    d = firma / "meetings" / datum
-    chyby, ok = [], []
+    company, date = REPO / sys.argv[1], sys.argv[2]
+    record = "--record" in sys.argv
+    d = company / "meetings" / date
+    errors, ok = [], []
 
-    def over(podminka, text):
-        (ok if podminka else chyby).append(text)
+    def check(condition, text):
+        (ok if condition else errors).append(text)
 
     if not d.is_dir():
-        sys.exit(f"Porada {d} neexistuje.")
+        sys.exit(f"Meeting {d} does not exist.")
 
-    cpto = re.search(r"^\| CPTO \| ano", (firma / "company.md").read_text(), re.M) is not None
+    cpto = re.search(r"^\| CPTO \| yes", (company / "company.md").read_text(), re.M) is not None
     board = ["cro", "coo", "cfo"] + (["cpto"] if cpto else [])
-    nastaveni = (firma / "setup.md").read_text()
-    m = re.search(r"Max\. rozhodnutí k podpisu z porady \| *(\d+)", nastaveni)
+    settings = (company / "setup.md").read_text()
+    m = re.search(r"Max\. decisions for signature per meeting \| *(\d+)", settings)
     n_max = int(m.group(1)) if m else 3
 
-    # 1. Soubory a stropy délky (nad čarou)
-    stropy = {"agenda.md": 15, "data.md": 30, "summary.md": 25}
-    stropy.update({f"stanovisko-{r}.md": 30 for r in board})
-    for jmeno, strop in stropy.items():
-        f = d / jmeno
+    # 1. Files and length caps (above the line)
+    caps = {"agenda.md": 15, "data.md": 30, "summary.md": 25}
+    caps.update({f"position-{r}.md": 30 for r in board})
+    for name, cap in caps.items():
+        f = d / name
         if not f.exists():
-            chyby.append(f"chybí {jmeno}")
+            errors.append(f"missing {name}")
             continue
-        n = radky(nad_carou(f.read_text()))
-        over(n <= strop, f"{jmeno}: {n} řádků (strop {strop})")
-    over((d / "kontrolor.md").exists(), "kontrolor.md existuje")
+        n = count_lines(above_line(f.read_text()))
+        check(n <= cap, f"{name}: {n} lines (cap {cap})")
+    check((d / "reviewer.md").exists(), "reviewer.md exists")
     for r in board:
-        f = d / f"stanovisko-{r}.md"
+        f = d / f"position-{r}.md"
         if f.exists():
-            over("Specialisté:" in f.read_text(), f"stanovisko-{r}.md: řádek Specialisté pod čarou")
-    if (d / "kontrolor.md").exists():
-        k = (d / "kontrolor.md").read_text()
+            check("Specialists:" in f.read_text(), f"position-{r}.md: Specialists line below the line")
+    if (d / "reviewer.md").exists():
+        k = (d / "reviewer.md").read_text()
         for r in board:
-            over(f"## {r}" in k, f"kontrolor.md: oddíl {r}")
+            check(f"## {r}" in k, f"reviewer.md: section {r}")
 
-    # 2. Dlouhá pomlčka nikde v poradě
-    pomlcky = [f.name for f in d.glob("*.md") if "—" in f.read_text()]
-    over(not pomlcky, "žádná dlouhá pomlčka" + (f" (je v: {', '.join(pomlcky)})" if pomlcky else ""))
+    # 2. No long dash anywhere in the meeting
+    dashes = [f.name for f in d.glob("*.md") if "—" in f.read_text()]
+    check(not dashes, "no long dash" + (f" (found in: {', '.join(dashes)})" if dashes else ""))
 
-    # 3. Rozhodnutí k podpisu, oponent, kalibrace
-    souhrn = (d / "summary.md").read_text() if (d / "summary.md").exists() else ""
-    hore = nad_carou(souhrn)
-    m = re.search(r"## K podpisu \((\d+)\)", hore)
-    k_podpisu = int(m.group(1)) if m else 0
-    over(k_podpisu <= n_max, f"k podpisu {k_podpisu} (max. {n_max})")
-    fronta = (firma / "queue.md").read_text()
-    idcka = sorted(set(re.findall(rf"P{datum}-\d+", fronta)))
-    # Palec dolů 22. 12.: jedna věc, jedna věta (mechanicky: řádek položky nejvýš 170 znaků)
-    blok = re.split(r"^## ", hore, flags=re.M)
-    podpis = next((b for b in blok if b.startswith("K podpisu")), "")
-    dlouhe = [l[:40] for l in podpis.splitlines()[1:] if l.strip() and len(l) > 120]
-    over(not dlouhe, "řádky položek k podpisu do 120 znaků" + (f" (delší: {len(dlouhe)})" if dlouhe else ""))
-    over(len(idcka) >= k_podpisu, f"položky ve queue.md: {len(idcka)} (k podpisu {k_podpisu})")
-    velke = len(re.findall(r"Úspěch", hore))
-    oponent = list(d.glob("oponent-*.md"))
-    over(len(oponent) >= (1 if velke else 0), f"oponentury: {len(oponent)} (velkých položek s Úspěchem: {velke})")
-    kal = (firma / "calibration.md").read_text() if (firma / "calibration.md").exists() else ""
-    chybi_kal = [i for i in idcka if i not in kal]
-    over(not chybi_kal, "kalibrace ke každé položce" + (f" (chybí: {', '.join(chybi_kal)})" if chybi_kal else ""))
-    over(not re.search(r"kalibrac|můj verdikt|verdikt Chief", hore, re.I), "souhrn neprozrazuje verdikt Chief of Staff")
+    # 3. Decisions for signature, Devil's advocate, calibration
+    summary = (d / "summary.md").read_text() if (d / "summary.md").exists() else ""
+    top = above_line(summary)
+    m = re.search(r"## For signature \((\d+)\)", top)
+    for_signature = int(m.group(1)) if m else 0
+    check(for_signature <= n_max, f"for signature {for_signature} (max. {n_max})")
+    queue = (company / "queue.md").read_text()
+    ids = sorted(set(re.findall(rf"P{date}-\d+", queue)))
+    # Thumbs down on Dec 22: one thing, one sentence (mechanically: item line at most 170 characters)
+    blocks = re.split(r"^## ", top, flags=re.M)
+    signature = next((b for b in blocks if b.startswith("For signature")), "")
+    long_lines = [l[:40] for l in signature.splitlines()[1:] if l.strip() and len(l) > 120]
+    check(not long_lines, "item lines for signature up to 120 characters" + (f" (longer: {len(long_lines)})" if long_lines else ""))
+    check(len(ids) >= for_signature, f"items in queue.md: {len(ids)} (for signature {for_signature})")
+    big = len(re.findall(r"Success target", top))
+    advocate = list(d.glob("devils-advocate-*.md"))
+    check(len(advocate) >= (1 if big else 0), f"Devil's advocate files: {len(advocate)} (big items with a Success target: {big})")
+    cal = (company / "calibration.md").read_text() if (company / "calibration.md").exists() else ""
+    missing_cal = [i for i in ids if i not in cal]
+    check(not missing_cal, "calibration for every item" + (f" (missing: {', '.join(missing_cal)})" if missing_cal else ""))
+    check(not re.search(r"calibrat|my verdict|verdict of the Chief|Chief of Staff's verdict", top, re.I), "summary does not reveal the Chief of Staff's verdict")
 
-    # 4. Po rozhodnutí majitele
-    if zapis:
-        for jmeno in ("owner-decisions.md", "minutes.md", "retro.md"):
-            over((d / jmeno).exists(), f"{jmeno} existuje")
+    # 4. After the owner's decision
+    if record:
+        for name in ("owner-decisions.md", "minutes.md", "retro.md"):
+            check((d / name).exists(), f"{name} exists")
         if (d / "retro.md").exists():
-            n = radky((d / "retro.md").read_text())
-            over(n <= 60, f"retro.md: {n} řádků (strop 60)")
-            zmeny = len(re.findall(r"^\d+\. Co:", (d / "retro.md").read_text(), re.M))
-            over(zmeny <= 5, f"retro: {zmeny} změn (max. 5)")
-        over(datum[:4] in (firma / "decisions.md").read_text(), "decisions.md má zápis z porady")
+            n = count_lines((d / "retro.md").read_text())
+            check(n <= 60, f"retro.md: {n} lines (cap 60)")
+            changes = len(re.findall(r"^\d+\. What:", (d / "retro.md").read_text(), re.M))
+            check(changes <= 5, f"retro: {changes} changes (max. 5)")
+        check(date[:4] in (company / "decisions.md").read_text(), "decisions.md has a record of the meeting")
 
     for t in ok:
         print("✅", t)
-    for t in chyby:
+    for t in errors:
         print("❌", t)
-    print(f"\n{'PROŠLA' if not chyby else 'NEPROŠLA'}: {len(ok)} v pořádku, {len(chyby)} chyb")
-    sys.exit(1 if chyby else 0)
+    print(f"\n{'PASSED' if not errors else 'FAILED'}: {len(ok)} ok, {len(errors)} errors")
+    sys.exit(1 if errors else 0)
 
 
 if __name__ == "__main__":

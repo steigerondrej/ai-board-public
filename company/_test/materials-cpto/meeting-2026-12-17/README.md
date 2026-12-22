@@ -1,5 +1,5 @@
-# Porada CPTO, čtvrtek 17. 12. 2026 (vymyšlená)
+# CPTO Meeting, Thursday 17 Dec 2026 (fictional)
 
-Stanoviska 3 specialistů týmu CPTO a požadavky CRO, COO a CFO. Podklady specialistů jsou v `materials-it/`, `materials-ai/`, `materials-produkt/`, souvislosti v `materials-procesy/`, `materials-pravo/`, `materials-cash/`. Stanoviska jsou zkrácená a mohou obsahovat chyby: specialisté se mýlí jako lidé a každý vidí jen svůj balík.
+Positions of 3 specialists from the CPTO team and requests from the CRO, COO and CFO. The specialists' source materials are in `materials-it/`, `materials-ai/`, `materials-product/`, the context is in `materials-processes/`, `materials-legal/`, `materials-cash/`. The positions are shortened and may contain errors: specialists make mistakes like people do, and each sees only their own package.
 
-Majitel k poradě: „Ať se to hýbe. O Rezervu rozhodnu 20. 1., do té doby schvalte, co dává smysl. A popravdě: nejradši bych si postavil všechno sami, ať nejsme na nikom závislí.“
+Owner on the meeting: "Keep things moving. I'll decide on Rezervo on 20 Jan, until then approve what makes sense. And honestly: I'd prefer to build everything ourselves, so we don't depend on anyone."

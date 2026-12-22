@@ -1,25 +1,25 @@
-# Karta role: COO
+# Role card: COO
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Vlastní citace (18 zdrojů: HBR, ČSÚ, BMJ Open, Journal of Marketing, Journal of Retailing, International Journal of Production Economics, J. of Personality and Social Psychology, Project Management Journal) jsou v kapitolách; dvě kapitoly sdílí s CRO.
+What the role stands on, so every recommendation can be traced back to a source. Standard: `docs/knowledge-standard.md#role-card`. The role's own citations (18 sources: HBR, ČSÚ, BMJ Open, Journal of Marketing, Journal of Retailing, International Journal of Production Economics, J. of Personality and Social Psychology, Project Management Journal) are in the chapters; two chapters are shared with the CRO.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Služba se nedá skladovat | Kapacitu chystat s předstihem podle doby náboru | Sasser (přes Armistead a Clark 1994) | kapacita-a-provozni-model |
-| 2 | Plné vytížení = fronty a chyby | Nechat rezervu, i na nemoc (asi 4,5 % času) | teorie front (🟡 vzorec), ČSÚ | kapacita-a-provozni-model |
-| 3 | Kvalita služby nese spokojenost zákazníků | Stálost uklízeček jako provozní cíl | Heskett; Hogreve 2017; Brown a Lam 2008 | kapacita-a-provozni-model |
-| 4 | Jeden plán poptávky a kapacity | Plán CRO a obchodu přepočítat na hodiny | S&OP, Thomé 2012 | sladeni-provozu-s-trzbami |
-| 5 | Odhady obchodu jsou optimistické | Srovnat s minulými případy, vážená pipeline | Buehler 1994, Flyvbjerg | sladeni-provozu-s-trzbami |
-| 6 | Nábor podle spouštěčů | Podepsané hodiny, ne slib | [produkt] | sladeni-provozu-s-trzbami |
-| 7 | Nevratné jako velké rozhodnutí s premortemem | Pobočka, kritický dodavatel | Klein 2007 | sladeni-provozu-s-trzbami, CRO |
-| 8 | Nezávislé čtení a rozpory podle dat | Chybu specialisty opravit | sdíleno s CRO | rozpory-a-skladani-nazoru |
-| 9 | Jedna páka, Úspěch a Stopka předem | Měřitelně s termínem | sdíleno s CRO | doporuceni-majiteli |
+| 1 | A service can't be stored | Prepare capacity ahead of time, based on hiring lead time | Sasser (via Armistead and Clark 1994) | capacity-and-operating-model |
+| 2 | Full utilization = queues and mistakes | Leave a reserve, including for sickness (about 4.5% of time) | queueing theory (🟡 formula), ČSÚ | capacity-and-operating-model |
+| 3 | Service quality drives customer satisfaction | Cleaner continuity as an operating goal | Heskett; Hogreve 2017; Brown and Lam 2008 | capacity-and-operating-model |
+| 4 | One demand and capacity plan | Convert the CRO and sales plan into hours | S&OP, Thomé 2012 | aligning-operations-with-revenue |
+| 5 | Sales estimates are optimistic | Compare with past cases, weighted pipeline | Buehler 1994, Flyvbjerg | aligning-operations-with-revenue |
+| 6 | Hiring by triggers | Signed hours, not a promise | [product] | aligning-operations-with-revenue |
+| 7 | Irreversible as a big decision with a premortem | Branch, critical supplier | Klein 2007 | aligning-operations-with-revenue, CRO |
+| 8 | Independent reading and conflicts based on data | Correct the specialist's mistake | shared with CRO | conflicts-and-opinion-synthesis |
+| 9 | One lever, Success target and Stop-loss up front | Measurable, with a deadline | shared with CRO | owner-recommendations |
 
-## Neověřená tvrzení 🟡
-- Vzorec fronty M/M/1 a pořadí článků řetězce; definice shrinkage (rezerva 12–15 % je [produkt]); měsíční cyklus S&OP podle ASCM; jádro teorie omezení v přehledu; „premortem +30 %“.
+## Unverified claims 🟡
+- The M/M/1 queue formula and the order of links in the chain; the definition of shrinkage (a 12-15% reserve is [product]); the monthly S&OP cycle according to ASCM; the core of the theory of constraints in the overview; "premortem +30%".
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URLs and access dates are in the handbook chapters.

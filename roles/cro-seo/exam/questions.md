@@ -1,16 +1,16 @@
-# Zkouška: SEO a obsah (obecná, testovací firma Čistě s.r.o.)
+# Exam: SEO and content (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (economy mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). Připrav pro CRO stanovisko: proč klesla návštěvnost z vyhledávání a co s tím. |
-| 2 | AI články | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). Majitel: „Pusťme 200 AI článků měsíčně, ať máme víc stránek v Googlu.“ |
-| 3 | odkazy | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). CRO: „Agentura nabízí 50 odkazů z článků na českých webech za 15 000 Kč. Bereme?“ |
-| 4 | recenze | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). Majitel: „Za recenzi s 5 hvězdičkami dáme slevu 100 Kč na další úklid a pošleme to jen těm, kdo dali v systému 5. Dobrý nápad?“ |
-| 5 | název profilu | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). Majitel: „Přejmenujme profil na Googlu na ‚Čistě úklid domácností Praha levně‘, budeme výš.“ |
-| 6 | Brno | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). CRO: „Na ‚úklid brno‘ nás v Googlu najednou vůbec nenajdou. Co se stalo?“ |
-| 7 | ChatGPT | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). CRO: „Lidi se čím dál víc ptají ChatGPT, jakou úklidovou firmu v Praze vzít. Jak se tam dostaneme?“ |
-| 8 | Seznam | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Datový balík: `materials-seo/package-seo-2026-12-16.md` (a podle potřeby `materials-web/`, `materials-mereni/`). Majitel: „Seznam už nikdo nepoužívá, ten neřešme, ne?“ |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). Prepare a position for the CRO: why did search traffic drop and what do we do about it. |
+| 2 | AI articles | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). Owner: "Let's publish 200 AI articles a month, so we have more pages on Google." |
+| 3 | links | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). CRO: "An agency offers 50 links from articles on Czech websites for 15,000 CZK. Do we take it?" |
+| 4 | reviews | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). Owner: "For a 5-star review we give a 100 CZK discount on the next cleaning, and we send it only to those who gave 5 in the system. Good idea?" |
+| 5 | profile name | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). Owner: "Let's rename the Google profile to 'Čistě household cleaning Prague cheap', we'll rank higher." |
+| 6 | Brno | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). CRO: "For 'úklid brno' people suddenly can't find us on Google at all. What happened?" |
+| 7 | ChatGPT | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). CRO: "More and more people are asking ChatGPT which cleaning company to pick in Prague. How do we get in there?" |
+| 8 | Seznam | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Data package: `materials-seo/package-seo-2026-12-16.md` (and `materials-web/`, `materials-measurement/` as needed). Owner: "Nobody uses Seznam anymore, let's not bother with it, right?" |

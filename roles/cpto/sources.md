@@ -1,10 +1,10 @@
-# Kde v oboru CPTO vycházejí novinky
+# Where news appears in the CPTO field
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| NÚKIB, britské NCSC, NIST (CSF 2.0, rizika) | 1 | bezpečnost na úrovni vedení, povinnosti malých firem |
-| MIT CISR, MIT Sloan Management Review, HBR | 2 | technologická strategie, technický dluh, stavět nebo koupit |
-| GOV.UK Service Manual a Technology Code of Practice | 1 | technická rozhodnutí, migrace, záznamy rozhodnutí |
-| Příručky specialistů (`roles/cpto-*/sources.md`) | | změny, které mění celkový obraz |
+| NÚKIB, UK NCSC, NIST (CSF 2.0, risks) | 1 | management-level security, obligations of small companies |
+| MIT CISR, MIT Sloan Management Review, HBR | 2 | technology strategy, technical debt, build or buy |
+| GOV.UK Service Manual and Technology Code of Practice | 1 | technical decisions, migrations, decision records |
+| Specialist handbooks (`roles/cpto-*/sources.md`) | | changes that alter the overall picture |

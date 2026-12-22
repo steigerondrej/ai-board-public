@@ -1,12 +1,12 @@
-# Agenda porady 29. 12. 2026 (úterý)
+# Meeting agenda 29 Dec 2026 (Tuesday)
 
-Majitel: „Nechci řešit nic, co počká do ledna.“ K podpisu jen to, co propadne před poradou 5. 1. 2027.
+Owner: "I don't want to deal with anything that can wait until January." For signature only what expires before the 5 Jan 2027 meeting.
 
-1. **Jak jsme přežili svátky** (majitel): všechny týdenní metriky za 21.–27. 12. proti loňsku a pásmu, co je mimo pásmo.
-2. **Meta přes svátky** (majitel: „stála hrozně, co s tím?“): CAC Meta po kampaních, spouštěče A1 a A2 (`actions.md`).
-3. **Google +40 tis. Kč hned od 1. 1.** (CRO 28. 12.): proti rozhodnutí 22. 12. (+20 tis. od 12. 1., +40 tis. od 2. 2. jen při CAC Praha search do 900 Kč a sesouhlasení 229 tis. do 7. 1.). Je „Google přes svátky skoro nic nepřinesl“ nový argument? Hotovost proti mezi 1,5 mil. Kč.
-4. **Brno** (rozhodnutí 22. 12., smlouvy a náklad 12. 1.): Tomáš hlásí 0 % storen z naší strany, ověřit podle definice v `metrics.md`. Inzerát od 23. 12.: 6 odpovědí, 2 uchazečky na dobu určitou nepůjdou.
-5. **Planio a Rezervo** (rozhodnutí 22. 12., o výpovědi majitel 7. 1., výpověď musí dojít do 9. 1.): Rezervo písemně potvrdilo provoz do 29. 3. (březen 25 200 Kč), export dorazil 23. 12., zkušební Planio běží. Je test na 7. 1. připravený?
-6. **Lhůty a nerozhodnuté, co nepočká:** závěrka 2025 do sbírky listin do 31. 12.; hlášení úniku ÚOOÚ (lhůta 19. 12.), DPH a KH za listopad (28. 12.), záloha na daň 95 tis. (od 15. 12.): nikdo nedoložil. Fronta: změny z retra 22. 12. (P2026-12-22-4, platí do 29. 12.), kontokorent 1 mil. Kč (do 7. 1.), sesouhlasení 229 tis. (CFO do 7. 1.), účtování 420 Kč (Tomáš do 7. 1.).
+1. **How we got through the holidays** (owner): all weekly metrics for 21-27 Dec against last year and the band, what is outside the band.
+2. **Meta over the holidays** (owner: "it was terrible, what do we do about it?"): CAC Meta by campaign, triggers A1 and A2 (`actions.md`).
+3. **Google +40k CZK right from 1 Jan** (CRO 28 Dec): against the decision of 22 Dec (+20k from 12 Jan, +40k from 2 Feb only if CAC Cleaning Prague search is under 900 CZK and 229k is reconciled by 7 Jan). Is "Google brought almost nothing over the holidays" a new argument? Cash against the 1.5M CZK floor.
+4. **Brno** (decision 22 Dec, contracts and cost 12 Jan): Tomáš reports 0% cancellations on our side, verify against the definition in `metrics.md`. Job ad since 23 Dec: 6 replies, 2 fixed-term candidates will not go ahead.
+5. **Planio and Rezervo** (decision 22 Dec, owner decides on termination 7 Jan, termination must arrive by 9 Jan): Rezervo confirmed in writing operation until 29 Mar (March 25,200 CZK), export arrived 23 Dec, trial Planio is running. Is the test for 7 Jan ready?
+6. **Deadlines and undecided items that can't wait:** 2025 financial statements to the Collection of Deeds (sbírka listin) by 31 Dec; data breach report to ÚOOÚ (data protection authority) (deadline 19 Dec), VAT and control statement (kontrolní hlášení) for November (28 Dec), tax advance 95k (from 15 Dec): nobody has documented it. Queue: changes from the retro of 22 Dec (P2026-12-22-4, valid until 29 Dec), overdraft 1M CZK (by 7 Jan), reconciliation of 229k (CFO by 7 Jan), booking of 420 CZK (Tomáš by 7 Jan).
 
-Pozn.: mobilní formulář, A2 Brno jaro a Dropbox z 22. 12. bez rozhodnutí; jen když propadají do 5. 1.
+Note: mobile form, A2 Brno spring and Dropbox from 22 Dec without a decision; only if they expire by 5 Jan.

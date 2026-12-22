@@ -1,1 +1,1 @@
-Každé pondělí v 7:00: /meeting
+Every Monday at 7:00: /meeting

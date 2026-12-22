@@ -1,5 +1,5 @@
-# Changelog: Unit economics a ceny
+# Changelog: Unit economics and pricing
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cfo.md`): mandát, postup (jednotka a data, plný náklad, marže a zákazník, rozhodnutí, doporučení), výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 4 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík `company/_test/materials-unit/` (náklady práce HPP a DPP, marže na hodinu po městech a segmentech, pravidelná domácnost a kohorty, CAC a mezní ceny, výsledek zdražení, nabídka Firmě K, 2 HPP do Brna, bonus) a pasti P-UNIT1 až P-UNIT8.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cfo.md`): mandate, procedure (unit and data, full cost, margin and customer, decision, recommendation), output (position up to 30 lines, short question up to 20), handbook of 4 chapters, card, exam in gentle mode (8 questions, 1 run).
+- Test company: data package `company/_test/materials-unit/` (labor costs HPP and DPP, margin per hour by city and segment, regular household and cohorts, CAC and marginal prices, result of the price increase, offer to Company K, 2 HPP employees to Brno, bonus) and traps P-UNIT1 to P-UNIT8.

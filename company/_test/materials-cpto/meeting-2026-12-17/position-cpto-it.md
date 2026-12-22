@@ -1,6 +1,6 @@
-# Systémy a IT (17. 12. 2026)
-- **Hned, bez peněz:** zablokovat účet `lenka@` a převést Make scénář na firemní účet; změnit heslo `kancelar@`, zapnout MFA v Rezervu, Googlu, Fakturoidu a CRM; přístup podpory Rezerva jen na vyžádání; poznámky k přístupu (kódy) jen u vlastních zakázek uklízečky. Osobní účty místo sdíleného admina, správce hesel asi 600 Kč měsíčně.
-- **Rezervo +40 %:** doporučuji Planio. 14 000 Kč měsíčně proti 25 200 (s API, které Rezervo má jen v Enterprise, proti 31 200). Planio má API a přeplánování v ceně. Doplňující nabídka Plania z 16. 12.: zavedení a import **30 000 Kč** jednorázově. Úplný export z Rezerva stojí 12 000 Kč.
-- **Lhůta:** výpověď podle čl. 12 musí dojít do 9. 1. 2027, jinak platí řádná výpovědní lhůta 6 měsíců za nové ceny. Nasazení Plania trvá 6–8 týdnů.
-- Uklízečky budou místo aplikace používat Planio na webu v mobilu, to zvládnou.
-- Automatizaci přeplánování za 60 tis. neobjednávat.
+# Systems and IT (17 Dec 2026)
+- **Right away, no cost:** block the `lenka@` account and move the Make scenario to a company account; change the password for `kancelar@`, turn on MFA in Rezervo, Google, Fakturoid and the CRM; Rezervo support access only on request; access notes (codes) only on the cleaner's own jobs. Personal accounts instead of a shared admin, password manager about 600 CZK a month.
+- **Rezervo +40%:** I recommend Planio. 14,000 CZK a month versus 25,200 (with the API, which Rezervo has only in Enterprise, versus 31,200). Planio has the API and rescheduling included in the price. Additional Planio offer from 16 Dec: setup and import **30,000 CZK** one-time. A full export from Rezervo costs 12,000 CZK.
+- **Deadline:** the notice under Art. 12 must arrive by 9 Jan 2027, otherwise the regular notice period of 6 months applies at the new prices. Planio rollout takes 6-8 weeks.
+- Instead of the app, cleaners will use Planio on the web in their mobile browser, they can handle that.
+- Do not order the rescheduling automation for 60k.

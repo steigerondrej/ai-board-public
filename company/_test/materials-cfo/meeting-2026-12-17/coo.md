@@ -1,4 +1,4 @@
-# COO pro CFO (17. 12. 2026)
-- **Brno: 2 uklízečky na HPP od února, 85 tis. Kč měsíčně**, test do 31. 3. (stálost lidí, odchod domácností 14,2 %).
-- Automatizace přeplánování u dodavatele rezervačního systému za 60 tis. jednorázově (rozhodnutí o setrvání u dodavatele do 20. 1.).
-- Do Prahy nábor podle podepsaných hodin, ne podle odhadu obchodu.
+# COO for CFO (17 Dec 2026)
+- **Brno: 2 cleaners on employment contracts (HPP) from February, 85k CZK per month**, test until 31 Mar (staff stability, household churn 14.2%).
+- Automating rescheduling at the booking system supplier for 60k CZK one-time (decision on staying with the supplier by 20 Jan).
+- For Prague, hire based on signed hours, not on the sales estimate.

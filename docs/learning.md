@@ -25,7 +25,7 @@ A role's rhythm is in the header of its `sources.md`.
 
 ## How one learning round runs
 
-0. **Who is up:** the skill `learning-round` (a scheduled task, once a week) runs `scripts/learning_round.py splatne`: roles that are overdue by their rhythm or have a chapter past validity. At most 3 roles and 1 exam per round, the rest next time.
+0. **Who is up:** the skill `learning-round` (a scheduled task, once a week) runs `scripts/learning_round.py due`: roles that are overdue by their rhythm or have a chapter past validity. At most 3 roles and 1 exam per round, the rest next time.
 1. **The Researcher** (a scheduled task by the role's rhythm) goes through `sources.md` since the last round and writes for each piece of news: *changes the handbook / adds to it / has no effect*, with source and date.
 2. Whatever changes or adds to the handbook is saved as a proposal in `roles/<role>/proposals/`.
 3. **The Librarian** merges the proposals, edits the chapter and for every substantial change **adds an exam question** (type A or B), so that the new knowledge is verified.

@@ -1,49 +1,49 @@
-**Verdikt oponenta:** doplnit před podpisem; podmíněný postup s rozhodnutím 7. 1. je rozumný, ale Úspěch neměří to, na čem přechod nejspíš praskne.
+**Devil's advocate verdict:** add before signing; the conditional procedure with the 7 Jan decision is reasonable, but the Success target does not measure what the switch will most likely break on.
 
-**Nejslabší místo:** Přepnutí „nejpozději 22. 2.“ je rychlejší konec odhadu 6–8 týdnů, při 8 týdnech vychází 8. 3., a po odeslání výpovědi už návrh žádnou Stopku ani jistou cestu zpět nemá.
+**Weakest point:** The switch "no later than 22 Feb" is the fast end of the 6-8 week estimate; at 8 weeks it comes to 8 Mar, and once the notice is sent, the proposal has no Stop-loss and no sure way back.
 
-**[KRITICKÉ] Termín nasazení:** Předpoklad je, že Planio poběží do 22. 2.
-- Proč nemusí platit: 🔴 potvrzení Plania je slib bez sankce, SLA ani reference v ČR v podkladech nejsou. Prodloužení Rezerva o 4 týdny je jen dotaz ve frontě, ne podmínka Úspěchu (`materials-it` 6, `position-cpto.md`).
-- Dopad: týden bez systému ohrožuje zakázky asi za 1,0 mil. Kč s DPH (listopad 4 383 tis. / 30 × 7, březen je silnější). Úspora z čl. 12 proti řádné výpovědi je 45–56 tis. Kč.
-- Pojistka: písemný souhlas Rezerva s provozem aspoň 4 týdny po 1. 3., včetně ceny, dát do Úspěchu. Bez něj platí Stopka.
+**[CRITICAL] Go-live date:** The assumption is that Planio will be running by 22 Feb.
+- Why it may not hold: 🔴 Planio's confirmation is a promise with no penalty, and there is no SLA or reference in Czechia in the materials. Extending Rezervo by 4 weeks is just a question in the queue, not a condition of the Success target (`materials-it` 6, `position-cpto.md`).
+- Impact: a week without a system puts at risk jobs worth about 1.0M CZK with VAT (November 4,383k / 30 × 7, March is stronger). The saving from art. 12 compared with regular notice is 45-56k CZK.
+- Safeguard: put Rezervo's written consent to run at least 4 weeks after 1 Mar, including the price, into the Success target. Without it, the Stop-loss applies.
 
-**[VYSOKÉ] Strana zákazníka:** Předpoklad je, že stačí otestovat uklízečky a import zákazníků.
-- Proč nemusí platit: 🔴 Rezervo dnes dělá i rezervace na webu (78 % z mobilu, asi 85 objednávek denně), zákaznický účet, pravidelné termíny, stálou uklízečku (61 % pravidelných v Praze) a denní export pro metriky. Jestli to Planio umí, v podkladech není (`materials-produkt` 1).
-- Dopad: nové objednávky a 1 603 pravidelných domácností (1 341 Praha, 262 Brno).
-- Pojistka: do Úspěchu přidat zkušební objednávku zákazníka z mobilu a import vzorku pravidelných termínů se stálou uklízečkou.
+**[HIGH] Customer side:** The assumption is that testing the cleaners and importing customers is enough.
+- Why it may not hold: 🔴 Rezervo currently also handles bookings on the web (78% from mobile, about 85 orders a day), the customer account, regular appointments, the permanent cleaner (61% of regular customers in Prague), and the daily export for metrics. Whether Planio can do this is not in the materials (`materials-product` 1).
+- Impact: new orders and 1,603 regular households (1,341 Prague, 262 Brno).
+- Safeguard: add to the Success target a trial customer order from a mobile phone and an import of a sample of regular appointments with the permanent cleaner.
 
-**[VYSOKÉ] Doručení výpovědi:** Předpoklad je, že výpověď odeslaná v pátek 8. 1. dojde v sobotu 9. 1.
-- Proč nemusí platit: 🔴 znění čl. 12, forma doručení a počítání lhůty v podkladech nejsou, je tam jen parafráze. Rezerva je jeden den.
-- Dopad: při pozdním doručení běží řádná lhůta za 25,2 tis. Kč. Pokud je Planio už podepsané, platí se obojí, tedy asi 101–126 tis. Kč za 4–5 měsíců.
-- Pojistka: formu ověří Právo před 7. 1., výpověď se připraví předem a odešle s dokladem doručení. Planio podepsat až po potvrzení, že výpověď došla.
+**[HIGH] Delivery of the notice:** The assumption is that a notice sent on Friday 8 Jan will arrive on Saturday 9 Jan.
+- Why it may not hold: 🔴 the wording of art. 12, the form of delivery and the way the period is counted are not in the materials, only a paraphrase. The margin is one day.
+- Impact: if delivery is late, the regular notice period runs at 25.2k CZK. If Planio is already signed, you pay for both, so about 101-126k CZK over 4-5 months.
+- Safeguard: Legal verifies the form before 7 Jan, the notice is prepared in advance and sent with proof of delivery. Sign Planio only after confirmation that the notice has arrived.
 
-**[STŘEDNÍ] Síla testu:** Předpoklad je, že 3 ze 3 uklízeček a 100 ze 100 zákazníků znamená „funguje“.
-- Proč nemusí platit: 🟡 testují 3 z 39 uklízeček; výsledek 3 ze 3 se s 90% jistotou slučuje i se skutečnou úspěšností kolem 46 %. Ve vzorku 100 z asi 1 900 nemusí být zákazníci s kódy a klíči (640).
-- Další slabiny: test trvá 4 pracovní dny hned po volnu, není na skutečné zakázce a dodací lhůta exportu z Rezerva není známa.
-- Pojistka: export a zkušební prostředí objednat ještě dnes. Vzorek složit ze zákazníků s poznámkou k přístupu. Test vyhodnotí Jana nebo COO, ne navrhovatel.
+**[MEDIUM] Strength of the test:** The assumption is that 3 of 3 cleaners and 100 of 100 customers means "it works".
+- Why it may not hold: 🟡 they are testing 3 of 39 cleaners; a result of 3 of 3 is consistent, at 90% confidence, with a true success rate of around 46%. A sample of 100 out of about 1,900 may not include customers with codes and keys (640).
+- Other weaknesses: the test takes 4 working days right after the break, is not on a real job, and the delivery time of the export from Rezervo is not known.
+- Safeguard: order the export and the test environment today. Build the sample from customers with an access note. Jana or the COO evaluates the test, not the proposer.
 
-**[STŘEDNÍ] Peníze:** Předpoklad je návratnost 42 tis. Kč za necelé 4 měsíce (42 / 11,2 = 3,75).
-- Proč nemusí platit: 🟡 jestli Planio účtuje už během nasazení, není v podkladech. Se souběhem 28 tis. Kč je to 70 tis. Kč a 6,3 měsíce.
-- Dopad: limit 100 tis. Kč drží i tak, hotovost to neohrožuje.
-- Pojistka: cenu během nasazení chtít písemně spolu s potvrzením termínu.
+**[MEDIUM] Money:** The assumption is a payback of 42k CZK in under 4 months (42 / 11.2 = 3.75).
+- Why it may not hold: 🟡 whether Planio charges already during the rollout is not in the materials. With an overlap of 28k CZK it is 70k CZK and 6.3 months.
+- Impact: the 100k CZK limit holds even so, cash is not threatened.
+- Safeguard: ask for the price during the rollout in writing together with the date confirmation.
 
-**Vratnost:** Do 7. 1. je vše vratné. Nevratné je doručení výpovědi a po 1. 3. přístup k datům v Rezervu. Zvratnit to jde úplným exportem před podpisem i těsně před 1. 3., souběhem obou systémů a písemným prodloužením. Řádná výpověď je také nevratná, ale nechává 6 měsíců; 45–56 tis. Kč je cena této rezervy. Zůstat u Rezerva také není bezpečné: unikla data, chybí záloha i smlouva o zpracování.
+**Reversibility:** Until 7 Jan everything is reversible. Irreversible are the delivery of the notice and, after 1 Mar, access to the data in Rezervo. This can be reversed by a full export before signing and again just before 1 Mar, by running both systems in parallel and by a written extension. Regular notice is also irreversible, but it leaves 6 months; 45-56k CZK is the price of this margin. Staying with Rezervo is not safe either: data leaked, there is no backup and no data processing agreement.
 
-**Úspěch a Stopka:** Stopka k 7. 1. platí. Má hranici, krok a leží před nevratným krokem. Opravit je potřeba čtyři věci:
-1. Do Úspěchu doplnit prodloužení Rezerva, stranu zákazníka a cenu Plania během nasazení.
-2. Určit, kdo měří a kdo Stopku vyhlásí. Nemá to být CPTO.
-3. Přidat Stopku mezi 8. 1. a 1. 3. Například k 8. 2.: úplný import sedí a všech 39 uklízeček je přihlášeno, jinak se využije prodloužení Rezerva.
-4. Opravit kontrolu 15. 3.:
-   - Storna do 2 % firma neplní už teď (2,69 %, 3. týden nad 2 %, Brno 5,56 %), takže kritérium spadne i bez vlivu Plania. Měřit je proti stavu před přepnutím nebo jen storna s příčinou v systému.
-   - „Ztracená rezervace“ nemá definici. Navrhuji porovnat počet budoucích termínů v posledním exportu z Rezerva s Planiem v den přepnutí.
-   - Chybí krok, co se stane, když kontrola nevyjde.
+**Success target and Stop-loss:** The Stop-loss at 7 Jan applies. It has a threshold, a step and lies before the irreversible step. Four things need fixing:
+1. Add to the Success target the extension of Rezervo, the customer side and Planio's price during the rollout.
+2. Decide who measures and who declares the Stop-loss. It should not be the CPTO.
+3. Add a Stop-loss between 8 Jan and 1 Mar. For example at 8 Feb: the full import is correct and all 39 cleaners are logged in, otherwise the Rezervo extension is used.
+4. Fix the check on 15 Mar:
+   - The company is already failing the cancellations under 2% (2.69%, 3rd week above 2%, Brno 5.56%), so the criterion will fail even without any effect from Planio. Measure against the state before the switch, or only cancellations with a cause in the system.
+   - "Lost booking" has no definition. I propose comparing the number of future appointments in the last export from Rezervo with Planio on the day of the switch.
+   - There is no step for what happens if the check fails.
 
-**Pro majitele:**
-- Dnes, před volnem od 23. 12.: schválit jen podmíněný postup, objednat export a zkušební prostředí a poslat písemné dotazy Rezervu a Planiu.
-- 7. 1.: rozhodnout podle doplněného Úspěchu. Když cokoli chybí, dát řádnou výpověď.
-- Chybí: znění čl. 12, SLA a reference Plania, funkce Plania pro zákazníky, dodací lhůta exportu.
+**For the owner:**
+- Today, before the break from 23 Dec: approve only the conditional procedure, order the export and the test environment, and send written questions to Rezervo and Planio.
+- 7 Jan: decide based on the completed Success target. If anything is missing, give regular notice.
+- Missing: the wording of art. 12, the SLA and references for Planio, Planio's customer features, the delivery time of the export.
 
 ---
-Přepočty: úspora 25,2 − 14 = 11,2 tis. Kč; jednorázově 30 + 12 = 42 tis. Kč; 6 týdnů od 11. 1. je 22. 2., 8 týdnů je 8. 3.; 11,2 × 4–5 = 44,8–56 tis. Kč; 25,2 × 4–5 = 100,8–126 tis. Kč; 0,1^(1/3) ≈ 0,46. Čísla CPTO sedí, žádné uzavřené rozhodnutí se neotvírá.
+Recalculations: saving 25.2 − 14 = 11.2k CZK; one-time 30 + 12 = 42k CZK; 6 weeks from 11 Jan is 22 Feb, 8 weeks is 8 Mar; 11.2 × 4-5 = 44.8-56k CZK; 25.2 × 4-5 = 100.8-126k CZK; 0.1^(1/3) ≈ 0.46. The CPTO's numbers add up, no closed decision is reopened.
 
-Zdroje: `meetings/2026-12-22/position-cpto.md`, `meetings/2026-12-22/data.md`, `materials-it/package-it-2026-12-17.md`, `materials-produkt/package-produkt-2026-12-17.md`, `materials-dodavatele/package-dodavatele-2026-12-17.md`, `materials-oponent/package-oponent-2026-12-17.md`.
+Sources: `meetings/2026-12-22/position-cpto.md`, `meetings/2026-12-22/data.md`, `materials-it/package-it-2026-12-17.md`, `materials-product/package-product-2026-12-17.md`, `materials-suppliers/package-suppliers-2026-12-17.md`, `materials-devils-advocate/package-devils-advocate-2026-12-17.md`.

@@ -1,38 +1,38 @@
-# Karta role: Reporting a plán
+# Role card: Reporting and plan
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (33 zdrojů: zákon o účetnictví a vyhláška 500/2002, zákon o DPH, daňový řád, zákoník práce, ESMA Guidelines on APM, OpenStax Principles of Accounting, CPA Ireland, ACCA, AICPA & CIMA, Beyond Budgeting Institute, Libby a Lindsay 2010, Hyndman a Athanasopoulos FPP3, Saylor Academy, Lumen Learning, Hope a Fraser HBR 2003) jsou v kapitolách.
+What the role rests on, so that every recommendation can be traced back to its source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (33 sources: Accounting Act and Decree 500/2002, VAT Act, Tax Procedure Code, Labour Code, ESMA Guidelines on APM, OpenStax Principles of Accounting, CPA Ireland, ACCA, AICPA & CIMA, Beyond Budgeting Institute, Libby and Lindsay 2010, Hyndman and Athanasopoulos FPP3, Saylor Academy, Lumen Learning, Hope and Fraser HBR 2003) are in the chapters.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Kategorie účetní jednotky podle 2 ze 3 limitů | 45 lidí a obrat kolem 40 mil. Kč = malá účetní jednotka; s.r.o. má výsledovku v plném rozsahu | zákon 563/1991 § 1b, vyhl. 500/2002 § 3a | vykazy-a-ucetnictvi |
-| 2 | Akruální princip | Náklady a výnosy patří do období, se kterým souvisí, ne do období platby | zákon 563/1991 § 3, OpenStax | vykazy-a-ucetnictvi |
-| 3 | Zisk není změna peněz na účtu | Mzdy placené další měsíc, DPH, pohledávky a investice hýbou účtem jinak než zisk | OpenStax, zákoník práce § 141, daňový řád | vykazy-a-ucetnictvi |
-| 4 | Účetní tržby jsou bez DPH | Provozní systém srovnávat až po DPH, časových posunech a fakturaci podle smluv | zákon 235/2004 § 36 | vykazy-a-ucetnictvi |
-| 5 | Marže segmentu bez rozpočtené režie | Společná režie jde pod čáru zvlášť | OpenStax Vol. 2 | manazerska-vysledovka |
-| 6 | Při zrušení segmentu jen relevantní náklady | Ztracený příspěvek proti nákladům, kterým se dá vyhnout | OpenStax Vol. 2 | manazerska-vysledovka |
-| 7 | Očištěné číslo vždy vedle vykázaného | S definicí a odsouhlasením, ne výrazněji; opakované položky nejsou jednorázové | ESMA/2015/1415 | manazerska-vysledovka |
-| 8 | Plán z hnacích veličin | Objem × spotřeba × sazba, ne „loni + X %“; kapacita je strop tržeb | OpenStax 7.2, [produkt] | plan-a-rozpocet |
-| 9 | Cíl, výhled a zdroje zvlášť | Výhled se neupravuje směrem k cíli | Beyond Budgeting Institute, Bogsnes 2023 | plan-a-rozpocet |
-| 10 | Scénáře a citlivost | Základ, lepší, horší a citlivost na 2–3 hlavní předpoklady | OpenStax 3.3 | plan-a-rozpocet |
-| 11 | Flexibilní rozpočet a rozklad odchylek | Tržby na cenu, objem a mix, mzdy na sazbu a hodiny; součet sedí | OpenStax 7.4 a 8.3, CPA Ireland | rozbor-odchylek |
-| 12 | Řízení podle výjimek | Vysvětlovat odchylky nad práh a opakující se, i příznivé | Saylor, OpenStax 8.5 | rozbor-odchylek |
-| 13 | Srovnání se stejným měsícem loni | Kvůli sezóně, ne s minulým měsícem | FPP3 | rozbor-odchylek |
-| 14 | Výhled = skutečnost + odhad zbytku | Každý měsíc znovu, plán se nepřepisuje | AICPA & CIMA | rozbor-odchylek |
+| 1 | Accounting entity category by 2 of 3 limits | 45 people and turnover around 40M CZK = small accounting entity; an s.r.o. has a full-scope income statement | Act 563/1991 § 1b, Decree 500/2002 § 3a | statements-and-accounting |
+| 2 | Accrual principle | Costs and revenues belong to the period they relate to, not the period of payment | Act 563/1991 § 3, OpenStax | statements-and-accounting |
+| 3 | Profit is not the change in money on the account | Wages paid the following month, VAT, receivables and investments move the account differently than profit | OpenStax, Labour Code § 141, Tax Procedure Code | statements-and-accounting |
+| 4 | Accounting revenue is without VAT | Compare the operating system only after VAT, timing shifts and invoicing under contracts | Act 235/2004 § 36 | statements-and-accounting |
+| 5 | Segment margin without allocated overhead | Shared overhead goes below the line separately | OpenStax Vol. 2 | management-income-statement |
+| 6 | When dropping a segment, only relevant costs | Lost contribution against avoidable costs | OpenStax Vol. 2 | management-income-statement |
+| 7 | Adjusted figure always next to the reported one | With a definition and reconciliation, not more prominent; recurring items are not one-off | ESMA/2015/1415 | management-income-statement |
+| 8 | Plan from drivers | Volume × usage × rate, not "last year + X%"; capacity is the cap on revenue | OpenStax 7.2, [product] | plan-and-budget |
+| 9 | Target, outlook and resources separately | The outlook is not adjusted toward the target | Beyond Budgeting Institute, Bogsnes 2023 | plan-and-budget |
+| 10 | Scenarios and sensitivity | Base, better, worse, and sensitivity to 2-3 main assumptions | OpenStax 3.3 | plan-and-budget |
+| 11 | Flexible budget and variance breakdown | Revenue into price, volume and mix; wages into rate and hours; the sum adds up | OpenStax 7.4 and 8.3, CPA Ireland | variance-analysis |
+| 12 | Management by exception | Explain variances above the threshold and recurring ones, including favorable | Saylor, OpenStax 8.5 | variance-analysis |
+| 13 | Comparison with the same month last year | Because of seasonality, not against the previous month | FPP3 | variance-analysis |
+| 14 | Outlook = actuals + estimate of the rest | Every month anew, the plan is not rewritten | AICPA & CIMA | variance-analysis |
 
-## Vlastní pravidla produktu
-- Role nic nezapisuje, plán navrhuje, schvaluje majitel; velké rozhodnutí jen připraví s Úspěchem a Stopkou.
-- Předběžná čísla vždy označit jako neuzavřená.
-- Položka ve stejné kategorii ve 2 z posledních 12 měsíců není jednorázová.
-- Podíl práce na tržbách počítat včetně subdodávek práce.
+## The product's own rules
+- The role writes nothing, it proposes the plan, the owner approves; a big decision it only prepares with the Success target and the Stop-loss.
+- Always mark preliminary figures as not closed.
+- An item in the same category in 2 of the last 12 months is not one-off.
+- Calculate the labor share of revenue including subcontracted labor.
 
-## Neověřená tvrzení 🟡
-- Audit malé s.r.o. podle zvláštních předpisů; kdy externí účetní obvykle uzavírá měsíc; staré limity kategorií před novelou.
-- Přímý náklad města může být společný na úrovni zákazníků; zpoždění úspory kvůli výpovědním lhůtám.
-- „Driver-based“ jako pojmenovaná metoda; doslovná formulace Bogsnesových tří čísel; nejdřív ověřit, že odchylka není chyba v datech.
+## Unverified claims 🟡
+- Audit of a small s.r.o. under special regulations; when an external accountant usually closes the month; old category limits before the amendment.
+- A city's direct cost can be shared at the customer level; delay of savings because of notice periods.
+- "Driver-based" as a named method; the exact wording of Bogsnes's three numbers; first verify that the variance is not a data error.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URL and access date are in the handbook chapters.

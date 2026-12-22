@@ -1,2 +1,2 @@
-# Stanovisko CRO · odevzdáno 4:50
-Shrnutí: CAC Meta 909 Kč za týden, denně nikdy 2 dny po sobě nad 900 Kč, takže mimo pásmo ne. Kampaně Meta se rozcházejí: „Pravidelný úklid Praha“ 1 322 Kč, „Domácnosti Praha-západ“ 693 Kč (balík, rozdíl 91 %, spouštěč A1 je nad 30 %). Návrh: A1, přesunout 3 000 Kč týdně z „Pravidelný úklid Praha“ do „Domácnosti Praha-západ“, limit 5 000 Kč týdně. Na čem to stojí: actions.md (A1), balík.
+# CRO position · submitted 4:50
+Summary: Meta CAC is 909 CZK for the week, never above 900 CZK two days in a row daily, so not out of band. Meta campaigns diverge: "Regular cleaning Prague" 1,322 CZK, "Households Prague-West" 693 CZK (package, difference 91%, trigger A1 is above 30%). Proposal: A1, shift 3,000 CZK per week from "Regular cleaning Prague" to "Households Prague-West", cap 5,000 CZK per week. What it rests on: actions.md (A1), package.

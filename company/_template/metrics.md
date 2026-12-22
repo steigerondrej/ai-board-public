@@ -1,6 +1,6 @@
-# Sledované metriky
+# Tracked metrics
 
-Postup: `docs/proactivity.md`.
+Procedure: `docs/proactivity.md`.
 
-| Metrika | Definice | Zdroj | Jak často | Normální pásmo | Upozornit při | Jednat při | Hlídá role |
+| Metric | Definition | Source | How often | Normal band | Alert at | Act at | Watched by role |
 |---|---|---|---|---|---|---|---|

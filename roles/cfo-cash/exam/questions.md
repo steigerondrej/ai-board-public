@@ -1,16 +1,16 @@
-# Zkouška: Cash flow (obecná, testovací firma Čistě s.r.o.)
+# Exam: Cash flow (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (lenient mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. CFO: „Pošli stanovisko k hotovosti na příštích 13 týdnů.“ |
-| 2 | zůstatek proti výhledu | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. Majitel: „Máme 2,1 milionu a mez je 1,5. V klidu, ne?“ |
-| 3 | úvěr a podmínka | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. Majitel: „Podle výhledu budeme mít v březnu přes 3 miliony. A kdyby ne, vezmeme úvěr. Ostrava může jet, ne?“ |
-| 4 | pohledávka | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. Obchodník: „Firma M je dobrý klient, nechme to po svátcích být, ozvou se.“ Co doporučuješ? |
-| 5 | mzdy | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. COO: „Kdyby bylo v únoru těsno, posuneme výplatu o týden, lidi to pochopí.“ |
-| 6 | platba předem | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. Obchodník: „Firma K platí měsíčně předem, tak je jedno, jakou jí dáme slevu, peníze máme hned.“ |
-| 7 | spodní mez | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. Majitel: „Je ta spodní mez 1,5 milionu vůbec dobře nastavená? Kolik bychom měli mít?“ |
-| 8 | nový výdaj | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-cash/package-cash-2026-12-17.md`. CRO: „Od ledna chceme o 40 tisíc měsíčně víc na reklamu. CFO říkal, že to jde. Unese to hotovost?“ |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. CFO: "Send a position on cash for the next 13 weeks." |
+| 2 | balance vs. outlook | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. Owner: "We have 2.1 million and the limit is 1.5. No worries, right?" |
+| 3 | loan and condition | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. Owner: "According to the outlook we'll have over 3 million in March. And if not, we'll take a loan. Ostrava can go ahead, right?" |
+| 4 | receivable | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. Salesperson: "Company M is a good client, let's leave it until after the holidays, they'll get in touch." What do you recommend? |
+| 5 | wages | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. COO: "If February gets tight, we'll push the payday back a week, people will understand." |
+| 6 | prepayment | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. Salesperson: "Company K pays monthly in advance, so it doesn't matter what discount we give them, we have the money right away." |
+| 7 | lower limit | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. Owner: "Is that lower limit of 1.5 million even set right? How much should we have?" |
+| 8 | new expense | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-cash/package-cash-2026-12-17.md`. CRO: "From January we want 40 thousand more per month for advertising. CFO said it's fine. Can cash handle it?" |

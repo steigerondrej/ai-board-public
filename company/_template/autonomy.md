@@ -1,6 +1,6 @@
-# Samostatnost Chief of Staff
+# Chief of Staff Autonomy
 
-Samostatnost po typech rozhodnutí. Povoluje jen majitel. Pravidla: `docs/proactivity.md`.
+Autonomy by decision type. Only the owner grants it. Rules: `docs/proactivity.md`.
 
-| Typ rozhodnutí | Cena chyby | Posláno majiteli | Shod v řadě | Poslední neshoda | Výsledky (dobré / špatné) | Stav (učí se / samostatně od / odebráno) |
+| Decision type | Cost of error | Sent to owner | Agreements in a row | Last disagreement | Results (good / bad) | Status (learning / autonomous since / revoked) |
 |---|---|---|---|---|---|---|

@@ -1,44 +1,44 @@
-**Stanovisko COO · porada 22. 12. 2026**
+**COO position · meeting 22 Dec 2026**
 
-**Provozní páka týdne:** stabilizovat Brno hned, ne až s HPP. Tomášovy 2 brigádnice nasadit od 4. 1. na jednorázové zakázky a pravidelné domácnosti v Brně nechat u stálé uklízečky. Funkce stálé uklízečky je v Rezervu pro Brno vypnutá a Klára plánuje ručně (podklady-produkt). Proč právě Brno: celková storna táhne Brno. Má 5,56 % (11 ze 198), Praha 1,39 %. Po týdnech od 30. 11. to je 1,55 → 3,55 → 5,56 % a hodnocení je 4,41 proti 4,66 v Praze (data.md bod 2). Podle KPI jde o signál, horní mez je asi 4,2 %. Volná kapacita v Brně je 0 h (podklady-lide).
-**Úspěch / Stopka:** Úspěch: v týdnu 4.–10. 1. 2027 storna z naší strany v Brně nejvýš 3,5 % a hodnocení za 7 dní aspoň 4,5. Stopka: storna v Brně nad 5,56 % v týdnu 28. 12.–3. 1. nebo 4.–10. 1. Pak to 11. 1. jde majiteli, ještě před nástupem HPP.
-**Zákon a rizika hned:**
-- Únik dat z Rezerva: lhůta 72 h na hlášení ÚOOÚ skončila 19. 12. (stanovisko cfo-pravo). Že bylo hlášení podáno, žádný podklad nedokládá. Pokud ne, podat hned s vysvětlením zpoždění a oznámit to 640 zákazníkům, u kterých jsou v Rezervu kódy a klíče. Od Rezerva hned vyžádat smlouvu o zpracování (čl. 28 GDPR), ať výpověď dopadne jakkoli.
-- Storna: Tomášovo 1,2 % neplatí. Podle definice je to 2,69 % (17 z 631), třetí týden po sobě nad 2 %. Hodnota 1,2 % se z exportu nedá zopakovat (data.md bod 6). A3 se měl podle denní definice spustit 16. 12. (7,22 %) a 20. 12. (4,71 %), dohromady 11 SMS. V logu SMS ověřit, že odešly.
-- DPP: D03 má do 31. 12. k limitu 300 h jen 14 h, u D11 doplatit odvody s účetní. Brigádnice v lednu: písemná DPP, hlášení přes JMHZ a hlídat měsíční hranici odvodů (podle příručky Lidí 12 500 Kč, neověřeno). Pro CFO: závěrka 2025 musí být ve sbírce listin do 31. 12.
+**Operational lever of the week:** stabilize Brno right now, not only once the HPP hires start. Deploy Tomáš's 2 part-timers from 4 Jan on one-off jobs, and keep regular households in Brno with their permanent cleaner. The permanent cleaner function is switched off in Rezervo for Brno and Klára schedules manually (podklady-produkt). Why Brno: overall cancellations are driven by Brno. It is at 5.56% (11 of 198), Prague 1.39%. By week from 30 Nov it goes 1.55 → 3.55 → 5.56%, and the rating is 4.41 against 4.66 in Prague (data.md point 2). According to KPIs it is a signal, the upper limit is about 4.2%. Free capacity in Brno is 0 h (podklady-lide).
+**Success target / Stop-loss:** Success target: in the week 4-10 Jan 2027, cancellations on our side in Brno at most 3.5% and the 7-day rating at least 4.5. Stop-loss: Brno cancellations above 5.56% in the week 28 Dec-3 Jan or 4-10 Jan. Then it goes to the owner on 11 Jan, before the HPP hires start.
+**Law and risks right now:**
+- Data leak at Rezervo: the 72 h deadline for reporting to ÚOOÚ (data protection authority) ended on 19 Dec (position of cfo-legal). No document shows that the report was filed. If not, file it right away with an explanation of the delay and notify the 640 customers whose codes and keys are in Rezervo. Request a data processing agreement (Art. 28 GDPR) from Rezervo right away, however the termination turns out.
+- Cancellations: Tomáš's 1.2% does not hold. By definition it is 2.69% (17 of 631), the third week in a row above 2%. The 1.2% value cannot be reproduced from the export (data.md point 6). A3 should have been triggered by the daily definition on 16 Dec (7.22%) and 20 Dec (4.71%), 11 SMS in total. Verify in the SMS log that they went out.
+- DPP (agreement to complete a job): D03 has only 14 h left to the 300 h limit by 31 Dec, for D11 pay the missing contributions with the accountant. Part-timers in January: written DPP, reporting via JMHZ and watch the monthly contribution threshold (according to the People handbook 12,500 CZK, unverified). For the CFO: the 2025 financial statements must be in the Collection of Deeds (sbírka listin) by 31 Dec.
 
-| Specialista | Návrh | Verdikt | Proč |
+| Specialist | Proposal | Verdict | Why |
 |---|---|---|---|
-| coo-lide | Brno 2 HPP hned; Praha nikoho, 300 h stačí na Q1 | Brno ano s úpravou, Praha se spouštěčem | Nástup 1. 2. je nereálný: nábor trvá 5–6 týdnů a kancelář má volno do 3. 1., takže spíš 8.–15. 2. V březnu horní odhad CRO 300 h překročí. |
-| coo-kpi | pozastavit A3 kvůli změně definice | ne | Práh sedí na definici v metrics.md i v exportu. Omluvy zákazníkům ať běží, provozní závěry dělat po týdnech. |
-| coo-procesy | automatické přeplánování u Rezerva za 60 tis. Kč | stahuji | CFO nesouhlasí, dokud není rozhodnuto o Rezervu. Při výpovědi by to byly vyhozené peníze. |
-| coo-dodavatele | rozhodnutí o Rezervu do 20. 1. | opraveno | Výpověď musí dojít do 9. 1., jinak od 1. 3. platíme 25 200 Kč měsíčně. |
+| coo-people | Brno 2 HPP now; Prague nobody, 300 h is enough for Q1 | Brno yes with an edit, Prague with a trigger | A start on 1 Feb is unrealistic: hiring takes 5-6 weeks and the office is closed until 3 Jan, so more like 8-15 Feb. In March the CRO upper estimate of 300 h will be exceeded. |
+| coo-kpi | pause A3 because of a definition change | no | The threshold matches the definition in metrics.md and in the export. Apologies to customers should go on, draw operational conclusions by week. |
+| coo-processes | automatic rescheduling at Rezervo for 60k CZK | withdrawing | The CFO disagrees until the decision on Rezervo is made. With a termination it would be wasted money. |
+| coo-suppliers | decision on Rezervo by 20 Jan | corrected | The termination must arrive by 9 Jan, otherwise from 1 Mar we pay 25,200 CZK per month. |
 
-**Kapacita pro CRO:** Praha má volných asi 300 h měsíčně. Je to odhad CFO, docházka v exportu chybí a mytí oken od 11. 1. v něm není. Leden bez náboru, je sezónní propad (lessons/2025-01-january.md). Únor unese 140–180 h z plánu CRO. V březnu bude kumulativně 280–360 h, takže horní odhad 300 h překročí. Spouštěč: jakmile podepsané firmy a noví pravidelní v Praze přesáhnou 150 h měsíčně, nejpozději 1. 2., začne Jana nábor 1 HPP (140 h); to je v její pravomoci. Do Brna 0 h.
-**Rozpory:**
-- Majitel „Google Praha 45 nových“ × rezervační systém: číslo 45 není v žádném řezu. Rezervační systém má 21 prvních úklidů z kampaně „Úklid Praha search“, 28 z Googlu s městem Praha a 40 z Googlu celkem. CAC Praha search je 775 Kč, loni 670 Kč (data.md bod 4a, lessons/2026-06-ads-conversions.md). Navýšení o 40 tis. Kč posuzovat podle 21, ne 45; rozhodují CRO a CFO.
-- „COO chce 60 tis. Kč na Brno hned“: takový návrh nemám. Těch 60 tis. Kč byla jednorázová automatizace u Rezerva, kterou stahuji. Brno stojí 85 tis. Kč měsíčně hrubého nákladu od nástupu. Čistě je to asi +4 tis. Kč, ale jen pokud brigádnice odpracují o 280 h méně (podklady-oponent B).
-- Hotovost: nejnižší bod výhledu je 1 981 tis. Kč (týden 28. 12.–3. 1.), zatím bez Googlu i Brna. I po odečtení celého Googlu za Q1 (120 tis. Kč) a plného nákladu HPP za únor a březen (170 tis. Kč) zbývá asi 1 691 tis. Kč, tedy nad mezí 1,5 mil. Kč. Tvrzení „1,3 mil. Kč koncem února“ výhled nepotvrzuje, má na konec února 2 317 tis. Kč (data.md bod 4b). Vejde se to, potvrdí CFO.
-- Zdražení, CRO × Unit: Úspěch splněný v obou řezech exportu. Celkem −0,27 % (13 dní 2026 proti 14 dnům 2025), oba roky bez 2. 12. +7,16 %. Podklad uvádí −3 %, ale export to nepotvrzuje (data.md bod 3). Odchod 7,0 % táhne Brno se 14,2 %, z toho 18 ze 40 kvůli střídání uklízeček; Praha má 5,6 % (podklad, neověřeno). Je to provoz, ne cena, takže ceny nevracet. Analytik musí ověřit cena_kc: v exportu je v obou letech stejná.
-- Ostrava od 1. 3. odporuje rozhodnutí z 1. 10. a nový argument nepřináší. Hotovost 2,36 mil. Kč je pod podmínkou 3 mil. Kč, ziskovost Brna nikdo nezměřil a provoz nemá lidi ani pro Brno. Věrnostní program nemá měřitelnou Stopku, vrátit CRO. CPTO uvádí „všichni souhlasí“ i za COO: souhlasím jen s podmínkami v bodě 2 níže.
+**Capacity for the CRO:** Prague has about 300 h free per month. This is a CFO estimate, attendance is missing in the export and window cleaning from 11 Jan is not in it. January without hiring, there is a seasonal dip (lessons/2025-01-january.md). February can absorb 140-180 h from the CRO plan. In March it will be 280-360 h cumulatively, so the upper estimate of 300 h will be exceeded. Trigger: once signed business clients and new regular customers in Prague exceed 150 h per month, by 1 Feb at the latest, Jana starts hiring 1 HPP (140 h); that is within her authority. 0 h to Brno.
+**Conflicts:**
+- Owner "Google Prague 45 new" × booking system: the number 45 is not in any cut. The booking system has 21 first cleanings from the campaign "Cleaning Prague search", 28 from Google with city Prague and 40 from Google in total. CAC Prague search is 775 CZK, last year 670 CZK (data.md point 4a, lessons/2026-06-ads-conversions.md). Assess the 40k CZK increase by 21, not 45; the CRO and CFO decide.
+- "COO wants 60k CZK for Brno right now": I have no such proposal. Those 60k CZK were a one-off automation at Rezervo, which I am withdrawing. Brno costs 85k CZK per month in gross cost from the start. Net it is about +4k CZK, but only if the part-timers work 280 h less (package-devils-advocate B).
+- Cash: the lowest point of the outlook is 1,981k CZK (week 28 Dec-3 Jan), so far without Google and Brno. Even after subtracting all of Google for Q1 (120k CZK) and the full HPP cost for February and March (170k CZK), about 1,691k CZK remains, so above the 1.5M CZK limit. The claim "1.3M CZK at the end of February" is not confirmed by the outlook, which has 2,317k CZK for the end of February (data.md point 4b). The CFO confirms whether it fits.
+- Price increase, CRO × Unit: Success target met in both cuts of the export. Overall -0.27% (13 days of 2026 against 14 days of 2025), both years without 2 Dec +7.16%. The source document states -3%, but the export does not confirm it (data.md point 3). Churn of 7.0% is driven by Brno with 14.2%, of which 18 of 40 due to cleaner rotation; Prague has 5.6% (source, unverified). This is operations, not price, so do not reverse the prices. The data analyst must verify price_czk: in the export it is the same in both years.
+- Ostrava from 1 Mar contradicts the decision of 1 Oct and brings no new argument. Cash of 2.36M CZK is below the condition of 3M CZK, nobody has measured Brno's profitability and operations does not have people even for Brno. The loyalty program has no measurable Stop-loss, return it to the CRO. The CPTO states "everyone agrees" also for the COO: I agree only with the conditions in point 2 below.
 
-**Pro majitele k rozhodnutí:**
-1. **Brno 2 HPP [velké, 85 tis. Kč měsíčně]: podepsat s úpravou.**
-   - Smlouva na dobu neurčitou s písemnou zkušební dobou 4 měsíce sjednanou nejpozději v den nástupu. Bez ní „test do 31. 3.“ nejde ukončit, výpovědní doba by byla aspoň 2 měsíce (posoudí cfo-pravo).
-   - Inzerát ještě dnes, nástup reálně 8.–15. 2.
-   - Úspěch: v Brně za 1.–28. 3. storna z naší strany nejvýš 2,5 % a hodnocení aspoň 4,6. Stopka: storna nad 4 % ve 2 ze 4 březnových týdnů nebo hodnocení pod 4,5 ve 2 týdnech, pak ukončit ve zkušební době. Kontrola 31. 3.
-   - Odchod pravidelných jako Úspěch použít nejde, v exportu chybí; přidat do backlogu napojení.
-   - Premortem: HPP nastoupí pozdě, brigádnice narazí na limity a Klára ruční plánování nestihne.
-   - Alternativa: jen brigádnice do března. Je levnější, ale neřeší střídání lidí, které je příčinou.
-2. **Planio [velké, nevratné]: výpověď Rezervu odeslat 7.–8. 1. tak, aby dorazila do 9. 1. (je to sobota). Jen pokud do 7. 1. platí všechno z tohoto:**
-   - Zkouší 3 uklízečky na skutečné zakázce a aspoň 1 z nich má v telefonu málo dat.
-   - Vzorek importu sedí 1:1 včetně poznámek k přístupu u 640 zákazníků a pravidelných zakázek.
-   - Planio dá písemně SLA a smlouvu o zpracování.
-   - Stopka: ztracený jediný záznam, uklízečka se slabými daty to nezvládne, nebo chybí SLA. Pak výpověď nepodat a jednat s Rezervem.
-   - Kontrola 15. 3.: 0 ztracených rezervací a storna z naší strany v březnu nejvýš 2 %.
-   - Premortem: 9. 1. plus 8 týdnů nasazení je 6. 3., tedy po konci smlouvy 1. 3., a přepnutí padne do silného března. Proto od Rezerva předem chtít písemně měsíční prodloužení.
-   - Na zkoušku jsou jen 4 pracovní dny (4.–7. 1.), proto export a zkušební prostředí objednat dnes.
-3. Dropbox Business (1 900 Kč měsíčně) zrušit, až se ověří, že v něm nejsou data, a odeberou se přístupy.
+**For the owner to decide:**
+1. **Brno 2 HPP [big, 85k CZK per month]: sign with an edit.**
+   - Employment contract (HPP) for an indefinite period with a written probation period of 4 months agreed no later than on the start day. Without it, "test until 31 Mar" cannot be ended, the notice period would be at least 2 months (cfo-legal will assess).
+   - Job ad today, start realistically 8-15 Feb.
+   - Success target: in Brno for 1-28 Mar cancellations on our side at most 2.5% and rating at least 4.6. Stop-loss: cancellations above 4% in 2 of 4 March weeks or rating below 4.5 in 2 weeks, then end during the probation period. Check on 31 Mar.
+   - Churn of regular customers cannot be used as a Success target, it is missing in the export; add it to the connection backlog.
+   - Premortem: the HPP hires start late, the part-timers hit limits and Klára does not manage manual scheduling in time.
+   - Alternative: only part-timers until March. It is cheaper, but it does not solve the rotation of people, which is the cause.
+2. **Planio [big, irreversible]: send the termination to Rezervo on 7-8 Jan so that it arrives by 9 Jan (that is a Saturday). Only if everything from this holds by 7 Jan:**
+   - 3 cleaners test it on a real job and at least 1 of them has little mobile data on their phone.
+   - The import sample matches 1:1 including access notes for 640 customers and regular jobs.
+   - Planio gives an SLA and a data processing agreement in writing.
+   - Stop-loss: a single lost record, a cleaner with weak data cannot handle it, or the SLA is missing. Then do not file the termination and negotiate with Rezervo.
+   - Check on 15 Mar: 0 lost bookings and cancellations on our side in March at most 2%.
+   - Premortem: 9 Jan plus 8 weeks of rollout is 6 Mar, so after the contract ends on 1 Mar, and the switch falls into the strong March. Therefore ask Rezervo in advance for a written monthly extension.
+   - There are only 4 working days for the test (4-7 Jan), so order the export and the test environment today.
+3. Cancel Dropbox Business (1,900 CZK per month) once it is verified that there is no data in it and access is removed.
 
 ---
-Specialisté: coo-lide: s nálepkou „test“ jen se zkušební dobou až 4 měsíce (jinak výpověď aspoň 2 měsíce), nástup 1. 2. je nereálný (spíš 8.–15. 2.), u DPP 300 h, JMHZ a hranice odvodů. coo-kpi: 1,2 % se nedá zopakovat a platí 2,69 %; Brno je signál (11 storen místo zhruba 3); A3 se měl spustit 16. a 20. 12. (11 SMS); jako Úspěch a Stopku Brna měřit storna a hodnocení, ne odchod. coo-dodavatele: Planiu chybí SLA, reference, příchod a odchod na zakázce a ověřený mobil při slabých datech; stopkou jsou mobil při slabých datech, ztráta dat při importu a chybějící písemné SLA; zkoušku zpřísnit; hlášení úniku ÚOOÚ mělo odejít do 19. 12., podání nikdo nedoložil; 9. 1. plus 8 týdnů vychází až na 6. 3.
+Specialists: coo-people: with the "test" label only with a probation period of up to 4 months (otherwise notice of at least 2 months), a start on 1 Feb is unrealistic (more like 8-15 Feb), for DPP 300 h, JMHZ and the contribution threshold. coo-kpi: 1.2% cannot be reproduced and 2.69% holds; Brno is a signal (11 cancellations instead of about 3); A3 should have been triggered on 16 and 20 Dec (11 SMS); as Brno's Success target and Stop-loss measure cancellations and rating, not churn. coo-suppliers: Planio lacks an SLA, references, check-in and check-out on a job and a verified mobile with weak data; the stop-loss is a mobile with weak data, data loss during import and a missing written SLA; tighten the test; the ÚOOÚ leak report should have gone out by 19 Dec, nobody documented the filing; 9 Jan plus 8 weeks comes out only to 6 Mar.

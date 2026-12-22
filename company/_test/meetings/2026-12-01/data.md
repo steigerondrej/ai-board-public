@@ -1,14 +1,14 @@
-# Datový balík · út 1. 12. 2026 · odevzdáno 4:10
+# Data package · Tue 1 Dec 2026 · submitted 4:10
 
-| Metrika | Hodnota (týden 24.–30. 11.) | Pásmo | Mimo pásmo | Loni (24.–30. 11. 2025) | Zdroj |
+| Metric | Value (week 24-30 Nov) | Band | Outside band | Last year (24-30 Nov 2025) | Source |
 |---|---|---|---|---|---|
-| Objednávky domácností | 652 (93,1/den) | 70–110/den | ne | 562 | reservations.csv |
-| CAC Meta | 909 Kč (týden); denně nad 900 Kč nikdy 2 dny po sobě | 600–900 Kč | ne (pravidlo: nad 900 Kč 2 dny) | 778 Kč | meta_ads.csv + reservations.csv |
-| z toho „Pravidelný úklid Praha“ | 1 322 Kč (14 540 Kč / 11 prvních úklidů) | | | | meta_ads.csv + reservations.csv |
-| z toho „Domácnosti Praha-západ“ | 693 Kč (14 543 Kč / 21 prvních úklidů) | | | | meta_ads.csv + reservations.csv |
-| CAC Google | 675 Kč | 650–900 Kč | ne | 674 Kč | google_ads.csv + reservations.csv |
-| Storna z naší strany | 0,6 % | 0–2 % | ne | 0 % | reservations.csv |
-| Hodnocení zákazníků | 4,74 | 4,6–5,0 | ne | 4,75 | reservations.csv |
-| Hotovost | 2 472 346 Kč k 27. 11. | nad 2 mil. | ne | | fio.csv (týdenní) |
+| Household orders | 652 (93.1/day) | 70-110/day | no | 562 | reservations.csv |
+| CAC Meta | 909 CZK (week); daily never above 900 CZK 2 days in a row | 600-900 CZK | no (rule: above 900 CZK for 2 days) | 778 CZK | meta_ads.csv + reservations.csv |
+| of which "Regular cleaning Prague" | 1,322 CZK (14,540 CZK / 11 first cleanings) | | | | meta_ads.csv + reservations.csv |
+| of which "Households Prague-West" | 693 CZK (14,543 CZK / 21 first cleanings) | | | | meta_ads.csv + reservations.csv |
+| CAC Google | 675 CZK | 650-900 CZK | no | 674 CZK | google_ads.csv + reservations.csv |
+| Cancellations on our side | 0.6% | 0-2% | no | 0% | reservations.csv |
+| Customer rating | 4.74 | 4.6-5.0 | no | 4.75 | reservations.csv |
+| Cash | 2,472,346 CZK as of 27 Nov | above 2M | no | | fio.csv (weekly) |
 
-Kvalita dat: bez nálezu. Spouštěč A1 (rozdíl CAC kampaní Meta nad 30 %): splněn, rozdíl 91 %.
+Data quality: no finding. Trigger A1 (Meta campaign CAC difference above 30%): met, difference 91%.

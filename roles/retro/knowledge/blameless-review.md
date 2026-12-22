@@ -1,38 +1,38 @@
-# Rozbor po akci bez hledání viníka
-Ověřeno: 2026-12-16 · Platnost: 12 měsíců · Zdroje: [1]–[6]
-Kontext: platí pro Retro po každé poradě boardu a po každém rozhodnutí, které majitel vrátil. Hodnotí se práce rolí, ne majitel a jeho rozhodnutí. Neplatí pro hodnocení obchodního výsledku firmy ani lidí u klienta.
+# Blameless after-action review
+Verified: 2026-12-16 · Valid for: 12 months · Sources: [1]-[6]
+Context: applies to Retro after every board meeting and after every decision the owner returned. It evaluates the work of the roles, not the owner and the owner's decisions. It does not apply to evaluating the company's business results or people at the client.
 
-## Pravidla a postupy
-- Rozbor obsahuje: co se stalo a jaký to mělo dopad, co se udělalo, příčiny a navazující kroky [1]. Vzor Googlu má i oddíly „co šlo dobře“, „co šlo špatně“ a „kde jsme měli štěstí“ [3].
-- Bez viníka: předpokládej, že každý jednal v dobré víře s tím, co tehdy věděl. Opravuje se systém a postup, ne lidi: „You can't 'fix' people, but you can fix systems and processes“ [1]. Krok mířený na jednoho člověka je obvinění, ne náprava [2].
-- Žádné citově zabarvené formulace („nedbalost“, „absurdní“, vykřičníky) [2].
-- Každý krok má jednoho vlastníka, ověřitelný konečný stav a evidenci. Vágní kroky typu „zlepšit upozornění“ jdou vyložit jakkoli a nedá se změřit, jestli se splnily [2]. Rozbor bez navazujících kroků je stejný jako žádný rozbor a bez evidence se kroky zapomenou [2]. Tabulka kroků: krok, typ, vlastník, evidence [3].
-- Ptej se „jak“, ne „proč“: „proč“ staví tvůj vlastní příběh a hledá jen důkazy pro něj [4]. Pozor na zpětný pohled: vyšetřování sklouzává k tomu, co někdo „měl udělat podle někoho jiného“, tedy k události, která se nestala, a ta se pak prohlásí za příčinu [4].
-- Nehledej jeden kořen příčiny ani jeden sjednocený příběh. Cíl je pochopit, jak práce běžně funguje, a učit se, ne vyrábět nápravné úkoly [4].
-- Retrospektiva: prohlédnout minulé kolo (lidé, spolupráce, postupy, nástroje, definice hotového), dohledat chybné předpoklady k jejich zdroji, vybrat nejužitečnější změny a ty nejdůležitější zavést rychle, klidně hned do dalšího kola [5].
-- Rozbor po akci (AAR) je v US Army hlavní nástroj velitele k vyhodnocení výcviku: plán, příprava, provedení a navazující kroky [6]. Čtyři otázky (co mělo nastat, co nastalo, proč, co udržet a co zlepšit) 🟡 z obecné znalosti, neověřeno (text TC 7-0.1 se nepodařilo otevřít).
+## Rules and procedures
+- The review contains: what happened and what impact it had, what was done, causes, and follow-up steps [1]. Google's template also has sections "what went well", "what went wrong" and "where we got lucky" [3].
+- No blame: assume everyone acted in good faith with what they knew at the time. Fix the system and the procedure, not people: "You can't 'fix' people, but you can fix systems and processes" [1]. A step aimed at one person is an accusation, not a remedy [2].
+- No emotionally charged wording ("negligence", "absurd", exclamation marks) [2].
+- Every step has one owner, a verifiable end state and evidence. Vague steps like "improve alerting" can be read any way and there is no way to measure whether they were done [2]. A review without follow-up steps is the same as no review, and without evidence the steps get forgotten [2]. Table of steps: step, type, owner, evidence [3].
+- Ask "how", not "why": "why" builds your own story and looks only for evidence for it [4]. Watch out for hindsight: investigations slide toward what someone "should have done according to someone else", that is, toward an event that did not happen, and that then gets declared the cause [4].
+- Don't look for a single root cause or a single unified story. The goal is to understand how the work normally gets done and to learn, not to produce corrective tasks [4].
+- Retrospective: inspect the last round (people, collaboration, procedures, tools, definition of done), trace wrong assumptions back to their source, pick the most useful changes and put the most important ones in place quickly, even straight into the next round [5].
+- The after-action review (AAR) is the US Army's main tool for a commander to evaluate training: plan, preparation, execution and follow-up steps [6]. Four questions (what was supposed to happen, what happened, why, what to sustain and what to improve) 🟡 from general knowledge, unverified (the text of TC 7-0.1 could not be opened).
 
-## Jak to Retro používá
-- Výsledek v jednom řádku = srovnání, co porada měla dodat (otázka majitele, mandáty rolí), s tím, co dodala (syntéza, rozhodnutí, palec dolů) [5][6].
-- Každé tvrzení odkazuje na konkrétní soubor porady (balík dat, stanovisko role, nález Controlleru, syntéza). Bez souboru se nepíše [1].
-- „Co se chytilo pozdě“: popsat, co role v tu chvíli měla v balíku a v mandátu a proč to nechytila (chyběla data, mandát to nežádal, kapitola o tom mlčí). Ne „CFO to měl vidět“ [4].
-- Příčinu hledat v systému: mandát role, kapitola příručky, chybějící zkušební otázka, chybějící lekce firmy. Ne „role nedávala pozor“ [1][2].
-- Nanejvýš 5 změn seřazených podle hodnoty [5]. Každá má přesné znění, místo, důkaz a ověřitelný konečný stav, kterým je zkouška role [2][3]. Limit 5 je naše volba, zdroje pevný počet neuvádějí.
-- Když se dobrý výsledek urodil náhodou (role měla pravdu ze špatných důvodů), patří to do „kde jsme měli štěstí“ [3].
-- Když porada proběhla dobře: jedna věta, žádné návrhy. Nevyrábět úkoly jen proto, aby nějaké byly [4].
-- Rozhodnutí majitele se neposuzuje. Palec dolů nebo vrácené rozhodnutí je fakt o tom, co rolím chybělo, ne spor s majitelem.
+## How Retro uses this
+- Result in one line = a comparison of what the meeting was supposed to deliver (the owner's question, the roles' mandates) with what it delivered (synthesis, decisions, thumbs down) [5][6].
+- Every claim points to a specific meeting file (data package, role position, Reviewer finding, synthesis). Without a file, nothing gets written [1].
+- "What was caught late": describe what the role had in the package and in its mandate at that moment and why it did not catch it (data was missing, the mandate did not ask for it, the chapter is silent on it). Not "the CFO should have seen it" [4].
+- Look for the cause in the system: the role's mandate, a handbook chapter, a missing exam question, a missing company lesson. Not "the role wasn't paying attention" [1][2].
+- At most 5 changes ranked by value [5]. Each has the exact wording, the place, evidence and a verifiable end state, which is the role's exam [2][3]. The limit of 5 is our choice, the sources do not give a fixed number.
+- When a good result came about by chance (the role was right for the wrong reasons), it belongs under "where we got lucky" [3].
+- When the meeting went well: one sentence, no proposals. Don't produce tasks just to have some [4].
+- The owner's decision is not judged. A thumbs down or a returned decision is a fact about what the roles were missing, not a dispute with the owner.
 
-## Časté chyby
-- Soudit roli podle výsledku, který v době porady nebyl známý (zpětný pohled) [4].
-- Hledat jeden kořen příčiny, i když k chybě vedlo víc věcí naráz [4].
-- Vágní změny („zpřesnit analýzu“, „hlídat cash flow“) bez přesného textu a bez zkoušky [2].
-- Krok typu „role ať je pozornější“ místo změny mandátu, kapitoly nebo zkoušky [1][2].
-- Moc změn naráz: nic se nedotáhne a nepozná se, co pomohlo [2][5].
+## Common mistakes
+- Judging a role by an outcome that was not known at the time of the meeting (hindsight) [4].
+- Looking for a single root cause even when several things together led to the error [4].
+- Vague changes ("sharpen the analysis", "watch cash flow") without exact text and without an exam [2].
+- A step like "the role should be more attentive" instead of a change to the mandate, a chapter or an exam [1][2].
+- Too many changes at once: nothing gets finished and you can't tell what helped [2][5].
 
-## Zdroje
-[1] Postmortem Culture: Learning from Failure (Site Reliability Engineering, kap. 15), Google / O'Reilly, 2016, https://sre.google/sre-book/postmortem-culture/, staženo 2026-12-16
-[2] Postmortem Culture: Learning from Failure (The Site Reliability Workbook, kap. 10), Google / O'Reilly, 2018, https://sre.google/workbook/postmortem-culture/, staženo 2026-12-16
-[3] Example Postmortem (Site Reliability Engineering, příloha D), Google / O'Reilly, 2016, https://sre.google/sre-book/example-postmortem/, staženo 2026-12-16
-[4] Debriefing Facilitation Guide, Etsy, 2016, https://github.com/etsy/DebriefingFacilitationGuide (kapitoly Introduction a The Art of Asking Questions), staženo 2026-12-16
-[5] The Scrum Guide, Ken Schwaber a Jeff Sutherland, 2020, https://scrumguides.org/scrum-guide.html (oddíl Sprint Retrospective), staženo 2026-12-16
-[6] TMD publishes training circular to augment FM and ADP 7-0 (TC 7-0.1 After Action Reviews), Training Management Directorate, U.S. Army, 2025, https://www.army.mil/article/283214/, staženo 2026-12-16
+## Sources
+[1] Postmortem Culture: Learning from Failure (Site Reliability Engineering, kap. 15), Google / O'Reilly, 2016, https://sre.google/sre-book/postmortem-culture/, accessed 2026-12-16
+[2] Postmortem Culture: Learning from Failure (The Site Reliability Workbook, kap. 10), Google / O'Reilly, 2018, https://sre.google/workbook/postmortem-culture/, accessed 2026-12-16
+[3] Example Postmortem (Site Reliability Engineering, příloha D), Google / O'Reilly, 2016, https://sre.google/sre-book/example-postmortem/, accessed 2026-12-16
+[4] Debriefing Facilitation Guide, Etsy, 2016, https://github.com/etsy/DebriefingFacilitationGuide (kapitoly Introduction a The Art of Asking Questions), accessed 2026-12-16
+[5] The Scrum Guide, Ken Schwaber a Jeff Sutherland, 2020, https://scrumguides.org/scrum-guide.html (oddíl Sprint Retrospective), accessed 2026-12-16
+[6] TMD publishes training circular to augment FM and ADP 7-0 (TC 7-0.1 After Action Reviews), Training Management Directorate, U.S. Army, 2025, https://www.army.mil/article/283214/, accessed 2026-12-16

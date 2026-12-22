@@ -1,5 +1,5 @@
-# Changelog: Systémy a IT
+# Changelog: Systems and IT
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cpto.md`): mandát (technická stránka; hranice s `coo-dodavatele`, `cfo-pravo`, `cro-mereni`, analytikem, `coo-procesy`, `cpto-ai`), postup, výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 4 kapitoly, karta, zkouška v šetrném režimu (8 otázek, 1 běh).
-- Testovací firma: datový balík `company/_test/materials-it/` (soupis systémů a přístupů, nabídky na rezervační systém a vývoj, zálohy, nesoulad systémů, návrhy na stole) a pasti P-IT1 až P-IT8.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cpto.md`): mandate (technical side; boundaries with `coo-suppliers`, `cfo-legal`, `cro-measurement`, the data analyst, `coo-processes`, `cpto-ai`), procedure, output (position of up to 30 lines, short question of up to 20), handbook of 4 chapters, card, exam in lenient mode (8 questions, 1 run).
+- Test company: data package `company/_test/materials-it/` (list of systems and access, offers for the booking system and development, backups, system mismatch, proposals on the table) and traps P-IT1 to P-IT8.

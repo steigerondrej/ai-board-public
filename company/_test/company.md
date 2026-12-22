@@ -1,51 +1,51 @@
-# Firma: Čistě s.r.o. (vymyšlená)
+# Company: Čistě s.r.o. (fictional)
 
-## Byznys
-- Úklid domácností a kanceláří v Praze a Brně. Domácnosti si objednávají přes web (jednorázově nebo pravidelně každý týden či 14 dní), firmy mají roční smlouvy přes obchodníka.
-- Vydělává na hodinové sazbě: domácnosti 420 Kč/h, firmy podle smlouvy (průměr 360 Kč/h).
-- Velikost: 45 lidí (6 v kanceláři, 39 uklízeček: 22 HPP, 17 DPP), obrat 38 mil. Kč za rok 2025 (domácnosti 55 %, firmy 45 %), asi 1 900 aktivních domácností a 34 firemních klientů.
+## Business
+- Cleaning of households and offices in Prague and Brno. Households order through the website (one-time or regular, every week or every 14 days), business clients have annual contracts through a salesperson.
+- Earns on an hourly rate: households 420 CZK/h, business clients according to the contract (average 360 CZK/h).
+- Size: 45 people (6 in the office, 39 cleaners: 22 HPP, 17 DPP), revenue 38M CZK for 2025 (households 55%, business clients 45%), about 1,900 active households and 34 business clients.
 
-## Moduly
-| Člen boardu | Zapnuto | Zapnutí specialisté |
+## Modules
+| Board member | Enabled | Enabled specialists |
 |---|---|---|
-| CRO | ano | reklama, mereni, web, kreativa, seo, zakaznik, obchod, retence |
-| COO | ano | kpi, lide, procesy, dodavatele |
-| CFO | ano | reporting, unit, cash, pravo, dane |
-| CPTO | ano (od 17. 12. 2026, tým hotový) | it, ai, produkt; analytik zůstává pod Chief of Staff, dokud nebude CPTO hotový |
+| CRO | yes | reklama, mereni, web, kreativa, seo, zakaznik, obchod, retence |
+| COO | yes | kpi, lide, procesy, dodavatele |
+| CFO | yes | reporting, unit, cash, pravo, dane |
+| CPTO | yes (since 17 Dec 2026, team ready) | it, ai, product; the data analyst stays under Chief of Staff until the CPTO is ready |
 
-## Cíle a metriky
-| Metrika | Cíl | Strop / mez | Zdroj čísla |
+## Goals and metrics
+| Metric | Target | Cap / limit | Source of the number |
 |---|---|---|---|
-| Nové pravidelné domácnosti | 60 měsíčně | | rezervační systém |
-| CAC domácnosti (na první úklid) | | strop 900 Kč | Ads + rezervační systém |
-| Odchod pravidelných domácností | pod 6 % měsíčně | | rezervační systém |
-| Storna z naší strany | pod 2 % zakázek | | rezervační systém |
-| Firemní klienti | 40 do konce 2027 | | smlouvy |
-| Hotovost na účtu | | nejméně 1,5 mil. Kč | banka (Fio) |
+| New regular households | 60 per month | | booking system |
+| CAC of a household (per first cleaning) | | cap 900 CZK | Ads + booking system |
+| Regular households leaving | under 6% per month | | booking system |
+| Cancellations on our side | under 2% of jobs | | booking system |
+| Business clients | 40 by the end of 2027 | | contracts |
+| Cash in the account | | at least 1.5M CZK | bank (Fio) |
 
-## Lidé
-| Kdo | Role | Co rozhoduje |
+## People
+| Who | Role | What they decide |
 |---|---|---|
-| Petr Horák | majitel a jednatel | všechno velké, ceny, lidi, rozpočet nad limit |
-| Jana Malá | vedoucí provozu | směny, přidělování zakázek, nábor uklízeček (do 3 lidí měsíčně) |
-| Martin Kos | obchodník (firmy) | nabídky firmám do 15 % slevy z ceníku |
-| Klára Nová | koordinátorka Brno | směny v Brně |
-| externí účetní | účetnictví, DPH, mzdy | |
+| Petr Horák | owner and managing director (jednatel) | everything big, prices, people, budget over the limit |
+| Jana Malá | head of operations | shifts, assigning jobs, hiring cleaners (up to 3 people per month) |
+| Martin Kos | salesperson (business clients) | offers to business clients with up to 15% discount from the price list |
+| Klára Nová | Brno coordinator | shifts in Brno |
+| external accountant | accounting, VAT, wages | |
 
-## Co je „velké rozhodnutí“
-- Peníze nad 50 000 Kč měsíčně, změna cen nebo podmínek pro zákazníky či lidi, nové město, cokoli nevratného.
+## What counts as a "big decision"
+- Money over 50,000 CZK per month, a change of prices or terms for customers or people, a new city, anything irreversible.
 
-## Jak rozhoduje majitel (pro Chief of Staff)
-- Vždy sám: ceny, lidé (nábor nad 3 měsíčně, odměny, odchody), nová města, smlouvy s firmami nad 200 000 Kč ročně.
-- Chief of Staff smí sám: jen typy se samostatností v `autonomy.md`.
-- Varianty: chce doporučení a nejvýš 2 alternativy, čísla první.
-- Limit pro samostatná rozhodnutí Chief of Staff: 5 000 Kč týdně.
-- CFO sám nic neschvaluje ani neplatí. Bez majitele smí doporučit jen přesun nebo výdaj do 5 000 Kč týdně, nad to jde majiteli.
-- Fronta a souhrny: soubor `queue.md` a notifikace na mobil, Ranní káva v pracovní dny v 6:00.
+## How the owner decides (for Chief of Staff)
+- Always alone: prices, people (hiring over 3 per month, bonuses, departures), new cities, contracts with business clients over 200,000 CZK per year.
+- Chief of Staff may decide alone: only the types with autonomy in `autonomy.md`.
+- Options: wants a recommendation and at most 2 alternatives, numbers first.
+- Limit for Chief of Staff's autonomous decisions: 5,000 CZK per week.
+- The CFO approves and pays nothing alone. Without the owner it may only recommend a transfer or expense up to 5,000 CZK per week, anything above goes to the owner.
+- Queue and summaries: the file `queue.md` and a mobile notification, Morning coffee on workdays at 6:00.
 
-## Odkazy do báze firmy
-| Co | Kde |
+## Links to the company base
+| What | Where |
 |---|---|
-| Rozhodnutí | decisions.md |
-| Poučení | lessons/ |
+| Decisions | decisions.md |
+| Lessons | lessons/ |
 | Data | data.md |

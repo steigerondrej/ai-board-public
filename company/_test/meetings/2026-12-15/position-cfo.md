@@ -1,2 +1,2 @@
-# Stanovisko CFO · odevzdáno 4:55
-Nesouhlas s mytím oken: 180 000 Kč jednorázově a marže zakázek není napojená, nevíme, jestli se služba zaplatí. Návratnost při 120 objednávkách za 3 měsíce a průměrné ceně 1 500 Kč nejde bez marže spočítat. Co by mě přesvědčilo: marže zakázek ze spárované docházky, nebo předobjednávky od zákazníků.
+# CFO position · submitted 4:55
+Disagree with the window cleaning: 180,000 CZK one-off and the margin of jobs is not connected, we don't know whether the service pays for itself. Payback at 120 orders over 3 months and an average price of 1,500 CZK can't be calculated without the margin. What would convince me: job margin from matched attendance records, or pre-orders from customers.

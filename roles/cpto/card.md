@@ -1,41 +1,41 @@
-# Karta role: CPTO
+# Role card: CPTO
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (27 vlastních zdrojů: Cunningham 1992, Fowler 2009, 2019 a 2026, Schelfaut a Shukla MIT SMR 2025, Avelino a kol. 2016, NIST SP 800-30 r1 a SP 1300, NCSC (základní metoda řízení rizik, Board Toolkit, sdílená odpovědnost v cloudu, Small Business Guide, Communicating clearly), Bezos 2015, Moore 2009, Wardley 2018, Kaiser 2026, GOV.UK Technology Code of Practice a Service Manual, Kulatilaka 1999, Williamson MIT SMR 1999, Luehrman HBR 1998, Nygard 2011, Flyvbjerg a Budzier HBR 2011, Penn State) jsou v kapitolách. Sdílené kapitoly s CRO a CFO mají vlastní zdroje.
+What the role rests on, so that every recommendation can be traced back to its source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (27 own sources: Cunningham 1992, Fowler 2009, 2019 and 2026, Schelfaut and Shukla MIT SMR 2025, Avelino et al. 2016, NIST SP 800-30 r1 and SP 1300, NCSC (basic risk management method, Board Toolkit, shared responsibility in the cloud, Small Business Guide, Communicating clearly), Bezos 2015, Moore 2009, Wardley 2018, Kaiser 2026, GOV.UK Technology Code of Practice and Service Manual, Kulatilaka 1999, Williamson MIT SMR 1999, Luehrman HBR 1998, Nygard 2011, Flyvbjerg and Budzier HBR 2011, Penn State) are in the chapters. Chapters shared with CRO and CFO have their own sources.
 
-Verze role: 0.1.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Každý klíčový systém má vlastníka ve firmě | 5–10 systémů: k čemu, kde je pravda, kdo je vlastní, na čí jméno je účet | NCSC 2023, NIST SP 1300 | technicky-obraz-firmy |
-| 2 | Jeden člověk nebo dodavatel je riziko pro byznys | Kód, doménu, hosting a admin účty na firmu, druhý člověk, který umí nasadit | Avelino a kol. 2016 | technicky-obraz-firmy |
-| 3 | Technický dluh = jistina a úrok, řízený, ne nulový | Hlásit v Kč a dnech, splácet tam, kde se do kódu sahá | Cunningham 1992, Fowler 2009 a 2019, MIT SMR 2025 | technicky-obraz-firmy |
-| 4 | Riziko = pravděpodobnost × dopad | Nejvýš 5 rizik s vlastníkem, opatřením a termínem; „přijmout“ potvrzuje majitel | NIST SP 800-30, NCSC 2023 | technicky-obraz-firmy |
-| 5 | Kybernetická rizika patří vedení | Odpovědnost má vedení i při outsourcingu, revize aspoň dvakrát ročně | NCSC Board Toolkit | technicky-obraz-firmy |
-| 6 | Řeč byznysu, závěr první | Bez žargonu, jedna stránka, stejná struktura pokaždé | NCSC 2024 | technicky-obraz-firmy |
-| 7 | Po incidentu se mění firma, ne jen dodavatel | Data, nastavení a přístupy jsou na zákazníkovi; poučení do registru | NCSC (sdílená odpovědnost), NIST SP 1300 | technicky-obraz-firmy |
-| 8 | Nevratné pomalu, vratné rychle | Migrace, výpověď a vlastní vývoj jdou majiteli se záznamem; pilot rozhodne CPTO | Bezos 2015 | technicka-rozhodnuti |
-| 9 | Stavět jen jádro, ostatní kupovat | Co firmu neodlišuje, koupit; vlastní vývoj jen tenká vrstva odlišení | Moore 2009, Wardley 2018, Kaiser 2026 | technicka-rozhodnuti |
-| 10 | Hotový produkt nastavovat, ne upravovat | Úpravy smažou výhody a zavřou aktualizace i odchod | GOV.UK Technology Code of Practice | technicka-rozhodnuti |
-| 11 | Lhůta smlouvy je skutečný termín rozhodnutí | Počítat zpět od výpovědní lhůty, rezerva 1–2 měsíce | GOV.UK Service Manual | technicka-rozhodnuti |
-| 12 | Nestavět nad systémem, od kterého možná odejdeme | Doplňky a integrace čekají na rozhodnutí o systému, pořadí podle kritické cesty | [produkt], Penn State | technicka-rozhodnuti |
-| 13 | Počkat má hodnotu jen s novou informací | Po krocích s Úspěchem a Stopkou, ale nepropásnout lhůtu | Kulatilaka 1999, Williamson 1999, Luehrman 1998 | technicka-rozhodnuti |
-| 14 | Každé nevratné rozhodnutí má záznam | Kontext, rozhodnutí, alternativy, důsledky, jistota, kdy přezkoumat | Nygard 2011, Fowler 2026 | technicka-rozhodnuti |
-| 15 | Odhad specialisty ověřit | Úspora jen s měřením kvality a z uvolněného času; náklady s rozpětím; vždy i varianta „zůstat“ | Flyvbjerg a Budzier HBR 2011 | technicka-rozhodnuti |
-| 16 | Nezávislé čtení a jedno doporučení | Stanoviska číst zvlášť, rozpory řešit daty, majiteli jedno doporučení s Úspěchem a Stopkou | sdílené kapitoly CRO | rozpory, doporuceni-majiteli |
+| 1 | Every key system has an owner in the company | 5-10 systems: what it is for, where the truth lives, who owns it, whose name the account is under | NCSC 2023, NIST SP 1300 | technical-company-picture |
+| 2 | One person or supplier is a business risk | Code, domain, hosting and admin accounts under the company, a second person who can deploy | Avelino et al. 2016 | technical-company-picture |
+| 3 | Technical debt = principal and interest, managed, not zero | Report in CZK and days, pay it down where the code is being touched | Cunningham 1992, Fowler 2009 and 2019, MIT SMR 2025 | technical-company-picture |
+| 4 | Risk = probability × impact | At most 5 risks with an owner, a measure and a deadline; "accept" is confirmed by the owner | NIST SP 800-30, NCSC 2023 | technical-company-picture |
+| 5 | Cyber risks belong to leadership | Leadership is responsible even when outsourcing, review at least twice a year | NCSC Board Toolkit | technical-company-picture |
+| 6 | Business language, conclusion first | No jargon, one page, same structure every time | NCSC 2024 | technical-company-picture |
+| 7 | After an incident the company changes, not just the supplier | Data, settings and access are with the customer; lessons go into the register | NCSC (shared responsibility), NIST SP 1300 | technical-company-picture |
+| 8 | Irreversible slowly, reversible fast | Migration, termination and in-house development go to the owner with a record; the pilot is decided by the CPTO | Bezos 2015 | technical-decisions |
+| 9 | Build only the core, buy the rest | Buy what does not differentiate the company; in-house development only as a thin layer of differentiation | Moore 2009, Wardley 2018, Kaiser 2026 | technical-decisions |
+| 10 | Configure a finished product, don't modify it | Modifications erase the benefits and close off updates and exit | GOV.UK Technology Code of Practice | technical-decisions |
+| 11 | The contract deadline is the real decision deadline | Count back from the notice period, with a buffer of 1-2 months | GOV.UK Service Manual | technical-decisions |
+| 12 | Don't build on a system we may leave | Add-ons and integrations wait for the system decision, order by critical path | [product], Penn State | technical-decisions |
+| 13 | Waiting has value only with new information | In steps with a Success target and a Stop-loss, but don't miss the deadline | Kulatilaka 1999, Williamson 1999, Luehrman 1998 | technical-decisions |
+| 14 | Every irreversible decision has a record | Context, decision, alternatives, consequences, certainty, when to review | Nygard 2011, Fowler 2026 | technical-decisions |
+| 15 | Verify the specialist's estimate | Savings only with quality measurement and from freed-up time; costs with a range; always include the "stay" option | Flyvbjerg and Budzier HBR 2011 | technical-decisions |
+| 16 | Independent reading and one recommendation | Read positions separately, resolve conflicts with data, give the owner one recommendation with a Success target and a Stop-loss | shared CRO chapters | rozpory, owner-recommendations |
 
-## Vlastní pravidla produktu
-- Role nic nenasazuje, nekupuje ani nevypovídá; peníze majitel a CFO, právo `cfo-pravo`, procesy COO.
-- Na stránce pro majitele nejvýš 5–10 systémů a 5 rizik; test „nahradit dodavatele do 3 měsíců“.
-- Přechod systému ne ve špičce sezóny, s plánem návratu; seznam toho, co je technicky nevratné.
-- U firmy, která software prodává, je vlastní produkt jádro a staví se; účetnictví, CRM a hosting se kupují.
+## The product's own rules
+- The role deploys, buys and terminates nothing; money is for the owner and CFO, law for `cfo-legal`, processes for the COO.
+- On the owner's page at most 5-10 systems and 5 risks; test "replace a supplier within 3 months".
+- System transition not at the peak of the season, with a plan to go back; a list of what is technically irreversible.
+- For a company that sells software, its own product is the core and is built; accounting, CRM and hosting are bought.
 
-## Neověřená tvrzení 🟡
-- Moore, Dealing with Darwin (2005) a Wardleyho kniha: čerpáno z přednášky, vlákna a sekundárních shrnutí.
-- Kritická cesta jen podle univerzitního kurzu (Penn State), ne podle standardu PMI.
-- Luehrman (HBR 1998) čten jen v úvodu.
-- NÚKIB, ENISA a Orange Book necitovány (nedostupné texty); povinnosti NIS2 pro malou firmu jsou v `cpto-it`.
+## Unverified claims 🟡
+- Moore, Dealing with Darwin (2005) and Wardley's book: drawn from a lecture, a thread and secondary summaries.
+- Critical path only according to a university course (Penn State), not according to the PMI standard.
+- Luehrman (HBR 1998) read only in the introduction.
+- NÚKIB, ENISA and Orange Book not cited (texts unavailable); NIS2 obligations for a small company are in `cpto-it`.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URL and access date are in the handbook chapters.

@@ -1,10 +1,10 @@
-# Rytmus
+# Rhythm
 
-| Co | Kdy | Kanál | Kdo dostává |
+| What | When | Channel | Who receives it |
 |---|---|---|---|
-| Porada boardu | úterý, hotovo do 6:00 | | (výsledek v týdenním souhrnu) |
-| Ranní káva (standup KPI) | pracovní dny 6:00 | | majitel |
-| Týdenní souhrn | úterý 6:00 | | majitel |
-| Podklady pro porady týmu | | | |
-| Velká strategická témata | týdně na poradě, max. 2 | | majitel |
-| Měsíční souhrn učení a skóre | | | majitel |
+| Board meeting | Tuesday, done by 6:00 | | (result in the weekly summary) |
+| Morning coffee (KPI standup) | working days 6:00 | | owner |
+| Weekly summary | Tuesday 6:00 | | owner |
+| Materials for team meetings | | | |
+| Big strategic topics | weekly at the meeting, max. 2 | | owner |
+| Monthly summary of learning and score | | | owner |

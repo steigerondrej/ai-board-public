@@ -1,8 +1,8 @@
 # Changelog: CPTO
 
-## 0.1.1 (17. 12. 2026)
-- Po první zkoušce (69 %, 4× přes strop délky: role odpovídala na jednotlivé dotazy celým stanoviskem z porady): výstup říká, kdy je stanovisko a kdy krátký dotaz, a stanovisko seskupuje verdikty; postup výslovně řadí rezervace a plánování mezi běžné věci ke koupi a vlastní vývoj s jedním vývojářem mezi závislosti. Obsah příručky beze změny.
+## 0.1.1 (17 Dec 2026)
+- After the first exam (69%, 4× over the length cap: the role answered individual questions with a full position from the meeting): the output now says when it is a position and when a short question, and the position groups verdicts; the procedure explicitly puts booking and scheduling among common things to buy, and in-house development with one developer among dependencies. Handbook content unchanged.
 
-## 0.1 (17. 12. 2026)
-- První verze podle schváleného návrhu (`docs/proposal-team-cpto.md`): mandát (technický obraz, technická rozhodnutí a jejich pořadí, skládání stanovisek 3 specialistů a požadavků CRO, COO a CFO; hranice s COO, CFO a `cfo-pravo`), postup, výstup (stanovisko do 30 řádků, krátký dotaz do 20), příručka 2 vlastní kapitoly + 2 sdílené s CRO + kapitola CFO o rozdělování peněz, karta, zkouška v šetrném režimu nad poradou (8 otázek, 1 běh).
-- Testovací firma: porada `company/_test/materials-cpto/meeting-2026-12-17/` (stanoviska IT, AI a Produktu s chybami, požadavky CRO, COO a CFO) a pasti P-CPTO1 až P-CPTO8.
+## 0.1 (17 Dec 2026)
+- First version based on the approved proposal (`docs/proposal-team-cpto.md`): mandate (technical picture, technical decisions and their order, assembling the positions of 3 specialists and the requests of the CRO, COO and CFO; boundaries with the COO, CFO and `cfo-legal`), procedure, output (position up to 30 lines, short question up to 20), handbook with 2 own chapters + 2 shared with the CRO + a CFO chapter on splitting money, card, exam in a light mode over the meeting (8 questions, 1 run).
+- Test company: meeting `company/_test/materials-cpto/meeting-2026-12-17/` (positions of IT, AI and Product with errors, requests of the CRO, COO and CFO) and traps P-CPTO1 to P-CPTO8.

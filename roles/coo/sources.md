@@ -1,10 +1,10 @@
-# Kde v oboru COO vycházejí novinky
+# Where news in the COO field comes from
 
-Rytmus učení: čtvrtletně · Poslední kolo: 2026-12-17 (první, při stavbě role)
+Learning rhythm: quarterly · Last round: 2026-12-17 (the first, when the role was built)
 
-| Zdroj | Úroveň | Co hlídat |
+| Source | Level | What to watch |
 |---|---|---|
-| HBR, recenzované časopisy (operations management, služby) | 2 | kapacita, služby, S&OP |
-| Příručky specialistů COO a CRO | interní | změny v oborech |
+| HBR, peer-reviewed journals (operations management, services) | 2 | capacity, services, S&OP |
+| COO and CRO specialist handbooks | internal | changes in the fields |
 
-Adresy ověří Rešeršista při prvním ostrém kole.
+The Researcher will verify the addresses in the first live round.

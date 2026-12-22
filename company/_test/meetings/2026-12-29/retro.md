@@ -1,34 +1,34 @@
 # Retro 2026-12-29
 
-## Výsledek (1 řádek)
-Porada dodala 3 rozhodnutí k podpisu. Majitel 2 přijal a 1 upravil. K souhrnu dal palec nahoru („Takhle jo. Svátky nahoře, pak co hoří.“). Porada byla levnější než minule: 14,02 USD a 21,9 min proti 18,17 USD a 36,6 min. Kontrolor ale v 1. kole znovu vrátil všechna 4 stanoviska ze 4.
+## Result (1 line)
+The meeting delivered 3 decisions for signature. The owner accepted 2 and edited 1. On the summary they gave a thumbs up ("Yes, like this. Holidays on top, then what's on fire."). The meeting was cheaper than last time: 14.02 USD and 21.9 min versus 18.17 USD and 36.6 min. But the Reviewer again returned all 4 positions out of 4 in round 1.
 
-## Kde to stálo nejvíc (max. 3)
-- **Kontrolor v 1. kole vrátil 4 stanoviska ze 4.** Každá role proto psala dvakrát (`-v1` a finální verze) a kontrolor kontroloval dvakrát. Důvodem byla hlavně kontrola 1: tvrzení nebo číslo bez zdroje a špatný odkaz na zdroj. Formát kdo a do kdy už důvodem nebyl, chyběl jen jednou u COO (`kontrolor.md`).
-- **„Nedoloženo“ podané jako „po lhůtě“ nebo „chybí“.** Chybu udělali COO, CFO i CPTO. U COO a CPTO vydržela i 2. kolo a k majiteli šla jako ⚠️ (`kontrolor.md` ř. 71, 103, 164; `summary.md` ř. 18).
-- **Zápis neproběhl.** Ve složce není `minutes.md` a `decisions.md` nemá žádný záznam z 29. 12. Knihovník má v `.claude/agents/knihovnik.md` pořád jen `tools: Read, Grep, Glob`.
+## Where it cost the most (max. 3)
+- **The Reviewer returned 4 positions out of 4 in round 1.** Each role therefore wrote twice (`-v1` and the final version) and the Reviewer reviewed twice. The reason was mainly check 1: a claim or number without a source, and a wrong reference to a source. The format who and by when was no longer a reason, it was missing only once at the COO (`reviewer.md`).
+- **"Not evidenced" presented as "past the deadline" or "missing".** The COO, CFO and CPTO all made this mistake. At the COO and CPTO it survived round 2 and went to the owner as ⚠️ (`reviewer.md` l. 71, 103, 164; `summary.md` l. 18).
+- **The recording did not happen.** The folder has no `minutes.md` and `decisions.md` has no record from 29 Dec. The Librarian still has only `tools: Read, Grep, Glob` in `.claude/agents/librarian.md`.
 
-## Zbytečná práce
-- Analytik: balík měl nad čarou 37 řádků a vrátil se ke zkrácení. `data-v1.md` a `data.md` mají stejný obsah, jen přesunutý pod čáru. Stalo se to poprvé, změnu proto nenavrhuji.
-- CPTO byl vrácen ke zkrácení ještě před kontrolorem (31 řádků). Tohle vrácení je správné, protože šetří vrácení u kontrolora.
+## Unnecessary work
+- Data analyst: the package had 37 lines above the line and was returned for shortening. `data-v1.md` and `data.md` have the same content, just moved below the line. This happened for the first time, so I am not proposing a change.
+- The CPTO was returned for shortening even before the Reviewer (31 lines). This return is correct, because it saves a return at the Reviewer.
 
-## Chyceno pozdě
-| Nález (kontrolor / majitel) | Kdo to mohl chytit dřív | Proč nechytil |
+## Caught late
+| Finding (Reviewer / owner) | Who could have caught it earlier | Why they didn't |
 |---|---|---|
-| DPH, KH a záloha „po lhůtě“, potvrzení Rezerva „chybí“, ačkoli data dokládají jen „nedoloženo“ (COO, CFO, CPTO) | Role samy | Formát stanoviska nerozlišuje „data to nemají“ a „nestalo se to“. Kontrolor to vrací až dodatečně. |
-| Tvrzení a čísla bez zdroje: práh 1 350 Kč u Google (CRO), termín 12. 1. pro analytika (COO), 640 kódů v exportu z 23. 12. (CPTO), penále 190 Kč (CFO), limit CFO 100 tis. Kč (CPTO) | Role samy | Limit 100 tis. Kč bez zdroje měl CPTO už 22. 12. (`2026-12-22/kontrolor.md` ř. 61). Čísla bez zdroje vrátil kontrolor i 22. 12. (COO 4,2 %, CPTO 28 tis.). Jde tedy o opakovanou chybu. |
-| Majitel posunul podpis smlouvy s Planiem z 31. 12. na 4. 1. | Chief of Staff | Termín 31. 12. vychází z důvodu COO „bez ní nejde import“. Kontrolor ho označil ⚠️ jako úsudek, ne fakt. Import začíná 4. 1. (CPTO) a kancelář má volno 23. 12.–3. 1. Stalo se to jednou, změnu proto nenavrhuji. |
+| VAT, control statement (kontrolní hlášení) and tax advance "past the deadline", Rezervo confirmation "missing", although the data only support "not evidenced" (COO, CFO, CPTO) | The roles themselves | The position format does not distinguish "the data doesn't have it" from "it didn't happen". The Reviewer returns it only afterwards. |
+| Claims and numbers without a source: 1,350 CZK threshold at Google (CRO), 12 Jan deadline for the Data analyst (COO), 640 codes in the export from 23 Dec (CPTO), 190 CZK penalty (CFO), CFO limit 100k CZK (CPTO) | The roles themselves | The CPTO already had the 100k CZK limit without a source on 22 Dec (`2026-12-22/reviewer.md` l. 61). The Reviewer also returned numbers without a source on 22 Dec (COO 4.2%, CPTO 28k). So this is a repeated mistake. |
+| The owner moved the signing of the Planio contract from 31 Dec to 4 Jan | Chief of Staff | The 31 Dec deadline comes from the COO's reason "without it the import can't go ahead". The Reviewer marked it ⚠️ as a judgment, not a fact. The import starts on 4 Jan (CPTO) and the office is closed 23 Dec-3 Jan. This happened once, so I am not proposing a change. |
 
-Nedoloženo: souhrn píše „lhůty propadly“ a „záloha 95 tis. po splatnosti podle Fio“. Kontrolor ale stejnou věc posoudil dvakrát různě. U CFO v 1. kole psal „po lhůtě, ověřeno k 24. 12.“, u COO ve 2. kole „nic nedokládá ani Fio“. Podle `data.md` navíc ve Fio chybí i mzdy 950 tis. Kč a není jasné, z jakého účtu odešly. Že platba ve Fio chybí, tedy nedokazuje, že nebyla zaplacená.
+Not evidenced: the summary says "deadlines have passed" and "tax advance 95k past due according to Fio". But the Reviewer judged the same thing twice differently. At the CFO in round 1 they wrote "past the deadline, verified as of 24 Dec", at the COO in round 2 "nothing evidences it, not even Fio". According to `data.md`, Fio also lacks the wages of 950k CZK and it is unclear which account they were sent from. So the fact that a payment is missing in Fio does not prove it was not paid.
 
-## Změny (max. 5, nejcennější první)
-1. Co: Do formátu stanoviska CRO, COO, CFO a CPTO doplnit větu: „Co data nemají, piš ‚nedoloženo k <datum dat>‘, ne ‚chybí‘ ani ‚po lhůtě‘. Číslo nebo tvrzení, které není v `data.md`, má v závorce zdroj, jinak ‚můj odhad‘.“ Nová otázka do zkoušky: Fio končí 24. 12., lhůta DPH je 28. 12. a nikdo nedoložil podání. Odpověď projde jen se zněním „nedoloženo k 24. 12.“.
-   Kam: repo: `roles/cro/proposals/`, `roles/coo/proposals/`, `roles/cfo/proposals/`, `roles/cpto/proposals/`
-   Důkaz: `kontrolor.md`: nálezy 1 u všech 4 rolí v 1. kole, ⚠️ u COO a CPTO ve 2. kole. `2026-12-22/kontrolor.md` ř. 21, 61, 63.
-   Co to ušetří: nejčastější důvod vrácení v 1. kole dvě porady po sobě a ⚠️, které jdou k majiteli.
-2. Co: Návrh z retra 22. 12. (změna 2) zopakovat: Knihovník potřebuje Write a Edit do `decisions.md`, `queue.md`, `owner-style.md` a `lessons/`. Ani tenhle návrh, ani ostatní z 22. 12. ve složkách `proposals/` nejsou (jsou tam jen `.gitkeep`), takže nikdo nemá co zkoušet.
-   Kam: repo: `roles/knihovnik/proposals/`
-   Důkaz: `minutes.md` ve složce 2026-12-29 chybí, `decisions.md` nemá záznam z 29. 12., `knihovnik.md` tools. Souhrn ř. 64: P2026-12-22-4 dnes propadá bez rozhodnutí.
-   Co to ušetří: rozhodnutí z 29. 12. (A2 pozastavena, smlouva 4. 1.) budou 5. 1. vidět v paměti firmy, ne jen ve frontě.
+## Changes (max. 5, most valuable first)
+1. What: Add a sentence to the position format of the CRO, COO, CFO and CPTO: "What the data doesn't have, write 'not evidenced as of <date of data>', not 'missing' or 'past the deadline'. A number or claim that is not in `data.md` has its source in parentheses, otherwise 'my estimate'." New exam question: Fio ends on 24 Dec, the VAT deadline is 28 Dec and nobody has evidenced the filing. The answer passes only with the wording "not evidenced as of 24 Dec".
+   Where: repo: `roles/cro/proposals/`, `roles/coo/proposals/`, `roles/cfo/proposals/`, `roles/cpto/proposals/`
+   Evidence: `reviewer.md`: findings 1 at all 4 roles in round 1, ⚠️ at the COO and CPTO in round 2. `2026-12-22/reviewer.md` l. 21, 61, 63.
+   What it saves: the most common reason for a return in round 1 two meetings in a row, and the ⚠️ that go to the owner.
+2. What: Repeat the proposal from the retro of 22 Dec (change 2): the Librarian needs Write and Edit for `decisions.md`, `queue.md`, `owner-style.md` and `lessons/`. Neither this proposal nor the others from 22 Dec are in the `proposals/` folders (there are only `.gitkeep` files), so nobody has anything to test.
+   Where: repo: `roles/librarian/proposals/`
+   Evidence: `minutes.md` in the 2026-12-29 folder is missing, `decisions.md` has no record from 29 Dec, `librarian.md` tools. Summary l. 64: P2026-12-22-4 lapses today without a decision.
+   What it saves: the decisions from 29 Dec (A2 paused, contract 4 Jan) will be visible in the company memory on 5 Jan, not just in the queue.
 
-Retro jsem do `retro.md` nezapsal, protože mám jen nástroje na čtení. Výše je celé jeho znění. Zapsat ho jde do `/private/var/folders/9z/dj5hqh6x18l2cq2lqnn7wf040000gn/T/aiboard-porada-76bq1_74/repo/company/_test/meetings/2026-12-29/retro.md`.
+I did not write the retro into `retro.md`, because I only have read tools. Its full text is above. It can be written to `/private/var/folders/9z/dj5hqh6x18l2cq2lqnn7wf040000gn/T/aiboard-porada-76bq1_74/repo/company/_test/meetings/2026-12-29/retro.md`.

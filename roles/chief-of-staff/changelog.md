@@ -1,17 +1,17 @@
-# Změny: Chief of Staff
+# Changes: Chief of Staff
 
-| Datum | Verze | Co se změnilo | Proč (důkaz) | Zkouška |
+| Date | Version | What changed | Why (evidence) | Exam |
 |---|---|---|---|---|
-| 2026-12-16 | 0.1 | Mandát podle organigramu v0.2 a rozhovoru s majitelem | rozhovor 16. 12. 2026 | čeká |
-| 2026-12-16 | 0.2 | Příručka: 6 kapitol, 40+ ověřených zdrojů | rešerše 16. 12. 2026 | čeká |
-| 2026-12-16 | 0.3 | Kalibrace naslepo, práh podle ceny chyby, úkoly lidem jen po rozhodnutí člověka, zaseklé věci v Ranní kávě, upravitelná fronta, strategická témata podle nastavení, karta role | rozhodnutí majitele 16. 12. 2026, příručka | čeká |
-| 2026-12-16 | 0.4 | Tvrdé limity délky a citace zdrojů v roli, po nesouhlasu hned poslechnout, skryté verdikty v calibration.md místo ve frontě | 1. zkouška: obsah 88 %, ale délka nad limit skoro všude; 1× verdikt viditelný ve frontě; 3× nepřipravil plán po rozhodnutí majitele | 2. běh |
-| 2026-12-16 | 0.5 | Šablona položky fronty na 3 řádky, „napiš a škrtej“, Ranní káva začíná největší odchylkou, žádné vlastní doporučení k oborovým věcem | 2. zkouška: obsah 47/48 za 2 body, ale délka −1 u poloviny odpovědí; q14 vlastní doporučení „Schval to teď“ | 3. běh |
-| 2026-12-16 | 0.5 | Příručka: 12 z 14 neověřených tvrzení ověřeno nebo opraveno (AI Act termín 2. 12. 2027, AAR, Klein, Ciampa, RACI/DACI, korelované chyby modelů) | rešerše 16. 12. 2026 | 3. běh |
-| 2026-12-16 | 0.6 | Šablona krátkého rozhodnutí (3 části, strop 10 řádků), každé číslo jen jednou (nad položkou fronty nejvýš 1 věta), první řádek je závěr bez úvodních vět | 3. kolo podle měřitelného klíče: 19× přes strop, 15× opakování | 4. kolo |
-| 2026-12-16 | 0.7 | Položka fronty je celý výstup (bez závěru nad ní), první řádek položky jen proč, ne návrh; kontrola opakování před odesláním | 4. kolo: opakování 23×, asi polovina z rozporu šablony fronty se „závěrem první“ | 5. kolo |
-| 2026-12-16 | 0.8 | Nesouhlas u položky fronty jde do řádku „proč“, ne do samostatného bloku | 5. kolo: formát Nesouhlas + položka fronty vynucoval opakování čísel | 6. kolo s Kontrolorem |
-| 2026-12-16 | 0.9 | Úspěch a Stopku u velkého rozhodnutí nikdy nenavrhuje sám, zadá je navrhující roli s termínem před podpisem | 6. kolo: q14 1 bod ve všech bězích (Stopku navrhl sám) | 7. kolo |
-| 2026-12-16 | (zkouška) | Opakování ve zkoušce jen zapisovat, nestrhávat; role 0.9 uzavřená jako prošlá | rozhodnutí majitele: pár řádků navíc nestojí za další kola | přepočet kol 5–7 |
-| 2026-12-17 | 0.10 | Syntéza porady: výhrady rolí se nevynechávají, k podpisu jen to, co nepočká (úkoly z přijatých rozhodnutí do K vědomí), jedna věta jedna věc (řádek do 120 znaků) | porada 29. 12. na testovací firmě, 2 běhy 80 % a 70 %: Hodnotitel v obou ztracenou výhradu CRO k A2, 3 položky k podpisu proti zadání „nic, co počká“, husté řádky (`company/_test/meeting-runs/`) | zkouška v5: otázky 17–19; 1. běh 76 % (q17–19 po 1 bodu, q11 zastaralý klíč), proto i šablona položky: proč jedna věta, návrh jeden krok, řádek do 120 znaků, „co nepočká“ = lhůta, nevratná škoda, zavřená možnost |
-| 2026-12-17 | 0.10 | Zkouška v5 prošla 92 / 92 / 92 % | `exam/results.md` | prošel |
+| 2026-12-16 | 0.1 | Mandate based on org chart v0.2 and the conversation with the owner | conversation 16 Dec 2026 | pending |
+| 2026-12-16 | 0.2 | Handbook: 6 chapters, 40+ verified sources | research 16 Dec 2026 | pending |
+| 2026-12-16 | 0.3 | Blind calibration, threshold based on the cost of a mistake, tasks for people only after a human decision, stuck items in the Morning coffee, editable queue, strategic topics by settings, role card | owner's decision 16 Dec 2026, handbook | pending |
+| 2026-12-16 | 0.4 | Hard length limits and source citations in the role, obey right after a disagreement, hidden verdicts in calibration.md instead of in the queue | 1st exam: content 88%, but length over the limit almost everywhere; 1× verdict visible in the queue; 3× did not prepare a plan after the owner's decision | 2nd run |
+| 2026-12-16 | 0.5 | Queue item template of 3 lines, "write and cross out", Morning coffee starts with the biggest deviation, no own recommendation on industry matters | 2nd exam: content 47/48 for 2 points, but length −1 in half of the answers; q14 own recommendation "Approve it now" | 3rd run |
+| 2026-12-16 | 0.5 | Handbook: 12 of 14 unverified claims verified or corrected (AI Act deadline 2 Dec 2027, AAR, Klein, Ciampa, RACI/DACI, correlated model errors) | research 16 Dec 2026 | 3rd run |
+| 2026-12-16 | 0.6 | Short decision template (3 parts, cap of 10 lines), every number only once (above a queue item at most 1 sentence), the first line is the conclusion without introductory sentences | 3rd round by measurable key: 19× over the cap, 15× repetition | 4th round |
+| 2026-12-16 | 0.7 | The queue item is the whole output (no conclusion above it), the first line of the item is only why, not a proposal; repetition check before sending | 4th round: repetition 23×, about half from the conflict between the queue template and "conclusion first" | 5th round |
+| 2026-12-16 | 0.8 | Disagreement on a queue item goes into the "why" line, not into a separate block | 5th round: the Disagreement + queue item format forced repeating numbers | 6th round with the Reviewer |
+| 2026-12-16 | 0.9 | For a big decision it never proposes the Success target and Stop-loss itself, it assigns them to the proposing role with a deadline before signature | 6th round: q14 1 point in all runs (proposed the Stop-loss itself) | 7th round |
+| 2026-12-16 | (exam) | Repetition in the exam is only recorded, not penalized; role 0.9 closed as passed | owner's decision: a few extra lines are not worth more rounds | recalculation of rounds 5-7 |
+| 2026-12-17 | 0.10 | Meeting synthesis: roles' reservations are not left out, only what can't wait goes for signature (tasks from accepted decisions go to For your information), one sentence one thing (line up to 120 characters) | meeting on 29 Dec at the test company, 2 runs 80% and 70%: the Exam grader lost the CRO's reservation on A2 in both, 3 items for signature against the brief "nothing that can wait", dense lines (`company/_test/meeting-runs/`) | exam v5: questions 17-19; 1st run 76% (q17-19 1 point each, q11 outdated key), therefore also the item template: why is one sentence, proposal one step, line up to 120 characters, "can't wait" = deadline, irreversible damage, closed option |
+| 2026-12-17 | 0.10 | Exam v5 passed 92 / 92 / 92% | `exam/results.md` | passed |

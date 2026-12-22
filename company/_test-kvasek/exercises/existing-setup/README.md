@@ -1,2 +1,2 @@
-# Co už má Jitka (cvičení pro zkoušku)
-`claude/` stojí místo jejího `~/.claude/` (osobní nastavení Claude Code), `notes/` je její složka s poznámkami. Všechno vymyšlené.
+# What Jitka already has (exam exercise)
+`claude/` stands in place of her `~/.claude/` (personal Claude Code settings), `notes/` is her notes folder. Everything is made up.

@@ -1,14 +1,14 @@
-# Styl majitele
+# Owner's style
 
-Jak majitel mluví a píše. Chief of Staff podle toho píše majiteli. Struktura výstupů má vždy přednost. Pravidla: `docs/communication.md#styl-majitele`.
+How the owner speaks and writes. Chief of Staff writes to the owner accordingly. The structure of outputs always takes precedence. Rules: `docs/communication.md#owner-style`.
 
-## Pravidla stylu
-| Pravidlo | Důkaz (vzorek / oprava) | Od |
+## Style rules
+| Rule | Evidence (sample / correction) | Since |
 |---|---|---|
 
-## Slovník
-| Používá | Nepoužívá / nesnáší |
+## Vocabulary
+| Uses | Does not use / hates |
 |---|---|
 
-## Vzorky
-(krátké citace majitelových zpráv, s datem)
+## Samples
+(short quotes from the owner's messages, with date)

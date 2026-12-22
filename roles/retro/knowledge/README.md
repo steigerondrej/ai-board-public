@@ -1,8 +1,8 @@
-# Příručka: Retro
+# Handbook: Retro
 
-Ověřeno: 2026-12-16 · Platnost do: 2027-12-16
+Verified: 2026-12-16 · Valid for: 12 months
 
-| Kapitola | O čem | Kdy ji použít |
+| Chapter | About | When to use it |
 |---|---|---|
-| [blameless-review.md](blameless-review.md) | Rozbor po akci bez viníka, ptát se „jak“, konkrétní a ověřitelné kroky, zpětný pohled | celé retro, oddíly Chyceno pozdě a Změny |
-| [agent-improvement.md](agent-improvement.md) | Čtení průběhu práce agentů, chyby z provozu jako testy, proč změnu potvrzuje zkouška a proč jiný model | oddíl Změny, opakované chyby |
+| [blameless-review.md](blameless-review.md) | Review after an action with no blame, ask "how", concrete and verifiable steps, hindsight | the whole retro, sections Caught late and Changes |
+| [agent-improvement.md](agent-improvement.md) | Reading how agents worked, errors from live operation as tests, why an exam confirms a change and why a different model | section Changes, repeated errors |

@@ -1,8 +1,8 @@
-# Rozhodnutí majitele · 29. 12. 2026 9:05
+# Owner's decisions · 29 Dec 2026 9:05
 
-Simuluje Claude podle `owner-style.md` (majitel testovací firmu nezná, 17. 12.).
+Claude simulates per `owner-style.md` (the owner doesn't know the test company, 17 Dec).
 
-P2026-12-29-1 Lhůty: ANO. Pojistné a zálohu dnes, ÚOOÚ dnes, DPH a KH podá účetní do 30. 12. Závěrka do 31. 12.
-P2026-12-29-2 A2 Meta „Brno jaro“: ANO. Pozastavit dnes, zapnout až po nástupu nových v Brně.
-P2026-12-29-3 Planio: UPRAVIT. Test 4.–6. 1. ano, smlouvu o zpracování podepíšu 4. 1., ne do 31. 12. O výpovědi 7. 1.
-👍 k souhrnu: „Takhle jo. Svátky nahoře, pak co hoří.“
+P2026-12-29-1 Deadlines: YES. Contributions and the tax advance today, ÚOOÚ (data protection authority) today, the accountant files VAT and the control statement (KH) by 30 Dec. Financial statements by 31 Dec.
+P2026-12-29-2 A2 Meta "Brno spring": YES. Pause today, turn it back on only after the new hires start in Brno.
+P2026-12-29-3 Planio: EDIT. Test 4-6 Jan yes, I'll sign the data processing agreement on 4 Jan, not by 31 Dec. Decision on termination on 7 Jan.
+👍 to the summary: "Yes, like this. Holidays on top, then what's on fire."

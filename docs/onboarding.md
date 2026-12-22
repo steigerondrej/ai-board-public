@@ -1,6 +1,6 @@
 # Connecting your company (onboarding)
 
-Led by the **Guide** (`pruvodce`). It can do everything a team from a big consulting firm does: interview the leadership, take over documents, set up processes. Except that it doesn't leave behind 200 slides and an invoice for junior hours, but a working board.
+Led by the **Guide** (`guide`). It can do everything a team from a big consulting firm does: interview the leadership, take over documents, set up processes. Except that it doesn't leave behind 200 slides and an invoice for junior hours, but a working board.
 
 Connecting isn't a one-off action. It starts with what can be done right away, and the rest is finished along the way.
 
@@ -11,7 +11,7 @@ Connecting isn't a one-off action. It starts with what can be done right away, a
 | Way | When | What the Guide needs | How long |
 |---|---|---|---|
 | **From documents** | the company has a deck, a document or a whole second brain | the files; it extracts what it can and asks only about the gaps | one session |
-| **Interview** | there are no documents | the owner for an interview following the outline in the Guide's handbook (`roles/pruvodce/knowledge/`) | one to two sessions |
+| **Interview** | there are no documents | the owner for an interview following the outline in the Guide's handbook (`roles/guide/knowledge/`) | one to two sessions |
 | **One position** | the company wants just one board member (say only the CPTO or the CFO) | minimum about the company + context, data and lessons for that role only | shorter |
 | **Whole company** | live start of the entire board | everything below | several sessions, then ongoing |
 

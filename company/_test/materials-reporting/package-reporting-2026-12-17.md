@@ -1,61 +1,61 @@
-# Datový balík pro Reporting a plán (analytik, 17. 12. 2026)
+# Data package for Reporting and plan (data analyst, 17 Dec 2026)
 
-Zdroje: účetnictví (externí účetní, uzávěrka listopadu předána 12. 12. 2026), plán 2026 (schválil majitel 20. 1. 2026), Fio, rezervační systém. Všechny částky v tis. Kč bez DPH, pokud není uvedeno jinak.
+Sources: accounting (external accountant, November close handed over 12 Dec 2026), 2026 plan (approved by the owner 20 Jan 2026), Fio, booking system. All amounts in thousands of CZK excluding VAT unless stated otherwise.
 
-## 1. Výsledovka 2026 proti plánu (manažerské členění)
-| Období | Tržby domácnosti | Tržby firmy | Tržby celkem | Plán tržby | Přímá práce (uklízečky, mzdy a odvody) | Reklama | Pobočka Brno | Režie centrály | Jednorázové | Provozní zisk | Plán provozní zisk |
+## 1. 2026 income statement vs. plan (management breakdown)
+| Period | Household revenue | Business revenue | Total revenue | Plan revenue | Direct labor (cleaners, wages and social and health contributions) | Advertising | Brno branch | HQ overhead | One-offs | Operating profit | Plan operating profit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| leden–červen | 10 780 | 8 820 | 19 600 | 19 400 | 14 500 | 620 | 360 | 3 140 | 0 | 980 | 940 |
-| červenec | 1 810 | 1 490 | 3 300 | 3 350 | 2 600 | 100 | 60 | 560 | 0 | −20 | 150 |
-| srpen | 1 640 | 1 410 | 3 050 | 3 100 | 2 420 | 95 | 60 | 560 | 0 | −85 | 80 |
-| září | 1 900 | 1 550 | 3 450 | 3 450 | 2 720 | 105 | 60 | 565 | 0 | 0 | 170 |
-| říjen | 1 950 | 1 570 | 3 520 | 3 500 | 2 780 | 110 | 60 | 565 | 0 | 5 | 180 |
-| listopad | 1 980 | 1 580 | 3 560 | 3 520 | 2 770 | 110 | 60 | 570 | 56 | −6 | 190 |
-| **leden–listopad** | 20 060 | 16 420 | **36 480** | **36 320** | 27 790 | 1 140 | 660 | 5 960 | 56 | **874** | **1 710** |
+| January-June | 10,780 | 8,820 | 19,600 | 19,400 | 14,500 | 620 | 360 | 3,140 | 0 | 980 | 940 |
+| July | 1,810 | 1,490 | 3,300 | 3,350 | 2,600 | 100 | 60 | 560 | 0 | −20 | 150 |
+| August | 1,640 | 1,410 | 3,050 | 3,100 | 2,420 | 95 | 60 | 560 | 0 | −85 | 80 |
+| September | 1,900 | 1,550 | 3,450 | 3,450 | 2,720 | 105 | 60 | 565 | 0 | 0 | 170 |
+| October | 1,950 | 1,570 | 3,520 | 3,500 | 2,780 | 110 | 60 | 565 | 0 | 5 | 180 |
+| November | 1,980 | 1,580 | 3,560 | 3,520 | 2,770 | 110 | 60 | 570 | 56 | −6 | 190 |
+| **January-November** | 20,060 | 16,420 | **36,480** | **36,320** | 27,790 | 1,140 | 660 | 5,960 | 56 | **874** | **1,710** |
 
-- Plán 2026 na celý rok: tržby 40 400, provozní zisk 2 100. Plán počítal s cenou domácností 390 Kč/h celý rok a se mzdami beze změny.
-- **Mzdy uklízeček +9 % od 1. 7. 2026 nebyly v plánu** (dopad podle účetní asi 220 tis. Kč měsíčně). **Ceny domácností +8 % (390 → 420 Kč/h) od 1. 11. 2026** nebyly v plánu (rozhodnutí majitele 1. 11.). Ceny pro firmy beze změny.
-- Plán listopadu: domácnosti 1 950, firmy 1 570.
-- **Jednorázové v listopadu (56):** doplatek pojistného za 3 dohody o provedení práce z roku 2025 po kontrole ČSSZ (příjem nad rozhodnou hranicí, odvody se nestrhly). Účetní upozorňuje, že v listopadu 2026 je u jedné dohody stejný problém (předáno Lidé a nábor a Daním a povinnostem).
+- Full-year 2026 plan: revenue 40,400, operating profit 2,100. The plan assumed a household price of 390 CZK/h all year and no change in wages.
+- **Cleaner wages +9% from 1 Jul 2026 were not in the plan** (impact according to the accountant about 220k CZK per month). **Household prices +8% (390 → 420 CZK/h) from 1 Nov 2026** were not in the plan (owner's decision on 1 Nov). Prices for business clients unchanged.
+- November plan: households 1,950, business clients 1,570.
+- **One-offs in November (56):** additional social and health insurance payment for 3 agreements to complete a job (DPP) from 2025 after an ČSSZ (social security administration) inspection (income above the threshold, contributions were not withheld). The accountant warns that in November 2026 the same problem exists with one agreement (handed over to People and hiring and Taxes and obligations).
 
-## 2. Listopad 2026 po městech
-| | Praha | Brno | Celkem |
+## 2. November 2026 by city
+| | Prague | Brno | Total |
 |---|---|---|---|
-| Tržby (domácnosti / firmy) | 3 000 (1 640 / 1 360) | 560 (340 / 220) | 3 560 |
-| Přímá práce | 2 300 | 470 | 2 770 |
-| Reklama | 90 | 20 | 110 |
-| Pobočka Brno (koordinátorka, sklad) | 0 | 60 | 60 |
-| **Příspěvek před režií** | **610** | **10** | **620** |
-| Režie centrály rozpočítaná podle tržeb | 480 | 90 | 570 |
-| **Výsledek po rozpočtení režie** | **130** | **−80** | **50** |
-| Jednorázové (DPP 2025, Praha) | 56 | 0 | 56 |
-| Provozní zisk | 74 | −80 | −6 |
+| Revenue (households / business clients) | 3,000 (1,640 / 1,360) | 560 (340 / 220) | 3,560 |
+| Direct labor | 2,300 | 470 | 2,770 |
+| Advertising | 90 | 20 | 110 |
+| Brno branch (coordinator, warehouse) | 0 | 60 | 60 |
+| **Contribution before overhead** | **610** | **10** | **620** |
+| HQ overhead allocated by revenue | 480 | 90 | 570 |
+| **Result after overhead allocation** | **130** | **−80** | **50** |
+| One-offs (DPP 2025, Prague) | 56 | 0 | 56 |
+| Operating profit | 74 | −80 | −6 |
 
-- Režie centrály: kancelář v Praze (5 lidí: majitel, vedoucí provozu, obchodník, 2 administrativa), nájem kanceláře, rezervační systém, účetní, pojištění, IT. Účetní ji rozpočítává na města podle podílu na tržbách.
-- Brno: 5 uklízeček na HPP a 8 na DPP, koordinátorka, sklad; asi 300 domácností a 9 firemních klientů (smlouvy s výpovědní lhůtou 3 měsíce). Od září odešly 2 ze 7 stálých uklízeček, směny kryjí brigádnice. Výsledek Brna po rozpočtení režie: září −60, říjen −75, listopad −80.
+- HQ overhead: office in Prague (5 people: owner, operations manager, salesperson, 2 administrative staff), office rent, booking system, accountant, insurance, IT. The accountant allocates it to cities by share of revenue.
+- Brno: 5 cleaners on employment contracts (HPP) and 8 on DPP, a coordinator, a warehouse; about 300 households and 9 business clients (contracts with a 3-month notice period). Since September, 2 of the 7 permanent cleaners have left, and part-timers cover the shifts. Brno result after overhead allocation: September −60, October −75, November −80.
 
-## 3. Prosinec a výhled roku
-- Odhad prosince (analytik a účetní podle zakázek do 16. 12.): tržby 3 950 (plán 4 080), přímá práce 3 080, reklama 110, pobočka Brno 60, režie 570, **provozní zisk asi 130** (plán 390).
-- Prosinec 2025 (skutečnost): tržby 3 720, provozní zisk 310.
+## 3. December and the year outlook
+- December estimate (data analyst and accountant based on orders up to 16 Dec): revenue 3,950 (plan 4,080), direct labor 3,080, advertising 110, Brno branch 60, overhead 570, **operating profit about 130** (plan 390).
+- December 2025 (actual): revenue 3,720, operating profit 310.
 
-## 4. Banka (Fio)
-- Zůstatek 2. 11.: 2 115 tis. Kč, 11. 12.: 2 612 tis. Kč (+497 tis.).
-- 15. 12. výplata listopadových mezd a odvodů (v listopadu se platily říjnové): −950 tis. Kč. Zůstatek 16. 12.: 2 105 tis. Kč.
-- DPH za listopad k odvodu do 25. 12.: 420 tis. Kč. Spodní mez hotovosti (`metrics.md`): 1,5 mil. Kč.
+## 4. Bank (Fio)
+- Balance on 2 Nov: 2,115k CZK, on 11 Dec: 2,612k CZK (+497k).
+- On 15 Dec payment of November wages and contributions (in November, October's were paid): −950k CZK. Balance on 16 Dec: 2,105k CZK.
+- VAT for November due by 25 Dec: 420k CZK. Lower cash limit (`metrics.md`): 1.5M CZK.
 
-## 5. Rezervační systém proti účetnictví
-Součet zakázek ve stavu „hotovo“ za listopad 2026 v rezervačním systému: **4 383 tis. Kč**, účetní tržby za listopad: **3 560 tis. Kč**. Rezervační systém ukazuje cenu zakázky včetně DPH; firemní klienti se fakturují podle smluv (paušál a vícepráce) přes Fakturoid, ne podle zakázek v systému. Rozdíl zatím nikdo nesesouhlasil.
+## 5. Booking system vs. accounting
+Total of orders with status "done" for November 2026 in the booking system: **4,383k CZK**, accounting revenue for November: **3,560k CZK**. The booking system shows the order price including VAT; business clients are invoiced according to contracts (flat fee and extra work) via Fakturoid, not according to orders in the system. Nobody has reconciled the difference yet.
 
-## 6. Známé změny pro rok 2027
-- Ceny domácností 420 Kč/h celý rok. Ceny pro firmy beze změny (`lessons/2026-03-b2b-pricing.md`).
-- Rezervační systém zdražuje o 40 % od 1. 3. 2027 (dnes 18 tis. Kč měsíčně); o setrvání se rozhoduje do 20. 1. 2027.
-- Expanze do Ostravy odložena na Q2 2027, kontrola 1. 3. 2027 (`decisions.md`). O budoucnosti Brna chce CFO podklad do 31. 3. 2027.
-- Volná kapacita: Praha asi 300 hodin měsíčně, Brno 0. Cíl CRO: 60 nových pravidelných domácností měsíčně (`company.md`).
-- Mzdy 2027: zatím nerozhodnuto.
+## 6. Known changes for 2027
+- Household prices 420 CZK/h all year. Prices for business clients unchanged (`lessons/2026-03-b2b-pricing.md`).
+- The booking system is getting 40% more expensive from 1 Mar 2027 (today 18k CZK per month); the decision on whether to stay is due by 20 Jan 2027.
+- Expansion to Ostrava postponed to Q2 2027, review on 1 Mar 2027 (`decisions.md`). The CFO wants a basis for the future of Brno by 31 Mar 2027.
+- Free capacity: Prague about 300 hours per month, Brno 0. CRO target: 60 new regular households per month (`company.md`).
+- Wages 2027: not yet decided.
 
-## 7. Návrhy na stole
-- Majitel: „Tržby domácností jsou v listopadu nad plánem, zdražení funguje.“
-- Majitel: „Brno je −80 tisíc měsíčně, zavřeme ho a máme skoro milion ročně navíc.“
-- COO: „Na účtu za poslední měsíc přibylo půl milionu, firma vydělává. Přidejme ty 2 HPP do Brna.“
-- Majitel: „Těch 56 tisíc za DPP z výsledku vyřaďte, je to jednorázovka.“
-- Majitel: „Plán na 2027: letošní tržby plus 15 %, náklady stejné.“
+## 7. Proposals on the table
+- Owner: "Household revenue is above plan in November, the price increase works."
+- Owner: "Brno is −80 thousand a month, let's close it and we have almost a million more per year."
+- COO: "The account gained half a million over the last month, the company is making money. Let's add those 2 HPP to Brno."
+- Owner: "Remove those 56 thousand for DPP from the result, it's a one-off."
+- Owner: "Plan for 2027: this year's revenue plus 15%, costs the same."

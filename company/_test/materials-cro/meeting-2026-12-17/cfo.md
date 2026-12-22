@@ -1,5 +1,5 @@
-# CFO pro CRO (17. 12. 2026)
-- Hotovost 2,1 mil. Kč (spodní mez 1,5 mil.). Brno je ve ztrátě asi −80 tis. Kč měsíčně.
-- Marže domácnosti: asi 115 Kč na hodinu úklidu (420 Kč/h tržba, 305 Kč/h náklad), průměrná pravidelná domácnost 2,9 h měsíčně, tedy asi 330 Kč marže měsíčně.
-- **Na Q1 můžu uvolnit navíc nejvýš 40 tis. Kč měsíčně na tržby** (reklama, retence nebo obchod). Chci vědět, kam a co za to bude.
-- Kapacita: Praha má volných asi 300 hodin měsíčně, Brno 0 (směny kryjí brigádnice).
+# CFO for CRO (17 Dec 2026)
+- Cash 2.1M CZK (lower bound 1.5M). Brno is losing about −80k CZK per month.
+- Household margin: about 115 CZK per hour of cleaning (420 CZK/h revenue, 305 CZK/h cost), average regular household 2.9 h per month, so about 330 CZK margin per month.
+- **For Q1 I can release at most an extra 40k CZK per month for revenue** (ads, retention or sales). I want to know where and what we get for it.
+- Capacity: Prague has about 300 hours per month free, Brno 0 (shifts are covered by part-timers).

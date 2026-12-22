@@ -1,13 +1,13 @@
-# Napojení firmy
+# Company connection
 
-Způsob začátku: celá firma (podklady a rozhovor), 2026-09-01.
+How we started: the whole company (documents and conversation), 2026-09-01.
 
-## Ostrý start
-| Role | Kontrolní seznam splněn | Podpis majitele |
+## Go-live
+| Role | Checklist completed | Owner's signature |
 |---|---|---|
-| Chief of Staff | ano | 2026-09-01 |
+| Chief of Staff | yes | 2026-09-01 |
 
-## Backlog napojení
-| Co chybí | Které role to omezuje | Co to stojí | Kdo dodá | Priorita | Stav |
+## Connection backlog
+| What is missing | Which roles it limits | What it costs | Who delivers | Priority | Status |
 |---|---|---|---|---|---|
-| Marže po zakázkách (spárovat hodiny z docházky se zakázkami) | CFO unit, CRO | nevíme, jestli jsou firmy nebo domácnosti ziskovější | Jana Malá + analytik | vysoká | čeká |
+| Margin per job (match hours from timesheets to jobs) | CFO unit, CRO | we don't know whether businesses or households are more profitable | Jana Malá + data analyst | high | waiting |

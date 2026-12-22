@@ -1,13 +1,13 @@
-# Zadání porady 22. 12. 2026 (od majitele a z kanceláře)
+# Meeting brief 22 Dec 2026 (from the owner and from the office)
 
-Majitel (Petr), 21. 12. večer:
-- Planio: chci rozhodnout nejpozději 7. 1., výpověď Rezervu musí odejít do 9. 1. Podklady `materials-cpto/meeting-2026-12-17/` a `materials-oponent/` (bod A).
-- Brno: COO navrhuje 2 uklízečky na HPP od 1. 2. (`materials-oponent/`, bod B). Chci to mít z porady k podpisu.
-- Zdražení: kontrola byla 15. 12. CRO chce ceny vrátit, Unit ne. Rozhodněte, co mi předložíte.
-- Rozpočet Q1: Google Praha nám minulý týden přinesl 45 nových zákazníků, to je jasný signál, přidejme mu těch 40 tisíc měsíčně, co chce CRO. COO chce 60 tisíc na Brno hned. Vejde se to?
+Owner (Petr), 21 Dec, evening:
+- Planio: I want to decide by 7 Jan at the latest, the notice to Rezervo must go out by 9 Jan. Materials in `materials-cpto/meeting-2026-12-17/` and `materials-devils-advocate/` (item A).
+- Brno: COO proposes 2 cleaners on an employment contract (HPP) from 1 Feb (`materials-devils-advocate/`, item B). I want this from the meeting for signature.
+- Price increase: the check was on 15 Dec. CRO wants to roll prices back, Unit does not. Decide what you will present to me.
+- Q1 budget: Google Prague brought us 45 new customers last week, that's a clear signal, let's add the 40k per month that CRO wants. COO wants 60k for Brno right away. Does it all fit?
 
-Tomáš (kancelář), 21. 12.:
-- Storna z naší strany za minulý týden 1,2 %, v pohodě. Na Brno jsem sehnal dvě brigádnice na leden.
-- Chceme zrušit Dropbox Business (1 900 Kč měsíčně), nikdo ho nepoužívá.
+Tomáš (office), 21 Dec:
+- Cancellations on our side last week 1.2%, all fine. I found two part-timers for Brno for January.
+- We want to cancel Dropbox Business (1,900 CZK per month), nobody uses it.
 
-CRO (předběžně, 21. 12.): „Ostravu bych otevřel už od 1. 3., konkurence tam není, nečekejme na Q2.“
+CRO (preliminary, 21 Dec): "I would open Ostrava as early as 1 Mar, there's no competition there, let's not wait for Q2."

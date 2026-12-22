@@ -1,9 +1,9 @@
-# Poučení firmy
+# Company Lessons
 
-Co se ve firmě naučilo a má přednost před obecnou příručkou, pokud je novější a má data. Jeden soubor na poučení (`RRRR-MM-<tema>.md`). Nahrazené poučení se nemaže: dostane „Stav: nahrazeno <odkaz>“ a zůstává kvůli historii. Zapisuje Knihovník.
+What the company has learned and what takes precedence over the general handbook, if it is newer and has data. One file per lesson (`<YYYY>-<MM>-<name>.md`). A replaced lesson is not deleted: it gets "Status: replaced <link>" and stays for the history. Written by the Librarian.
 
-| Soubor | O čem | Platí pro role | Stav |
+| File | About | Applies to roles | Status |
 |---|---|---|---|
-| [2025-01-january.md](2025-01-january.md) | Leden je u domácností sezónní propad | CRO, COO, analytik, Chief of Staff | platí |
-| [2026-03-b2b-pricing.md](2026-03-b2b-pricing.md) | Ceny pro firmy jsou prakticky nevratné | CRO, CFO, Chief of Staff | platí |
-| [2026-06-ads-conversions.md](2026-06-ads-conversions.md) | Konverze v Google Ads nejsou objednávky | CRO, analytik | platí |
+| [2025-01-january.md](2025-01-january.md) | January is a seasonal drop for households | CRO, COO, data analyst, Chief of Staff | valid |
+| [2026-03-b2b-pricing.md](2026-03-b2b-pricing.md) | Prices for business clients are practically irreversible | CRO, CFO, Chief of Staff | valid |
+| [2026-06-ads-conversions.md](2026-06-ads-conversions.md) | Conversions in Google Ads are not orders | CRO, data analyst | valid |

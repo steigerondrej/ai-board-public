@@ -1,68 +1,68 @@
-# Marže a plné náklady práce
-Ověřeno: 2026-12-17 · Platnost: do 2026-12-31 nebo do další změny sazeb (hodnoty pro 2027 jsou uvedené zvlášť, od 2027-01-01 platí ty) · Zdroje: [1]–[12]
-Kontext: Malá servisní firma, kde hlavní náklad je práce lidí v terénu (HPP a DPP), prodává se hodina u zákazníka. Kapitola říká, jak spočítat příspěvek na hodinu, zakázku a zákazníka a kolik doopravdy stojí hodina práce u zákazníka v ČR. Sazby a hranice jsou pro rok 2026, nejde o mzdové poradenství ani výpočet konkrétní výplaty.
+# Margin and full labor cost
+Verified: 2026-12-17 · Valid for: until 2026-12-31 or the next change of rates (values for 2027 are listed separately, those apply from 2027-01-01) · Sources: [1]-[12]
+Context: A small service company where the main cost is the work of people in the field (employment contract (HPP) and agreement to complete a job (DPP)), and what is sold is an hour at the customer's. The chapter explains how to calculate contribution per hour, per job and per customer, and what an hour of work at the customer's really costs in the Czech Republic. Rates and thresholds are for 2026. It is not wage consulting or a calculation of a specific paycheck.
 
-## Pravidla a postupy
-### Příspěvek na úhradu na jednotku
-- Příspěvek na jednotku = cena − variabilní náklady na jednotku; poměr příspěvku = příspěvek / cena; celkový příspěvek = příspěvek na jednotku × počet jednotek [1].
-- Každá služba (domácnost, firma, mimořádný úklid) má vlastní příspěvek na jednotku [1]. Jednotka u nás: hodina u zákazníka, zakázka (návštěva), zákazník za měsíc [produkt].
-- Variabilní náklad se mění úměrně s objemem, fixní zůstává v celku stejný v relevantním rozsahu; fixní náklad na jednotku klesá s objemem [2]. Smíšený náklad = fixní část + sazba × objem [2].
-- Skokový náklad: stojí, dokud se nepřekročí kapacita, pak skočí (další člověk, další auto) [2].
-- V práci náročných firmách bývají náklady na práci variabilní; pevný plat je ale fixní náklad [1][2]. U nás: DPP placená po hodinách se chová variabilně, HPP s pevnou mzdou je v krátkém období fixní a variabilní je jen přesčas [2] [produkt].
-### Plné náklady práce zaměstnavatele (2026)
-- Sociální pojistné placené zaměstnavatelem: **24,8 %** z vyměřovacího základu (důchodové 21,5 %, nemocenské 2,1 %, státní politika zaměstnanosti 1,2 %) [3][6]. Zaměstnanec platí navíc ze své hrubé mzdy 7,1 % [3].
-- Zdravotní pojistné: 13,5 % z vyměřovacího základu, zaměstnavatel hradí dvě třetiny (**9 %**), zaměstnanci se srazí třetina (4,5 %); zaokrouhluje se na celé koruny nahoru [4][5].
-- Dohromady zaměstnavatel platí navíc **33,8 %** z hrubé mzdy (výpočet [produkt]).
-- Vyměřovací základ = úhrn příjmů zúčtovaných v souvislosti se zaměstnáním, tedy i odměny a prémie [3][4].
-- Minimální vyměřovací základ pro zdravotní pojištění je minimální mzda [4]: v roce 2026 **22 400 Kč** měsíčně, 134,40 Kč za hodinu [12]. Když je příjem nižší, rozdíl doplácí zaměstnanec, ledaže jde o překážky na straně zaměstnavatele, pak ho platí zaměstnavatel [4].
-- Strop sociálního pojistného 2026: maximální vyměřovací základ 2 350 416 Kč ročně [6]. U uklízeček nehraje roli [produkt].
-- Náhrada mzdy při nemoci: prvních 14 kalendářních dnů platí zaměstnavatel, 60 % průměrného výdělku [10]. Je to náklad bez práce u zákazníka [produkt].
-- Zákonné pojištění odpovědnosti zaměstnavatele za pracovní úrazy je další malý procentní náklad 🟡 z obecné znalosti, neověřeno.
-### DPP: limit hodin a pojistné
-- DPP: nejvýš **300 hodin v kalendářním roce** u téhož zaměstnavatele, sčítají se všechny DPP s ním v daném roce [10].
-- Pojistné z DPP se platí, jen když započitatelný příjem v měsíci dosáhne rozhodné částky: **2026: 12 000 Kč** (25 % průměrné mzdy 48 967 Kč, zaokrouhleno dolů na pětistovky) [6][8][9]. Příjmy z více DPP u jednoho zaměstnavatele se sčítají, u různých zaměstnavatelů ne [8][9].
-- Pod hranicí se pojistné neodvádí; při jejím dosažení se platí z **celého** příjmu, ne jen z části nad hranicí [8]. Režim „oznámených dohod“ byl od 2025 zrušen [8].
-- Dovolená u DPP: nárok vzniká, když dohoda trvá aspoň 4 týdny (28 dní) a člověk odpracuje aspoň 80 hodin; počítá se s fiktivní týdenní dobou 20 hodin [10][11]. Za plný rok to dělá 80 hodin [11], tj. zhruba **7,7 %** k odpracovaným hodinám (80 / 1 040) (výpočet [produkt]).
-- Příklad: DPP za 180 Kč/h, 60 h v měsíci = 10 800 Kč, pojistné 0, náklad 180 Kč/h. Při 70 h = 12 600 Kč se platí 33,8 % z celé částky (4 259 Kč), náklad 241 Kč/h. Deset hodin navíc stojí firmu 6 059 Kč, tj. 606 Kč za hodinu (výpočet [produkt]).
-- **2027** (vyhlášeno): sazby beze změny 24,8 % a 9 % [7]; rozhodná částka DPP **12 500 Kč** [7]; průměrná mzda 51 663 Kč [7]; minimální mzda **24 900 Kč** měsíčně, 148,30 Kč za hodinu [12].
-### Placené hodiny proti hodinám u zákazníka
-- Náklad hodiny u zákazníka = roční plný náklad pracovníka / prodané hodiny u zákazníka, ne hrubá mzda / placené hodiny [produkt].
-- Mezi placenými a prodanými hodinami ubírá: dovolená (nejméně 4 týdny ročně [10]), svátky, nemoc, přejezdy mezi zakázkami, prostoje mezi zakázkami, storna na poslední chvíli, školení [produkt].
-- Příklad HPP: hrubá mzda 30 000 Kč, plný náklad 40 140 Kč měsíčně, 481 680 Kč ročně. Placených 2 080 h, minus dovolená 160 h, svátky 80 h, nemoc 40 h = 1 800 h odpracovaných; přejezdy a prostoje 20 % → **1 440 h u zákazníka**. Náklad hodiny u zákazníka **335 Kč**, ne 173 Kč (hrubá / placená hodina). Zjednodušeno, mzda 12 × plná (výpočet [produkt]).
-### Bonus a odměna
-- Bonus je příjem ze zaměstnání, takže je ve vyměřovacím základu a zaměstnavatel z něj platí 33,8 % navíc [3][4]: bonus 1 000 Kč stojí firmu 1 338 Kč (výpočet [produkt]).
-- U DPP může bonus přehoupnout měsíční příjem přes 12 000 Kč a pojistné se pak platí z celé měsíční odměny, ne jen z bonusu [8] (výpočet [produkt]).
+## Rules and procedures
+### Contribution margin per unit
+- Contribution per unit = price − variable costs per unit; contribution ratio = contribution / price; total contribution = contribution per unit × number of units [1].
+- Each service (households, business clients, extra cleaning) has its own contribution per unit [1]. Our unit: an hour at the customer's, a job (visit), a customer per month [product].
+- A variable cost changes in proportion to volume, a fixed cost stays the same overall within the relevant range; fixed cost per unit falls as volume rises [2]. A mixed cost = fixed part + rate × volume [2].
+- A step cost: stays flat until capacity is exceeded, then jumps (another person, another car) [2].
+- In labor-intensive companies, labor costs tend to be variable; a fixed salary, however, is a fixed cost [1][2]. For us: a DPP paid by the hour behaves as variable, an HPP with a fixed wage is fixed in the short term and only overtime is variable [2] [product].
+### Full employer labor cost (2026)
+- Social security contributions paid by the employer: **24.8%** of the assessment base (pension 21.5%, sickness 2.1%, state employment policy 1.2%) [3][6]. The employee pays an additional 7.1% of their gross wage [3].
+- Health insurance: 13.5% of the assessment base, the employer pays two thirds (**9%**), one third (4.5%) is deducted from the employee; rounded up to whole crowns [4][5].
+- Altogether the employer pays **33.8%** on top of the gross wage (calculation [product]).
+- Assessment base = the total of income accounted in connection with the employment, so including rewards and bonuses [3][4].
+- The minimum assessment base for health insurance is the minimum wage [4]: in 2026 **22,400 CZK** per month, 134.40 CZK per hour [12]. If the income is lower, the employee pays the difference, unless it is due to obstacles on the employer's side, in which case the employer pays it [4].
+- Cap on social security contributions 2026: maximum assessment base 2,350,416 CZK per year [6]. It does not matter for cleaners [product].
+- Wage compensation during sickness: the employer pays for the first 14 calendar days, 60% of average earnings [10]. It is a cost with no work at the customer's [product].
+- Statutory employer's liability insurance for work accidents is another small percentage cost 🟡 from general knowledge, unverified.
+### DPP: hour limit and contributions
+- DPP: at most **300 hours per calendar year** with the same employer, all DPPs with them in that year are added together [10].
+- Contributions on a DPP are paid only when the countable income in the month reaches the decisive amount: **2026: 12,000 CZK** (25% of the average wage of 48,967 CZK, rounded down to the nearest multiple of five hundred) [6][8][9]. Income from several DPPs with one employer is added together, with different employers it is not [8][9].
+- Below the threshold no contributions are paid; once it is reached, they are paid on the **whole** income, not just the part above the threshold [8]. The regime of "notified agreements" was abolished from 2025 [8].
+- Vacation on a DPP: the entitlement arises when the agreement lasts at least 4 weeks (28 days) and the person works at least 80 hours; a notional weekly time of 20 hours is used [10][11]. For a full year that makes 80 hours [11], i.e. roughly **7.7%** on top of hours worked (80 / 1,040) (calculation [product]).
+- Example: a DPP at 180 CZK/h, 60 h in the month = 10,800 CZK, contributions 0, cost 180 CZK/h. At 70 h = 12,600 CZK, 33.8% is paid on the whole amount (4,259 CZK), cost 241 CZK/h. Ten extra hours cost the company 6,059 CZK, i.e. 606 CZK per hour (calculation [product]).
+- **2027** (announced): rates unchanged at 24.8% and 9% [7]; DPP decisive amount **12,500 CZK** [7]; average wage 51,663 CZK [7]; minimum wage **24,900 CZK** per month, 148.30 CZK per hour [12].
+### Paid hours vs. hours at the customer's
+- Cost of an hour at the customer's = annual full cost of the worker / hours sold at the customer's, not gross wage / paid hours [product].
+- What sits between paid and sold hours: vacation (at least 4 weeks a year [10]), holidays, sickness, travel between jobs, downtime between jobs, last-minute cancellations, training [product].
+- HPP example: gross wage 30,000 CZK, full cost 40,140 CZK per month, 481,680 CZK per year. Paid 2,080 h, minus vacation 160 h, holidays 80 h, sickness 40 h = 1,800 h worked; travel and downtime 20% → **1,440 h at the customer's**. Cost of an hour at the customer's **335 CZK**, not 173 CZK (gross / paid hour). Simplified, wage 12 × full (calculation [product]).
+### Bonus and reward
+- A bonus is employment income, so it is in the assessment base and the employer pays 33.8% on top of it [3][4]: a bonus of 1,000 CZK costs the company 1,338 CZK (calculation [product]).
+- On a DPP a bonus can push the monthly income over 12,000 CZK, and contributions are then paid on the whole monthly reward, not just on the bonus [8] (calculation [product]).
 
-## Jak to Unit economics a ceny používá
-- Příspěvek počítá vždy na hodinu u zákazníka a navíc na zakázku a na zákazníka za měsíc, aby byly vidět přejezdy a krátké zakázky [1] [produkt].
-- Náklad práce bere jako plný: hrubá mzda + 24,8 % + 9 %, u DPP podle toho, zda je člověk v měsíci nad rozhodnou částkou [3][4][8].
-- Do nákladu hodiny započítá neprodané placené hodiny podle skutečných dat firmy (docházka proti fakturovaným hodinám); bez dat použije předpoklad a napíše ho [produkt].
-- U DPP hlídá limit 300 hodin a hranici 12 000 Kč (2027: 12 500 Kč) a ukáže, kolik stojí hodina těsně nad ní [6][7][8][10].
-- Sazby bere s rokem platnosti; po 1. 1. přepne na hodnoty nového roku [6][7].
-- Nic nezapisuje, mzdy ani ceny nemění, jen počítá a ukazuje předpoklady.
+## How Unit economics and pricing uses this
+- It always calculates contribution per hour at the customer's, and also per job and per customer per month, so that travel and short jobs are visible [1] [product].
+- It takes labor cost as full: gross wage + 24.8% + 9%, for a DPP depending on whether the person is above the decisive amount in the month [3][4][8].
+- In the cost of an hour it includes unsold paid hours based on the company's actual data (attendance vs. invoiced hours); without data it uses an assumption and states it [product].
+- For a DPP it watches the 300-hour limit and the 12,000 CZK threshold (2027: 12,500 CZK) and shows what an hour just above it costs [6][7][8][10].
+- It takes rates with their year of validity; after 1 Jan it switches to the values of the new year [6][7].
+- It writes nothing, changes no wages or prices, it only calculates and shows the assumptions.
 
-## Časté chyby
-- Brát jako náklad hodiny hrubou mzdu bez pojistného zaměstnavatele [3][4].
-- Uvádět pojistné zaměstnavatele 34 % nebo 34,8 %: v letech 2026 i 2027 je to 24,8 % + 9 % = 33,8 % [3][6][7].
-- Dělit mzdu placenými hodinami místo hodin u zákazníka [produkt].
-- Myslet si, že se z DPP platí pojistné jen z části nad hranicí: platí se z celé částky [8].
-- Používat v roce 2026 starou hranici DPP: 11 500 Kč platila v roce 2025 [8][9], dřív 10 000 Kč 🟡 z obecné znalosti, neověřeno; pro 2026 platí 12 000 Kč [6].
-- Sčítat příjmy z DPP u různých zaměstnavatelů [8][9].
-- Zapomenout, že DPP má nárok na dovolenou (od 80 odpracovaných hodin) [11].
-- Přičíst k bonusu jen bonus, bez pojistného [3][4].
-- Počítat limit DPP 300 hodin měsíčně nebo „na dohodu“: je za kalendářní rok u téhož zaměstnavatele [10].
-- Brát mzdy HPP jako variabilní a čekat, že klesnou s odpadlou zakázkou [2] [produkt].
+## Common mistakes
+- Taking the gross wage as the cost of an hour, without the employer's contributions [3][4].
+- Stating the employer's contributions as 34% or 34.8%: in both 2026 and 2027 it is 24.8% + 9% = 33.8% [3][6][7].
+- Dividing the wage by paid hours instead of hours at the customer's [product].
+- Thinking that contributions on a DPP are paid only on the part above the threshold: they are paid on the whole amount [8].
+- Using the old DPP threshold in 2026: 11,500 CZK applied in 2025 [8][9], earlier 10,000 CZK 🟡 from general knowledge, unverified; for 2026 it is 12,000 CZK [6].
+- Adding up DPP income from different employers [8][9].
+- Forgetting that a DPP carries a vacation entitlement (from 80 hours worked) [11].
+- Adding only the bonus to the bonus, without contributions [3][4].
+- Counting the DPP limit of 300 hours per month or "per agreement": it is per calendar year with the same employer [10].
+- Treating HPP wages as variable and expecting them to fall when a job drops out [2] [product].
 
-## Zdroje
-[1] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 3.1 Explain Contribution Margin and Calculate Contribution Margin per Unit, Contribution Margin Ratio, and Total Contribution Margin, 2019, https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin, staženo 2026-12-17
-[2] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 2.2 Identify and Apply Basic Cost Behavior Patterns, 2019, https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns, staženo 2026-12-17
-[3] Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti, § 5 odst. 1 a § 7 odst. 1, aktuální znění, https://www.zakonyprolidi.cz/cs/1992-589, staženo 2026-12-17
-[4] Zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění, § 2 odst. 1 a § 3, aktuální znění, https://www.zakonyprolidi.cz/cs/1992-592, staženo 2026-12-17
-[5] VZP ČR, Výpočet pojistného (zaměstnavatel), 2026, https://www.vzp.cz/platci/informace/zamestnavatel/vymerovaci-zaklad-a-vypocet-pojistneho/vypocet-pojistneho, staženo 2026-12-17
-[6] ČSSZ, Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2026, 2025, https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2026, staženo 2026-12-17
-[7] ČSSZ, Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027, 2026-12-09, https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027, staženo 2026-12-17
-[8] ČSSZ, Dohody o provedení práce: pravidla pro účast na pojištění od 1. 1. 2025, 2025, https://www.cssz.gov.cz/web/cz/-/dohody-o-provedeni-prace-pravidla-pro-ucast-na-pojisteni-od-1-1-2025, staženo 2026-12-17
-[9] VZP ČR, Dohody o provedení práce (zaměstnavatel), 2026, https://www.vzp.cz/platci/informace/zamestnavatel/dohody-o-provedeni-prace, staženo 2026-12-17
-[10] Zákon č. 262/2006 Sb., zákoník práce, § 75, § 77 odst. 8, § 192, § 212 a § 213, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-262, staženo 2026-12-17
-[11] MPSV, Příručka pro personální agendu a odměňování zaměstnanců, X.1 Dovolená za kalendářní rok a její poměrná část, 2026, https://ppropo.mpsv.cz/X1Dovolenazakalendarnirokajejipo, staženo 2026-12-17
-[12] MPSV, Příručka pro personální agendu a odměňování zaměstnanců, XVIII.1 Minimální mzda (sdělení MPSV č. 356/2025 Sb. a č. 171/2026 Sb.), 2026, https://ppropo.mpsv.cz/xviii1minimalnimzdaanejnizsiurov, staženo 2026-12-17
+## Sources
+[1] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 3.1 Explain Contribution Margin and Calculate Contribution Margin per Unit, Contribution Margin Ratio, and Total Contribution Margin, 2019, https://openstax.org/books/principles-managerial-accounting/pages/3-1-explain-contribution-margin-and-calculate-contribution-margin-per-unit-contribution-margin-ratio-and-total-contribution-margin, accessed 2026-12-17
+[2] M. Franklin, P. Graybeal, D. Cooper (OpenStax, Rice University), Principles of Accounting, Volume 2: Managerial Accounting, 2.2 Identify and Apply Basic Cost Behavior Patterns, 2019, https://openstax.org/books/principles-managerial-accounting/pages/2-2-identify-and-apply-basic-cost-behavior-patterns, accessed 2026-12-17
+[3] Zákon č. 589/1992 Sb., o pojistném na sociální zabezpečení a příspěvku na státní politiku zaměstnanosti, § 5 odst. 1 a § 7 odst. 1, aktuální znění, https://www.zakonyprolidi.cz/cs/1992-589, accessed 2026-12-17
+[4] Zákon č. 592/1992 Sb., o pojistném na veřejné zdravotní pojištění, § 2 odst. 1 a § 3, aktuální znění, https://www.zakonyprolidi.cz/cs/1992-592, accessed 2026-12-17
+[5] VZP ČR, Výpočet pojistného (zaměstnavatel), 2026, https://www.vzp.cz/platci/informace/zamestnavatel/vymerovaci-zaklad-a-vypocet-pojistneho/vypocet-pojistneho, accessed 2026-12-17
+[6] ČSSZ, Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2026, 2025, https://www.cssz.gov.cz/web/cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2026, accessed 2026-12-17
+[7] ČSSZ, Přehled nejdůležitějších údajů pro sociální zabezpečení v roce 2027, 2026-12-09, https://www.cssz.gov.cz/-/prehled-nejdulezitejsich-udaju-pro-socialni-zabezpeceni-v-roce-2027, accessed 2026-12-17
+[8] ČSSZ, Dohody o provedení práce: pravidla pro účast na pojištění od 1. 1. 2025, 2025, https://www.cssz.gov.cz/web/cz/-/dohody-o-provedeni-prace-pravidla-pro-ucast-na-pojisteni-od-1-1-2025, accessed 2026-12-17
+[9] VZP ČR, Dohody o provedení práce (zaměstnavatel), 2026, https://www.vzp.cz/platci/informace/zamestnavatel/dohody-o-provedeni-prace, accessed 2026-12-17
+[10] Zákon č. 262/2006 Sb., zákoník práce, § 75, § 77 odst. 8, § 192, § 212 a § 213, aktuální znění, https://www.zakonyprolidi.cz/cs/2006-262, accessed 2026-12-17
+[11] MPSV, Příručka pro personální agendu a odměňování zaměstnanců, X.1 Dovolená za kalendářní rok a její poměrná část, 2026, https://ppropo.mpsv.cz/X1Dovolenazakalendarnirokajejipo, accessed 2026-12-17
+[12] MPSV, Příručka pro personální agendu a odměňování zaměstnanců, XVIII.1 Minimální mzda (sdělení MPSV č. 356/2025 Sb. a č. 171/2026 Sb.), 2026, https://ppropo.mpsv.cz/xviii1minimalnimzdaanejnizsiurov, accessed 2026-12-17

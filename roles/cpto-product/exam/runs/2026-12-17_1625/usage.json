@@ -1,0 +1,16 @@
+{
+ "answers": {
+  "input": 215490,
+  "input_from_cache": 581103,
+  "output": 44737,
+  "usd": 2.7345526,
+  "calls": 8
+ },
+ "grading": {
+  "input": 164902,
+  "input_from_cache": 153043,
+  "output": 8293,
+  "usd": 1.5155566,
+  "calls": 8
+ }
+}

@@ -1,33 +1,33 @@
-# Napojení firmy
+# Company connection
 
-Postup: `docs/onboarding.md`. Způsob začátku: z podkladů / rozhovor / jedna pozice / celá firma.
+Procedure: `docs/onboarding.md`. Way to start: from materials / interview / one position / whole company.
 
-## Co už máš
-| # | Položka (cesta) | Co dělá | Kryje se s | Návrh | Rozhodnutí majitele | Stav |
+## What you already have
+| # | Item (path) | What it does | Overlaps with | Proposal | Owner's decision | Status |
 |---|---|---|---|---|---|---|
 
-## Rozhovor
-Odpovědi majitele během napojení, hned jak padnou (nová session z nich naváže).
+## Interview
+The owner's answers during connection, as soon as they come (a new session picks up from them).
 
-| Datum | Otázka | Odpověď (slovy majitele) | Zapsáno do |
+| Date | Question | Answer (in the owner's words) | Recorded in |
 |---|---|---|---|
 
-## Rozpracováno
-Návrhy souborů, které čekají na potvrzení majitele.
+## In progress
+Drafts of files waiting for the owner's confirmation.
 
-| Co | Kam | Čeká na |
+| What | Where | Waiting for |
 |---|---|---|
 
-## Ostrý start
-| Role | Kontrolní seznam splněn | Podpis majitele (datum) |
+## Go-live
+| Role | Checklist completed | Owner's signature (date) |
 |---|---|---|
 
-## Backlog napojení
-| Co chybí | Které role to omezuje | Co to stojí | Kdo dodá | Priorita | Stav |
+## Connection backlog
+| What is missing | Which roles it limits | What it costs | Who provides it | Priority | Status |
 |---|---|---|---|---|---|
 
-## Předání Chief of Staff
-Podmínky: ostrý start podepsaný, 2 porady za sebou bez kritického nálezu kontrolora, majitel aspoň jednou rozhodl přes frontu.
+## Handover to Chief of Staff
+Conditions: go-live signed, 2 meetings in a row without a critical finding from the Reviewer, the owner decided through the queue at least once.
 
-| Datum | Co je nastavené | 3 nejdůležitější položky backlogu | Otevřené otázky | Styl majitele (pro owner-style.md) |
+| Date | What is set up | 3 most important backlog items | Open questions | Owner's style (for owner-style.md) |
 |---|---|---|---|---|

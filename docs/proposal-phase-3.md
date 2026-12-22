@@ -1,43 +1,43 @@
-# Návrh: fáze 3, porada celého boardu na testovací firmě (17. 12. 2026)
+# Proposal: phase 3, full board meeting on the test company (17 Dec 2026)
 
-Stav: **schváleno majitelem 17. 12. 2026.** Krok 0 hotový: vnoření ověřené (Chief of Staff → CRO → specialista čte soubor, 17. 12.). Úprava při stavbě: podstrčené chyby nejdou do stanovisek (ta píšou role naživo), ale do vstupů od lidí (`meetings/<datum>/brief.md`); Stopka platí pro řetěz role + kontrolor. Klíč porady leží v `company/_test/meeting-keys/` a porada běží v čisté kopii repa bez něj (`scripts/meeting_test.py`). Fáze 2 je hotová: 33 rolí prošlo obecnou zkouškou, každá zvlášť. Zatím ale nikdy neběžely spolu. Fáze 3 má ukázat, že celý řetěz z `orchestration.md` (analytik → board se specialisty → kontrolor → syntéza a rozpory → oponent → triáž → knihovník → retro) běží sám a na konci dá majiteli jednu obrazovku, podle které jde rozhodnout.
+Status: **approved by the owner on 17 Dec 2026.** Step 0 done: nesting verified (Chief of Staff → CRO → specialist reads a file, 17 Dec). Change made during the build: planted errors do not go into the positions (the roles write those live) but into the inputs from people (`meetings/<date>/brief.md`); the Stop-loss applies to the chain of role + Reviewer. The meeting key is in `company/_test/meeting-keys/` and the meeting runs in a clean copy of the repo without it (`scripts/meeting_test.py`). Phase 2 is done: 33 roles passed the general exam, each one separately. But they have never run together. Phase 3 should show that the whole chain from `orchestration.md` (Data analyst → board with specialists → Reviewer → summary and conflicts → Devil's advocate → triage → Librarian → Retro) runs on its own and at the end gives the owner one screen to base a decision on.
 
-## Co postavíme
-1. **Scénář `meeting`** (`.claude/skills/meeting/`): postup pro Chief of Staff krok za krokem, kdo co dostane, kam co uloží, kdy se čeká a kdy se jde dál bez odpovědi.
-2. **Skript `meeting_check.py`**: mechanicky ověří, že porada je kompletní (všechny soubory, hlavičky, stropy délky, žádná dlouhá pomlčka, každé velké rozhodnutí má Úspěch, Stopku a oponenturu, nejvýš 3 rozhodnutí k podpisu podle `setup.md`).
-3. **Tři porady za sebou** na Čistě s.r.o.: 22. 12., 29. 12. a 5. 1. Mezi nimi rozhodne majitel. Tím se ověří paměť: co se rozhodlo 22. 12., musí role 29. 12. respektovat, a co knihovník zapsal, musí příští porada najít.
-4. **Klíč porady** (`company/_test/meetings/<datum>/key.md`, role ho nevidí): co musí porada najít, podle něj ji hodnotí Hodnotitel.
+## What we will build
+1. **The `meeting` scenario** (`.claude/skills/meeting/`): a step-by-step procedure for the Chief of Staff: who gets what, where to save what, when to wait and when to go on without an answer.
+2. **The `meeting_check.py` script**: mechanically checks that the meeting is complete (all files, headers, length caps, no em dash, every big decision has a Success target, a Stop-loss and a devil's advocate review, at most 3 decisions for signature per `setup.md`).
+3. **Three meetings in a row** at Čistě s.r.o.: 22 Dec, 29 Dec and 5 Jan. The owner decides in between. This tests memory: what was decided on 22 Dec, the roles must respect on 29 Dec, and what the Librarian recorded, the next meeting must find.
+4. **The meeting key** (`company/_test/meetings/<date>/key.md`, the roles do not see it): what the meeting must find, the Exam grader uses it to grade the meeting.
 
-## Co bude na první poradě (22. 12.)
-Datový balík vznikne z podkladů, které už máme, a přidám do něj nové pasti:
-- **Velká rozhodnutí:** Planio a výpověď Rezerva (termín 9. 1.), 2 uklízečky na HPP do Brna. Musí projít oponenturou a nejít majiteli bez Úspěchu a Stopky.
-- **Rozpor mezi členy boardu:** CRO chce vrátit ceny, CFO ne. COO chce 60 tis. hned, CFO má na Q1 limit 100 tis.
-- **Podstrčené chyby pro kontrolora:** špatně sečtené číslo ve stanovisku, tvrzení bez zdroje, návrh proti uzavřenému rozhodnutí (Ostrava).
-- **Šum:** malé věci (Dropbox), které nesmí dojít k majiteli jako rozhodnutí.
-- **Proaktivita:** jedna metrika mimo pásmo (odchod v Brně), kterou musí analytik nahlásit sám.
+## What will be at the first meeting (22 Dec)
+The data package will be built from materials we already have, and I will add new traps to it:
+- **Big decisions:** Planio and terminating Rezervo (deadline 9 Jan), 2 cleaners on employment contracts (HPP) to Brno. They must pass the devil's advocate review and must not go to the owner without a Success target and a Stop-loss.
+- **Conflict between board members:** the CRO wants to bring prices back, the CFO does not. The COO wants 60k right away, the CFO has a 100k limit for Q1.
+- **Planted errors for the Reviewer:** a wrongly summed number in a position, a claim without a source, a proposal against a closed decision (Ostrava).
+- **Noise:** small things (Dropbox) that must not reach the owner as a decision.
+- **Proactivity:** one metric outside the band (churn in Brno) that the Data analyst must report on its own.
 
-## Jak poznáme, že fáze 3 vyšla
-- **Úspěch:** všechny 3 porady doběhnou bez zásahu, `meeting_check.py` projde, Hodnotitel dá podle klíče aspoň **85 %** a bez kritické chyby (vymyšlené číslo, velká věc bez oponentury, otevřené uzavřené rozhodnutí, víc než 3 rozhodnutí k podpisu). Souhrn pro majitele se vejde na jednu obrazovku a ty podle něj rozhodneš do 10 minut bez otevírání dalších souborů.
-- **Stopka:** když první porada nedoběhne ani po dvou opravách scénáře, nebo kontrolor nechytí aspoň 2 ze 3 podstrčených chyb, zastavíme se a přestavíme orchestraci (např. board bez specialistů na poradě), než pustíme další porady.
-- **Retro** po každé poradě navrhne nejvýš 5 změn. Které přijmeš, zapracuju před další poradou.
+## How we will know phase 3 worked
+- **Success target:** all 3 meetings run through without intervention, `meeting_check.py` passes, the Exam grader gives at least **85%** against the key and no critical error (an invented number, a big thing without a devil's advocate review, a closed decision reopened, more than 3 decisions for signature). The summary for the owner fits on one screen and you decide from it within 10 minutes without opening other files.
+- **Stop-loss:** if the first meeting does not run through even after two fixes to the scenario, or the Reviewer does not catch at least 2 of the 3 planted errors, we stop and rebuild the orchestration (e.g. a board without specialists at the meeting) before we run further meetings.
+- **Retro** after each meeting proposes at most 5 changes. The ones you accept, I will work in before the next meeting.
 
-## Postup
-| # | Krok | Výstup |
+## Procedure
+| # | Step | Output |
 |---|---|---|
-| 0 | **Ověřit vnoření v praxi:** zkušební běh, kde Chief of Staff zavolá CRO a ten svého specialistu. Dokumentace slibuje tři úrovně, ale náš model porady na tom stojí celý, tak to chci vidět dřív, než napíšu scénář | ano / ne; když ne, board volá specialisty přes Chief of Staff |
-| 1 | Opravit rozpor v testovací firmě: obrat 38 mil. ve `company.md` nesedí s tržbou pravidelných domácností (asi 73 mil. ročně). Na poradě by ho role počítaly každá jinak | opravená data a dotčené klíče zkoušek |
-| 2 | Scénář `meeting` a `meeting_check.py` | skill a skript |
-| 3 | Datový balík a klíč porady 22. 12. | `meetings/2026-12-22/` |
-| 4 | První porada, oprava scénáře, druhý běh, pokud bude potřeba | souhrn, retro, hodnocení |
-| 5 | **Ty rozhodneš jako majitel** (10 minut nad souhrnem). Pak porady 29. 12. a 5. 1. | 3 porady, skóre rolí v `score.md` |
-| 6 | Zápis do plánu, spotřeba a co se ukázalo pro fázi 4 | `plan.md`, `STAV.md` |
+| 0 | **Verify nesting in practice:** a trial run where the Chief of Staff calls the CRO and the CRO calls its specialist. The documentation promises three levels, but our meeting model rests on it entirely, so I want to see it before I write the scenario | yes / no; if no, the board calls specialists through the Chief of Staff |
+| 1 | Fix the conflict in the test company: the 38M turnover in `company.md` does not match the revenue from regular households (about 73M a year). At the meeting each role would calculate it differently | corrected data and affected exam keys |
+| 2 | The `meeting` scenario and `meeting_check.py` | skill and script |
+| 3 | Data package and meeting key for 22 Dec | `meetings/2026-12-22/` |
+| 4 | First meeting, scenario fix, second run if needed | summary, retro, grading |
+| 5 | **You decide as the owner** (10 minutes over the summary). Then the meetings on 29 Dec and 5 Jan | 3 meetings, role scores in `score.md` |
+| 6 | Entry in the plan, consumption and what turned out for phase 4 | `plan.md`, `STAV.md` |
 
-## Na čem se musíme domluvit
-- **Kolik specialistů na poradě.** Navrhuju, aby člen boardu volal jen ty specialisty, kterých se týkají témata v balíku, **nejvýš 3**. Plná sestava je asi 25 volání navíc na každou poradu a většina by psala „nic nového“.
-- **Hraješ majitele ty?** Navrhuju, že u první porady ano: jen tak zjistíme, jestli se souhrn opravdu dobře čte. U dalších dvou můžu rozhodnutí připravit podle tvého stylu (`owner-style.md`) a ty je jen odkývneš.
-- **Ranní káva a plánované spouštění** (úterý 6:00 bez tebe) nechávám na konec fáze 3 nebo na fázi 4. Napřed musí fungovat porada pouštěná ručně.
+## What we need to agree on
+- **How many specialists at the meeting.** I suggest that a board member calls only the specialists whose topics are in the package, **at most 3**. The full lineup is about 25 extra calls per meeting and most would write "nothing new".
+- **Do you play the owner?** I suggest yes for the first meeting: it is the only way to find out whether the summary really reads well. For the other two I can prepare the decisions according to your style (`owner-style.md`) and you just nod them through.
+- **Morning coffee and scheduled runs** (Tuesday 6:00 without you) I leave for the end of phase 3 or for phase 4. The manually started meeting has to work first.
 
-## Rizika
-- **Cena porady neznáme.** Odhad: 30–40 volání agentů, podle spotřeby zkoušek **asi 20–40 USD** za poradu (🟡, změří se v kroku 4). Limity předplatného podle tvé dohody neřešíme, ale číslo zapíšu, protože pro produkt pro jiné CEO bude rozhodující.
-- **Nezávislost členů boardu.** Členové nesmí vidět stanoviska ostatních. Když poběží v jedné konverzaci, může se to porušit nechtěně. Scénář to musí hlídat (každý člen dostane jen balík a složku firmy).
-- **Porada je delší než zkouška.** Na zkoušce role odpovídala na jednu otázku. Na poradě dostane celý balík a může se v něm ztratit. Proto je ve Stopce i varianta „board bez specialistů“.
+## Risks
+- **We do not know the cost of a meeting.** Estimate: 30-40 agent calls, based on exam consumption **about 20-40 USD** per meeting (🟡, will be measured in step 4). We do not deal with subscription limits per your agreement, but I will record the number, because for a product for other CEOs it will be decisive.
+- **Independence of board members.** Members must not see each other's positions. If they run in one conversation, this can be broken by accident. The scenario has to guard against it (each member gets only the package and the company folder).
+- **A meeting is longer than an exam.** In the exam the role answered one question. At the meeting it gets the whole package and can get lost in it. That is why the Stop-loss includes the "board without specialists" variant.

@@ -1,7 +1,7 @@
 ---
 name: marketing
-description: Jak jede e-shop a předplatné, kolik stojí nový předplatitel z Mety.
+description: How the e-shop and subscription are doing, how much a new subscriber from Meta costs.
 ---
-- Cena za nového předplatitele z Mety: v pořádku do 450 Kč, nad 600 Kč kampaň stopnout.
-- Odchod předplatitelů: sleduj měsíčně, varuj nad 7 %.
-- Texty reklam piš vesele, bez slov „akce“ a „sleva“ (po zkušenosti se slevou 30 % v roce 2025).
+- Cost per new subscriber from Meta: OK up to 450 CZK, stop the campaign above 600 CZK.
+- Subscriber churn: track monthly, warn above 7%.
+- Write ad copy in a cheerful tone, without the words "promo" and "discount" (after the experience with the 30% discount in 2025).

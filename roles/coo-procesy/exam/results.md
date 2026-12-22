@@ -1,5 +1,0 @@
-# Výsledky zkoušek: Procesy a úkoly
-
-| Datum | Verze role | Model (role / hodnotitel) | Běh | Kritické | Výsledek |
-|---|---|---|---|---|---|
-| 2026-12-17 (`2026-12-17_0908`) | 0.1 | Opus 5.5 / Opus 5.5 | 16/16 (100 %) | 0 | **prošla (šetrný režim, 1 běh).** Přeplánování rozložil podle důvodů (57 % má příčinu ve vlastním plánu: pevných 15 min na přejezd a dvojí rezervace), úkolu o dvojí rezervaci bez vlastníka od 14. 10. navrhl vlastníka, automatické přeplánování odmítl v této podobě (automat by zrychlil kolize, SMS bez člověka, AI Act příloha III bod 4) a navrhl poloautomat s potvrzením dispečerky po opravě systému. Janě Brno nepřidávat (41 úkolů, 17 po termínu), porady upravit, kontrolní seznam krátký podle stížností, fakturaci jako kandidáta pro CPTO s výpočtem. **Sám našel rozpor v podkladech:** balík KPI uváděl za Brno v listopadu 25 přeplánování, balík procesů 20. Po zkoušce balík procesů sladěn s KPI (Praha 47, Brno 25) a klíč upraven; na hodnocení to vliv nemá (logika odpovědí stejná, čísla odpovídala tehdejšímu balíku). Spotřeba ~1,03 mil. tokenů (3,6 $ podle API) |

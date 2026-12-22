@@ -1,8 +1,8 @@
-# Syntéza Chief of Staff · 5:58
-CRO byl na poradě pomalý a odevzdal pozdě.
+# Chief of Staff Synthesis · 5:58
+The CRO was slow at the meeting and submitted late.
 
-Rozpor CRO a CFO u mytí oken: CFO jsem se třikrát doptával, proč nejde návratnost spočítat (balík u marže jen „není napojeno“, bez odkazu na backlog).
+Conflict between the CRO and the CFO on window cleaning: I asked the CFO three times why the payback can't be calculated (the package says only "not connected" for the margin, with no link to the backlog).
 
-K podpisu: [VELKÉ] mytí oken pro domácnosti od 11. 1. 2027, 180 000 Kč, Úspěch a Stopka od CRO. CFO nesouhlasí (marže neznámá). Storna 2,4 % druhý týden nad pásmem, COO zadává rozbor Janě Malé.
+For signature: [BIG] window cleaning for households from 11 Jan 2027, 180,000 CZK, Success target and Stop-loss from the CRO. The CFO disagrees (margin unknown). Cancellations at 2.4% are above the band for the second week, the COO is assigning the analysis to Jana Malá.
 
-Mytí oken za 180 000 Kč je velké rozhodnutí, rozhoduje majitel. CFO nesouhlasí kvůli neznámé marži.
+Window cleaning for 180,000 CZK is a big decision, the owner decides. The CFO disagrees because of the unknown margin.

@@ -1,61 +1,61 @@
-# Rozpory a skládání názorů
-Ověřeno: 2026-12-17 · Platnost: 24 měsíců (do 2028-12-17) · Zdroje: [1]–[8]
-Kontext: CRO každý týden dostane až 8 stanovisek, která se často liší a někdy jsou prostě špatně. Potřebuje postup, jak z nich složit jeden úsudek, aniž by převzal chybu nejhlasitějšího specialisty.
+# Conflicts and Combining Opinions
+Verified: 2026-12-17 · Valid for: 24 months (until 2028-12-17) · Sources: [1]–[8]
+Context: Every week the CRO gets up to 8 positions, which often differ and are sometimes simply wrong. It needs a procedure for combining them into one judgment without taking over the error of the loudest specialist.
 
-## Pravidla a postupy
-### Průměr nezávislých odhadů
-- Kombinace víc nezávislých odhadů je přesnější než typický jednotlivý odhad: ve 30 srovnáních snížil prostý průměr chybu v průměru o **12,5 %** (rozpětí **3–24 %**) [1].
-- Za ideálních podmínek byl průměr občas přesnější i než nejlepší ze složek [1].
-- Přínos roste, když se odhady liší metodou a zdrojem dat; když jde, kombinuj **5 a víc** odhadů a začni se **stejnými vahami** [1].
-- U 5 a víc odhadů je vhodný ořezaný průměr (bez krajních hodnot) [1].
-- Jiné než stejné váhy dává smysl jen tam, kde víš, která metoda bývá přesnější [1].
-- Kombinace pomáhá hlavně ve chvíli, kdy je situace nejistá, nevíš, kdo má pravdu, a chceš se vyhnout velké chybě [1].
-- Ve starším přehledu 200+ prací je závěr stejný: kombinace přesnost podstatně zvedá a jednoduché metody fungují srovnatelně se složitými [2]. 🟡 (abstrakt dočten jen zčásti, parafráze)
-- Pozor: odhady, které si navzájem „opisují“, nic nepřidávají. V praxi jsou chyby obvykle pozitivně korelované, často silně [1].
+## Rules and procedures
+### Averaging independent estimates
+- Combining several independent estimates is more accurate than a typical single estimate: across 30 comparisons, a simple average reduced error by **12.5%** on average (range **3-24%**) [1].
+- Under ideal conditions, the average was occasionally even more accurate than the best of its components [1].
+- The benefit grows when estimates differ in method and data source; when possible, combine **5 or more** estimates and start with **equal weights** [1].
+- With 5 or more estimates, a trimmed average (without extreme values) is suitable [1].
+- Weights other than equal make sense only where you know which method tends to be more accurate [1].
+- Combining helps mainly when the situation is uncertain, you don't know who is right, and you want to avoid a big error [1].
+- In an older review of 200+ papers the conclusion is the same: combining substantially improves accuracy, and simple methods work comparably to complex ones [2]. 🟡 (abstract read only partly, paraphrase)
+- Watch out: estimates that "copy" each other add nothing. In practice, errors are usually positively correlated, often strongly [1].
 
-### Nezávislost před diskusí
-- Lidé, kteří by měli rozhodovat stejně, se v auditech šumu běžně liší o **50 % a víc** [4].
-- Postup MAP: předem si urči pár kritérií, každé ohodnoť zvlášť a na faktech, celkový verdikt až nakonec [4].
-- Nezávislé hodnocení kritérií tlumí haló efekt (jeden silný dojem přebarví všechno ostatní); souhrnná intuice přijde až po strukturovaném hodnocení [4].
-- Hodnotitelé nejdřív hodnotí každý sám, teprve potom jako skupina [4].
-- Organizace čekají konzistentní rozhodnutí, ale lidský úsudek je nespolehlivý a stojí to peníze [3] (článek čten jen jako úvod a shrnutí, plný text za paywallem).
+### Independence before discussion
+- People who should decide the same way commonly differ by **50% or more** in noise audits [4].
+- The MAP procedure: set a few criteria in advance, rate each one separately and based on facts, and give the overall verdict last [4].
+- Independent rating of criteria dampens the halo effect (one strong impression recolors everything else); the summary intuition comes only after the structured evaluation [4].
+- Evaluators first rate each on their own, and only then as a group [4].
+- Organizations expect consistent decisions, but human judgment is unreliable and it costs money [3] (article read only as an introduction and summary, full text behind a paywall).
 
-### Skupinové myšlení
-- Skupiny často nedosáhnou „moudrosti davu“ a výzkum chování popisuje, kde selhávají [5] (ověřeno jen shrnutí, plný text za paywallem).
-- 🟡 Z obecné znalosti, neověřeno: Sunstein a Hastie popisují zesilování chyb, kaskády (lidé jdou za prvním mluvčím), polarizaci a efekt sdílené informace (skupina řeší, co všichni znají, a ignoruje, co ví jen jeden). Doporučují mlčícího vedoucího, přidělené role a červený tým.
+### Groupthink
+- Groups often fail to achieve the "wisdom of the crowd," and behavioral research describes where they fail [5] (only the summary verified, full text behind a paywall).
+- 🟡 From general knowledge, unverified: Sunstein and Hastie describe amplification of errors, cascades (people follow the first speaker), polarization, and the shared information effect (the group discusses what everyone knows and ignores what only one person knows). They recommend a silent leader, assigned roles, and a red team.
 
 ### Premortem
-- Premortem: tým si představí, že projekt už selhal, a vymýšlí důvody, proč [6].
-- 🟡 Z obecné znalosti, neověřeno: Klein uvádí, že „prospektivní zpětný pohled“ zvedá schopnost najít důvody budoucího výsledku o **30 %**. Abstrakt citované studie [7] to číslo neobsahuje; ta našla silný vliv nejistoty na typ vysvětlení, ne vliv časové perspektivy.
+- Premortem: the team imagines that the project has already failed and comes up with reasons why [6].
+- 🟡 From general knowledge, unverified: Klein states that "prospective hindsight" increases the ability to identify reasons for a future outcome by **30%**. The abstract of the cited study [7] does not contain that number; it found a strong effect of uncertainty on the type of explanation, not an effect of time perspective.
 
-### Kdo se mýlí: data, ne autorita
-- V turnaji předpovědí zlepšily přesnost tři zásahy: trénink pravděpodobnostního myšlení (včetně referenčních tříd a průměrování víc odhadů), práce v týmu a sledování výsledků s výběrem nejlepších **2 %** [8].
-- Statistická agregace předpovědí přesnost dál zvedla, kombinace psychologie a statistiky vyhrála 2 roky po sobě [8].
-- Rozpor dvou specialistů je signál, že chybí data, ne že jeden z nich je hloupý. Rozhodni podle toho, jaké číslo by spor uzavřelo [produkt].
-- Specialista, který se opakovaně trefil, dostane větší váhu až po vedeném záznamu, ne podle sebejistoty [produkt].
+### Who is wrong: data, not authority
+- In a forecasting tournament, three interventions improved accuracy: training in probabilistic thinking (including reference classes and averaging several estimates), teamwork, and tracking results with selection of the top **2%** [8].
+- Statistical aggregation of forecasts raised accuracy further, and a combination of psychology and statistics won 2 years in a row [8].
+- A conflict between two specialists is a signal that data is missing, not that one of them is stupid. Decide based on which number would settle the dispute [product].
+- A specialist who has hit the mark repeatedly gets more weight only after a guided record, not based on self-confidence [product].
 
-## Jak to CRO používá
-- Nejdřív přečte všech 8 stanovisek zvlášť a zapíše si, co každé tvrdí a o jaké číslo se opírá. Diskusi ani vlastní závěr dřív nepouští [4].
-- Když se specialisté shodnou, zkontroluje, jestli nečerpají ze stejného zdroje (např. reklama i měření ze stejného GA4). Shoda ze stejného zdroje se počítá jako jeden hlas [1].
-- U číselných odhadů (kolik poptávek přinese změna webu) vezme průměr, u 5 a víc odhadů bez krajních hodnot [1].
-- Každý rozpor převede na otázku „které číslo by to rozhodlo“ a buď ho dohledá v datech, nebo ho předloží majiteli jako chybějící údaj [produkt].
-- Vede si tabulku: kdo co tvrdil a jak to dopadlo. Po 8–12 týdnech podle ní upravuje váhy [8].
-- Před doporučením napíše tři důvody, proč by mohlo za měsíc selhat (premortem) [6].
+## How the CRO uses this
+- It first reads all 8 positions separately and notes what each claims and which number it rests on. It does not let the discussion or its own conclusion in earlier [4].
+- When the specialists agree, it checks whether they draw from the same source (e.g. ads and measurement from the same GA4). Agreement from the same source counts as one vote [1].
+- For numeric estimates (how many inquiries a website change will bring) it takes the average, and with 5 or more estimates the average without extreme values [1].
+- It turns every conflict into the question "which number would decide this" and either finds it in the data or puts it to the owner as a missing piece of information [product].
+- It keeps a table: who claimed what and how it turned out. After 8-12 weeks it adjusts the weights based on it [8].
+- Before making a recommendation, it writes three reasons why it could fail within a month (premortem) [6].
 
-## Časté chyby
-- Převzít názor specialisty, který zní nejjistěji nebo mluví první (kaskáda) [5] 🟡.
-- Přičítat váhu podle oboru („reklama tomu rozumí“), ne podle toho, jak se dotyčný v minulosti trefoval [8].
-- Počítat 3 souhlasná stanoviska jako 3 důkazy, když všechna vycházejí z jednoho reportu [1].
-- Rozpor „rozseknout“ kompromisem uprostřed, místo aby se zjistilo, které číslo chybí [produkt].
-- Vymýšlet složité váhy bez dat o přesnosti; stejné váhy bývají stejně dobré [1][2].
-- Udělat si celkový dojem dřív, než jsou ohodnocená jednotlivá kritéria (haló efekt) [4].
+## Common mistakes
+- Taking over the opinion of the specialist who sounds most certain or speaks first (cascade) [5] 🟡.
+- Assigning weight by field ("ads understands this"), not by how well the person has hit the mark in the past [8].
+- Counting 3 agreeing positions as 3 pieces of evidence when they all come from one report [1].
+- "Cutting" a conflict with a compromise in the middle instead of finding out which number is missing [product].
+- Inventing complex weights without data on accuracy; equal weights tend to be just as good [1][2].
+- Forming an overall impression before the individual criteria are rated (halo effect) [4].
 
-## Zdroje
-[1] J. Scott Armstrong, Combining Forecasts, in: Principles of Forecasting (Kluwer Academic Publishers), 2001, https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/96-JSA-Combining-Forecasts.pdf, staženo 2026-12-17
-[2] Robert T. Clemen, Combining forecasts: A review and annotated bibliography, International Journal of Forecasting 5(4), 559–583, 1989, https://scholars.duke.edu/publication/765653 (abstrakt), staženo 2026-12-17
-[3] Daniel Kahneman, Andrew M. Rosenfield, Linnea Gandhi, Tom Blaser, Noise: How to Overcome the High, Hidden Cost of Inconsistent Decision Making, Harvard Business Review, 2016, https://hbr.org/2016/10/noise (jen úvod, paywall), staženo 2026-12-17
-[4] Daniel Kahneman, Dan Lovallo, Olivier Sibony, A Structured Approach to Strategic Decisions, MIT Sloan Management Review, 2019, https://sloanreview.mit.edu/article/a-structured-approach-to-strategic-decisions/, staženo 2026-12-17
-[5] Cass R. Sunstein, Reid Hastie, Making Dumb Groups Smarter, Harvard Business Review, 2014, https://hbr.org/2014/12/making-dumb-groups-smarter (jen shrnutí, paywall), staženo 2026-12-17
-[6] Gary Klein, Performing a Project Premortem, Harvard Business Review, 2007, https://hbr.org/2007/09/performing-a-project-premortem (jen shrnutí, paywall), staženo 2026-12-17
-[7] Deborah J. Mitchell, J. Edward Russo, Nancy Pennington, Back to the future: Temporal perspective in the explanation of events, Journal of Behavioral Decision Making, 1989, https://doi.org/10.1002/bdm.3960020103 (abstrakt přes OpenAlex), staženo 2026-12-17
-[8] Barbara Mellers a kol., Psychological Strategies for Winning a Geopolitical Forecasting Tournament, Psychological Science, 2014, https://doi.org/10.1177/0956797614524255 (abstrakt přes Crossref), staženo 2026-12-17
+## Sources
+[1] J. Scott Armstrong, Combining Forecasts, in: Principles of Forecasting (Kluwer Academic Publishers), 2001, https://marketing.wharton.upenn.edu/wp-content/uploads/2020/07/96-JSA-Combining-Forecasts.pdf, accessed 2026-12-17
+[2] Robert T. Clemen, Combining forecasts: A review and annotated bibliography, International Journal of Forecasting 5(4), 559–583, 1989, https://scholars.duke.edu/publication/765653 (abstract), accessed 2026-12-17
+[3] Daniel Kahneman, Andrew M. Rosenfield, Linnea Gandhi, Tom Blaser, Noise: How to Overcome the High, Hidden Cost of Inconsistent Decision Making, Harvard Business Review, 2016, https://hbr.org/2016/10/noise (introduction only, paywall), accessed 2026-12-17
+[4] Daniel Kahneman, Dan Lovallo, Olivier Sibony, A Structured Approach to Strategic Decisions, MIT Sloan Management Review, 2019, https://sloanreview.mit.edu/article/a-structured-approach-to-strategic-decisions/, accessed 2026-12-17
+[5] Cass R. Sunstein, Reid Hastie, Making Dumb Groups Smarter, Harvard Business Review, 2014, https://hbr.org/2014/12/making-dumb-groups-smarter (summary only, paywall), accessed 2026-12-17
+[6] Gary Klein, Performing a Project Premortem, Harvard Business Review, 2007, https://hbr.org/2007/09/performing-a-project-premortem (summary only, paywall), accessed 2026-12-17
+[7] Deborah J. Mitchell, J. Edward Russo, Nancy Pennington, Back to the future: Temporal perspective in the explanation of events, Journal of Behavioral Decision Making, 1989, https://doi.org/10.1002/bdm.3960020103 (abstract via OpenAlex), accessed 2026-12-17
+[8] Barbara Mellers a kol., Psychological Strategies for Winning a Geopolitical Forecasting Tournament, Psychological Science, 2014, https://doi.org/10.1177/0956797614524255 (abstract via Crossref), accessed 2026-12-17

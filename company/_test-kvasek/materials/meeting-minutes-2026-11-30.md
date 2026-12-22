@@ -1,7 +1,7 @@
-# Porada týmu · po 30. 11. 2026 (zapsal Petr Novák)
+# Team meeting · Mon 30 Nov 2026 (recorded by Petr Novák)
 
-- Odpis pečiva za listopad **9 %** tržeb prodejen, cíl máme 6 %. Nejhorší Židenice (12 %).
-- Rozhodnuto: v Židenicích od 1. 12. pečeme bagety a koláče jen na objednávku do 14:00 předchozího dne. Vyhodnotíme na konci ledna.
-- Rozvoz: 3× v listopadu zpoždění přes hodinu (ráno, dodávka 1).
-- Zvažujeme 4. prodejnu v Bystrci, nájem 65 tis. Kč měsíčně. Jitka chce čísla do konce ledna.
-- Pec: další výpadek 22. 11., opravář říká, že do jara vydrží.
+- Bakery waste for November was **9%** of store sales, our target is 6%. Worst was Židenice (12%).
+- Decided: in Židenice, from 1 Dec we bake baguettes and fruit pastries (koláče) only to order, by 14:00 the previous day. We'll evaluate at the end of January.
+- Delivery: 3× in November a delay of more than an hour (morning, van 1).
+- We're considering a 4th store in Bystrc, rent 65k CZK per month. Jitka wants the numbers by the end of January.
+- Oven: another outage on 22 Nov, the repairman says it will last until spring.

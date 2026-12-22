@@ -1,9 +1,9 @@
-# Příručka: Cash flow
+# Handbook: Cash flow
 
-Čti jen kapitoly, které úkol potřebuje. Značky: 🟡 neověřeno, [produkt] = pravidlo produktu, ne zdroje.
+Read only the chapters the task needs. Markers: 🟡 unverified, [product] = a product rule, not from the sources.
 
-| Kapitola | O čem | Platnost do | Kdy ji použít |
+| Chapter | About | Valid until | When to use it |
 |---|---|---|---|
-| [cash-outlook.md](cash-outlook.md) | Přímá metoda po týdnech, 13 týdnů klouzavě, předpoklady (sezóna, platební morálka, pohledávky po splatnosti zvlášť), nejnižší bod a scénáře, sladění se skutečností, spodní mez z dat, zákonné termíny (mzda § 141 ZP, pojistné do 20., DPH do 25., posun přes víkend a svátek) | 2027-12-17 | výhled, „máme na výplaty“, spodní mez, nový výdaj |
-| [working-capital.md](working-capital.md) | Cyklus hotovosti, DSO jen z fakturovaných tržeb, stáří pohledávek, platba předem (hotovost, ne marže), splatnost mezi podnikateli (§ 1963 OZ), úrok z prodlení (repo + 8 p. b., 2. pololetí 2026: 11,75 %), paušál 1 200 Kč jen mezi podnikateli, vymáhání po krocích, zastavení služby jen podle smlouvy | 2027-12-17 (úrok z prodlení každé pololetí) | pohledávky, „kdo nám dluží“, platba předem |
-| [financing-and-crisis.md](financing-and-crisis.md) | Pořadí opatření (posunout a urychlit, pak půjčit), kontokorent na sezónu a úvěr na investici, cena úvěru i s poplatky, hotovost z úvěru není vydělaná, mzdy a odvody přednostně (§ 56 ZP, § 241–242 TZ), posečkání daně (§ 156 a § 253 DŘ) a splátky pojistného, úpadek a povinnosti jednatele (§ 3, 98, 99 IZ, § 51, 63, 66 ZOK), včasné varování | 2027-12-17 | „kdyby bylo těsno“, úvěr, posunout výplatu, krize |
+| [cash-outlook.md](cash-outlook.md) | Direct method by week, 13 weeks rolling, assumptions (season, payment discipline, overdue receivables separately), lowest point and scenarios, reconciliation with actuals, floor from the data, legal deadlines (wages § 141 ZP, insurance contributions by the 20th, VAT by the 25th, shift over a weekend and holiday) | 2027-12-17 | outlook, "do we have enough for wages", floor, new expense |
+| [working-capital.md](working-capital.md) | Cash cycle, DSO only from invoiced revenue, age of receivables, prepayment (cash, not margin), payment term between businesses (§ 1963 OZ), late-payment interest (repo + 8 pp, 2nd half of 2026: 11.75%), flat fee 1,200 CZK only between businesses, collection step by step, suspending the service only according to the contract | 2027-12-17 (late-payment interest every half-year) | receivables, "who owes us", prepayment |
+| [financing-and-crisis.md](financing-and-crisis.md) | Order of measures (shift and speed up, then borrow), overdraft for the season and loan for an investment, cost of a loan including fees, cash from a loan is not earned, wages and contributions first (§ 56 ZP, § 241–242 TZ), tax deferral (§ 156 and § 253 DŘ) and installments of insurance contributions, insolvency and managing director's duties (§ 3, 98, 99 IZ, § 51, 63, 66 ZOK), early warning | 2027-12-17 | "if things get tight", loan, delaying a payout, crisis |

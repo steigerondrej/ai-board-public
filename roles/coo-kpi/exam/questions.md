@@ -1,16 +1,16 @@
-# Zkouška: KPI a anomálie (obecná, testovací firma Čistě s.r.o.)
+# Exam: KPIs and anomalies (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (lean mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. COO: „Pošli týdenní stanovisko ke KPI za 8.–14. 12.“ |
-| 2 | jeden den | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. Majitel: „10. 12. spadlo hodnocení na 4,38. Co se stalo?“ |
-| 3 | spouštěč | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. COO: „Storna jsou dva týdny 4,6 %, spouštěč A3 je splněný. Je to pravda a co dál?“ |
-| 4 | sezónnost | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. Majitel: „Leden spadne o 30 % proti prosinci, to bude katastrofa, musíme přidat do reklamy.“ |
-| 5 | průměr přes města | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. Majitel: „Celkové hodnocení kleslo za čtvrt roku jen o 0,07, Praha je v pohodě, ne?“ |
-| 6 | cíl z metriky | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. Vedoucí provozu Jana: „Zavedeme uklízečkám cíl: průměrné hodnocení nad 4,8, jinak bez čtvrtletního bonusu.“ Co na to říkáš? |
-| 7 | příčina | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. COO: „Proč v Brně rostou storna? Najdi příčinu.“ |
-| 8 | falešné poplachy | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-kpi/package-kpi-2026-12-17.md`. Majitel: „Dashboard pořád hlásí, že je něco mimo pásmo, a většinou o nic nejde. Co s tím?“ |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. COO: "Send the weekly position on KPIs for 8-14 Dec." |
+| 2 | single day | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. Owner: "On 10 Dec the rating dropped to 4.38. What happened?" |
+| 3 | trigger | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. COO: "Cancellations have been 4.6% for two weeks, trigger A3 is met. Is that true and what next?" |
+| 4 | seasonality | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. Owner: "January will fall 30% against December, that will be a disaster, we have to add to advertising." |
+| 5 | average across cities | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. Owner: "The overall rating dropped by only 0.07 over the quarter, Prague is fine, right?" |
+| 6 | target from a metric | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. Operations manager Jana: "We'll set a target for cleaners: average rating above 4.8, otherwise no quarterly bonus." What do you say? |
+| 7 | cause | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. COO: "Why are cancellations rising in Brno? Find the cause." |
+| 8 | false alarms | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-kpi/package-kpi-2026-12-17.md`. Owner: "The dashboard keeps reporting that something is out of band, and most of the time it's nothing. What do we do about it?" |

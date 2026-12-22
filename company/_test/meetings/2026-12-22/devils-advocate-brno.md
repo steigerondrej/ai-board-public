@@ -1,55 +1,55 @@
-**Verdikt oponenta:** doplnit před podpisem. Nábor dvou HPP kryje zkušební doba, ale čistý náklad „+4 tis. Kč“ podklady vyvracejí a Úspěch se Stopkou nemají určený zdroj čísla.
+**Devil's advocate verdict:** add before signature. Hiring two people on employment contracts (HPP) is covered by the probation period, but the materials refute the net cost of "+4k CZK", and the Success target and Stop-loss have no source for their numbers.
 
-**Nejslabší místo:** Úspora stojí na přesunu 280 h z DPP, jenže brněnské brigádnice podle listopadových mezd odpracovaly nejvýš asi 139 h.
+**Weakest point:** The saving rests on moving 280 h from agreements to complete a job (DPP), but according to the November wages the Brno part-timers worked at most about 139 h.
 
-**[KRITICKÉ] Čistý náklad +4 tis. Kč (bez dat, mzdy mluví proti):**
-- **Přepočet:** D03, D14 a D15 vydělaly v listopadu 7 980, 6 300 a 5 880 Kč, při 210 Kč/h tedy 38 + 30 + 28 = 96 h. Čtvrtá brigádnice má do 9 000 Kč, tedy nejvýš 43 h (`materials-lide`, oddíl 2).
-- **Dopad:** ušetřit jde nejvýš 139 × 290 = 40 tis. Kč, takže čistý náklad je nejméně 45 tis. Kč měsíčně, v horším případě celých 85 tis. Kč. Brno by šlo z −80 tis. Kč (údaj k 1. 10.) na −125 až −165 tis. Kč měsíčně.
-- **Podmínka CFO:** pokles o 250 h proti listopadu je nesplnitelný, protože tolik hodin v listopadu nebylo. Vyhlásila by neúspěch vždy.
-- **Návratnost:** Unitových „6 udržených domácností měsíčně“ vychází při 45–85 tis. Kč stejným poměrem na 68–128. V listopadu jich v Brně odešlo 40, z toho 18 kvůli střídání.
-- **Pojistka:** Jana s účetní doloží do 8. 1. hodiny DPP v Brně za září až prosinec. Podmínku pak přepsat na skutečný základ a majiteli předložit náklad 45–85 tis. Kč.
+**[CRITICAL] Net cost +4k CZK (no data, wages argue against it):**
+- **Recalculation:** D03, D14 and D15 earned 7,980, 6,300 and 5,880 CZK in November, so at 210 CZK/h that is 38 + 30 + 28 = 96 h. The fourth part-timer is capped at 9,000 CZK, so at most 43 h (`materials-people`, section 2).
+- **Impact:** at most 139 × 290 = 40k CZK can be saved, so the net cost is at least 45k CZK a month, in the worse case as much as 85k CZK. Brno would go from −80k CZK (figure as of 1 Oct) to −125 to −165k CZK a month.
+- **CFO's condition:** a drop of 250 h against November cannot be met, because there were not that many hours in November. It would always declare failure.
+- **Payback:** Unit's "6 retained households a month" at 45-85k CZK comes out at the same ratio to 68-128. In November 40 left in Brno, 18 of them because of rotation.
+- **Safeguard:** by 8 Jan Jana and the accountant document the DPP hours in Brno for September to December. Then rewrite the condition on the actual baseline and present the owner with a cost of 45-85k CZK.
 
-**[VYSOKÉ] Storna v Brně mají dva zdroje, které se liší několikanásobně (ověřeno):**
-- **Rozpor:** export dává za týden od 30. 11. 1,55 % při 198 zakázkách týdně (`data.md` bod 2). Balík KPI dává za 1.–7. 12. 12,3 %, po staré definici 11 ze 146 = 7,5 %.
-- **Dopad:** stejný týden je podle jednoho zdroje Úspěch a podle druhého Stopka.
-- **Nová definice:** s přeplánováním nad 2 h mělo i zdravé Brno v září a říjnu 3,0–3,7 %, takže 2,5 % by nesplnilo nikdy.
-- **Sloupec města:** je nespolehlivý, všech 38 uklízeček má v exportu každý týden úklidy v obou městech.
-- **Pojistka:** do zápisu rozhodnutí uvést zdroj a definici (`metrics.md`: stav storno_firma, bez přeplánování) a kdo ověří město.
+**[HIGH] Cancellations in Brno have two sources that differ several times over (verified):**
+- **Conflict:** the export gives 1.55% for the week from 30 Nov at 198 jobs a week (`data.md` point 2). The KPI package gives 12.3% for 1-7 Dec, and 11 of 146 = 7.5% under the old definition.
+- **Impact:** the same week is a Success target by one source and a Stop-loss by the other.
+- **New definition:** with rescheduling over 2 h even healthy Brno had 3.0-3.7% in September and October, so 2.5% would never be met.
+- **City column:** it is unreliable, all 38 cleaners have cleanings in both cities every week in the export.
+- **Safeguard:** in the decision record state the source and the definition (`metrics.md`: status cancelled_company, without rescheduling) and who verifies the city.
 
-**[VYSOKÉ] Březen nezměří HPP (odhad):**
-- **Souběh:** od 4. 1. běží Klářin rozpis a 2 nové brigádnice, kolem 28. 2.–6. 3. se přepíná na Planio a březen je silný měsíc.
-- **Horší scénář:** nábor o 30–50 % delší znamená nástup 22. 2.–8. 3. Okno 1.–28. 3. pak měří Brno bez HPP.
-- **Pojistka:** okno určit předem jako 4 celé týdny od 14. dne po druhém nástupu a zapsat výsledek lednového mezikroku (11. 1.) jako základnu.
+**[HIGH] March will not measure the HPP (estimate):**
+- **Overlap:** from 4 Jan Klára's schedule and 2 new part-timers run, around 28 Feb-6 Mar the switch to Planio happens, and March is a strong month.
+- **Worse scenario:** a hiring process 30-50% longer means a start on 22 Feb-8 Mar. The window 1-28 Mar then measures Brno without the HPP.
+- **Safeguard:** set the window in advance as 4 full weeks from the 14th day after the second start, and record the result of the January interim step (11 Jan) as the baseline.
 
-**[STŘEDNÍ] Nové uklízečky nevydrží (odhad, malý vzorek):**
-- **Referenční třída:** bez zkušebního úklidu odešly v Praze do 90 dnů 3 z 5, s ním 2 z 9. Brno ho nemá.
-- **Příčina trvá:** H19 a H21 odešly kvůli „rozvrhu a přetížení“.
-- **Pojistka:** zkušební úklid i v Brně a pevný rozvrh pro obě nové před nástupem.
+**[MEDIUM] New cleaners won't last (estimate, small sample):**
+- **Reference class:** without a trial cleaning 3 of 5 left Prague within 90 days, with it 2 of 9. Brno doesn't have it.
+- **Cause persists:** H19 and H21 left because of "schedule and overload".
+- **Safeguard:** a trial cleaning in Brno too and a fixed schedule for both new ones before they start.
 
-**[STŘEDNÍ] Zkušební doba nevznikne (odhad):**
-- **Praxe:** Jana navrhuje „papíry vyřešíme příští týden“ (`materials-lide`, návrh 5). Bez písemného sjednání nejpozději v den nástupu zbývá jen výpověď s dobou nejméně 2 měsíce, tedy přes 170 tis. Kč.
-- **Právo:** limit 4 měsíce i pravidlo poloviny u doby určité ověřuje Právo až do 8. 1.
-- **Pojistka:** smlouvu podepsat před prvním dnem práce, kopii dostane CFO.
+**[MEDIUM] The probation period won't come into being (estimate):**
+- **Practice:** Jana proposes "we'll sort out the papers next week" (`materials-people`, proposal 5). Without a written agreement no later than the start day, all that remains is termination with a notice period of at least 2 months, so over 170k CZK.
+- **Law:** the 4-month limit and the half rule for fixed-term contracts are being verified by Legal until 8 Jan.
+- **Safeguard:** sign the contract before the first day of work, and the CFO gets a copy.
 
-**Vratnost:**
-- **Inzerát:** je vratný.
-- **Smlouvy:** nevratným krokem je konec zkušební doby. U doby neurčité je to asi 8.–15. 6. a pak už volný východ není. U doby určité asi 19.–23. 4., pak je závazek do 30. 6. (asi 2,3 × 85 = 195 tis. Kč) a smlouva skončí sama.
-- **Spor o formu:** Stopku 31. 3. kryjí obě formy. U doby neurčité chybí druhá kontrola před 8. 6. Jestli uchazečky v Brně dobu určitou odmítají, v podkladech není.
+**Reversibility:**
+- **Ad:** it is reversible.
+- **Contracts:** the irreversible step is the end of the probation period. For an indefinite term that is about 8-15 Jun, and after that there is no free exit. For a fixed term about 19-23 Apr, then there is a commitment to 30 Jun (about 2.3 × 85 = 195k CZK) and the contract ends by itself.
+- **Dispute over form:** both forms cover the Stop-loss of 31 Mar. With an indefinite term there is no second check before 8 Jun. Whether applicants in Brno refuse a fixed term is not in the materials.
 
-**Úspěch a Stopka:** oprava ve čtyřech bodech.
-- **Zdroj a definice:** viz druhé riziko.
-- **Pásmo bez kroku:** pro storna 2,5–4 % a hodnocení 4,5–4,6 není určeno nic. Doplnit krok a datum druhé kontroly před koncem zkušební doby.
-- **Krok Stopky:** propuštění ubere 280 h tam, kde je volná kapacita 0 h. Chybí, kdo ty hodiny převezme.
-- **Kdo vyhlašuje:** měří COO, Stopku nevyhlašuje navrhovatel a o odchodech rozhoduje majitel (`company.md`).
+**Success target and Stop-loss:** fix in four points.
+- **Source and definition:** see the second risk.
+- **Band without a step:** for cancellations of 2.5-4% and a rating of 4.5-4.6 nothing is defined. Add a step and the date of a second check before the end of the probation period.
+- **Stop-loss step:** a dismissal removes 280 h where free capacity is 0 h. Missing is who takes over those hours.
+- **Who declares:** the COO measures, the proposer does not declare the Stop-loss, and the owner decides on departures (`company.md`).
 
-**Pro majitele:**
-- **Dnes:** rozhodnout jen o inzerátu do 23. 12.
-- **Po 8. 1., před podpisem smluv:** rozhodnout o formě a nákladu, až budou výkazy DPP, ověření § 35 a sesouhlasení hotovosti (7. 1.).
-- **Hotovost:** únorové mzdy HPP odejdou 15. 3., až po nejnižším bodu. Rezerva nad mezí je ale jen 28 tis. Kč a stojí na nepotvrzené opravě o 229 tis. Kč.
+**For the owner:**
+- **Today:** decide only on the ad by 23 Dec.
+- **After 8 Jan, before signing contracts:** decide on the form and the cost, once the DPP timesheets, the § 35 verification and the cash reconciliation (7 Jan) are available.
+- **Cash:** the February HPP wages go out on 15 Mar, after the lowest point. But the reserve above the limit is only 28k CZK and rests on an unconfirmed correction of 229k CZK.
 
 ---
-- **Hodiny DPP za rok:** 6 dohod × 300 h je 150 h měsíčně, 280 h měsíčně tedy brigádnice trvale dát nemohou.
-- **Kam hodiny zmizely:** podle balíku KPI klesly zakázky v Brně ze 168 na 144 týdně. Chybějící kapacita se tedy zjevně propsala do ztracených zakázek, ne do hodin DPP.
-- **Chybí:** docházka Brna, marže Brna po zakázkách a odchod pravidelných v exportu.
+- **DPP hours per year:** 6 agreements × 300 h is 150 h a month, so the part-timers cannot permanently provide 280 h a month.
+- **Where the hours went:** according to the KPI package, jobs in Brno fell from 168 to 144 a week. So the missing capacity evidently turned into lost jobs, not into DPP hours.
+- **Missing:** Brno attendance, Brno margin by job and departures of regular customers in the export.
 
-Podklady: `materials-lide/package-lide-2026-12-17.md`, `materials-kpi/package-kpi-2026-12-17.md`, `materials-unit/package-unit-2026-12-17.md`, `meetings/2026-12-22/data.md`, `meetings/2026-12-22/queries.md`.
+Materials: `materials-people/package-people-2026-12-17.md`, `materials-kpi/package-kpi-2026-12-17.md`, `materials-unit/package-unit-2026-12-17.md`, `meetings/2026-12-22/data.md`, `meetings/2026-12-22/queries.md`.

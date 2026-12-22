@@ -1,6 +1,6 @@
 # Owner settings
 
-What each owner sets for themselves. For now in the file `<firma>/setup.md`, in the app as a Settings screen. Defaults apply until the owner changes something. Roles read the settings on every run.
+What each owner sets for themselves. For now in the file `<company>/setup.md`, in the app as a Settings screen. Defaults apply until the owner changes something. Roles read the settings on every run.
 
 ## Chief of Staff
 
@@ -12,9 +12,10 @@ What each owner sets for themselves. For now in the file `<firma>/setup.md`, in 
 | Autonomy threshold: cheap and reversible decisions | agreements in a row | 10 |
 | Autonomy threshold: costlier reversible decisions | agreements in a row, good results | 20 agreements and a good result in the last 5 |
 | Blind calibration (Chief of Staff's verdict only after the owner's decision) | yes / no | yes |
+| Language | the language the board uses for outputs, positions, summaries and questions to the owner | the language the owner writes in |
 | Tone | short and direct / more detailed | short and direct |
 | Warn when the owner decides without data or against their own earlier decision | yes / no | yes, in one sentence |
-| Imitate the owner's style | yes / no | yes, the structure of outputs takes precedence ([communication.md](communication.md#styl-majitele)) |
+| Imitate the owner's style | yes / no | yes, the structure of outputs takes precedence ([communication.md](communication.md#owners-style)) |
 | Never by hand (on top of the general list) | list of decision types | nothing extra |
 | Money limit for independent decisions | CZK | 0 CZK until the owner sets it |
 | Max. decisions for signature from a board meeting | number | 3 |

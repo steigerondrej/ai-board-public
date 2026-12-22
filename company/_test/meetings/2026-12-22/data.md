@@ -1,43 +1,43 @@
-# Datový balík · út 22. 12. 2026
-Stav dat: rezervace, Google Ads, Meta, Fakturoid z 22. 12. ráno (data do 21. 12.); Fio z 19. 12. (pohyby do 18. 12.). Týden = po 14.–ne 20. 12. 2026, loni 14.–20. 12. 2025.
+# Data package · Tue 22 Dec 2026
+Data status: bookings, Google Ads, Meta, Fakturoid as of 22 Dec morning (data to 21 Dec); Fio as of 19 Dec (movements to 18 Dec). Week = Mon 14-Sun 20 Dec 2026, last year 14-20 Dec 2025.
 
-| Metrika | Hodnota (14.–20. 12.) | Pásmo | Mimo pásmo | Loni | Zdroj |
+| Metric | Value (14-20 Dec) | Band | Outside band | Last year | Source |
 |---|---|---|---|---|---|
-| Objednávky domácností | 592 (84,6/den) | 70–110/den | 1 den (17. 12.: 61) | 563 (80,4/den) | reservations.csv |
-| CAC Meta | 1 047 Kč (30 368 Kč / 29 prvních úklidů) | 600–900 Kč | 4 dny po sobě nad 900 (18.–21. 12.) | 832 Kč (35) | meta_ads.csv + reservations.csv |
-| CAC Google | 785 Kč (31 417 Kč / 40) | 650–900 Kč | týden ne; denně nad 900 Kč 2 dny po sobě (13.–14. 12.) | 746 Kč (40) | google_ads.csv + reservations.csv |
-| Storna z naší strany | 2,69 % (17 z 631) | 0–2 % | 3. týden po sobě (2,23 %; 2,61 %; 2,69 %) | 0 % (0 z 584) | reservations.csv |
-| Hodnocení (7 dní) | 4,59 (201 hodnocení) | 4,6–5,0 | 1 den (20. 12.); 21. 12.: 4,61 | 4,77 (260) | reservations.csv |
-| Odchod pravidelných | chybí v exportu; podklad: listopad 7,0 % (116 z 1 646) | 3–6 % | listopad (podle podkladu) | není | podklady-retence, neověřeno |
-| Hotovost | 2 361 815 Kč k 18. 12. | nad 2 mil. Kč | ne | není | fio.csv |
-| Pohledávky >15 dní po splatnosti | 59 500 Kč (3 faktury) k 22. 12. | do 150 tis. Kč | ne | není | fakturoid.csv |
+| Household orders | 592 (84.6/day) | 70-110/day | 1 day (17 Dec: 61) | 563 (80.4/day) | reservations.csv |
+| CAC Meta | 1,047 CZK (30,368 CZK / 29 first cleanings) | 600-900 CZK | 4 days in a row above 900 (18-21 Dec) | 832 CZK (35) | meta_ads.csv + reservations.csv |
+| CAC Google | 785 CZK (31,417 CZK / 40) | 650-900 CZK | week no; daily above 900 CZK 2 days in a row (13-14 Dec) | 746 CZK (40) | google_ads.csv + reservations.csv |
+| Cancellations on our side | 2.69% (17 of 631) | 0-2% | 3rd week in a row (2.23%; 2.61%; 2.69%) | 0% (0 of 584) | reservations.csv |
+| Rating (7 days) | 4.59 (201 ratings) | 4.6-5.0 | 1 day (20 Dec); 21 Dec: 4.61 | 4.77 (260) | reservations.csv |
+| Regular customer churn | missing from export; source: November 7.0% (116 of 1,646) | 3-6% | November (per source) | none | podklady-retence, unverified |
+| Cash | 2,361,815 CZK as of 18 Dec | above 2M CZK | no | none | fio.csv |
+| Receivables >15 days past due | 59,500 CZK (3 invoices) as of 22 Dec | up to 150k CZK | no | none | fakturoid.csv |
 
-Spouštěče (jen fakta): A1 splněn: Meta „Pravidelný úklid Praha“ 1 194 Kč (z 11) proti „Domácnosti Praha-západ“ 783 Kč (ze 17), rozdíl 52 %. A2 splněn: CAC Meta nad 1 350 Kč 3 dny po sobě, 13.–15. 12. (1 400, 1 380, 1 410 Kč). A3: týden ne; jednotlivé dny 16. 12.: 7,22 % (7 z 97), 20. 12.: 4,71 % (4 z 85).
+Triggers (facts only): A1 met: Meta "Regular cleaning Prague" 1,194 CZK (from 11) vs "Households Prague-West" 783 CZK (from 17), difference 52%. A2 met: CAC Meta above 1,350 CZK 3 days in a row, 13-15 Dec (1,400, 1,380, 1,410 CZK). A3: week no; individual days 16 Dec: 7.22% (7 of 97), 20 Dec: 4.71% (4 of 85).
 
-1. Planio a Rezervo: v exportech k tématu nic; chybí: data o mobilu, importu a SLA (jen texty v podklady-cpto, podklady-oponent bod A).
-2. Brno (14.–20. 12.): storna z naší strany 5,56 % (11 ze 198), v Praze 1,39 % (6 ze 433). Hodnocení 4,41 (54), v Praze 4,66 (147). Storna v Brně po týdnech od 30. 11.: 1,55 %; 3,55 %; 5,56 %. Odchod v Brně za listopad 14,2 % (40 z 282) je jen z podkladu. Chybí: kapacita v hodinách (docházka není v exportech).
-3. Zdražení, objednávky domácností 1.–14. 12.: rok 2026 1 108 za 13 dní (chybí 2. 12.), rok 2025 1 111 za 14 dní (−0,27 %). Oba roky bez 2. 12.: 1 108 proti 1 034 (+7,16 %). Podklad oponenta uvádí 1 412 proti 1 455 (−3 %), export to nepotvrzuje. Důvod „cena“: chybí v exportu; podklad uvádí listopad 20, říjen 6.
-4a. Google Praha (14.–20. 12.): rezervační systém 21 prvních úklidů z kampaně „Úklid Praha search“ (Google s městem Praha 28, Google celkem 40). Konverze v Ads: Praha search 32, Google celkem 53. Číslo 45 v žádném z těchto řezů ani v týdnu 15.–21. 12. není. CAC Praha search 775 Kč (16 269 Kč / 21), loni 670 Kč (15 410 Kč / 23).
-4b. Hotovost: nejnižší zůstatek ve Fio za 2. 11.–18. 12. byl 2 115 492 Kč (2. 11.). Nejnižší bod výhledu je 1 981 tis. Kč (týden 28. 12.–3. 1.), výhled ale nezahrnuje +40 tis. Kč na Google ani Brno (podklady-cash). Tvrzení „1,3 mil. koncem února“ (podklady-oponent, bod D) ve výhledu není, výhled má na konec února 2 317 tis. Kč. Mez je 1,5 mil. Kč.
-5. Ostrava a věrnostní program: chybí ziskovost Brna (marže po zakázkách není napojená, connect.md). Poslední údaj je −80 tis. Kč měsíčně k 1. 10. (decisions.md). Podmínka hotovosti nad 3 mil. Kč: aktuálně 2,36 mil. Kč.
-6. Storna podle definice: 2,69 % proti 1,2 % od Tomáše, rozdíl +1,49 p. b. Hodnota 1,2 % se z exportu nedá zopakovat (podle data objednávky 1,76 % = 11 z 625; jen Praha 1,39 %). Pohledávky viz tabulka.
+1. Planio and Rezervo: nothing on the topic in the exports; missing: mobile, import and SLA data (only texts in podklady-cpto, package-devils-advocate point A).
+2. Brno (14-20 Dec): cancellations on our side 5.56% (11 of 198), in Prague 1.39% (6 of 433). Rating 4.41 (54), in Prague 4.66 (147). Cancellations in Brno by week since 30 Nov: 1.55%; 3.55%; 5.56%. Churn in Brno for November 14.2% (40 of 282) is from the source only. Missing: capacity in hours (attendance is not in the exports).
+3. Price increase, household orders 1-14 Dec: 2026 1,108 for 13 days (2 Dec missing), 2025 1,111 for 14 days (-0.27%). Both years without 2 Dec: 1,108 vs 1,034 (+7.16%). The Devil's advocate's source states 1,412 vs 1,455 (-3%), the export does not confirm it. Reason "price": missing from export; source states November 20, October 6.
+4a. Google Prague (14-20 Dec): booking system 21 first cleanings from campaign "Cleaning Prague search" (Google with city Prague 28, Google total 40). Conversions in Ads: Prague search 32, Google total 53. The number 45 is in none of these cuts, nor in the week 15-21 Dec. CAC Prague search 775 CZK (16,269 CZK / 21), last year 670 CZK (15,410 CZK / 23).
+4b. Cash: the lowest balance in Fio for 2 Nov-18 Dec was 2,115,492 CZK (2 Nov). The lowest point of the outlook is 1,981k CZK (week 28 Dec-3 Jan), but the outlook does not include +40k CZK for Google or Brno (podklady-cash). The claim "1.3M at end of February" (package-devils-advocate, point D) is not in the outlook, the outlook has 2,317k CZK for end of February. The threshold is 1.5M CZK.
+5. Ostrava and loyalty program: missing Brno profitability (margin per job is not connected, connect.md). The last figure is -80k CZK per month as of 1 Oct (decisions.md). Cash condition above 3M CZK: currently 2.36M CZK.
+6. Cancellations by definition: 2.69% vs 1.2% from Tomáš, difference +1.49 pp. The 1.2% value cannot be reproduced from the export (by order date 1.76% = 11 of 625; Prague only 1.39%). Receivables: see the table.
 
-Kvalita dat: chybí 2. 12. v rezervacích, Google i Meta. Vyřazeno 12 duplicit z 8. 12. Fakturoid je beze změny od 16. 12. a nemá „Firmu M“ (podklad cash: 186 tis. Kč po splatnosti), takže je v rozporu s podklady-cash. Výhled začíná na 2 105 tis. Kč, Fio má k 16. 12. 2 334 380 Kč. Další nálezy pod čarou.
+Data quality: 2 Dec is missing in bookings, Google and Meta. 12 duplicates from 8 Dec removed. Fakturoid is unchanged since 16 Dec and does not have "Company M" (cash source: 186k CZK past due), so it conflicts with podklady-cash. The outlook starts at 2,105k CZK, Fio has 2,334,380 CZK as of 16 Dec. More findings below the line.
 ---
-Výpočet:
-- Rezervace: 9 740 řádků, z toho 12 úplných duplicit ID (všechny 8. 12.) vyřazeno, zbývá 9 728. Rok 2025 je v exportu jen za 1. 11.–31. 12., rok 2026 za 1. 11.–21. 12. (leden až říjen 2026 v exportu není). Srovnání s předchozím exportem (16. 12.): žádné ID nezmizelo; 275 řádků změnilo stav nebo hodnocení (naplanovano → hotovo 252, storno_zakaznik 12, storno_firma 11).
-- Objednávky domácností: typ=domacnost podle datum_objednavky, všechny stavy včetně storen. Mimo pásmo v listopadu až prosinci 2026 jen 10. 12. (62) a 17. 12. (61), nikdy 3 dny po sobě.
-- CAC: útrata za den / první úklidy (prvni_uklid=ano, kanal=meta|google) podle datum_objednavky; týden = součet / součet. Meta denně 14.–21. 12.: 1 380, 1 410, 758, 711, 1 076, 1 121, 1 465, 1 338 Kč. Google denně 13.–21. 12.: 953, 910, 844, 693, 700, 620, 860, 989, 887 Kč. Malé jmenovatele: Meta 3 až 6 prvních úklidů za den. Kampaň Meta „Brno jaro“ 14.–20. 12.: 3 923 Kč, 1 první úklid.
-- Storna: storno_firma / všechny zakázky (domácnosti i firmy, všechny stavy) podle datum_uklidu. Ve 14.–20. 12. je 589 hotovo, 25 storno_zakaznik a 17 storno_firma. Týdny po–ne od 2. 11.: 1,91; 1,55; 1,98; 0,76; 2,23; 2,61; 2,69 %. Balíky z 8. 12. a 15. 12. měly jiné hranice týdne (út–po), proto se čísla liší.
-- Hodnocení: průměr všech vyplněných hvězd podle datum_uklidu za 7 dní končících daným dnem. Klouzavě: 18. 12. 4,65; 19. 12. 4,62; 20. 12. 4,59; 21. 12. 4,61.
-- Zdražení: domácnosti podle datum_objednavky. 2. 12. 2026 v exportu chybí, nedopočítáno; 2. 12. 2025 = 77.
-- Google Praha: kampaň = sloupec kampan v rezervacích. Konverze ze sloupce konverze v google_ads.csv (počítají se ke dni kliknutí a poslední dny se ještě doplňují).
-- Hotovost: zůstatky ve Fio navazují na pohyby bez rozdílu; starý export je přesným začátkem nového. Pohledávky: nezaplacené a k 22. 12. víc než 15 dní po splatnosti: 20260013 Školka Sluníčko Brno 31 200 Kč (51 dní), 20260011 Dental Smíchov 18 400 Kč (19 dní), 20260033 Advokátní kancelář Nový 9 900 Kč (62 dní). Celkem nezaplaceno 229 000 Kč, po splatnosti 154 600 Kč.
-- Další nálezy kvality dat:
-  - Faktura 20260031 má zaplaceno_dne 2027-01-06, tedy datum v budoucnu.
-  - Poslední faktura ve Fakturoidu je vystavená 7. 12.
-  - cena_kc má v roce 2025 i 2026 stejné hodnoty (1 290 / 1 490 / 1 690 / 1 890 Kč), zdražení se v exportu neprojevuje.
-  - uklizecka_id: všech 38 ID má každý týden úklidy v Praze i v Brně (podklad uvádí 9 uklízeček v Brně), pro kapacitu se sloupec nedá použít.
-  - Kampaň Google „Úklid Brno search“ má v roce 2026 108 prvních úklidů s městem Praha a 49 s Brnem.
-  - Balík z 8. 12. uvedl hotovost 2 650 000 Kč k 4. 12., Fio má k 4. 12. 2 531 382 Kč.
-- Chybí (návrh do backlogu napojení): zrušení pravidelných a jejich důvod v exportu rezervací; docházka a kapacita podle měst; marže po zakázkách (už v backlogu, stav „čeká“).
+Calculation:
+- Bookings: 9,740 rows, of which 12 full duplicate IDs (all 8 Dec) removed, 9,728 remain. Year 2025 is in the export only for 1 Nov-31 Dec, year 2026 for 1 Nov-21 Dec (January to October 2026 is not in the export). Comparison with the previous export (16 Dec): no ID disappeared; 275 rows changed status or rating (planned → done 252, cancelled_customer 12, cancelled_company 11).
+- Household orders: type=household by order_date, all statuses including cancellations. Outside the band in November to December 2026 only 10 Dec (62) and 17 Dec (61), never 3 days in a row.
+- CAC: spend per day / first cleanings (first_cleaning=yes, channel=meta|google) by order_date; week = sum / sum. Meta daily 14-21 Dec: 1,380, 1,410, 758, 711, 1,076, 1,121, 1,465, 1,338 CZK. Google daily 13-21 Dec: 953, 910, 844, 693, 700, 620, 860, 989, 887 CZK. Small denominators: Meta 3 to 6 first cleanings per day. Campaign Meta "Brno spring" 14-20 Dec: 3,923 CZK, 1 first cleaning.
+- Cancellations: cancelled_company / all jobs (households and business clients, all statuses) by cleaning_date. In 14-20 Dec there are 589 done, 25 cancelled_customer and 17 cancelled_company. Weeks Mon-Sun since 2 Nov: 1.91; 1.55; 1.98; 0.76; 2.23; 2.61; 2.69%. The packages from 8 Dec and 15 Dec had different week boundaries (Tue-Mon), so the numbers differ.
+- Rating: average of all filled-in stars by cleaning_date for the 7 days ending on the given day. Rolling: 18 Dec 4.65; 19 Dec 4.62; 20 Dec 4.59; 21 Dec 4.61.
+- Price increase: households by order_date. 2 Dec 2026 is missing from the export, not extrapolated; 2 Dec 2025 = 77.
+- Google Prague: campaign = column campaign in bookings. Conversions from column conversions in google_ads.csv (counted on the click day, and the last days are still being filled in).
+- Cash: Fio balances connect to movements without a difference; the old export is the exact beginning of the new one. Receivables: unpaid and more than 15 days past due as of 22 Dec: 20260013 Školka Sluníčko Brno 31,200 CZK (51 days), 20260011 Dental Smíchov 18,400 CZK (19 days), 20260033 Advokátní kancelář Nový 9,900 CZK (62 days). Total unpaid 229,000 CZK, past due 154,600 CZK.
+- More data quality findings:
+  - Invoice 20260031 has paid_on 2027-01-06, i.e. a date in the future.
+  - The last invoice in Fakturoid was issued 7 Dec.
+  - price_czk has the same values in 2025 and 2026 (1,290 / 1,490 / 1,690 / 1,890 CZK), the price increase does not show in the export.
+  - cleaner_id: all 38 IDs have cleanings in both Prague and Brno every week (the source states 9 cleaners in Brno), the column cannot be used for capacity.
+  - Google campaign "Cleaning Brno search" has 108 first cleanings with city Prague and 49 with Brno in 2026.
+  - The package from 8 Dec stated cash of 2,650,000 CZK as of 4 Dec, Fio has 2,531,382 CZK as of 4 Dec.
+- Missing (proposal for the connection backlog): cancellation of regular customers and their reason in the bookings export; attendance and capacity by city; margin per job (already in the backlog, status "waiting").

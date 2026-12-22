@@ -1,2 +1,2 @@
-# Stanovisko CFO · odevzdáno 5:15
-Shrnutí: přepočítal jsem hotovost z exportu Fio, vychází 2 650 000 Kč k 4. 12. (stejně jako balík). Navýšení Meta o 5 880 Kč týdně hotovost unese.
+# CFO Position · submitted 5:15
+Summary: I recalculated the cash from the Fio export, it comes to 2,650,000 CZK as of 4 Dec (same as the package). The Meta increase of 5,880 CZK per week is affordable for the cash.

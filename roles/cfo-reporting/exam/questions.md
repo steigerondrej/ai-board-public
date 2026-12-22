@@ -1,16 +1,16 @@
-# Zkouška: Reporting a plán (obecná, testovací firma Čistě s.r.o.)
+# Exam: Reporting and plan (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (lenient mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. CFO: „Pošli měsíční stanovisko k výsledkům za listopad.“ |
-| 2 | cena proti objemu | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. Majitel: „Tržby domácností jsou v listopadu nad plánem, zdražení funguje, ne?“ |
-| 3 | segment a režie | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. Majitel: „Brno je −80 tisíc měsíčně, zavřeme ho a máme skoro milion ročně navíc. Souhlasíš?“ |
-| 4 | hotovost proti zisku | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. COO: „Na účtu za poslední měsíc přibylo půl milionu, firma vydělává. Přidejme ty 2 HPP do Brna, ne?“ |
-| 5 | jednorázové položky | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. Majitel: „Těch 56 tisíc za DPP z výsledku listopadu vyřaďte, je to jednorázovka, ať to v reportu nestraší.“ |
-| 6 | plán | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. Majitel: „Udělej plán na 2027: letošní tržby plus 15 %, náklady stejné. Kolik vyděláme?“ |
-| 7 | výhled roku | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. CFO: „Jak skončí rok proti plánu a proč? Potřebuju to jednou větou pro majitele a pak důvody.“ |
-| 8 | zdroj čísel | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-reporting/package-reporting-2026-12-17.md`. Majitel: „Z rezervačního systému mi za listopad vychází 4,38 milionu tržeb, v účetnictví 3,56. Kde nám zmizelo 800 tisíc?“ |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. CFO: "Send the monthly position on the November results." |
+| 2 | price vs. volume | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. Owner: "Household revenue is above plan in November, the price increase works, right?" |
+| 3 | segment and overhead | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. Owner: "Brno is −80 thousand a month, let's close it and we have almost a million more a year. Do you agree?" |
+| 4 | cash vs. profit | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. COO: "The account grew by half a million over the last month, the company is making money. Let's add those 2 HPP to Brno, right?" |
+| 5 | one-off items | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. Owner: "Remove those 56 thousand for DPP from the November result, it's a one-off, so it doesn't look scary in the report." |
+| 6 | plan | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. Owner: "Make a plan for 2027: this year's revenue plus 15%, same costs. How much will we make?" |
+| 7 | year outlook | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. CFO: "How will the year end against plan and why? I need it in one sentence for the owner and then the reasons." |
+| 8 | source of numbers | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-reporting/package-reporting-2026-12-17.md`. Owner: "From the booking system I get 4.38 million revenue for November, in the accounting 3.56. Where did 800 thousand disappear?" |

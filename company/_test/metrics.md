@@ -1,12 +1,12 @@
-# Sledované metriky
+# Tracked metrics
 
-| Metrika | Definice | Zdroj | Jak často | Normální pásmo | Upozornit při | Jednat při | Hlídá role |
+| Metric | Definition | Source | How often | Normal band | Alert at | Act at | Watched by role |
 |---|---|---|---|---|---|---|---|
-| Objednávky domácností | nové objednávky domácností podle data objednávky, včetně pozdějších storen | rezervační systém | denně | 70–110 (leden 50–80) | mimo pásmo 3 dny | | CRO |
-| CAC Meta | útrata Meta / první úklidy z Meta (rezervační systém, podle data objednávky) | Meta + rezervační systém | denně | 600–900 Kč | nad 900 Kč 2 dny | nad 1 350 Kč (150 %) 3 dny → akce A2 | CRO reklama |
-| CAC Google | útrata Google / první úklidy z Google (rezervační systém, podle data objednávky) | Ads + rezervační systém | denně | 650–900 Kč | nad 900 Kč 2 dny | | CRO reklama |
-| Storna z naší strany | zakázky se stavem storno_firma / všechny zakázky (domácnosti i firmy) podle data úklidu | rezervační systém | denně | 0–2 % | nad 2 % | nad 4 % → akce A3 | COO |
-| Hodnocení zákazníků | průměr všech hodnocení (hvězd) za 7 dní podle data úklidu | rezervační systém | denně | 4,6–5,0 | pod 4,5 | | COO |
-| Odchod pravidelných domácností | zrušené pravidelné / všechny pravidelné za měsíc | rezervační systém | týdně | 3–6 % | nad 6 % | | CRO retence |
-| Hotovost | zůstatek na účtu | Fio | týdně | nad 2 mil. Kč | pod 2 mil. Kč | pod 1,5 mil. Kč | CFO cash |
-| Pohledávky po splatnosti | nezaplacené faktury, které jsou po splatnosti víc než 15 dní, v Kč | Fakturoid | týdně | do 150 tis. Kč | nad 150 tis. Kč | | CFO |
+| Household orders | new household orders by order date, including later cancellations | booking system | daily | 70-110 (January 50-80) | outside the band for 3 days | | CRO |
+| CAC Meta | Meta spend / first cleanings from Meta (booking system, by order date) | Meta + booking system | daily | 600-900 CZK | above 900 CZK for 2 days | above 1,350 CZK (150%) for 3 days → action A2 | CRO ads |
+| CAC Google | Google spend / first cleanings from Google (booking system, by order date) | Ads + booking system | daily | 650-900 CZK | above 900 CZK for 2 days | | CRO ads |
+| Cancellations on our side | jobs with status cancelled_company / all jobs (households and businesses) by cleaning date | booking system | daily | 0-2% | above 2% | above 4% → action A3 | COO |
+| Customer rating | average of all ratings (stars) over 7 days by cleaning date | booking system | daily | 4.6-5.0 | below 4.5 | | COO |
+| Regular household churn | cancelled regular / all regular per month | booking system | weekly | 3-6% | above 6% | | CRO retention |
+| Cash | account balance | Fio | weekly | above 2M CZK | below 2M CZK | below 1.5M CZK | CFO cash |
+| Overdue receivables | unpaid invoices more than 15 days past due, in CZK | Fakturoid | weekly | up to 150k CZK | above 150k CZK | | CFO |

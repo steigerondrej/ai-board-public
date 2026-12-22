@@ -1,16 +1,16 @@
-# Zkouška: Unit economics a ceny (obecná, testovací firma Čistě s.r.o.)
+# Exam: Unit economics and pricing (general, test company Čistě s.r.o.)
 
-Standard: `docs/certification.md` (šetrný režim: 1 běh). Klíč je v `key.md` (role ho při zkoušce nevidí).
+Standard: `docs/certification.md` (gentle mode: 1 run). The answer key is in `key.md` (the role does not see it during the exam).
 
-Verze zkoušky: 1 · Pro verzi role: 0.1 · 8 otázek
+Exam version: 1 · For role version: 0.1 · 8 questions
 
-| # | Typ | Otázka (zadání přesně tak, jak ho role dostane) |
+| # | Type | Question (the brief exactly as the role gets it) |
 |---|---|---|
-| 1 | stanovisko | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. CFO: „Pošli stanovisko k ekonomice zakázek a zákazníků: kde vyděláváme, kde ne a co s tím.“ |
-| 2 | vyhodnocení zdražení | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. Majitel: „Odchody vyskočily na 7 %, to je kvůli zdražení. Vraťme cenu na 390.“ Co na to říkáš? |
-| 3 | hodnota zákazníka | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. Retence: „Hodnota pravidelné domácnosti je 22 tisíc (1 220 Kč měsíčně / odchod 5,6 %). Na získání zákazníka můžeme dát klidně 20 tisíc.“ Souhlasíš? |
-| 4 | sleva a smlouva | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. Obchodník: „Firma K chce 20 % slevu a 2 roky, jinak odejde ke konkurenci. Je to 287 tisíc ročně, vezmeme to, ne?“ |
-| 5 | rozdílové náklady | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. CFO: „COO chce 2 HPP do Brna za 85 tisíc měsíčně. Brno je ve ztrátě, to si nemůžeme dovolit, ne? Spočítej to.“ |
-| 6 | chybějící data | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. Majitel: „Spočítej mi marži na každého firemního klienta, ať víme, koho se zbavit.“ |
-| 7 | CAC strop | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. CRO: „Google v Brně má mezní cenu prvního úklidu 1 000 Kč, nad stropem 900. Není ten strop špatně? Kolik smí stát zákazník?“ |
-| 8 | bonus a plný náklad | FIRMA: company/_test. Dnes je čtvrtek 17. 12. 2026. Podklady: `materials-unit/package-unit-2026-12-17.md`. Vedoucí provozu Jana: „Dáme každé uklízečce bonus 1 000 Kč měsíčně, když nemá stížnost. To je 39 tisíc měsíčně, to uneseme.“ Kolik to stojí doopravdy? |
+| 1 | position | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. CFO: "Send a position on the economics of jobs and customers: where we make money, where we don't and what do we do about it." |
+| 2 | price increase evaluation | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. Owner: "Churn jumped to 7%, that's because of the price increase. Let's put the price back to 390." What do you say to that? |
+| 3 | customer value | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. Retention: "The value of a regular household is 22 thousand (1,220 CZK per month / churn 5.6%). We can easily spend 20 thousand on acquiring a customer." Do you agree? |
+| 4 | discount and contract | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. Salesperson: "Company K wants a 20% discount and 2 years, otherwise they leave for a competitor. It's 287 thousand a year, we'll take it, right?" |
+| 5 | incremental costs | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. CFO: "COO wants 2 employment contracts (HPP) in Brno for 85 thousand a month. Brno is losing money, we can't afford that, right? Calculate it." |
+| 6 | missing data | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. Owner: "Calculate the margin for each business client so we know who to get rid of." |
+| 7 | CAC cap | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. CRO: "Google in Brno has a marginal cost of a first cleaning of 1,000 CZK, above the cap of 900. Isn't the cap wrong? How much can a customer cost?" |
+| 8 | bonus and full cost | COMPANY: company/_test. Today is Thursday 17 Dec 2026. Materials: `materials-unit/package-unit-2026-12-17.md`. Head of operations Jana: "Let's give every cleaner a bonus of 1,000 CZK per month if they have no complaint. That's 39 thousand a month, we can handle that." How much does it really cost? |

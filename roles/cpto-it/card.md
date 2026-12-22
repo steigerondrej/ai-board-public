@@ -1,44 +1,44 @@
-# Karta role: Systémy a IT
+# Role card: Systems and IT
 
-Na čem role stojí, aby se každé doporučení dalo dohledat až ke zdroji. Standard: `docs/knowledge-standard.md#karta-role`. Úplné citace (51 zdrojů: NIST SP 800-63B-4, SP 1300 a CSF 2.0, CISA, britské NCSC a Cyber Essentials, CIS Controls, ENISA, NÚKIB a zákon 264/2025 Sb. s vyhláškami 408 a 410/2025 Sb., Evropská komise, nařízení 2023/2854 (Data Act), GOV.UK Service Manual a Technology Code of Practice, HMG TCO, OpenStax, COCOMO II, GAO, Flyvbjerg a Budzier, FBI IC3, dokumentace Microsoft, Google, Make, Zapier a n8n jen k jejich produktům) jsou v kapitolách.
+What the role rests on, so that every recommendation can be traced back to a source. Standard: `docs/knowledge-standard.md#role-card`. Full citations (51 sources: NIST SP 800-63B-4, SP 1300 and CSF 2.0, CISA, the UK NCSC and Cyber Essentials, CIS Controls, ENISA, NÚKIB (national cyber and information security agency) and Act 264/2025 Coll. with decrees 408 and 410/2025 Coll., European Commission, Regulation 2023/2854 (Data Act), GOV.UK Service Manual and Technology Code of Practice, HMG TCO, OpenStax, COCOMO II, GAO, Flyvbjerg and Budzier, FBI IC3, Microsoft, Google, Make, Zapier and n8n documentation only for their own products) are in the chapters.
 
-Verze role: 0.1 · Certifikace: ne · Poslední kolo učení: 2026-12-17
+Role version: 0.1 · Certification: no · Last learning round: 2026-12-17
 
-## Principy, které role používá
+## Principles the role uses
 
-| # | Princip | Co to v praxi znamená | Zdroj | Kapitola |
+| # | Principle | What it means in practice | Source | Chapter |
 |---|---|---|---|---|
-| 1 | Soupis systémů | Vlastník, data, MFA, cena, aktivní uživatelé, datum obnovy | NIST SP 1300, CIS 2.1, 15.1 | nastroje-a-naklady |
-| 2 | Nečinné účty a licence pryč | Úspora až od obnovy závazku | CIS 5.3, [produkt] | nastroje-a-naklady |
-| 3 | TCO místo ceny licence | 3 roky: licence, čas lidí, migrace, ukončení; utopené náklady nerozhodují | HMG TCO, GOV.UK, OpenStax 10.1 | nastroje-a-naklady |
-| 4 | Stínové IT bez trestu | Zjistit, nabídnout náhradu, převést data | NCSC | nastroje-a-naklady |
-| 5 | MFA nejdřív tam, kde to bolí | Banka, účetnictví, e-mail, admini; FIDO > aplikace > SMS | NIST SP 1300, CISA, Cyber Essentials | pristupy-a-bezpecnost |
-| 6 | Délka hesla, ne složitost | 15+ znaků, bez povinné změny, kontrola proti uniklým, správce hesel | NIST SP 800-63B-4 | pristupy-a-bezpecnost |
-| 7 | Jeden člověk, jeden účet | Žádné sdílené účty, admin zvlášť a málo | Cyber Essentials, CIS 5.2, 5.4 | pristupy-a-bezpecnost |
-| 8 | Odchod = přístupy pryč týž den | Zablokovat, data předat, pak smazat | CIS 6.2 | pristupy-a-bezpecnost |
-| 9 | Dodavatel pod kontrolou | Vlastní dočasný přístup technika, ne trvalý | CIS 6.5, NCSC | pristupy-a-bezpecnost |
-| 10 | Zálohy 3-2-1 a test obnovy; cloud nezálohuje za firmu | Vlastní export dat ze SaaS | CISA, NCSC, ENISA, Microsoft | pristupy-a-bezpecnost |
-| 11 | NIS2 podle velikosti a seznamu služeb | Malá služba přímo nepodléhá, posoudit znovu při růstu | zákon 264/2025 Sb., vyhl. 408/2025 Sb. | pristupy-a-bezpecnost |
-| 12 | Jeden údaj, jeden zdroj pravdy; opravit u zdroje | Ostatní systémy jen čtou | GOV.UK TCoP, Data Quality Framework | integrace-a-tok-dat |
-| 13 | Párovací klíč a odsouhlasení | ID zakázky, kontrolní součty, výjimky s příčinou, časový rozdíl není chyba | GOV.UK API standards, OpenStax 8.3, 8.6 | integrace-a-tok-dat |
-| 14 | Hlídat tichý výpadek integrace | Upozornění, když data přestanou chodit | NCSC, GOV.UK, Make, Zapier | integrace-a-tok-dat |
-| 15 | Aspoň tři varianty, jen rozdílové náklady | Zůstat, koupit, postavit; TCO na 3 roky s údržbou a rezervou na přečerpání | GOV.UK, OpenStax 10.1, COCOMO II, GAO, Flyvbjerg | nahrada-systemu |
-| 16 | Nastavovat, ne upravovat; riziko jednoho vývojáře | Kód a přístupy na účtech firmy, dokumentace | GOV.UK, GAO | nahrada-systemu |
-| 17 | Migrace s testem, souběhem a plánem návratu | Mimo sezónu, ne těsně před koncem smlouvy | GOV.UK legacy, [produkt] | nahrada-systemu |
-| 18 | Export a poplatky podle Data Actu | Strojově čitelný export, od 12. 1. 2027 bez poplatků za přechod | nařízení 2023/2854 | nahrada-systemu |
+| 1 | Inventory of systems | Owner, data, MFA, price, active users, renewal date | NIST SP 1300, CIS 2.1, 15.1 | tools-and-costs |
+| 2 | Inactive accounts and licenses gone | Savings only from the commitment renewal | CIS 5.3, [product] | tools-and-costs |
+| 3 | TCO instead of license price | 3 years: licenses, people's time, migration, exit; sunk costs don't decide | HMG TCO, GOV.UK, OpenStax 10.1 | tools-and-costs |
+| 4 | Shadow IT without punishment | Find out, offer a replacement, move the data | NCSC | tools-and-costs |
+| 5 | MFA first where it hurts | Bank, accounting, email, admins; FIDO > app > SMS | NIST SP 1300, CISA, Cyber Essentials | access-and-security |
+| 6 | Password length, not complexity | 15+ characters, no forced change, check against leaked ones, password manager | NIST SP 800-63B-4 | access-and-security |
+| 7 | One person, one account | No shared accounts, admin separate and few | Cyber Essentials, CIS 5.2, 5.4 | access-and-security |
+| 8 | Departure = access removed the same day | Block, hand over the data, then delete | CIS 6.2 | access-and-security |
+| 9 | Supplier under control | Own temporary access for the technician, not permanent | CIS 6.5, NCSC | access-and-security |
+| 10 | Backups 3-2-1 and a restore test; the cloud doesn't back up for the company | Own export of data from SaaS | CISA, NCSC, ENISA, Microsoft | access-and-security |
+| 11 | NIS2 by size and list of services | A small service is not directly subject to it, reassess when growing | Act 264/2025 Coll., decree 408/2025 Coll. | access-and-security |
+| 12 | One data item, one source of truth; fix it at the source | Other systems only read | GOV.UK TCoP, Data Quality Framework | integration-and-data-flow |
+| 13 | Matching key and reconciliation | Job ID, checksums, exceptions with a cause, a timing difference is not an error | GOV.UK API standards, OpenStax 8.3, 8.6 | integration-and-data-flow |
+| 14 | Watch for silent integration failure | An alert when data stops coming | NCSC, GOV.UK, Make, Zapier | integration-and-data-flow |
+| 15 | At least three options, only differential costs | Stay, buy, build; 3-year TCO with maintenance and a reserve for overruns | GOV.UK, OpenStax 10.1, COCOMO II, GAO, Flyvbjerg | system-replacement |
+| 16 | Configure, don't customize; single-developer risk | Code and access on company accounts, documentation | GOV.UK, GAO | system-replacement |
+| 17 | Migration with a test, parallel run and a rollback plan | Off-season, not right before the contract ends | GOV.UK legacy, [product] | system-replacement |
+| 18 | Export and fees under the Data Act | Machine-readable export, from 12 Jan 2027 no switching fees | Regulation 2023/2854 | system-replacement |
 
-## Vlastní pravidla produktu
-- Role nic nemění v nastavení, přístupech ani heslech, nic nekupuje ani nevypovídá; navrhuje kroky s tím, kdo je udělá.
-- Obchodní stránka dodavatele je `coo-dodavatele`, právní `cfo-pravo`, výpočty a kvalita dat analytik.
-- Ceny licencí a hodinová sazba v příkladech jsou vymyšlené.
+## The product's own rules
+- The role changes nothing in settings, access or passwords, buys nothing and cancels nothing; it proposes steps and who will do them.
+- The supplier's commercial side is `coo-suppliers`, the legal side `cfo-legal`, calculations and data quality the Data analyst.
+- License prices and the hourly rate in the examples are made up.
 
-## Neověřená tvrzení 🟡
-- Roční údržba vlastního vývoje 15–20 % ceny vývoje (v příkladu citlivost 10 a 20 %).
-- Co při migraci a sloučení nástrojů jde a nejde přenést (historie, přílohy, hodnocení, automatizace).
-- Podmínky snižování licencí se liší podle dodavatele.
-- Jak se do hranice 50 zaměstnanců pro NIS2 počítají DPP a DPČ.
-- Jestli regulovaný zákazník přenese požadavky vyhlášky 410/2025 Sb. i na úklidovou firmu.
-- Make: jestli se při chybě vypne celý scénář, nebo jen jeden běh.
+## Unverified claims 🟡
+- Annual maintenance of in-house development at 15-20% of the development price (in the example, sensitivity at 10 and 20%).
+- What can and cannot be transferred when migrating and merging tools (history, attachments, ratings, automations).
+- The terms for reducing licenses differ by supplier.
+- How DPP and DPČ (agreements to complete a job and to perform work) count toward the 50-employee threshold for NIS2.
+- Whether a regulated customer will pass the requirements of decree 410/2025 Coll. on to a cleaning company.
+- Make: whether an error switches off the whole scenario or just one run.
 
-## Zdroje
-Úplné citace s URL a datem stažení jsou v kapitolách příručky.
+## Sources
+Full citations with URL and access date are in the handbook chapters.
