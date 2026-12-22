@@ -39,7 +39,7 @@ The meeting delivered 3 decisions for signature. The owner accepted one and edit
    Where: repo: `roles/chief-of-staff/proposals/` (meeting scenario, `docs/orchestration.md`)
    Evidence: `reviewer.md` (COO 37, CFO 46, CPTO 33; CFO still 31–32 after the fix), `meetings/2026-12-15/reviewer.md` (COO 25 lines). The instruction in role.md l. 23 is not enough.
    What it saves: the Reviewer does not use up a single return on length and the ⚠️ to the owner goes away.
-5. What: In step 2 of the meeting, give the board members explicit paths (`data.md`, `podklady-*`, `decisions.md`, `lessons/`). In the `meetings/<date>/` folder they should look only in `data.md` and `agenda.md`.
+5. What: In step 2 of the meeting, give the board members explicit paths (`data.md`, `materials-*`, `decisions.md`, `lessons/`). In the `meetings/<date>/` folder they should look only in `data.md` and `agenda.md`.
    Where: repo: `roles/chief-of-staff/proposals/` (board brief in step 2)
    Evidence: after a broad search CPTO saw lines from the other positions (`reviewer.md` l. 150–156, `summary.md` l. 32). `docs/orchestration.md` "Who sees what" says they should not see them.
    What it saves: the risk of losing independence and extra checking by the Reviewer.

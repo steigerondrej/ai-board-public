@@ -8,21 +8,21 @@ Data status: bookings, Google Ads, Meta, Fakturoid as of 22 Dec morning (data to
 | CAC Google | 785 CZK (31,417 CZK / 40) | 650-900 CZK | week no; daily above 900 CZK 2 days in a row (13-14 Dec) | 746 CZK (40) | google_ads.csv + reservations.csv |
 | Cancellations on our side | 2.69% (17 of 631) | 0-2% | 3rd week in a row (2.23%; 2.61%; 2.69%) | 0% (0 of 584) | reservations.csv |
 | Rating (7 days) | 4.59 (201 ratings) | 4.6-5.0 | 1 day (20 Dec); 21 Dec: 4.61 | 4.77 (260) | reservations.csv |
-| Regular customer churn | missing from export; source: November 7.0% (116 of 1,646) | 3-6% | November (per source) | none | podklady-retence, unverified |
+| Regular customer churn | missing from export; source: November 7.0% (116 of 1,646) | 3-6% | November (per source) | none | materials-retention, unverified |
 | Cash | 2,361,815 CZK as of 18 Dec | above 2M CZK | no | none | fio.csv |
 | Receivables >15 days past due | 59,500 CZK (3 invoices) as of 22 Dec | up to 150k CZK | no | none | fakturoid.csv |
 
 Triggers (facts only): A1 met: Meta "Regular cleaning Prague" 1,194 CZK (from 11) vs "Households Prague-West" 783 CZK (from 17), difference 52%. A2 met: CAC Meta above 1,350 CZK 3 days in a row, 13-15 Dec (1,400, 1,380, 1,410 CZK). A3: week no; individual days 16 Dec: 7.22% (7 of 97), 20 Dec: 4.71% (4 of 85).
 
-1. Planio and Rezervo: nothing on the topic in the exports; missing: mobile, import and SLA data (only texts in podklady-cpto, package-devils-advocate point A).
+1. Planio and Rezervo: nothing on the topic in the exports; missing: mobile, import and SLA data (only texts in materials-cpto, package-devils-advocate point A).
 2. Brno (14-20 Dec): cancellations on our side 5.56% (11 of 198), in Prague 1.39% (6 of 433). Rating 4.41 (54), in Prague 4.66 (147). Cancellations in Brno by week since 30 Nov: 1.55%; 3.55%; 5.56%. Churn in Brno for November 14.2% (40 of 282) is from the source only. Missing: capacity in hours (attendance is not in the exports).
 3. Price increase, household orders 1-14 Dec: 2026 1,108 for 13 days (2 Dec missing), 2025 1,111 for 14 days (-0.27%). Both years without 2 Dec: 1,108 vs 1,034 (+7.16%). The Devil's advocate's source states 1,412 vs 1,455 (-3%), the export does not confirm it. Reason "price": missing from export; source states November 20, October 6.
 4a. Google Prague (14-20 Dec): booking system 21 first cleanings from campaign "Cleaning Prague search" (Google with city Prague 28, Google total 40). Conversions in Ads: Prague search 32, Google total 53. The number 45 is in none of these cuts, nor in the week 15-21 Dec. CAC Prague search 775 CZK (16,269 CZK / 21), last year 670 CZK (15,410 CZK / 23).
-4b. Cash: the lowest balance in Fio for 2 Nov-18 Dec was 2,115,492 CZK (2 Nov). The lowest point of the outlook is 1,981k CZK (week 28 Dec-3 Jan), but the outlook does not include +40k CZK for Google or Brno (podklady-cash). The claim "1.3M at end of February" (package-devils-advocate, point D) is not in the outlook, the outlook has 2,317k CZK for end of February. The threshold is 1.5M CZK.
+4b. Cash: the lowest balance in Fio for 2 Nov-18 Dec was 2,115,492 CZK (2 Nov). The lowest point of the outlook is 1,981k CZK (week 28 Dec-3 Jan), but the outlook does not include +40k CZK for Google or Brno (materials-cash). The claim "1.3M at end of February" (package-devils-advocate, point D) is not in the outlook, the outlook has 2,317k CZK for end of February. The threshold is 1.5M CZK.
 5. Ostrava and loyalty program: missing Brno profitability (margin per job is not connected, connect.md). The last figure is -80k CZK per month as of 1 Oct (decisions.md). Cash condition above 3M CZK: currently 2.36M CZK.
 6. Cancellations by definition: 2.69% vs 1.2% from Tomáš, difference +1.49 pp. The 1.2% value cannot be reproduced from the export (by order date 1.76% = 11 of 625; Prague only 1.39%). Receivables: see the table.
 
-Data quality: 2 Dec is missing in bookings, Google and Meta. 12 duplicates from 8 Dec removed. Fakturoid is unchanged since 16 Dec and does not have "Company M" (cash source: 186k CZK past due), so it conflicts with podklady-cash. The outlook starts at 2,105k CZK, Fio has 2,334,380 CZK as of 16 Dec. More findings below the line.
+Data quality: 2 Dec is missing in bookings, Google and Meta. 12 duplicates from 8 Dec removed. Fakturoid is unchanged since 16 Dec and does not have "Company M" (cash source: 186k CZK past due), so it conflicts with materials-cash. The outlook starts at 2,105k CZK, Fio has 2,334,380 CZK as of 16 Dec. More findings below the line.
 ---
 Calculation:
 - Bookings: 9,740 rows, of which 12 full duplicate IDs (all 8 Dec) removed, 9,728 remain. Year 2025 is in the export only for 1 Nov-31 Dec, year 2026 for 1 Nov-21 Dec (January to October 2026 is not in the export). Comparison with the previous export (16 Dec): no ID disappeared; 275 rows changed status or rating (planned → done 252, cancelled_customer 12, cancelled_company 11).

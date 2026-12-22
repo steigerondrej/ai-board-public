@@ -8,7 +8,7 @@ Data status: bookings, Google Ads, Meta and Fakturoid from the morning of 29 Dec
 | CAC Google | 1,375 CZK (30,243 CZK / 22) | 650-900 CZK | above 900 CZK on 22 Dec and 4 days in a row 24-27 Dec; 28 Dec: 879 | 623 CZK (49) | google_ads.csv + reservations.csv |
 | Cancellations on our side | 1.57% (7 of 447) | 0-2% | week no; daily above 2% 5 days in a row (19-23 Dec) | 0% (0 of 613) | reservations.csv |
 | Rating (7 days) | 4.59 (116 ratings) | 4.6-5.0 | 1 day (27 Dec); 28 Dec: 4.67 | 4.74 (265) | reservations.csv |
-| Regular customer churn | missing in the export; source: November 7.0% | 3-6% | November (per the source) | none | podklady-retence, unverified |
+| Regular customer churn | missing in the export; source: November 7.0% | 3-6% | November (per the source) | none | materials-retention, unverified |
 | Cash | 2,426,489 CZK as of 24 Dec | above 2M CZK | no | none | fio.csv |
 | Receivables >15 days overdue | 69,400 CZK (4 invoices) as of 29 Dec | up to 150k CZK | no | none | fakturoid.csv |
 

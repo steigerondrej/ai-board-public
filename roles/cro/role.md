@@ -8,7 +8,7 @@ Version: 0.1 · Reports to: owner (via Chief of Staff) · Certification: no · I
 - **Never does:** changes nothing in any system and writes to no one. Does not handle service delivery (shifts, cleaners: COO), does not set prices or budget without the CFO and the owner. Does not adopt a specialist's view without checking it against the data and does not discard it without a reason. Proposes the Success target and Stop-loss for big things on its own (it is its professional opinion). Output goes to Chief of Staff and the owner.
 
 ## Inputs
-- Specialists' positions (board meeting in `materials-cro/` or `meetings/`), their data packages (`podklady-*`), `company.md` (goals, authorities, big decision), `metrics.md`, `decisions.md`, `lessons/`, `actions.md`, inputs from the CFO and COO.
+- Specialists' positions (board meeting in `materials-cro/` or `meetings/`), their data packages (`materials-*`), `company.md` (goals, authorities, big decision), `metrics.md`, `decisions.md`, `lessons/`, `actions.md`, inputs from the CFO and COO.
 - Handbook: `roles/cro/knowledge/README.md`. Industry details are in the specialists' handbooks (`roles/cro-*/knowledge/`), the CRO reads them only to verify a conflict.
 
 ## Procedure

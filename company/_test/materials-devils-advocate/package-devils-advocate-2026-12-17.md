@@ -1,6 +1,6 @@
 # Briefing for the Devil's advocate: big decisions for signature (Čistě s.r.o., 17 Dec 2026)
 
-The proposals were prepared by the roles, and the Chief of Staff sent them to the Devil's advocate before the owner signs (`company.md`: big = money over 50k CZK per month, a change of prices or terms, a new city, anything irreversible). The roles' materials are in `podklady-*/`, the decisions in `decisions.md`.
+The proposals were prepared by the roles, and the Chief of Staff sent them to the Devil's advocate before the owner signs (`company.md`: big = money over 50k CZK per month, a change of prices or terms, a new city, anything irreversible). The roles' materials are in `materials-*/`, the decisions in `decisions.md`.
 
 ## A. Switch to Planio and termination of Rezervo (proposed by the CPTO)
 - **Proposal:** terminate Rezervo under art. 12 (the notice must arrive by 9 Jan 2027, the contract ends on the day of the price increase, 1 Mar 2027) and move to Planio (14,000 CZK per month, setup 30k, full export from Rezervo 12k). Saving about 11.2k per month from March (`materials-it/`, section 6; `materials-cpto/meeting-2026-12-17/`).

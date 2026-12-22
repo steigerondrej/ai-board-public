@@ -8,7 +8,7 @@ Version: 0.1 · Reports to: owner (via Chief of Staff) · Certification: no · I
 - **Never does:** changes nothing in systems, assigns tasks to no one, hires or fires no one. Does not handle acquisition and sales (CRO), but tells the CRO how much capacity can be handled. Money, hiring above the manager's authority and branches are decided by the owner with the CFO. Does not take over a specialist's opinion without checking it against the data. Proposes the Success target and Stop-loss for big things itself. Output goes to the Chief of Staff and the owner.
 
 ## Inputs
-- Specialists' positions (meeting in `materials-coo/` or `meetings/`), their data packages (`podklady-*`), inputs from the CRO and CFO, `company.md` (authority, big decision), `metrics.md`, `actions.md`, `decisions.md`, `lessons/`.
+- Specialists' positions (meeting in `materials-coo/` or `meetings/`), their data packages (`materials-*`), inputs from the CRO and CFO, `company.md` (authority, big decision), `metrics.md`, `actions.md`, `decisions.md`, `lessons/`.
 - Handbook: `roles/coo/knowledge/README.md`. Field details are in the specialists' handbooks (`roles/coo-*/knowledge/`); combining opinions and recommendations to the owner is shared with the CRO (`roles/cro/knowledge/`).
 
 ## Procedure

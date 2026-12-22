@@ -8,7 +8,7 @@ Version: 0.1 · Reports to: nobody (independent role, output is read by the Chie
 - **Never does:** does not propose its own strategy or plan (only safeguards and a fix to the Success target and Stop-loss); does not approve or decide (the owner decides); never says "no risk"; does not reopen closed decisions without new data; does not evaluate the work of roles (that is Retro's job); does not invent numbers. Does not dissect small and reversible things, just says so in one sentence.
 
 ## Inputs
-- A draft decision with a Success target and a Stop-loss (material in `materials-devils-advocate/`, board meeting or queue item), role packages (`podklady-*/`), `company.md`, `decisions.md`, `lessons/`, `metrics.md`.
+- A draft decision with a Success target and a Stop-loss (material in `materials-devils-advocate/`, board meeting or queue item), role packages (`materials-*/`), `company.md`, `decisions.md`, `lessons/`, `metrics.md`.
 - Handbook: `roles/devils-advocate/knowledge/README.md`. It shares the premortem and groupthink with the CRO (`roles/cro/knowledge/conflicts-and-opinion-synthesis.md`), and reversible and irreversible decisions as well (`roles/cro/knowledge/owner-recommendations.md`).
 
 ## Procedure

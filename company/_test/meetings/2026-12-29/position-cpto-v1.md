@@ -1,6 +1,6 @@
 **CPTO position, meeting 29 Dec 2026**
 
-**Technical picture:** Operations rest on a single supplier, Rezervo. The owner decides on terminating it on 7 Jan and the notice must arrive by 9 Jan (decision of 22 Dec). But the test that the decision rests on has nothing in the data yet: there is no export in the exports/ folder, there are no Planio test results, and there is no written confirmation from Rezervo either (data point 5). The office is closed 23 Dec-3 Jan, so only 4-6 Jan are left for the test. The export from 23 Dec contains the same data that leaked on 15 Dec (640 codes and keys). Nobody has shown where that file is stored. The password for the shared account `kancelar@` has not changed since 3/2023 and MFA is turned on only for Petr (podklady-it 2).
+**Technical picture:** Operations rest on a single supplier, Rezervo. The owner decides on terminating it on 7 Jan and the notice must arrive by 9 Jan (decision of 22 Dec). But the test that the decision rests on has nothing in the data yet: there is no export in the exports/ folder, there are no Planio test results, and there is no written confirmation from Rezervo either (data point 5). The office is closed 23 Dec-3 Jan, so only 4-6 Jan are left for the test. The export from 23 Dec contains the same data that leaked on 15 Dec (640 codes and keys). Nobody has shown where that file is stored. The password for the shared account `kancelar@` has not changed since 3/2023 and MFA is turned on only for Petr (materials-it 2).
 
 **Right now (security and deadlines):**
 - Find the export and lock it down: it may be stored only in a folder for 2 people. It must not be on the shared Drive (`hesla.xlsx` is there too), in email, or on an unencrypted laptop.
@@ -9,7 +9,7 @@
 | Specialist or request | Proposal | Verdict | Why |
 |---|---|---|---|
 | cpto-it | The test for 7 Jan is not prepared according to the data, secure the export | Yes | Tomáš's "export arrived, Planio is running" is not backed up in the data |
-| cpto-product | Test in one day: 3 cleaners on their own phone without wifi, at least 1 with weak data, 1 order from a phone | Yes | Planio has no app, it runs as a web page in the phone; 2 of 5 cleaners have little data (podklady-produkt 5) |
+| cpto-product | Test in one day: 3 cleaners on their own phone without wifi, at least 1 with weak data, 1 order from a phone | Yes | Planio has no app, it runs as a web page in the phone; 2 of 5 cleaners have little data (materials-product 5) |
 | CRO: Google +40k from 1 Jan | Launch right away | No | It is not a new argument, see Conflicts |
 
 **Order and money for Q1:**
